@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | location and hours good; ownership not confirmed |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sevana%20Medicines%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5031544,76.9505207) |
+| Industry | Pharmacy & Medical Supplies |
+| Ecosystem model | Refill & Reorder Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "For your regular BP and sugar patients, who notices when someone who comes every month stops coming? And are software decisions made here or at head office?"
+- Manglish: "Ellaa maasavum BP, sugar marunnu vaangunna oraal varaathe aayaal athu aaraanu shradhikkunnathu? Software theerumaanikkunnathu ivideyaano, head office-ilaano?"
+
+**Storefront:** A refill-request page for this branch: the customer sends a prescription photo, the pharmacist approves it, and the customer sees when to collect. Staff update request status and upload the billing and stock export.
+
+**Agent loop:**
+- **Monitor:** reports refill requests, regulars who have lapsed, busy counter hours, and stock expiring within 90 days, in totals with no patient names.
+- **Growth & Ads:** suggests promoting the pickup service and opening hours to nearby market shoppers and office staff. Prescription medicines are never advertised and patient data is never used for an audience.
+- **Creative & Content:** scripts short service videos, such as how to send a prescription and collect without waiting. No medical claims.
+- **Conversion & Retention:** with written consent only, reminds a regular five days before the supply runs out and prepares the pharmacist's queue.
+
+For a chain, which agents run is agreed in the Scale quote. For one branch: at Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Probably a branch of a 60+ store chain (link unproven). Ask who decides. A branch manager probably cannot sign. Margin is thin: a discount pharmacy keeps less than the usual 16%, so the client's gain per refill is small. Health data needs written consent, and the chain's website already takes prescription uploads.
+
+**Starting offer:** **Get the decision-maker's contact only; then Scale, by appointment** (quoted from ₹1,20,000). Why: the shop is probably a chain branch, and on the dossier's numbers even one branch at ₹25,000 takes about 46 months to repay.
+
+**Blueprint:** [Pharmacy & Medical Supplies](../../playbook/industries/pharmacy-medical-supplies.md)
 
 ## 1. The business
 A pharmacy using the Sevana Medicines name, listed as open 9:00 AM to 8:30 PM every day.
@@ -57,60 +82,81 @@ Retail margin on price-controlled medicines is about 16%, and a discount shop ke
 - Near-expiry stock is found by hand, too late to move to another branch.
 
 ## 5. The fix: an autonomous AI system
-**Name: Sevana Refill Assistant**
+**Name: Sevana Refill Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. At billing, a regular customer agrees to reminders, and staff record the number of days supplied.
-2. Five days before the medicine runs out, the assistant sends a WhatsApp reminder.
-3. The customer replies "yes", or sends a new prescription photo.
-4. The assistant prepares the order, checks it against the stock file and alerts the pharmacist.
-5. After the pharmacist approves, it sends the pickup time.
-6. Each week it lists stock expiring within 90 days.
+1. **Storefront:** a customer sends a refill request or prescription photo through the branch page.
+2. **Pharmacist queue:** the request is checked against the stock file. After the pharmacist approves, the customer gets a pickup time.
+3. **Monitor:** each week it lists stock expiring within 90 days, requests completed, and how many regulars lapsed.
+4. **Conversion & Retention:** at billing, a customer who agrees in writing has the days supplied recorded and is reminded five days before the medicine runs out.
+5. **Growth & Ads:** suggests which service to promote, such as pickup. Never a prescription medicine.
+6. **Creative & Content:** scripts how-it-works videos with no patients and no medical claims. Results feed the Monitor.
 
 **Stays with staff:** checking prescriptions, substitutions, dispensing, all medical advice. The assistant must never recommend a medicine.
 **Needs:** billing and stock export, written customer consent for health data, head office approval if it is a chain branch.
-**First 7 days:** refill reminders for 50 consenting customers.
-**By 30 days:** reply handling, pharmacist queue, weekly expiry list.
+**First 7 days:** nothing is built before the decision-maker agrees. After approval, a refill-request page and pharmacist queue for one branch.
+**By day 30:** weekly expiry list and Monitor report for that branch; consent-based reminders if the agreed scope includes them.
 
 ## 6. Cost of building it
+**Recommended: no sale at the counter. Scale, by appointment**, quoted from ₹1,20,000 with usage billed at cost and caps agreed in writing. A Scale margin cannot be worked out until the number of branches and the billing-software link are known.
+
+**Planning unit, one branch at Foundation Storefront, ₹25,000** for 12 months, prepaid:
+
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 35-45 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 300 replies x ₹1.49 | ₹446 |
-| WhatsApp marketing messages, monthly | 0 x ₹0.8631 | ₹0 |
-| WhatsApp utility messages, monthly | 600 x ₹0.115 | ₹69 |
-| WhatsApp service replies, monthly | 500 sent, first 1,000 free, then ₹0.115 | ₹0 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹1,514 x 18% | ₹272 |
-| **Monthly running cost** | | **₹1,786** |
-| **12-month running total, with one-off cash** | ₹1,786 x 12 + ₹1,000 | **₹22,432** |
-| Price to the client | from the batch file | ₹30,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **₹7,568** |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,000 | **₹17,050** |
+| **12-month cash margin** | ₹25,000 - ₹17,050 | **₹7,950**, before your time and tax |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹16,438, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹11,115.
-
-The listed ₹30,000 covers running costs for one branch with a small margin. It would not cover several branches. For a chain, suggest a paid one-branch pilot at ₹30,000, then a price per branch.
+- **Build effort:** 35-45 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹19,266.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹36,733 a year, a loss of ₹11,733. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 600 utility reminders a month, twice Foundation's cap of 300. The extra 300 would cost about ₹40 a month at cost plus 15%, before GST. Reminders themselves need Growth Loop or a Scale scope.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain is regular patients refilling here every month instead of drifting to another shop.
 
-- 15 extra refills a month x ₹300 = ₹4,500 in sales. At an assumed 12% margin that is only ₹540 a month, or ₹6,480 a year. **That does not repay ₹30,000.**
-- Break-even needs about 70 extra refills a month (70 x ₹300 x 12% = ₹2,520).
-- With 600 reminders a month, that means about 12% bringing a refill that would otherwise be lost. This is unproven. **Payback in that case: about 12 months.**
+- **Estimate:** 15 extra refills a month x ₹300 = ₹4,500 in sales. At an assumed 12% margin that is ₹540 a month, or ₹6,480 a year.
+- **Payback for one branch at Foundation, ₹25,000: about 46 months. It does not pay back within 12 months.**
+- Break-even needs about 58 extra refills a month (58 x ₹300 x 12% = ₹2,088). This is unproven.
+- A Scale payback cannot be estimated until head office gives the number of branches and real refill counts.
 
-Lead with customer retention, not quick profit.
+If the person at the counter turns out to be an independent owner, offer only the ₹10,000 Day-7 Pilot. Lead with customer retention, not quick profit.
 
-**Measure in month 1:** reminders sent, refills collected, and how many had lapsed before.
+**Measure in month 1:** refill requests, refills collected, and how many customers had lapsed before.
 
 ## 8. How to pitch it
-> "Sir, BP, sugar marunnu theerunnathinu anchu divasam munpu customer-inu WhatsApp reminder pokum. Avar vere kadayil pokaathe ivide thanne varum; pharmacist approve cheythaal mathi."
+1. **Ask first:** "For your regular BP and sugar patients, who notices when someone who comes every month stops coming? And are software decisions made here or at head office?" Then listen.
+2. **Storefront:** "Each branch gets a page where a regular sends a refill request and the pharmacist approves it."
+3. **Not just a website:** "The page is only the front: behind it agents watch lapsed regulars and near-expiry stock, and remind patients who gave consent. Others suggest which service to promote and script simple how-to videos, never for a prescription medicine."
+4. **Close:** "I am not selling anything at the counter today. Who decides on software for this shop, and may I have their number?"
 
-**Ask first:** "Ee branch-inte software-um offers-um theerumaanikkunnathu ivideyaano, head office-ilaano?"
+**Say plainly what is included:** For a chain, which agents run is agreed in the Scale quote. For one branch: at Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Manglish version** (say it in your own words):
+
+> "Ellaa maasavum BP, sugar marunnu vaangunna oraal varaathe aayaal athu aaraanu shradhikkunnathu? Software theerumaanikkunnathu ivideyaano, head office-ilaano?"
+>
+> "Regular customer refill request ayakkum, pharmacist approve cheyyum. Ithu website maathram alla: ethra regulars varaathe aayi, ethu stock expiry aakaaraayi ennu agent nokkum. Sammatham thannavarkku maathram reminder pokum; ethu service promote cheyyanam ennum parayum."
+>
+> "Innu counter-il onnum vilkkaan alla vannathu. Software theerumaanikkunnathu aaraanu, avarude number tharaamo?"
 
 **Likely objection:** "Head office decides everything."
-**Answer:** "Sheri, oru branch-il pilot cheyyaam. Aareyaanu vilikkendathu ennu paranjaal njan avarodu samsaarikkaam."
+**Answer:** "Sheri. Aareyaanu vilikkendathu ennu paranjaal njan avarodu samsaarikkaam."
 
-If it is a chain branch, the goal of the visit is the head office contact, not a sale.
+The goal of the visit is the decision-maker's name and number, not a sale.
 
 ## Sources
 - https://www.mappls.com/place-sevana+medicines-mahatma+gandhi+road-palayam-thiruvananthapuram-kerala-695033-o1zs6l@zdata=OC41MDMyMjQrNzYuOTUwNTExKzE3K28xenM2bCsred : this shop's address, phone, hours

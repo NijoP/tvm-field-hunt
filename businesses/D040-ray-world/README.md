@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | weak; nearly all facts come from directory search results |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ray%20World%2C%20Thiruvananthapuram) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "How many stitching and alteration orders are open right now, and how many will miss their date? And which kurtis or sarees have been on the rack longest?"
+- Manglish: "Ippo ethra order stitching-il undu, athil ethra ennam date thettum? Ethu kurti allengil saree aanu kooduthal naal aayi rack-il irikkunnathu?"
+
+**Storefront:** An online rack of sarees and kurtis in stock, plus a page where a customer sees the fitting date and status of a stitching order. Staff add new pieces, mark them sold, and update each order.
+
+**Agent loop:**
+- **Monitor:** tracks sarees and kurtis that do not move, orders likely to miss their date, and garments waiting for collection.
+- **Growth & Ads:** suggests what to promote, such as jute sarees that are standing still, or bridal stitching when the tailors have room.
+- **Creative & Content:** scripts short videos of embroidery work, a custom fitting and new printed kurtis, filmed in the shop.
+- **Conversion & Retention:** reminds about a fitting, tells the customer first if a date slips, and invites past customers back using saved measurements.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Nearly all facts come from directory search results. One reviewer complained of a delay and poor communication. More orders in wedding season make lateness worse, so promotion must follow tailor capacity. Measurements and photos need consent. The owner's presence is not known.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹25,920 a year takes about 21 months to repay ₹45,000.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 Women's boutique with sarees, designer and printed kurtis and jute sarees, which also takes bridal wear, tailoring, alterations and embroidery according to directories.
@@ -54,50 +79,83 @@ Main costs: fabric stock, tailors and embroidery workers, rent on MG Road. Margi
 - Workload is not visible, so wedding-season dates are promised too tightly.
 
 ## 5. The fix: an autonomous AI system
-**Ray World Order Book.**
+**Name: Ray World Stock & Order Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. Staff enter an order once: customer, garment, measurements, design photo, fitting date and delivery date.
-2. The customer immediately receives a WhatsApp summary to check.
-3. The agent reminds them of the fitting and lets them choose another slot.
-4. Each morning it lists work due in three days and flags orders likely to slip.
-5. If the owner marks a delay, the customer is told the new date before they need to call.
-6. When a garment is marked ready, it sends the alert and balance due. Saved measurements make the next order quicker.
+1. **Storefront:** customers browse pieces in stock and open their own order page. Staff enter an order once: customer, garment, measurements, design photo, fitting date and delivery date.
+2. **Order book:** the customer checks a summary. Each morning staff see work due in three days and orders likely to slip.
+3. **Conversion & Retention:** reminds about the fitting, tells the customer a new date before they need to call, sends the ready alert and balance due, and uses saved measurements to make the next order quicker.
+4. **Monitor:** weekly report of slow stock, late orders and uncollected garments.
+5. **Growth & Ads:** suggests which stock or service to promote, within tailor capacity.
+6. **Creative & Content:** turns it into a video script and posting plan. Results feed the Monitor.
 
-**Stays with staff:** measuring, design advice, stitching, dates and prices. **Needs:** current order book, garment types, usual stitching days, a WhatsApp number, and customer consent to store measurements and photos.
-
-**7 days:** order entry, summaries and ready alerts. **30 days:** fitting reminders, delay warnings, measurement history and one festival message.
+**Stays with staff:** measuring, design advice, stitching, dates and prices.
+**Needs:** current order book, stock photos, garment types, usual stitching days, a WhatsApp number, and customer consent to store measurements and photos.
+**First 7 days (the Pilot slice):** order entry with a customer status page, on real open orders.
+**By day 30 (only if they continue):** first stock pieces online, fitting reminders, delay warnings, ready alerts, one festival message, weekly report.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 900 bot replies, 350 confirmations (utility), 400 broadcasts (marketing), 900 AI calls.
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
+
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹800 one-off = ₹2,014. Cash left: **₹7,986** before your time and tax.
+
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 35-45 hours + 2 a month support |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | | **₹1,924** |
 | One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (0 replies above 1,000 free + 350 utility) x ₹0.115 + 400 x ₹0.8631, + GST | ₹455 |
-| AI model, monthly | 900 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹259 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,150** |
-| **12-month total cash cost** | | **₹14,601** |
-| Price to the client | Boutique Order Tracker, 12 months | ₹35,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹20,399** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹24,445, margin ₹10,555 |
+| **12-month cash cost** | ₹1,923.91 x 12 + ₹800 | **₹23,887** |
+| **12-month cash margin** | ₹45,000 - ₹23,887 | **₹21,113**, before your time and tax |
 
-The price covers the running cost in both cases. The price is treated as excluding any GST the founder must charge. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+- **Build effort:** 35-45 hours plus 2 a month support of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹32,430.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹63,252 a year, a loss of ₹18,252. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 400 marketing messages a month against a cap of 300. The extra 100 would cost about ₹99 a month at cost plus 15%, before GST, or nothing on a free WhatsApp Channel.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 Telling customers about a delay first addresses the one clear public complaint; saved measurements make repeat orders easier.
 
-Conservative case, all assumptions: 4 extra repeat bills a month x ₹1,200 x 12 = ₹57,600 in sales. At an assumed 45% contribution margin (stitching and retail blend, assumption) that is ₹25,920 a year. **That does not recover the ₹35,000 price within 12 months** (payback about 16 months). Break-even inside the year needs about 6 extra repeat bills a month.
+**Conservative estimate:** 4 extra repeat bills a month x ₹1,200 x 12 = ₹57,600 in sales. At an assumed 45% contribution margin (stitching and retail blend) that is ₹25,920 a year, or ₹2,160 a month.
+
+**Payback at Growth Loop, estimate:** ₹45,000 / ₹2,160 = about **20.8 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot. Break-even in the year needs about 7 extra repeat bills a month.
+
+**Foundation comparison:** ₹25,000 would take about 11.6 months on the same gain, with almost no slack, and without the repeat-customer messages the gain depends on.
 
 **Measure in month 1:** on-time deliveries, status calls per day, garments waiting for collection, and repeat orders.
 
 ## 8. How to pitch it
-> Fitting date-um ready aaya vivaravum customer-inu thaniye WhatsApp-il pokum, 'ready aayo' enna call kurayum. Measurement save aayi irikkunnathu kondu pazhaya customer-inte adutha order eluppam aakum.
+1. **Ask first:** "How many stitching and alteration orders are open right now, and how many will miss their date? And which kurtis or sarees have been on the rack longest?" Then listen.
+2. **Storefront:** "Customers see the sarees and kurtis you have today, and the status of their stitching order."
+3. **Not just a website:** "The page is only the front: behind it one agent watches slow stock and orders running late, and another reminds customers and brings them back. Others suggest what to advertise and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you your open stitching orders on a live page that customers can check. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**First question:** "Ippo ethra order stitching-il undu, athil ethra ennam date thettunnundu?" (How many orders are open, and how many run late?)
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Book-il ezhuthunnathu mathi." Answer: keep the book. Staff add one short entry, and the messages and late-order warnings happen without them. Be honest that four extra bills a month will not repay ₹35,000; about six will.
+**Manglish version** (say it in your own words):
+
+> "Ippo ethra order stitching-il undu, athil ethra ennam date thettum? Ethu kurti allengil saree aanu kooduthal naal aayi rack-il irikkunnathu?"
+>
+> "Innu ulla saree-yum kurti-yum, stitching order-inte status-um customer online kaanum. Ithu website maathram alla: ethu stock neengunnilla, ethu order late aakum ennu oru agent nokkum, vere oru agent customer-ine orma peduthum. Enthu promote cheyyanam, ethu video venam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ippol ulla stitching order-ukal customer-kku nokkaavunna live page-il kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Book-il ezhuthunnathu mathi."
+**Answer:** "Book angane thanne vechoo. Oru cheriya entry maathram; naalu bill kooduthal kittiyaal ₹45,000 oru varshathil thirichu varilla, athukondaanu aadyam Pilot parayunnathu."
+
+Check the opening hours on the door; the listings disagree.
 
 ## Sources
 - https://www.quickerala.com/trivandrum/dress-apparel/dst-12-ct-622 : boutique range (search result; page refused access)

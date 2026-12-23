@@ -1,36 +1,27 @@
 # Natesh Bakers & Restaurant, Kowdiar
 
 - **Stop:** C113 (segment C), **right** side of the road
-- **Category:** bakery
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** Kowdiar Avenue, near Kowdiar Junction / Tennis Club
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Natesh%20Bakers%20%26%20Restaurant%2C%20Kowdiar%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519751,76.96065)
+- [Full dossier](../businesses/C113-natesh-bakers-restaurant-kowdiar/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Natesh%20Bakers%20%26%20Restaurant%2C%20Kowdiar%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519751,76.96065)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Bakery with a ground-floor restaurant
 
-## How this business grows
-custom cake pre-orders, festival hampers, office snack orders
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-cake orders taken by phone and paper; date/design mistakes; counter overloaded in season
-
-## The fix
-WhatsApp cake-order bot capturing design, weight, date and advance, with pickup reminders and a daily production list
-
-## Offer
-Cake Order Annual: WhatsApp order bot + advance link + production sheet at **Rs 35,000**
-
-## Expected outcome (estimate)
-if 8 extra cake orders/month at Rs 700 each: ~Rs 67,200/year in revenue, not profit
-
-## Opening line
-> Cake order-inte design, date, advance ellam WhatsApp-il thanne record aakum. Thettum tharkavum kurayum, order koodum.
-
-## Evidence
-three OSM entries (bakery and restaurant), one checked Oct 2025. Search shows another outlet at Peroorkada, so it is a small local chain. No website found; ~13 m from route line, 2.57 km after Pattom Jn
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13188737199 ; node/13188945054

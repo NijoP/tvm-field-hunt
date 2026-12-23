@@ -14,13 +14,36 @@
 | Priority | 5/5 |
 | Confidence | verified (own site and several live listings) |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Nivaas%20%28Ariya%20Nivas%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4887673,76.9538387) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** What share of your room bookings comes through online sites, and how many of those guests have stayed with you before?
+
+*Manglish (say it in your own words):* "Room booking-il ethra shathamaanam online site vazhi varunnu? Athil munpu thaamasichittulla guests ethra per undaakum?"
+
+**Storefront:** Finish the site that still says "Website Coming Soon": current menu, room types, a WhatsApp room enquiry and a train-parcel order form. Staff update the daily room count, tariff and menu; the desk confirms every room.
+
+**Agent loop:**
+- **Monitor:** tracks room enquiries against confirmed nights, parcels by departure time, and which dishes are asked for but not ordered.
+- **Growth & Ads (Growth Loop and above):** suggests when to push direct rooms or parcels, for example before temple festivals and holidays, with an audience and a budget rule the owner approves.
+- **Creative & Content (Creative Loop only):** plans short videos such as a vada-and-tea train parcel being packed, or the walk from the station to the hotel.
+- **Conversion & Retention (Growth Loop and above):** follows up room enquiries that went quiet and invites past guests, with consent, to book direct next time.
+
+**Key risk:** An older rating in the first-pass notes was not confirmed, so do not quote a rating. The hotel already owns a domain, and someone may already be building the site; ask first. Travel sites still list room service, which a June 2026 guest said had stopped. No legal entity or owner name was found.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: four extra direct room-nights a month would recover it in about four months on the dossier's estimate, and it finishes the unfinished site first.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A pure-vegetarian restaurant with a 32-room hotel, about 0.2 km from Trivandrum Central station.
 
 - **Restaurant:** ground floor non-AC, AC section on the first floor. South Indian, North Indian and Indo-Chinese; about ₹450 for two. A July 2026 reviewer listed vada ₹33, tea ₹33 and ghee roast ₹147, plus GST. District shows a 7:30 am opening.
 - **Rooms:** Standard Non-AC at ₹2,481 plus ₹375 taxes on ixigo, checked 24 Dec 2026. Check-in 2 pm.
-- **Rating:** 4.2 from 7,643 Google reviews and 4.0 from 930 on Tripadvisor (via Wanderlog); 3.9 from 68 on District. The older "4.6" figure was not confirmed, so do not use it.
+- **Rating:** 4.2 from 7,643 Google reviews and 4.0 from 930 on Tripadvisor (via Wanderlog); 3.9 from 68 on District. Reference only; do not quote a rating in the pitch.
 - **How customers reach it:** walk-in, phone, email and travel sites including ixigo, Booking.com and Trip.com. No branches found.
 
 ## 2. Its market
@@ -56,53 +79,68 @@ Question that replaces this: "Room booking-il ethra shathamaanam online site vaz
 - Train passengers would pre-order parcels for a fixed departure time.
 
 ## 5. The fix: an autonomous AI system
-**Name: Ariya Direct Desk**
+**Ariya Direct Desk: a storefront with the four-agent loop behind it**
 
-1. A guest opens the finished site or messages on WhatsApp.
-2. For rooms, the assistant checks the room sheet, quotes the approved rate, and sends an advance link.
-3. For train parcels, it asks train and departure time, takes the order, and tells the kitchen when to pack.
-4. It sends "parcel ready", directions and check-in details.
-5. It invites past guests to book directly, and sends the manager a daily summary.
+1. **Storefront:** a guest opens the finished site or messages on WhatsApp.
+2. For rooms, the assistant checks the room sheet, quotes the approved rate and, once set up, sends an advance link.
+3. For train parcels, it asks train and departure time, takes the order, tells the kitchen when to pack, and sends "parcel ready", directions and check-in details.
+4. **Monitor Agent:** a weekly owner report of enquiries, confirmed nights, parcels and drop-offs.
+5. **Added with Growth Loop:** weekly advice on promoting rooms or parcels, enquiry follow-up and direct-booking invitations to past guests. **Added with Creative Loop:** four short videos a month from footage the staff shoot.
 
 **Stays with staff:** room allotment, ID checks, food, refunds, complaints.
 
 **Needs:** domain access, current menu and tariff, a daily room count, payment account, a counter phone or printer.
 
-**7 days:** live site with menu, room types and WhatsApp enquiry. **30 days:** advance payment, train parcel desk, guest follow-up, corrected listings.
+**First 7 days:** live site with menu, room types and WhatsApp enquiry.
+
+**By 30 days:** advance payment, train parcel desk, corrected listings and the weekly owner report.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 45-60 founder hours (estimate, not cash) |
-| One-off: SIM, QR cards, travel | ₹1,000 (assumed) |
-| Monthly: 2,400 WhatsApp service replies (1,000 free, then ₹0.115) | ₹161 |
-| Monthly: 500 utility messages x ₹0.115 | ₹58 |
-| Monthly: 100 marketing messages x ₹0.8631 | ₹86 |
-| Monthly: Claude Haiku 5.5, 2,400 replies (3,000 in + 800 out tokens each) | ₹156 |
-| Monthly: Server, $6 | ₹557 |
-| Monthly: 18% GST (assumed on all) | ₹183 |
-| **Monthly running total** | **₹1,201** |
-| **12-month cash cost (one-off + running)** | **₹15,410** |
-| Price to the client | ₹60,000 for 12 months (Website Launch + WhatsApp Room and Parcel Desk, 12 months) |
-| **Cash margin over 12 months** | **₹44,590** before own time and tax |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-Volumes are assumed; $1 = ₹92.82. The price covers the running cost. Payment-gateway fees and ad spend are extra, paid by the client. The client already owns the domain.
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 45-60 hours |
+| One-off cash | SIM, QR cards, travel | ₹1,000 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,000, before the founder's time and tax | **₹7,950** |
+
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹19,266. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from direct room bookings and parcels timed to trains.
 
-- **Conservative case:** 4 extra direct room-nights a month x ₹2,000 = ₹96,000 a year in revenue. At an assumed 75% contribution that is ₹72,000.
-- **Payback:** about 10 months. **Break-even:** 3.3, so 4 nights a month. Parcels are extra and not counted.
-- **Month 1 proof:** site visits, WhatsApp enquiries, direct nights, advances, train parcels, and the travel-site share before and after.
+- **Conservative case:** 4 extra direct room-nights a month x ₹2,000 = ₹96,000 a year in revenue. At an assumed 75% contribution that is ₹72,000, or ₹6,000 a month.
+- **Payback (estimate):** ₹25,000 / ₹6,000 = about **4.2 months**. **Break-even:** 17 extra room-nights a year. Parcels are extra and not counted.
+- Growth Loop at ₹45,000 would take about 7.5 months on the same figure. Suggest it only after the room numbers are real.
+
+**Month 1 proof:** site visits, WhatsApp enquiries, direct nights, advances, train parcels, and the travel-site share before and after.
 
 ## 8. How to pitch it
-> "Google-il ezhaayirathil kooduthal reviews undu, pakshe ningalude website ippozhum 'Coming Soon' aanu. Oru aazhchakkullil menu-um room enquiry-um live aakkaam. Maasam naalu room-night direct aayi koodiyaal ithinte chelavu muthalaakum."
+1. **Ask first:** "What share of your room bookings comes through online sites, and how many of those guests have stayed with you before?"
+2. **Storefront:** "We finish your "Coming Soon" site so a guest can see the menu and rooms, and send a room or train-parcel request on WhatsApp."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows which enquiries became nights and where guests dropped off. Later agents can advise what to promote, plan the videos and bring past guests back direct."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Room booking ippol kooduthal phone vazhiyaano, online site vazhiyaano?"
+**Manglish version (say it in your own words).** Start with: "Room booking-il ethra shathamaanam online site vazhi varunnu? Athil munpu thaamasichittulla guests ethra per undaakum?" Then:
 
-**Likely objection:** "Website oraal cheythu kondirikkunnu." **Answer:** "Nallath, avar theerkkatte. WhatsApp room-um parcel-um njangal aadyam thudangaam, pinne site-il link cheyyaam."
+> "Ningalude website ippozhum "Coming Soon" aanu. Oru aazhchakkullil menu-um room enquiry-um live aakkaam. Ithu verum website alla: ethra enquiry room aayi, evide guest vittu poyi ennu aazhcha thorum ariyaam. Pinneedu ads, Reels, pazhaya guests-inte follow-up agents cherkkaam. Foundation oru varshathekku ₹25,000."
 
-Avoid commenting on prices or the food. Praise the staff; reviewers do.
+**Likely objection:** "Website oraal cheythu kondirikkunnu. (Someone is already making the website.)"
+
+**Answer:** "Good, let them finish it. We can start with the WhatsApp room and parcel desk and link it to the site later."
+
+Avoid commenting on prices or the food. Praise the staff; reviewers do. Do not quote a rating.
 
 ## Sources
 - https://www.ariyanivaas.com: "Website Coming Soon", phone, email

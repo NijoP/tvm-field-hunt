@@ -3,6 +3,8 @@ Folders whose README.md contains the marker <!-- deep-research --> were written 
 or by a research pass and are never overwritten. Run from the repo root.
 """
 import csv, json, pathlib, re, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from taxonomy import TIERS, LOOPS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "businesses"
@@ -15,34 +17,8 @@ AREA = {
     "C": "Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.",
     "D": "Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.",
 }
-# (keywords, system name, build effort, what it needs)
-MODELS = [
-    (("book", "remind", "appointment", "salon", "clinic", "dental", "lab", "scan", "spa", "recall"),
-     "WhatsApp booking and reminder agent", "35-45 hours",
-     "the business's WhatsApp number, service list with durations and prices, working hours"),
-    (("order", "restaurant", "cafe", "bakery", "menu", "table", "parcel", "food"),
-     "WhatsApp ordering and repeat-customer agent", "30-40 hours",
-     "menu with prices, delivery or pickup rules, the business's WhatsApp number"),
-    (("lead", "follow", "enquiry", "showroom", "dealer", "quote", "admission", "room", "hotel", "lodg"),
-     "Lead capture and follow-up agent", "40-50 hours",
-     "current enquiry sources, price list or tariff, the person who closes sales"),
-    (("crm", "broadcast", "stock", "billing", "customer list", "loyalty", "retail", "shop"),
-     "Customer list and broadcast agent", "30-40 hours",
-     "billing export or customer register, product categories, offer calendar"),
-    (("website", "google", "profile", "review", "presence", "listing"),
-     "Website, Google profile and review-reply agent", "15-25 hours",
-     "photos, service list, owner access to the Google Business Profile"),
-]
-
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
-
-def model_for(r):
-    text = (r["offer"] + " " + r["ai_fix"] + " " + r["category"]).lower()
-    for keys, name, hours, needs in MODELS:
-        if any(k in text for k in keys):
-            return name, hours, needs
-    return "Custom automation (scope first)", "to be scoped", "a 30-minute walkthrough of how the work is done today"
 
 def inr(v):
     try:
@@ -54,7 +30,7 @@ rows = list(csv.DictReader(open(ROOT / "data" / "all_businesses.csv", encoding="
 OUT.mkdir(exist_ok=True)
 index, seen, deep_n = [], set(), 0
 for r in rows:
-    folder = f"{r['stop_id']}-{slug(r['name'])}"
+    folder = r["folder"]
     assert folder not in seen, folder
     seen.add(folder)
     r["folder"] = folder
@@ -66,23 +42,55 @@ for r in rows:
     index.append((r, deep))
     if deep:
         continue
-    name, hours, needs = model_for(r)
+    price, caps = TIERS[r["starting_offer"]]
+    store, mon, ads, creative, conv = LOOPS[r["industry_slug"]]
+    chain = r["decision_maker_flag"].startswith("Chain")
+    offer = (f"Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹{TIERS['Scale'][0]:,}), by appointment."
+             if chain else
+             f"{r['starting_offer']} at ₹{price:,} for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: {caps}.")
+    risks = [x for x in (r["audit_note"],
+                         "Christmas/Friday: " + r["christmas_friday_risk"],
+                         "Stale data risk: this rests on a map entry that may be years old. Confirm the signboard." if r["confidence"] == "hypothesis" else "",
+                         f"Has a website on record ({r['website']}): pitch the agent loop, not a site." if r["website"] else "") if x]
     f.write_text(f"""# {r['name']}
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | {r['stop_id']}, {r['side']} side of the road |
-| Category | {r['category']} |
+| Industry | {r['industry_category']} |
+| Ecosystem model | {r['ecosystem_model']} |
+| Type | {r['category']} |
 | Where | {r['landmark_or_address'] or 'see map pin'} |
 | Phone | {r['phone'] or 'not found'} |
 | Website | {r['website'] or 'none found'} |
-| Open 25 Dec | {r['open_dec25']} |
-| Owner on site | {r['decision_maker_on_site']} |
+| Decision-maker | {r['decision_maker_flag']} |
+| Christmas / Friday risk | {r['christmas_friday_risk']} |
 | Priority | {r['priority']}/5 |
 | Confidence | {r['confidence']} |
 | Map | [Google Maps]({r['google_maps']}){' / [pin](' + r['pin'] + ')' if r['pin'] else ''} |
+
+## Ecosystem fit
+
+**Walk-in question:** {r['entry_question']}
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** {store}
+
+**Agent loop (example for this type of business):**
+- **Monitor:** {mon}
+- **Growth & Ads:** {ads}
+- **Creative & Content:** {creative}
+- **Conversion & Retention:** {conv}
+
+**Key risk:**
+{chr(10).join('- ' + x for x in risks)}
+
+**Starting offer:** {offer} Ad spend is always paid by the client directly.
+
+**Blueprint:** [{r['industry_category']}](../../playbook/industries/{r['industry_slug']}.md)
 
 ## 1. The business
 {r['what_they_do']}
@@ -90,34 +98,18 @@ for r in rows:
 ## 2. Its market
 Area: {AREA[r['segment']]}
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 {r['likely_blockers']}
 
 Growth levers: {r['growth_levers']}
 
-## 5. The fix: {name}
-{r['ai_fix']}
-
-What it needs from the owner: {needs}.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | {hours} of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | {inr(r['price_inr'])} for 12 months ({r['offer']}) |
-
-## 7. How it helps and grows the business (estimate)
-{r['expected_outcome']}
-
-## Opening line
-> {r['pitch_line_manglish']}
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 {r['source']}
@@ -128,9 +120,9 @@ What it needs from the owner: {needs}.
 lines = ["# Businesses\n",
          f"{len(rows)} folders, one per business, in riding order. **Deep** profiles were individually researched; "
          "**baseline** profiles come from a map entry and category reasoning.\n",
-         "| Stop | Business | Category | Priority | Depth |", "|---|---|---|---|---|"]
+         "| Stop | Business | Industry | Priority | Depth | Flags |", "|---|---|---|---|---|---|"]
 for r, deep in index:
-    lines.append(f"| {r['stop_id']} | [{r['name']}]({r['folder']}/README.md) | {r['category']} | {r['priority']} | {'deep' if deep else 'baseline'} |")
+    lines.append(f"| {r['stop_id']} | [{r['name']}]({r['folder']}/README.md) | {r['industry_category']} | {r['priority']} | {'deep' if deep else 'baseline'} | {'chain/corporate ' if r['decision_maker_flag'].startswith('Chain') else ''}{'closure risk ' if r['christmas_friday_risk'].startswith('High') else ''}{'see note' if r['audit_note'] else ''} |")
 (OUT / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 print("folders", len(rows), "deep", deep_n)
 

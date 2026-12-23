@@ -14,6 +14,28 @@
 | Priority | 5/5 |
 | Confidence | well verified for services, outlets and company; prices and hours not found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bark%27ode%20Pet%20Hypermarket%20%26%20Grooming%20Studio%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52035,76.945881) |
+| Industry | Pet, Kids & Specialty Retail |
+| Ecosystem model | Shelf-to-Screen Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "Who looks after grooming and boarding bookings for both outlets, and how many grooming customers come back within six weeks?"  
+Manglish (say it in your own words): "Randu outlet-inteyum grooming, boarding booking aaraanu nokkunnath? Grooming-inu vannavaril ethra per 6 aazhchakkullil thirichu varunnundu?"
+
+**Storefront:** A booking and shelf page added to the existing barkode.in, with grooming and boarding slots by outlet and the food and accessories in stock. Staff at Pattom and Karyavattom update slot capacity, prices and out-of-stock items. The site today sends people to a phone call.
+
+**Agent loop:**
+- **Monitor:** compares grooming and boarding slots filled at Pattom and Karyavattom, idle groomer hours, and food lines that sit on the shelf.
+- **Growth & Ads:** suggests which outlet's empty grooming hours or which slow accessory line to promote to pet owners nearby, with the company paying the ad account directly.
+- **Creative & Content:** scripts and a posting plan around grooming, the play area or a hosted pet birthday party, filmed with the pet owner's permission.
+- **Conversion & Retention:** keeps a pet profile, reminds consenting owners when the next groom or food bag is due, and offers cancelled slots to a waiting list.
+
+**Key risk:** Run by Pet Matters India Private Limited with three directors. Store staff cannot sign. It already has a website, and two outlets make this a multi-branch job. Prices, hours and Christmas opening were not found. On the dossier's estimate the Scale price does not pay back within 12 months. Do not raise the company's registered charge with anyone.
+
+**Starting offer:** Get the decision-maker's contact only on the day; then Scale, by appointment, quoted from ₹1,20,000 with caps agreed in writing. Why: a company with directors and two outlets cannot be closed at the counter, so the assigned Foundation tier is not offered at the counter.
+
+**Blueprint:** [Pet, Kids & Specialty Retail](../../playbook/industries/general-specialty-retail.md)
 
 ## 1. The business
 Pet hypermarket selling food, medicines and accessories, with grooming for dogs and cats, boarding, pick-up and drop-off, a play area and hosted pet birthday parties. Its terms also cover the sale of pets.
@@ -55,50 +77,78 @@ Main costs: stock, rent for a large floor, groomers and boarding staff. Margin l
 - A pet's history at one outlet is not visible at the other.
 
 ## 5. The fix: an autonomous AI system
-**Bark'ode Pet Diary.**
+**Bark'ode Pet Diary Loop**
 
-1. A customer messages; the agent creates a pet profile (breed, age, coat, allergies, last groom, food brand and pack size).
-2. It offers free grooming or boarding slots at either outlet and confirms.
-3. It checks the vaccination record is on file before boarding and flags gaps to staff.
-4. About five weeks after a groom, or when the food should be running low, it sends a reminder with a one-tap slot or refill reply.
-5. If a slot is cancelled, it offers it to the waiting list.
-6. Each morning both outlets get their schedule.
+**Storefront (the visible layer):** slot booking and a live shelf added to barkode.in, showing grooming, boarding and stock for each outlet.
 
-**Stays with staff:** handling animals, medical advice, prices and refusals. **Needs:** service prices, slot capacity, customer list with consent, both outlets' calendars.
+**The loop behind it**
+1. **Conversion & Retention:** a customer messages, and the agent creates a pet profile (breed, age, coat, allergies, last groom, food brand and pack size) and offers a slot at either outlet. It checks that a vaccination record is on file before boarding and flags gaps to staff.
+2. **Monitor:** it tracks filled and idle slots, cancellations and refill orders by outlet, and sends each outlet its morning schedule.
+3. **Growth & Ads:** idle hours and slow lines become a weekly suggestion on what to promote and where.
+4. **Creative & Content:** the suggestion becomes a script and posting plan. Reminder and refill results return to the Monitor Agent.
 
-**7 days:** grooming booking for Pattom. **30 days:** both outlets, boarding, reminders and refills. A guide suggests grooming every 4-8 weeks depending on coat, so set the interval per pet.
+A guide suggests grooming every 4-8 weeks depending on coat, so set the reminder interval per pet.
+
+**Stays with staff:** handling animals, medical advice, prices and refusals.
+
+**Needs:** a director's approval, service prices, slot capacity, customer list with consent, and both outlets' calendars.
+
+**First 7 days (only after a director approves):** grooming booking for Pattom, as the Pilot slice. **By 30 days:** Pattom slots and pet profiles steady, with the first weekly report. The second outlet, boarding and refills follow on dates written into the Scale quote.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 1,800 bot replies, 400 confirmations (utility), 800 broadcasts (marketing), 1,800 AI calls.
+**Recommended: Scale, quoted from ₹1,20,000 for 12 months, by appointment.** Caps are agreed in writing and usage is billed at cost. No caps exist yet, so the table uses the monthly volume assumed in the original research: 1,800 AI replies, 400 utility and 800 marketing messages.
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 50-65 hours + 2 a month support |
-| One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (800 replies above 1,000 free + 400 utility) x ₹0.115 + 800 x ₹0.8631, + GST | ₹978 |
-| AI model, monthly | 1,800 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹518 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,932** |
-| **12-month total cash cost** | | **₹23,982** |
-| Price to the client | Pet Hypermarket Annual: slot booking + pet profiles + refill reminders, 2 outlets | ₹60,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹36,018** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹43,671, margin ₹16,329 |
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 50-65 hours |
+| One-off cash | SIM ₹300, QR standee ₹500 | ₹800 |
+| AI replies, monthly | 1,800 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹180 |
+| WhatsApp service replies, monthly | 1,800 sent, first 1,000 free, then 800 x ₹0.115 | ₹92 |
+| WhatsApp utility, monthly | 400 x ₹0.115 | ₹46.00 |
+| WhatsApp marketing, monthly | 800 x ₹0.8631 | ₹690.48 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹2,007.48 | ₹361.35 |
+| **Monthly running cost** | ₹2,007.48 + ₹361.35 | **₹2,369** |
+| **12-month running cost** | ₹2,368.83 x 12 | **₹28,426** |
+| Price to the client | Scale, starting quote | ₹1,20,000 |
+| **12-month cash margin, usage billed at cost** | ₹1,20,000 - server ₹14,146 - one-off ₹800 | **₹1,05,054** |
+| Margin if usage were absorbed instead | ₹1,20,000 - ₹28,426 - ₹800 | ₹90,774 |
 
-The price covers the running cost in both cases. The price is treated as excluding any GST the founder must charge. It assumes one shared WhatsApp number for both outlets. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+Margins are before the founder's time, integration work and income tax. Integration effort is not known until the systems are seen, so quote after the appointment. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+**If a Day-7 Pilot is approved first:** ₹10,000, with 300 AI replies and no paid messages, credited in full if they continue within 14 days and non-refundable after delivery.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026. One shared WhatsApp number for both outlets is assumed.
 
 ## 7. How it helps and grows the business
 Reminders bring forward visits that would otherwise drift, and waiting lists fill cancelled slots.
 
-Conservative case, all assumptions: 12 extra grooming or refill visits a month x ₹900 x 12 = ₹1,29,600 in sales. At an assumed 35% contribution margin (blend of service and retail, assumption) that is ₹45,360 a year. **That does not recover the ₹60,000 price within 12 months** (payback about 16 months). Break-even inside the year needs about 16 extra grooming or refill visits a month.
+- **Conservative estimate:** 12 extra grooming or refill visits a month x ₹900 x 12 = ₹1,29,600 in sales. At an assumed 35% contribution margin that is ₹45,360 a year, or ₹3,780 a month.
+- **Payback (estimate):** ₹1,20,000 / ₹3,780 = about 32 months. **This does not pay back within 12 months.** Usage billed at cost would lengthen it further.
+- **Break-even inside a year:** about 32 extra visits a month across both outlets, before usage.
+- **What to offer instead:** the ₹10,000 Day-7 Pilot for Pattom grooming, approved by a director. On the same margin it needs about 32 extra visits in total to cover itself. Quote Scale only if the company's real numbers support it.
 
-**Measure in month 1:** reminders sent against slots booked, idle grooming hours, refill orders, and calls avoided.
+**Measure in the Pilot:** grooming enquiries, slots booked, idle grooming hours, and calls avoided.
 
 ## 8. How to pitch it
-> Oro pet-inteyum grooming date-um food theerunna date-um system orthu vekkum, customer-ne thirichu konduvarum. Randu outlet-inteyum slot oru sthalathu kaanaam, cancel aaya slot waiting list-il ninnu niraykkaam.
+**1. Ask first:** "Who looks after grooming and boarding bookings for both outlets, and how many grooming customers come back within six weeks?"
 
-**First question:** "Grooming-inu vannavaril ethra per 6 aazhchakkullil thirichu varunnundu?" (How many grooming customers return within six weeks?)
+**2. Storefront:** "Customers would book grooming and boarding at either outlet from your existing website, and staff would see one schedule."
 
-**Likely objection:** "₹60,000 kooduthal aanu." Answer: fair. At 12 extra visits a month it would not pay back in a year; it needs about 16 across two outlets. Let us count your lapsed grooming customers first, and start with one outlet if the number is small.
+**3. Not just a website:** "The booking page is only the visible part. Behind it, agents track idle slots and slow stock at both outlets, suggest what to promote, prepare the content plan and bring customers back when a groom or refill is due."
+
+**4. Close:** Do not close here. Ask for the name, number and a good time to call the director who decides, then offer a Scale appointment, or a ₹10,000 Day-7 Pilot at Pattom if they want proof first.
+
+**Manglish version (say it in your own words):**
+> "Randu outlet-inteyum grooming, boarding booking aaraanu nokkunnath? Grooming-inu vannavaril ethra per 6 aazhchakkullil thirichu varunnundu?"
+>
+> "Randu outlet-inteyum slot oru sthalathu kaanaam, website-il ninnu thanne book cheyyaam. Ithu verum booking page alla; ozhinja slot-um pathukke pokunna stock-um system kandupidikkum, grooming date aakumbol customer-ne ormippikkum. Ithu theerumaanikkunna director-ude number tharaamo? Appointment eduthu varaam."
+
+**Likely objection:** "We already have a website." **Answer:** "Yes, and it stays. Today it asks people to call; this adds slots, and the follow-up behind them. Whether it is worth the price depends on how many grooming customers have lapsed, so let us count that first."
+
+The person at the counter may not be a director. Do not assume.
 
 ## Sources
 - https://www.barkode.in : services, two outlets, phones, "Call now"

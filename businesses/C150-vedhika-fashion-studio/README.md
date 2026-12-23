@@ -14,6 +14,28 @@
 | Priority | 5/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vedhika%20Fashion%20Studio%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511512,76.968335) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "Which silk or bridal sarees have been sitting longest, and of the WhatsApp enquiries you get in a day, how many become a sale?"  
+Manglish (say it in your own words): "Ethu silk, bridal saree aanu kooduthal naal irikkunnath? Oru divasam ethra WhatsApp enquiry varum, athil ethrayennam sale aakum?"
+
+**Storefront:** The existing vedhika.in store, with prices and checkout, stays. We connect its live stock to WhatsApp and add store-visit and video-call slots. Staff keep stock current as they do now and update the appointment calendar.
+
+**Agent loop:**
+- **Monitor:** tracks which Kanchipuram, Ajrakh and Vedhika Lite pieces move or sit, and which colours and budgets are asked for but not sold.
+- **Growth & Ads:** suggests which slow silk line or price range to promote before the wedding season, with audience and budget rules. The boutique pays Meta directly.
+- **Creative & Content:** a script and hook for a one-of-a-kind Ajrakh piece or a bridal drape, with a posting plan.
+- **Conversion & Retention:** follows up a bridal enquiry after two days and once before the event date, and tells consenting past buyers about new stock in their range.
+
+**Key risk:** No audit note. A working online store already exists, so never pitch a website. Two partners may both need to agree. Growth Loop does not pay back within 12 months on the dossier's own estimate. Store hours differ between sources. The store page lists Fridays, but Christmas opening is not confirmed.
+
+**Starting offer:** Day-7 Pilot, ₹10,000 (300 AI replies, no paid messages), credited in full if they continue within 14 days. Why: the assigned Growth Loop at ₹45,000 would take about 13 months to pay back on the dossier's own estimate, so prove the enquiry-to-sale count first.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 A women's designer boutique with one showroom and an online store. The website says two childhood friends, **Maithri and Anupama**, started it. A 2015 blog names Maithri Srikant Anand as founder and creative head. Justdial gives 2012 as the year of establishment.
@@ -58,48 +80,87 @@ One question that replaces the estimate: "How many bills do you make on a normal
 - Video shopping is not offered in a structured way.
 
 ## 5. The fix: an autonomous AI system
-**Vedhika Style Assistant** on WhatsApp.
+**Vedhika Stock-to-Style Loop**
 
-1. A customer sends a message or photo. The agent asks occasion, colour, budget and date.
-2. It replies with matching items that are in stock on the website, with links and prices.
-3. For bridal or anything above ₹20,000 it offers a store visit or video call and books a named staff member.
-4. If there is no purchase, it follows up once after two days and once before the event date.
-5. Past buyers who agreed to messages hear about new stock in their price range, at most twice a month.
+**Storefront (the visible layer):** vedhika.in stays. Its live stock is connected to WhatsApp, with slots for store visits and video calls.
+
+**The loop behind it**
+1. **Conversion & Retention:** a customer sends a message or photo. The agent asks occasion, colour, budget and date, and replies with matching in-stock items, links and prices. For bridal or anything above ₹20,000 it books a named staff member. Without a purchase, it follows up once after two days and once before the event date.
+2. **Monitor:** a weekly report shows what is asked for, what sells, what sits, and where enquiries stop.
+3. **Growth & Ads:** slow silk stock and strong price ranges become a weekly suggestion on what to promote and with what budget limit.
+4. **Creative & Content:** the suggestion becomes a script and posting idea. Sales that follow return to the Monitor Agent.
+
+**On in the Pilot:** one slice only, the stock-matched replies and appointment requests. Weekly Monitor reports start at Foundation; follow-ups and ad guidance start at Growth Loop; edited videos start at Creative Loop.
 
 **Stays with staff:** bargaining, blouse design, fabric advice, exchanges, the video call itself.
+
 **Needs:** product feed or store admin access, staff calendar, return policy, customer list with consent, access to the WhatsApp number.
-**7 days:** instant replies with product matches for sarees, and appointment booking.
-**30 days:** full catalogue, follow-ups, past-buyer messages, monthly report on enquiries and sales.
+
+**First 7 days (the Pilot):** product-matched replies for sarees and appointment requests. **By 30 days (only if they continue):** more of the catalogue, the weekly stock report, and, on Growth Loop, enquiry follow-ups.
 
 ## 6. Cost of building it
+**Recommended: Day-7 Pilot, ₹10,000.** It covers one working slice, 300 AI replies and no paid messages. It is credited in full against any tier if the client continues within 14 days, and is non-refundable after delivery.
+
+| Pilot item | Working | Amount |
+|---|---|---|
+| AI replies | 300 x ₹0.10 | ₹30 |
+| WhatsApp | service replies inside the free 1,000; no paid messages | ₹0 |
+| Server | one full month | ₹999 |
+| GST | 18% x ₹1,029 | ₹185.22 |
+| **Pilot running cost** | one month | **₹1,214** |
+| One-off cash | printing and test costs (assumption); no domain needed | ₹1,500 |
+| **Pilot cash margin** | ₹10,000 - ₹1,214 - ₹1,500 | **₹7,286** |
+
+**If they continue to Growth Loop** (₹45,000 for 12 months, with the ₹10,000 credited, so ₹35,000 more). Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 45-60 hours |
-| One-off cash | no domain needed; printing and test costs ₹1,500 (assumption) | ₹1,500 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 800 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹755 |
-| WhatsApp, monthly | 800 service (inside the 1,000 free), 200 utility at ₹0.115, 1,000 marketing at ₹0.8631, + 18% GST | ₹1,046 |
-| Monthly running total | | ₹2,980 |
-| 12-month running total | running only | ₹35,755 |
-| Total cash cost, 12 months | running + one-off | ₹37,255 |
-| Price to the client | Bridal Sales Annual: WhatsApp stylist + video appointments + follow-up | ₹60,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹22,745** |
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 45-60 hours |
+| One-off cash | printing and test costs (assumption); no domain needed | ₹1,500 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Monthly running cost** | ₹1,630.43 + ₹293.48 | **₹1,924** |
+| **12-month running cost** | ₹1,923.91 x 12 | **₹23,087** |
+| Price to the client | Growth Loop, 12 months | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,500 | **₹20,413** |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹25,939. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹11,770. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹62,452, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate for a full year was 800 replies, 200 utility and 1,000 marketing messages a month. Even Growth Loop caps marketing at 300, so new-stock news to past buyers should use a WhatsApp Channel.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026. One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
 
 ## 7. How it helps and grows the business
 **Mechanism:** a quick, specific answer while the customer is still choosing.
 
-**Conservative 12-month figure (assumptions):** 1 extra sale a month at ₹10,000 = **₹1,20,000 in sales**. At an assumed 35% gross margin, about ₹42,000.
+- **Conservative estimate:** 1 extra sale a month at ₹10,000 = ₹1,20,000 in sales a year. At an assumed 35% gross margin, about ₹42,000, or ₹3,500 a month.
+- **Growth Loop (estimate):** ₹45,000 / ₹3,500 = about 12.9 months. **This does not pay back within 12 months.** It needs 13 extra sales of ₹10,000 in the year.
+- **Pilot (estimate):** ₹10,000 / ₹3,500 = about 2.9 months, so 3 extra sales cover it. The Pilot itself is a 7-day proof, not a promise of those sales.
+- **After the Pilot:** Foundation Storefront at ₹25,000 needs 8 extra sales, about 7.1 months. Offer Growth Loop only if the Pilot's enquiry count makes 13 or more extra sales a year realistic.
 
-**Payback:** 6 months on sales, but about 17 months on margin. At ₹60,000 the boutique needs about **18 extra sales of ₹10,000 in the year** to break even. One and a half a month is reasonable to aim for, but not proven. If the partners hesitate, offer ₹40,000, which needs 12, but only on a shared server: with its own server the cash cost is about ₹37,000.
-
-**Measure in month 1:** enquiries, first-reply time, appointments booked, sales from those chats.
+**Measure in the Pilot:** enquiries, first-reply time, appointments requested, and sales from those chats.
 
 ## 8. How to pitch it
-"Madam, bride WhatsApp-il oru colour-um budget-um chodichaal, 24 hours alla, udane thanne ningalude stock-il ninnu matching sarees ayakkaam. Ishtappettaal appo thanne video call allenkil store visit book cheyyum."
+**1. Ask first:** "Which silk or bridal sarees have been sitting longest, and of the WhatsApp enquiries you get in a day, how many become a sale?"
 
-**Ask first:** "Oru divasam ethra WhatsApp enquiry varum, athil ethrayennam sale aakum?"
+**2. Storefront:** "Your online store stays; its live stock answers a bride on WhatsApp with matching sarees and a visit or video-call slot."
+
+**3. Not just a website:** "So it is not another online shop. Behind it, agents show which silks sit and which enquiries stop, suggest what to promote and film, and follow up before the event date, and we add them only once the first step proves itself."
+
+**4. Close:** The ₹10,000 Day-7 Pilot, credited in full if you continue within 14 days. Do not push Growth Loop today.
+
+**Manglish version (say it in your own words):**
+> "Ethu silk, bridal saree aanu kooduthal naal irikkunnath? Oru divasam ethra WhatsApp enquiry varum, athil ethrayennam sale aakum?"
+>
+> "Bride WhatsApp-il colour-um budget-um paranjaal ningalude stock-il ulla matching sarees udane kaanikkum, video call allenkil store visit-inu samayam edukkum. Ithu verum online shop alla; ethu silk irikkunnu, ethu enquiry sale aakaathe pokunnu ennu kandupidikkunna system-inte aadya padi aanu. Aadyam 7 divasathe Pilot nokkaam, ennittu theerumaanikkaam."
 
 **Likely objection:** "Our customers want a personal touch, not a robot." **Answer:** "Agreed. It only collects colour, budget and date, and shows stock. Your stylist takes over with all of that ready."
 

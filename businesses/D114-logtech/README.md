@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | good on identity, contact and services |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Logtech%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5030668,76.9530195) |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How many quotations for custom PCs and offices go out in a month, how many become orders, and who here is responsible for that number?
+
+*Manglish (say it in your own words):* "Oru maasam ethra custom PC, office quotation kodukkunnu, athil ethra order aakunnundu? Athinte chumathala ivide aarkkaanu?"
+
+**Storefront:** The company already has an online shop, so nothing replaces it. The working channel would be a quote and repair-status desk linked to its billing and job records. Staff keep entering quotes and job stages where they do now; the link itself is a custom integration.
+
+**Agent loop:**
+- **Monitor:** tracks open quotes, reasons they were lost, repair jobs stuck at a stage, and slow stock.
+- **Growth & Ads:** suggests what to promote, for example custom PCs at college admission or office laptops at the financial year-end, with budget rules the company sets.
+- **Creative & Content (if included in the Scale quote):** plans short videos such as a custom PC build, filmed by their own staff.
+- **Conversion & Retention:** follows up open quotes on days 1, 3 and 7 and sends repair updates at diagnostic, estimation, execution and validation.
+
+**Key risk:** This is Logtech Infoway Pvt Ltd, with an aggregator revenue band of ₹50-100 crore, three listed directors and dozens of staff. It is not a walk-in sale. The earlier flat offer lost money on running costs. An IT company may prefer to build this itself. Holiday hours for 25 December are not stated.
+
+**Starting offer:** **Scale, by appointment only, quoted from ₹1,20,000.** On this visit, get the decision-maker's name and contact only. Why: a corporate buyer with custom billing integration needs written scope and usage billed at cost, and nobody at the counter can approve it.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 **This is Logtech Infoway Pvt Ltd, a large local electronics retailer, not a small shop.**
@@ -58,60 +81,70 @@ Main costs are likely stock, staff, rent and delivery. Margin probably leaks thr
 - AMC renewal dates, if any, sit in a spreadsheet.
 
 ## 5. The fix: an autonomous AI system
-**Name: Logtech Quote and Service Desk**
+**Logtech Quote and Service Desk: the existing shop as storefront, with the four-agent loop behind it**
 
-1. A quote or repair job is created by staff or on the website.
-2. The assistant sends it on WhatsApp and answers questions on specification, warranty and delivery from approved data.
-3. It follows up open quotes on days 1, 3 and 7, then records why each was lost.
-4. For repairs, it sends an update at each of Logtech's four stages: diagnostic, estimation, execution, validation.
-5. A warranty dispute or angry message goes straight to a manager with the job history.
-6. It lists AMC renewals 45 days ahead, if Logtech offers them.
+1. **Storefront:** the current online shop stays. A quote or repair job is created by staff or on the website, and the customer gets it on WhatsApp with answers on specification, warranty and delivery from approved data.
+2. **Conversion & Retention Agent:** follows up open quotes on days 1, 3 and 7, then records why each was lost. For repairs, it sends an update at each of Logtech's four stages: diagnostic, estimation, execution, validation. It lists AMC renewals 45 days ahead, if Logtech offers them.
+3. **Monitor Agent:** a weekly report of quote value, lost reasons, stuck jobs and slow stock. A warranty dispute or angry message goes straight to a manager with the job history.
+4. **Growth & Ads Agent:** weekly advice on which range to promote, using that report.
+5. **Creative & Content Loop:** scripts and a posting plan from footage their staff shoot, if included in the quote.
+
+Nothing is built before a signed scope.
 
 **Stays with staff:** price matching, warranty decisions, diagnosis, large office deals.
+
 **Needs:** quote and job records from billing software, product feed, warranty rules, one responsible manager.
-**First 7 days:** automatic repair status messages for one service counter.
-**By 30 days:** quote follow-up, lost-quote report, manager alerts.
+
+**First 7 days:** (after signing) automatic repair status messages for one service counter.
+
+**By 30 days:** quote follow-up, lost-quote report and manager alerts for that counter. The billing link follows a separate written plan.
 
 ## 6. Cost of building it
-| Item | Working | Amount |
+**Recommended: Scale, quoted from ₹1,20,000 for 12 months, by appointment only.** Caps are agreed in writing. The table uses the dossier's assumed volumes as proposed caps: 1,500 AI replies, 2,000 service replies, 800 utility and 500 marketing messages a month.
+
+| Item | Working, at the proposed cap | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 70-90 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 1,500 replies x ₹1.49 | ₹2,228 |
-| WhatsApp marketing messages, monthly | 500 x ₹0.8631 | ₹432 |
-| WhatsApp utility messages, monthly | 800 x ₹0.115 | ₹92 |
-| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹3,865 x 18% | ₹696 |
-| **Monthly running cost** | | **₹4,561** |
-| **12-month running total, with one-off cash** | ₹4,561 x 12 + ₹1,000 | **₹55,732** |
-| Price to the client | from the batch file | ₹40,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **-₹15,732** |
+| Build effort | founder's own time, earlier estimate, not costed in cash; the billing integration may add to it | 70-90 hours |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| AI replies, monthly | 1,500 x ₹1.49 (mid-tier model, allowed in Scale) | ₹2,235 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 800 x ₹0.115 | ₹92 |
+| WhatsApp marketing, monthly | 500 x ₹0.8631 | ₹432 |
+| Server, monthly | one small server, full rate | ₹999 |
+| GST at 18% on the monthly items | ₹3,873 x 18% | ₹697 |
+| **Monthly running cost at the proposed caps** | | **₹4,570** |
+| **12-month running total** | ₹4,570 x 12, before rounding | **₹54,835** |
+| Lowest Scale price | 12 months, prepaid | ₹1,20,000 |
+| **12-month cash margin** | ₹1,20,000 - ₹54,835 - ₹1,000, before the founder's time and tax | **₹64,165** |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹25,765, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹44,415.
+Rates recorded 24 Dec 2026; recheck before quoting. That margin assumes Tusk absorbs the usage. The Scale rule is that usage is billed at cost, which protects the margin if volumes grow. Do not quote a flat price that includes unlimited usage, and price the billing integration separately once its scope is known.
 
-**The listed ₹40,000 does not cover running costs at the volume a company this size would create.** Suggested price: ₹1,00,000, or a ₹40,000 pilot limited to the service desk with usage billed at cost.
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from quotes that are chased, and fewer status calls and warranty arguments.
 
-- Conservative case: 4 extra PC or laptop sales a month x ₹50,000 = ₹2,00,000 in sales.
-- At an assumed 5% gross margin, that is ₹10,000 a month, or ₹1,20,000 a year.
-- **Payback: 4 months at ₹40,000, or 10 months at ₹1,00,000.**
-
-The first-pass figure of 3 small quotes at ₹2,500 is too small to interest a company this size.
+- **Conservative case:** 4 extra PC or laptop sales a month x ₹50,000 = ₹2,00,000 in sales. At an assumed 5% gross margin, that is ₹10,000 a month, or ₹1,20,000 a year.
+- **Payback (estimate):** ₹1,20,000 / ₹10,000 = about **12 months**, so it only just breaks even at the lowest Scale price. Any higher quote, or usage billed on top, needs more than 48 extra sales a year.
+- If their own numbers do not clear that, propose the ₹10,000 Day-7 Pilot on one service counter at the meeting instead of a yearly contract.
 
 **Measure in month 1:** quotes sent, quotes followed up, quotes won, and daily "is it ready?" calls.
 
 ## 8. How to pitch it
-> "Sir, custom PC quote vaangi pokunnavare day 1, 3, 7-il system thanne follow-up cheyyum; enthukondu order poyi ennathum report aayi kittum. Repair status-um customer-inu thaniye pokum."
+1. **Ask first:** "How many quotations for custom PCs and offices go out in a month, how many become orders, and who here is responsible for that number?"
+2. **Storefront:** "Your online shop stays; we add a quote and repair-status desk that works from your own job records."
+3. **Not just a website:** "This is not another website: one agent shows why quotes are lost, and another follows them up on fixed days and updates repair customers. The others advise which range to promote and plan content from your own footage."
+4. **Close:** Do not quote a price at the counter. Ask for the name and number of the service or sales manager, or a director, and book a meeting. Scale is quoted there in writing, from ₹1,20,000.
 
-**Ask first:** "Oru maasam ethra quotation kodukkunnu, athil ethra order aakunnundu?"
+**Manglish version (say it in your own words).** Start with: "Oru maasam ethra custom PC, office quotation kodukkunnu, athil ethra order aakunnundu? Athinte chumathala ivide aarkkaanu?" Then:
+
+> "Sir, custom PC quote vaangi pokunnavare day 1, 3, 7-il system follow-up cheyyum; enthukondu order poyi ennathum report aayi kittum. Repair status-um customer-inu pokum. Ithu verum website alla, ningalude shop-inu purakil pravarthikkunna agents aanu. Ithu theerumaanikkunna aalude number tharaamo? Oru meeting-il kaanikkaam."
 
 **Likely objection:** "We are an IT company, we can build this ourselves."
-**Answer:** "Theerchayayum pattum. Pakshe oru counter-il oraazhcha kondu live aakki kaanikkaam; ningalude team-inte samayam pokilla."
 
-Ask for the service or sales manager and book a meeting. A walk-in sale is unlikely.
+**Answer:** "Certainly you can. We can show one counter working first, so your team's time is not used until you have seen it."
+
+A walk-in sale is unlikely. Do not raise the old online complaints.
 
 ## Sources
 - https://logtech.in/service : address, phones, hours, services, repair times, doorstep service, 32 years

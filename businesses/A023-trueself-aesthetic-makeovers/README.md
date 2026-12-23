@@ -1,19 +1,43 @@
 # TrueSelf Aesthetic Makeovers
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A023, unknown side of the road |
-| Category | aesthetic clinic |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Type | aesthetic clinic |
 | Where | Ground Floor, Kailas Plaza, near HP petrol pump, Pattom |
 | Phone | +91 90375 68368 |
 | Website | www.trueself.co.in |
-| Open 25 Dec | unknown |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=TrueSelf%20Aesthetic%20Makeovers%2C%20Thiruvananthapuram) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** An appointment page with doctors, tests, timings and report-ready status; reception updates slots.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks missed follow-ups, no-shows, unanswered calls and which services are asked about most.
+- **Growth & Ads:** Recommends which service or health package to make visible locally, within advertising rules for healthcare.
+- **Creative & Content:** Drafts doctor-approved educational videos and posts; no patient data and no medical claims.
+- **Conversion & Retention:** Books, reminds and recalls patients who have consented, and passes anything clinical to staff.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Has a website on record (www.trueself.co.in): pitch the agent loop, not a site.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 Hair transplant and cosmetic surgery clinic
@@ -21,34 +45,18 @@ Hair transplant and cosmetic surgery clinic
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Front desk handles all enquiries by phone
 
 Growth levers: High-value consultation follow-up
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp consultation assistant with a follow-up sequence for undecided enquiries
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹60,000 for 12 months (Clinic Front-Desk Assistant: WhatsApp + missed-call capture, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 2 extra procedures a year at an assumed Rs 40,000 each: ~Rs 80,000/year
-
-## Opening line
-> Doctor, consultation kazhinju theerumaanam edukkaathavare system thanne follow-up cheyyum. Varsham 2 procedure koodiyaal thanne cost recover.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 https://yappe.in/kerala/thiruvananthapuram/trueself-aesthetic-makeovers/177783; https://threebestrated.in/plastic-surgeons-in-thiruvananthapuram-kl; https://myupchar.com/en/doctors/thiruvananthapuram/pattom/plastic-cosmetic-reconstructive-surgery

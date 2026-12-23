@@ -1,36 +1,27 @@
 # Hotel Aryaas / Aryaas Park
 
 - **Stop:** D076 (segment D), **left** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** Thampanoor, station road, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aryaas%20/%20Aryaas%20Park%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4882562,76.9503367)
+- [Full dossier](../businesses/D076-hotel-aryaas-aryaas-park/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aryaas%20/%20Aryaas%20Park%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4882562,76.9503367)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Dine-in and takeaway meals
 
-## How this business grows
-Bulk and party orders, repeat visits, more good Google reviews, fewer missed calls at peak time
+## Audit note
+Three similar names within about 65 m. Confirm you are in Aryaas Park. Margin: cap messages.
 
-## Likely blockers
-Calls likely missed during the lunch and dinner rush; no customer list to call back; menu may be outdated online
-
-## The fix
-WhatsApp menu and pre-order bot with UPI, party/bulk order capture, automatic review request by QR at the counter
-
-## Offer
-Full Table Pack: WhatsApp ordering + review QR + Google Business Profile, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 2 more bulk/party orders a month at Rs 3,000 are captured: ~Rs 72,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Lunch rush-il miss aakunna call-ukal ini order aayi maarum. Party order-um repeat customers-um WhatsApp vazhi thanne varum.
-
-## Evidence
-Route km 4.57 after Vellayambalam. 43 m from route line. OSM shows two entries (Aryaas, Aryaas Park) at one spot; happycow also lists Aryaas Park vegetarian restaurant. Merged into one row.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/800040096; https://happycow.net/reviews/aryass-park-vegetarian-restaurant-thiruvananthapuram-117558

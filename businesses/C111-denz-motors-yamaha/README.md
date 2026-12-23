@@ -1,19 +1,43 @@
 # Denz Motors (Yamaha)
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C111, left side of the road |
-| Category | auto (dealership) |
+| Industry | Auto & Two-Wheeler |
+| Ecosystem model | Service Reminder & Test-Ride Loop |
+| Type | auto (dealership) |
 | Where | Kowdiar Avenue, near Kowdiar Junction / Tennis Club |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 2/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Denz%20Motors%20%28Yamaha%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522351,76.96036) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude pazhaya customers-il ethra per adutha service-inu thirichu varunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A service-booking and stock page with test-ride requests; staff update stock and service slots.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks service customers who did not return, test rides that did not convert, and enquiry sources.
+- **Growth & Ads:** Recommends which model, service offer or exchange deal to advertise and to whom.
+- **Creative & Content:** Scripts short walkaround and service-tip videos around the models and offers that need a push.
+- **Conversion & Retention:** Sends service and insurance-renewal reminders, books slots and test rides, and follows up on quotes.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Auto & Two-Wheeler](../../playbook/industries/auto-two-wheeler.md)
 
 ## 1. The business
 Yamaha two-wheeler dealership
@@ -21,34 +45,18 @@ Yamaha two-wheeler dealership
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 no service-due reminders; job status calls
 
 Growth levers: service due reminders, insurance/battery renewals
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp service booking, job status and due-date reminders
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹35,000 for 12 months (Service Due Annual: reminders + booking + job status) |
-
-## 7. How it helps and grows the business (estimate)
-if 6 extra service jobs/month at Rs 800 each: ~Rs 57,600/year in revenue, not profit
-
-## Opening line
-> Service due aaya vandikalude owners-nu automatic reminder pokum. Denz Motors (Yamaha)-il job card ennam koodum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7466614074

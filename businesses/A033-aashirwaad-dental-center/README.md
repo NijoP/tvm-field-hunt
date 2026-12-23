@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aashirwaad%20Dental%20Center%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520904,76.9417717) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | High: one listing marks Fridays closed, and 25 Dec 2026 is a Friday |
+
+## Ecosystem fit
+- **Walk-in question:** "Of the patients you advised a root canal or braces last month, how many have not started yet?"
+  - Manglish (say it in your own words): "Doctor, kazhinja maasam root canal-o braces-o venamennu paranja patients-il ethra per ithuvare thudangiyittilla?"
+- **Storefront:** A one-page site with the correct hours, and WhatsApp appointment booking against the clinic's real calendar. Staff update free slots, leave days and holiday closures. It replaces the listed website, which does not open.
+- **Agent loop:**
+  - **Monitor** (included in Growth Loop): tracks requested and free slots, no-shows, and how many advised treatments were not started. The clinic sees counts, not patient details in reports.
+  - **Growth & Ads** (included in Growth Loop): suggests which general service to promote, such as check-ups in school holidays, with budget rules. No patient data in ads and no medical claims. The clinic approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as a dentist showing the clinic or how to book, with a script and posting day. No patient stories. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Conversion & Retention** (included in Growth Loop): only with patient consent, reminds about appointments and six-month check-ups, and sends one polite follow-up on an unstarted plan, then stops.
+- **Key risk:**
+  - The listed website is dead. Phone first.
+  - One listing marks Fridays closed, and 25 Dec 2026 is a Friday. Do not ride there without a call.
+  - The ₹45,000 Growth Loop takes about 15.5 months to pay back on contribution.
+  - A similarly spelled Ashirwad clinic near GH Junction/Pettah is a different business.
+  - Health business: no medical claims, no patient data in ads, reminders only with consent.
+- **Starting offer:** **Day-7 Pilot, ₹10,000** (300 AI replies, no paid messages), credited in full against a tier if they continue within 14 days. The reason: the assigned Growth Loop at ₹45,000 does not pay back within 12 months on contribution in the dossier's own figures.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 Listed online as **Aashirwaad Multispeciality Dental Clinic**; use that name as well as "Dental Center". It is a private clinic in Pattom, listed as established in September 2019. Reviews name two dentists, Dr. Jobin Baby and Dr. Ansu Jobin (one listing spells it Ansu Robin; check before you use the name). Reviewers mention orthodontic and root canal work.
@@ -56,50 +78,94 @@ One question that replaces the estimate: "How many patients do you see on a norm
 - Quoted treatments (root canal, braces) are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Clinic Recall Agent**, on WhatsApp in Malayalam and English.
+**Clinic Recall Agent**, on WhatsApp in Malayalam and English: a working storefront with a four-agent loop behind it.**
 
-1. A patient messages or scans a QR code. The agent offers free slots and books one.
-2. It sends a reminder the day before; a "can't come" reply reopens the slot and offers it to the waiting list.
-3. After the visit, staff mark the treatment done. The agent sets the recall date and messages the patient when it falls due.
-4. Unstarted treatment plans get one polite follow-up after a week, then stop.
-5. Every patient, not only happy ones, gets the same review link.
+**The storefront:**
+1. A patient messages or scans a QR code. The storefront offers free slots and books one.
+2. Staff mark the treatment done, and the system sets the recall date the dentist chose.
+3. The front desk gets a daily list of recalls due and plans not started, for patients who agreed to be contacted.
+4. On the Growth Loop, consented reminders and recalls go out automatically, and a "can't come" reply reopens the slot.
+5. Every patient gets the same review link.
+
+**The loop behind it:**
+- **Monitor Agent:** weekly owner report on what is asked for, what stalls and where people stop, from what passes through the storefront or is entered by staff.
+- **Growth & Ads Agent:** one suggested promotion a week, with ad setup guidance and budget rules.
+- **Conversion & Retention Agent:** consented follow-ups and reminders, with results fed back to the Monitor Agent.
+- **Creative & Content Loop:** four short videos a month from the client's footage, only on the Creative Loop (₹75,000).
+
+The Pilot shows one working slice of this, not the whole loop.
 
 **Stays with staff:** diagnosis, medical questions, prices outside the list, complaints. The agent hands these over.
 **Needs:** a WhatsApp number, working hours, treatment durations, a patient list with consent to be messaged, one shared calendar.
-**7 days:** booking, reminders, and a one-page site with correct hours.
-**30 days:** recalls, treatment follow-up, waiting list, monthly report.
+
+**7 days:** the Pilot slice: WhatsApp booking, a one-page site with correct hours, and the recall list for the front desk.
+**30 days:** only if they continue on the Growth Loop: consented reminders and recalls, one treatment follow-up, a waiting list and the weekly report.
 
 ## 6. Cost of building it
+**Recommended: Day-7 Pilot, ₹10,000.** Cap: 300 AI replies, no paid messages. Credited in full against any tier if the client continues within 14 days; non-refundable after delivery.
+
+| Pilot item | Working | Amount |
+|---|---|---|
+| AI replies | 300 x ₹0.10 | ₹30.00 |
+| WhatsApp | 300 service replies, inside the 1,000 free | ₹0.00 |
+| Server | one full month | ₹999.00 |
+| GST | 18% x ₹1,029.00 | ₹185.22 |
+| **Running cost at the cap** | | **₹1,214.22** |
+| One-off cash | .in domain ₹899 + 18% GST = ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
+| **Pilot cash margin** | ₹10,000 - ₹1,214 - ₹2,561 | **₹6,225** |
+
+**If they continue: Growth Loop, ₹45,000 for 12 months** (₹35,000 more after the Pilot credit). Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages. The table is the full year, with the one-off cash counted once.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 35-45 hours |
+| Build effort | founder's own time, not costed in cash | 35-45 hours for the full tier, plus about 2 hours a month of support |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free; 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Running cost at the caps, monthly** | ₹1,630.43 + GST | **₹1,923.91** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
 | One-off cash | .in domain ₹899 + 18% GST = ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 400 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹378 |
-| WhatsApp, monthly | 400 service (inside the 1,000 free), 300 utility at ₹0.115, 150 marketing at ₹0.8631, + 18% GST | ₹193 |
-| Monthly running total | | ₹1,750 |
-| 12-month running total | running only | ₹20,999 |
-| Total cash cost, 12 months | running + one-off | ₹23,560 |
-| Price to the client | Clinic Recall: WhatsApp appointments + recalls + review requests, 1 year | ₹40,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹16,440** |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹2,561 | **₹19,352** |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹12,243. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹11,770 a year and the margin rises to about ₹30,669. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹62,452 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier's 400 replies, 300 utility and 150 marketing messages a month fit inside the Growth Loop caps. One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 **Mechanism:** patients who already trust the clinic come back on time.
 
-**Conservative 12-month figure (assumptions):** 3 recovered check-ups a month at ₹800 = ₹28,800, plus 6 extra root canals a year at ₹3,500 = ₹21,000. Total **₹49,800 in billing**. At an assumed 70% contribution, about ₹34,900.
+**Conservative 12-month figure (assumptions):** 3 recovered check-ups a month at ₹800 = ₹28,800, plus 6 extra root canals a year at ₹3,500 = ₹21,000. Total **₹49,800 in billing**. At an assumed 70% contribution, about ₹34,900 a year, or ₹2,905 a month.
 
-**Payback:** about 10 months on billing, about 14 months on contribution. So ₹40,000 does not clearly pay back in year one on cautious numbers. Be ready to go to ₹30,000. The earlier ₹54,000 line assumed ₹1,500 per visit; do not promise it.
+**Payback (estimate) on the Growth Loop:** ₹45,000 is about 10.8 months on billing but about **15.5 months on contribution**. It does **not** pay back in 12 months. It would need about 1.3 times these gains. The earlier ₹54,000 line assumed ₹1,500 per visit; do not promise it.
 
-**Measure in month 1:** recalls sent, recalls booked, no-shows before and after.
+**So start with the ₹10,000 Pilot.** It is a test, not a year of service. Continue only if the clinic's own count of overdue recalls and unstarted plans supports it.
+
+**Pilot proof:** appointments booked on WhatsApp, recalls due, plans not started, and no-shows as the baseline.
 
 ## 8. How to pitch it
-"Doctor, ningalude 4.9 rating Pattom-il thanne nalla score aanu. Pakshe 6 maasam kazhinju checkup-inu varenda patients-ne aaru orma peduthum? Njangalude system WhatsApp-il reminder ayachu appointment vare book cheyyum, staff-inu extra pani illa."
+**1. Ask first:** "Of the patients you advised a root canal or braces last month, how many have not started yet?"
+> "Doctor, kazhinja maasam root canal-o braces-o venamennu paranja patients-il ethra per ithuvare thudangiyittilla?"
 
-**Ask first:** "Last month-il ethra patients checkup-inu thirichu vannu?"
+**2. The storefront:** "A page with your correct hours, where patients book a real free slot on WhatsApp."
 
-**Likely objection:** "Patients already call us." **Answer:** "Yes, new ones do. This is for the ones who forgot. Give me 50 old patients who agreed to messages, and let us count the bookings."
+**3. Not just a website:** "This is not just a website: agents behind it show which slots stay empty and how many advised treatments have not started. On the full plan they remind patients who gave consent, and suggest what to promote."
+
+**4. Close:** Day-7 Pilot, ₹10,000, credited in full if they continue within 14 days.
+
+**Manglish version (say it in your own words):**
+> "Doctor, correct samayam ulla oru page-um WhatsApp booking-um. Ithu verum website alla; ethu slot ozhivaanu, ethra treatment thudangiyittilla ennu agents kaanikkum. Full plan-il consent thanna patients-inu maathram reminder pokum. Aadyam 7 divasam cheythu kaanikkaam."
+
+**Likely objection:** "Patients already call us." **Answer:** "Yes, new ones do. This is for the ones who forgot. Let us first count how many recalls are due among patients who agreed to be contacted, then you decide."
+
+Phone before riding. If the clinic is closed on Friday, ask for another day.
 
 ## Sources
 - https://wanderlog.com/place/details/13491482/aashirwaad-multispeciality-dental-clinic : 4.9 from 56 reviews, breakdown, phone, address, doctor names, themes

@@ -1,36 +1,27 @@
 # Avenue Kowdiar (Saras homestay)
 
 - **Stop:** C122 (segment C), **right** side of the road
-- **Category:** homestay
+- **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
+- **Ecosystem model:** Direct Booking Loop
 - **Where:** Saras, Kowdiar Avenue, opposite Raj Bhavan
 - **Phone:** +91 471 2310030 / +91 94974 03000
-- **Website:** https://avenuekowdiar.com
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Avenue%20Kowdiar%20%28Saras%20homestay%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.514714,76.960819)
+- [Full dossier](../businesses/C122-avenue-kowdiar-saras-homestay/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Avenue%20Kowdiar%20%28Saras%20homestay%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.514714,76.960819)
+
+## Ask first
+> Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Heritage homestay let as a full AC villa
 
-## How this business grows
-wedding families, NRI reunions, direct bookings
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-no online booking or payment seen on the site; dated pages; enquiries by phone and email
-
-## The fix
-New mobile site with live availability, WhatsApp enquiry assistant, advance payment link and calendar sync
-
-## Offer
-Direct Stay Annual: website + availability + WhatsApp booking + advance link at **Rs 50,000**
-
-## Expected outcome (estimate)
-if 4 extra villa nights/year at the listed Rs 25,000 come direct: ~Rs 1,00,000/year in revenue, not profit
-
-## Opening line
-> Villa oru raathri koodi book aayaal thanne pakuthi cost thirichu kittum. NRI families-nu availability nokki advance adachu book cheyyam.
-
-## Evidence
-own site offers the whole AC villa at Rs 25,000 (max 16 adults), takes enquiries by phone/email and links a Google Calendar; the site is dated (copyright 2023), no booking or payment was seen, and the tariff may be old. Opposite Raj Bhavan (Lok Bhavan). 'Saras' in OSM (node/8309076272) is the same property. The owner may not be there, so phone ahead; ~40 m from route line, 3.12 km after Pattom Jn
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/7472875340 ; https://avenuekowdiar.com

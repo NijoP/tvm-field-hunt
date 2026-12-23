@@ -14,6 +14,27 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sri%20Ananthapuri%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5294286,76.9387317) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "After the morning dosa rush, what is usually left over, and how many party or office orders could nobody write down during that rush?"
+  - Manglish (say it in your own words): "Raavilathe dosa thirakku kazhinjaal enthaanu baakki varunnath? Aa thirakkil ethra party, office order ezhuthi edukkaan pattaathe pokunnund?"
+- **Storefront:** A menu page and WhatsApp ordering for dosas, parcels and party orders on one number. Staff update what is available, prices and the party notice period. Every order asks "Vada veno?" and repeats the total, so nothing unwanted is billed.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): counts orders by item and hour, such as mushroom masala dosa and vada, and shows what slows after the breakfast peak and which party enquiries went quiet.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests what to promote after the breakfast peak, or whether to test a small ad for family dinners. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, for example a mushroom masala dosa being made, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages regulars who agreed to offers, then reports who ordered.
+- **Key risk:**
+  - No Swiggy or Zomato page turned up in search, but that is not proof. Check the apps before saying so to the owner.
+  - "New Ananthapuri" in Jawahar Nagar is a separate listing with no established link. Do not mix them up.
+  - Reviews mention slow early-morning service and a dispute after a complaint. The system does not fix staff behaviour.
+  - Menu prices were not found, and holiday hours for 25 Dec are not confirmed.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 6.9 months, and a confirmed order removes the billing dispute seen in reviews.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A pure vegetarian South Indian restaurant on the main road at NSP Nagar, Kesavadasapuram, opposite Kedaram shopping centre. Listed as open daily 07:00-22:00, with a family dining area.
@@ -57,49 +78,77 @@ No public figures found. Public filings: not found. No registered company name c
 - There is no list of regular customers to message on a slow day.
 
 ## 5. The fix: an autonomous AI system
-**Name: Ananthapuri Order Desk**
+**Ananthapuri Order Desk**: a working storefront with a four-agent loop behind it.**
 
+**The storefront:**
 1. A customer scans a QR code or messages on WhatsApp.
-2. The agent sends the menu and answers price and timing questions.
+2. The storefront sends the menu and answers price and timing questions.
 3. For a parcel or party order it takes items, quantity, date and time, and asks clearly "Vada veno?" so nothing unwanted is billed.
 4. It repeats the order and total; the customer confirms.
 5. The kitchen or owner gets an alert and accepts or declines.
-6. It sends a pickup reminder, then asks for feedback. Unhappy replies go to the owner privately.
-7. Twice a month it sends an owner-approved offer to customers who opted in.
+6. It sends a pickup reminder. Afterwards every customer gets the same feedback question and the same Google review link.
+
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
 **Stays with staff:** accepting large orders, prices, discounts, cooking, complaint handling.
 **Needs:** WhatsApp number, menu with prices, party minimum and notice period, access to the Google profile.
+
 **7 days:** WhatsApp menu, order capture and owner alert.
-**30 days:** party-order flow, feedback routing, opt-in list and first broadcast, updated Google profile.
+**30 days:** party-order flow, updated Google profile and the weekly owner report running.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 30-40 hours of the founder's own time, plus about 1.5 hours a month of support (planning assumption) |
-| One-off cash | ₹1,000: no domain needed, SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹465 (500 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹631 (150 utility messages at ₹0.115 and 600 marketing messages at ₹0.8631, + 18% GST; the 500 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹2,276 |
-| 12-month running total | ₹27,309; with one-off cash ₹28,309 |
-| Price to the client | ₹30,000 for 12 months (Restaurant Direct: WhatsApp order bot + Google profile clean-up + monthly offer broadcast, 1 year) |
-| Cash margin over 12 months | ₹1,691, before paying for the founder's time: about ₹29-₹35 per hour |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
-The price covers the running cost.  Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 30-40 hours, plus about 1.5 hours a month of support (planning assumption) |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
+| One-off cash | no domain needed; SIM, QR stand and local travel (assumption) | ₹1,000 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,000 | **₹7,950** |
+
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹19,266. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier's 500 replies and 150 utility messages a month fit inside these caps. Its 600 marketing messages are not in this tier. Card or UPI gateway fees, where used, are the client's own cost.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
-**Mechanism:** party and parcel enquiries get an answer during rush, and regulars get a reason to return.
+**Mechanism:** party and parcel enquiries get an answer during rush, and the order is confirmed before it is cooked or billed.
 
-**Conservative 12-month figure:** 6 extra orders a month x ₹2,000 = ₹12,000 in sales; at an assumed 30% margin, ₹3,600 a month, **about ₹43,200 a year gross**. Payback on ₹30,000 takes about **8.3 months**. Break-even is just over 4 such orders a month; below that the package does not pay for itself.
+**Conservative 12-month figure:** 6 extra orders a month x ₹2,000 = ₹12,000 in sales; at an assumed 30% margin, ₹3,600 a month, **about ₹43,200 a year gross**.
 
-**Measure in month 1:** WhatsApp enquiries, confirmed orders and their value, orders received during rush, complaints caught privately.
+**Payback (estimate):** ₹25,000 / ₹3,600 = about **6.9 months**. Break-even inside the year needs about 3.5, so 4, such orders a month; below that the package does not pay for itself.
+
+**Measure in month 1:** WhatsApp enquiries, confirmed orders and their value, orders received during rush, complaints reported.
 
 ## 8. How to pitch it
-> "Rush time-il varunna party order-um parcel order-um onnum miss aakilla. WhatsApp-il menu pokum, order edukkum, ningalude phone-il alert varum. Maasam 5 nalla order adhikam kittiyaal package cost recover aakum."
+**1. Ask first:** "After the morning dosa rush, what is usually left over, and how many party or office orders could nobody write down during that rush?"
+> "Raavilathe dosa thirakku kazhinjaal enthaanu baakki varunnath? Aa thirakkil ethra party, office order ezhuthi edukkaan pattaathe pokunnund?"
 
-**Ask first:** "Oru aazhcha ethra party order varunnu, rush-il ethra call edukkaan pattaathe pokunnu?"
+**2. The storefront:** "Menu, parcel and party orders on one WhatsApp number, with the total confirmed before you cook."
 
-**Likely objection:** "Swiggy und, phone und, pinne enthinaa?" **Answer:** "App-il customer number app-inte kayyil aanu. Ivide customer list ningaludethaanu, order-inu commission illa."
+**3. Not just a website:** "This is not just a website: the Monitor Agent behind it tells you every week which items sell, what slows after breakfast, and which party enquiries went quiet. When you are ready, the other agents use that to suggest promotions, plan the Reels and follow up regulars."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months.
+
+**Manglish version (say it in your own words):**
+> "Menu-um parcel-um party order-um WhatsApp-il varum, total confirm cheytha shesham maathram ningal edukkum. Ithu verum website alla; ethu item pokunnu, ethu nilkkunnu, ethu enquiry order aayilla ennu aazhcha thorum report kittum. Pinne venamenkil promotion, Reels, follow-up okke cherkkaam."
+
+**Likely objection:** "Swiggy und, phone und, pinne enthinaa?" **Answer:** "Randum thudaratte. App-il customer number app-inte kayyil aanu. Ivide customer list ningaludethaanu, order-inu app commission illa." (Keep both. Here the customer list is yours and there is no app commission.)
 
 ## Sources
 - https://wanderlog.com/place/details/1164061 : address, phone, hours, ratings, star breakdown, review themes

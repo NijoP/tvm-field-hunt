@@ -1,36 +1,27 @@
 # SR Cashews
 
 - **Stop:** D085 (segment D), **right** side of the road
-- **Category:** Grocery / food retail
+- **Industry:** Grocery, Fresh & Specialty Food ([blueprint](../playbook/industries/grocery-fresh-specialty-food.md))
+- **Ecosystem model:** Daily Basket & Standing-Order Loop
 - **Where:** Manorama Road, Aristo Junction, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=SR%20Cashews%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.488552,76.9536759)
+- [Full dossier](../businesses/D085-sr-cashews/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=SR%20Cashews%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.488552,76.9536759)
+
+## Ask first
+> Divasavum ethra saadhanam vilkkaathe baakki aakunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Food and daily needs
 
-## How this business grows
-Pre-orders, festival demand, stock control
+## Audit note
+Stale data: only a July 2026 map entry. Weak payback; offer the smallest package.
 
-## Likely blockers
-Stock-outs at peak; orders by voice call
-
-## The fix
-WhatsApp pre-order line with stock and billing
-
-## Offer
-Gift Pack Orders on WhatsApp + courier page, 12 months at **Rs 28,000**
-
-## Expected outcome (estimate)
-Assumption: if 10 more pre-orders a month at Rs 500: ~Rs 60,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Station-il ninnu pokunna yaathrakkaarkku cashew gift pack WhatsApp-il order cheythu eduthu pokaam. Corporate gift order-um athu vazhi kittum.
-
-## Evidence
-Route km 5.01 after Vellayambalam. 14 m from route line. OSM only. Christmas gifting season makes corporate gift packs a natural hook.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13985736133

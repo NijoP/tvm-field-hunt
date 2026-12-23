@@ -1,19 +1,43 @@
 # Travancore Surgicals
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | B091, unknown side of the road |
-| Category | surgical supplies |
+| Industry | Pharmacy & Medical Supplies |
+| Ecosystem model | Refill & Reorder Loop |
+| Type | surgical supplies |
 | Where | ~80 m after Kumarapuram Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Surgicals%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5120939,76.9273015) |
+
+## Ecosystem fit
+
+**Walk-in question:** Maasam thorum marunnu vaangunna regular customers ethra per und?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A refill-request and product page for non-prescription items; the pharmacist checks every prescription.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks refill cycles, items asked for but out of stock, and regulars who have stopped coming.
+- **Growth & Ads:** Recommends which non-prescription lines and services (home delivery, equipment rental) to promote nearby.
+- **Creative & Content:** Scripts short practical videos on services and availability; never advertises prescription medicines.
+- **Conversion & Retention:** Sends consented refill reminders, takes repeat requests, and confirms pickup or delivery.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Pharmacy & Medical Supplies](../../playbook/industries/pharmacy-medical-supplies.md)
 
 ## 1. The business
 Surgical supplies (from the name)
@@ -21,34 +45,18 @@ Surgical supplies (from the name)
 ## 2. Its market
 Area: Kesavadasapuram, Ulloor and Medical College: dominated by the Government Medical College campus and the hospitals around it, so patients, attendants, students and medical staff are the main footfall.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Google visibility unknown (not checked); customer contacts probably not captured (assumed from category)
 
 Growth levers: Home-patient equipment rental; hospital reorders
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp rental/quotation bot + return and refill reminders
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹40,000 for 12 months (Shop Visibility Pack: Google profile, WhatsApp catalogue, offers, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 8 extra purchases/month come from Google/WhatsApp at Rs 800 each: ~Rs 77,000/year revenue (assumption, not measured)
-
-## Opening line
-> Wheelchair, hospital bed rental enquiry WhatsApp-il edukkam; return date reminder-um thaniye pokum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7130124308

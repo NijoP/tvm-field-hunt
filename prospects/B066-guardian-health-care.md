@@ -1,36 +1,27 @@
 # Guardian Health Care
 
 - **Stop:** B066 (segment B), **unknown** side of the road
-- **Category:** home nursing & equipment rental
+- **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
+- **Ecosystem model:** Patient Recall Loop
 - **Where:** Pazhaya Road, near Arya's Hotel, Medical College
 - **Phone:** 7025696411; 9747424193
-- **Website:** https://hitvm.in/business/guardianhealthcare.html
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 5/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Guardian%20Health%20Care%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/B066-guardian-health-care/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Guardian%20Health%20Care%2C%20Thiruvananthapuram)
+
+## Ask first
+> Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 24/7 home nursing, elderly and palliative care, physiotherapy at home, wheelchair/bed rental, patient taxi
 
-## How this business grows
-Answer every night enquiry; rental renewals; nurse duty scheduling
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Only a page on a shared local directory was found, no own domain; many services through a few mobile numbers, so enquiries may be missed (inferred)
-
-## The fix
-24x7 WhatsApp enquiry assistant (need, area, dates) + rental due-date reminders + nurse duty roster + own website
-
-## Offer
-Home Care Growth Pack: enquiry assistant, rental reminders, roster, website, 1 year at **Rs 50,000**
-
-## Expected outcome (estimate)
-If 2 extra care/rental bookings/month close at Rs 6,000 each: ~Rs 144,000/year revenue (assumption, not measured)
-
-## Opening line
-> Raathri 2 manikku varunna home nurse enquiry-kku polum udane reply poyal aa case ningalkku thanne. Wheelchair rental due date-um system thaniye orkum.
-
-## Evidence
-Service page checked. 24/7 is their own claim; no independent reviews found. OSM shows aaryas vegetarian hotel at ~2.1 km, used here as the landmark; exact door not pinned.
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://hitvm.in/business/guardianhealthcare.html

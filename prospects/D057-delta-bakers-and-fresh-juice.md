@@ -1,36 +1,27 @@
 # Delta Bakers And Fresh Juice
 
 - **Stop:** D057 (segment D), **right** side of the road
-- **Category:** Bakery / cafe
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** Kunnumpuram Road
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Delta%20Bakers%20And%20Fresh%20Juice%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4908822,76.9465553)
+- [Full dossier](../businesses/D057-delta-bakers-and-fresh-juice/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Delta%20Bakers%20And%20Fresh%20Juice%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4908822,76.9465553)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Cakes, snacks and beverages
 
-## How this business grows
-Advance cake orders, birthday reminders, fewer phone mistakes in cake orders
+## Audit note
+Stale data: nothing confirms it is trading and no phone was found.
 
-## Likely blockers
-Phone orders written by hand; no reminder to last year's birthday customers
-
-## The fix
-WhatsApp cake-order bot (size, flavour, message, pickup time, UPI advance) with yearly birthday reminders
-
-## Offer
-Cake Order Autopilot, 12 months at **Rs 35,000**
-
-## Expected outcome (estimate)
-Assumption: if 2 more cake orders a week at Rs 700 are won: ~Rs 72,800/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Kazhinja varsham birthday cake vaangiya ellavarkkum ee varshavum reminder pokum. Order automatic aayi thirichu varum.
-
-## Evidence
-Route km 3.97 after Vellayambalam. 70 m from route line. Existence and location from OpenStreetMap only; needs, owner and opening are category-level guesses.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/800941235

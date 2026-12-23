@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Scans%20Pvt%20Ltd%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519252,76.93149) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "With the website showing an error, how do MRI and health-package bookings reach you now, and how many MRI slots stay empty in a day?"
+  Manglish: "Website ippo error aanallo, MRI-yum package-um booking engane varunnu? Oru divasam ethra MRI slot ozhinju kidakkum?" (say it in your own words)
+- **Storefront:** Restore travancorescans.in or replace it with a working booking page for MRI, CT, lab tests, packages and home collection, tied to a slot and token list. Retry the site before you walk in. Reception updates slots, preparation sheets and the "running late" button.
+- **Agent loop:**
+  - **Monitor:** tracks arrival-to-collection time, empty MRI slots, no-shows and which tests are booked. Counts only, no patient details.
+  - **Growth & Ads:** suggests which health package or quiet scanner hours to promote, and which employers to approach.
+  - **Creative & Content** (Creative Loop upgrade): short videos on fasting or how to book a late slot, with wording the centre approves. No patients shown.
+  - **Conversion & Retention:** delay alerts, waiting-list offers, corporate enquiry follow-up, and checkup reminders for patients who agreed.
+- **Key risk:** A company with several directors may need board approval. The first costing assumed 4,000 replies and 5,000 utility messages a month, well above this tier's caps, so agree overage or a smaller scope in writing. The website fix needs the hosting login. Christmas Day opening is likely but not confirmed.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: delay alerts and follow-up need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 7.5 months, or 9.5 with overage.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 A diagnostic centre in Oommens Building, open 24 hours according to its listing. Its archived website (December 2024) describes a 1.5 Tesla MRI, multislice CT, an automated laboratory, health packages, home collection, corporate enquiries, a test-booking page, online reports and paramedical education. It is on the CGHS panel and that listing calls it NABH accredited.
@@ -44,48 +61,66 @@ Main costs: equipment finance and maintenance, radiologists, technicians, reagen
 - Nobody owns the task of telling waiting patients about a delay.
 
 ## 5. The fix: an autonomous AI system
-**Travancore Scans Flow Desk**
-1. A patient books by WhatsApp, website or reception and receives a token and time.
-2. The assistant sends approved preparation instructions and offers fasting patients the earliest slots.
-3. Staff tap "running late" or "emergency"; every affected patient gets a new time at once.
-4. A patient who cannot wait is offered another slot, and the freed slot goes to the waiting list.
-5. When a report is ready, the patient gets a notice to collect it; no medical result is sent in chat.
-6. Corporate enquiries go to a named person and are chased until answered.
+**Working booking page plus the agent loop.** Growth Loop covers steps 1, 2, 3 and 5.
+
+1. **Storefront:** a patient books by website, WhatsApp or reception and gets a token and time, with approved preparation instructions. Fasting patients are offered the earliest slots.
+2. **Monitor:** a weekly report on waits, empty slots, no-shows and tests booked.
+3. **Growth & Ads:** weekly suggestions for packages and quiet scanner hours, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short preparation videos, approved by the centre.
+5. **Conversion & Retention:** when staff tap "running late" or "emergency", affected patients get a new time. A patient who cannot wait is offered another slot, and the freed slot goes to the waiting list. When a report is ready the patient gets a notice; no medical result is sent in chat. Corporate enquiries are chased until answered. Results go back to the Monitor.
 
 **Staff keep:** all clinical advice, MRI safety and contrast screening, emergencies, reports. **Needs:** hosting login, slot lengths, preparation sheets, reception tablet, written patient consent for messages.
 
-**7 days:** website restored or replaced with a one-page booking form. **30 days:** tokens, delay alerts, waiting list, corporate follow-up.
+**7 days:** website restored or replaced with a one-page booking form. **30 days:** tokens and delay alerts for one desk, corporate follow-up, first weekly reports. The waiting list comes after the token flow is steady.
 
 ## 6. Cost of building it
-Assumed monthly volume: 4,000 AI replies (WhatsApp "service" messages), 5,000 utility and 0 marketing messages. Check it after week 1.
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-| Item | Amount |
-|---|---|
-| Build effort | 50-65 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300; reception tablet stand and signs ₹2,500 (allowances) = ₹3,300 |
-| WhatsApp messages | 3,000 service after 1,000 free and 5,000 utility at ₹0.115; 0 marketing at ₹0.8631 = ₹920/month |
-| AI replies | 4,000 x ₹0.039 = ₹157/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,697 + 18% tax + 15% contingency = ₹2,303 |
-| 12-month running total | ₹27,636 |
-| Price to the client | ₹75,000 for 12 months (Scan Centre Flow Pack: website repair, WhatsApp slots/tokens, delay alerts, 1 year) |
-| **Cash margin over 12 months** | ₹75,000 - ₹27,636 - ₹3,300 = **₹44,064**, before founder time and income tax |
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 50-65 hours |
+| One-off cash | test SIM ₹500; test messages ₹300; tablet stand and signs ₹2,500 (allowances) | ₹3,300 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹3,300, before founder's time, travel and income tax | **₹18,613** |
 
-The listed price covers the running cost, but leaves only about ₹766 per founder hour in year one. **Risk:** if the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the running total becomes ₹76,246 and the result is -₹4,546. Test Malayalam replies before signing, cap monthly replies in the contract, or charge about ₹95,000. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹29,930.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹20,752. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **This client will probably exceed the caps.** At 4,000 replies and 5,000 utility messages, the excess is 2,000 replies (₹200 AI + ₹230 service) and 4,500 utility (₹517.50) = ₹947.50. At plus 15% that is ₹1,090 a month, or about ₹1,286 with GST, billed to the client. The alternative is to limit alerts to one desk.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-Restoring the site recovers lost enquiries; delay messages stop waiting patients from walking out.
+Restoring the site can recover lost enquiries, and delay messages give waiting patients a reason to stay.
 
-**Conservative figure:** 8 recovered tests/month x ₹1,500 = ₹12,000/month or ₹1,44,000/year in revenue. With an assumed 50% contribution after reagents and doctor fees, ₹6,000/month. **Payback on ₹75,000: about 12.5 months, slightly beyond the term.** The centre needs about 9 recovered tests a month to break even within the year. One extra MRI a week would change this, so get the real MRI price first.
+**ESTIMATE:** 8 recovered tests a month x ₹1,500 = ₹12,000 a month, or ₹1,44,000 a year in revenue. With an assumed 50% contribution after reagents and doctor fees, ₹6,000 a month.
 
-**Month 1 proof:** waiting time from arrival to collection; website bookings; no-shows; slots refilled; complaints about waiting.
+**Payback (estimate):** ₹45,000 / ₹6,000 = about **7.5 months**. If the client also pays the overage of about ₹1,286 a month, about 9.5 months. Break-even within the year is 5 recovered tests a month, or about 7 with overage. Get the real MRI price first; one extra MRI a week would change this.
+
+**Measure in month 1:** waiting time from arrival to collection, website bookings, no-shows, slots refilled, complaints about waiting.
 
 ## 8. How to pitch it
-> "Sir, website ippo error aanu kaanikkunnathu, athu vazhi varunna booking nashtamaakunnu. Aadyam athu sheriyaakkaam. Pinne WhatsApp token vechaal fasting patients-inu wait kurayum, MRI late aayaal avarkku munkootti message pokum."
+**Ask first:** "With the website showing an error, how do MRI and health-package bookings reach you now, and how many MRI slots stay empty in a day?"
+"Website ippo error aanallo, MRI-yum package-um booking engane varunnu? Oru divasam ethra MRI slot ozhinju kidakkum?"
 
-**Ask first:** "Website down aayittu ethra naalaayi, booking ippo engane varunnu?"
+**Storefront:** "First we bring back a working booking page, tied to your slots and tokens."
 
-**Likely objection:** "Emergency varumbol delay ozhivaakkaan pattilla." **Answer:** "Sheriyaanu. Delay maattaan alla, ariyikkaan aanu. Ariyichaal patient kaathirikkum."
+**Not just a website:** "The page is only the part patients see. Behind it, agents track waits and empty slots, suggest which package to promote, and message patients when staff mark a delay."
+
+**Close:** "Growth Loop is ₹45,000 for the year. In 7 days the booking page is working. Who approves this here?"
+
+**Manglish** (say it in your own words):
+> "Sir, website ippo error aanu kaanikkunnathu. Aadyam booking page sheriyaakkaam. Ithu verum website alla; ethra wait, ethu slot ozhivu ennu system nokkum, MRI late aayaal patient-inu munkootti message pokum. Oru varshathekku ₹45,000, 7 divasathil booking page kaanikkaam."
+
+**Likely objection:** "Emergency varumbol delay ozhivaakkaan pattilla." **Answer:** "Sheriyaanu. Delay maattaan alla, ariyikkaan aanu."
 
 Ask reception for the administrator; a company with several directors may need board approval.
 

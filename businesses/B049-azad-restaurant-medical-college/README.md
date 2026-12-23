@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified; ownership of this branch by the group should be confirmed |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Azad%20Restaurant%20%28Medical%20College%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5254454,76.9285466) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "In a week, how many bulk biriyani orders come from the hospital and colleges, and on which days do you run out or have some left over?"
+  Manglish: "Aazhchayil hospital-il ninnum college-il ninnum ethra bulk biriyani order varum? Ethu divasam aanu theernnu pokunnathu, ethu divasam baakki varunnathu?" (say it in your own words)
+- **Storefront:** A biriyani pre-order page for the Ulloor branch, for parcels and bulk orders with a pickup time; no own ordering page was found. The kitchen gets one confirmed total at each cut-off. Staff update the menu, bulk rates, cut-off times and sold-out items.
+- **Agent loop:**
+  - **Monitor:** tracks biriyani pre-orders against batches cooked, leftovers, sell-outs and slow hours.
+  - **Growth & Ads:** suggests what to push, such as pathiri or seafood on a slow day, or bulk biriyani before college events.
+  - **Creative & Content:** scripts and edits short videos from the restaurant's own footage, such as a biriyani batch being opened.
+  - **Conversion & Retention:** follows up department and hostel bulk enquiries, sends the advance link and the "ready" message, and asks every diner for feedback.
+- **Key risk:** Azad group: family directors decide, not the branch. Ask for the director's contact. Group ownership of this branch still needs confirming. Parking is the main complaint on its listing. Christmas Day opening is likely but not confirmed.
+- **Starting offer:** Get the decision-maker's contact only; Scale, by appointment (quoted from ₹1,20,000, caps agreed in writing). Why: the branch cannot sign for the group, and one branch's estimated gain does not pay back a Scale fee within 12 months.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Family restaurant known for biriyani, with porotta, pathiri, appam and egg roast, seafood and Chinese dishes. It has AC and non-AC dining.
@@ -54,50 +71,69 @@ Main costs: meat and rice, a large kitchen and service team, rent and gas. Biriy
 - Batch size is decided by habit, not by pre-orders.
 
 ## 5. The fix: an autonomous AI system
-**Azad Biriyani Pre-order Desk.**
+**Biriyani pre-order storefront plus the four-agent loop**, for one branch first and only with group approval.
 
-1. A customer scans a QR or messages the branch and picks parcel or bulk.
-2. The agent takes quantity, time, name and contact, and reads the order back.
-3. Bulk orders above a set limit get a manager-approved price and a payment link for the advance.
-4. At fixed cut-off times the kitchen receives one total, so batches match confirmed demand.
-5. The customer gets a "ready" message and collects without hunting for parking.
-6. Diners can scan a table QR; poor service scores reach the manager within minutes, and all diners get the same Google link.
+1. **Storefront:** a customer scans a QR or opens the page, picks parcel or bulk, and gives quantity, time and name. Bulk orders above a set limit get a manager-approved price and a payment link for the advance.
+2. **Monitor:** at each cut-off the kitchen gets one total; each week the manager gets a report on pre-orders, leftovers, sell-outs and slow items.
+3. **Growth & Ads:** weekly suggestions on which dish, day or bulk buyer to focus on.
+4. **Creative & Content:** short videos from the restaurant's own footage, tied to those suggestions.
+5. **Conversion & Retention:** bulk follow-up, a "ready" message so the customer collects without hunting for parking, and a table QR for feedback. Poor service scores reach the manager, and all diners get the same Google link. Results go back to the Monitor.
 
 **Stays with staff:** cooking, packing, prices and complaint calls. **Needs:** menu, bulk rates, cut-off times, WhatsApp number and group approval.
 
-**7 days:** parcel pre-order with a pickup alert. **30 days:** bulk quotes, advances, kitchen totals and feedback alerts.
+**7 days after approval:** parcel pre-order with a pickup alert. **30 days:** bulk quotes, advances, kitchen totals, feedback alerts and the first weekly reports. Ads and videos follow once there is data.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 1,800 bot replies, 300 confirmations (utility), 600 broadcasts (marketing), 1,800 AI calls.
+Recommended route: **Scale, quoted from ₹1,20,000**, only after a meeting with the decision-maker. Never a walk-in close. Scale has no fixed caps, so this table uses the first costing's assumed volume for one branch (1,800 replies, 300 utility, 600 marketing a month). Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 40-50 hours + 2 a month support |
-| One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (800 replies above 1,000 free + 300 utility) x ₹0.115 + 600 x ₹0.8631, + GST | ₹760 |
-| AI model, monthly | 1,800 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹518 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,715** |
-| **12-month total cash cost** | | **₹21,375** |
-| Price to the client | Biriyani Pre-order Pack: WhatsApp bulk/parcel orders, QR feedback, 1 year | ₹45,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹23,625** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹41,064, margin ₹3,936 |
+| Tier | Scale, quoted by appointment, 12 months prepaid, GST invoice | from ₹1,20,000 |
+| Monthly caps | agreed in writing; no standard cap | |
+| Build effort | founder's own time, estimate carried over from the first costing | 40-50 hours for one branch |
+| One-off cash | SIM ₹300; QR standee ₹500 (allowances) | ₹800 |
+| AI replies, monthly | 1,800 x ₹0.10 (cheapest hosted model, upper rate) | ₹180.00 |
+| WhatsApp service replies, monthly | 1,800 sent, first 1,000 free, 800 x ₹0.115 | ₹92.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 600 x ₹0.8631 | ₹517.86 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,823.36 x 18% | ₹328.20 |
+| **Monthly running cost** | at the dossier's one-branch volume, estimate | **₹2,152** |
+| 12-month running cost | ₹2,151.56 x 12 | ₹25,819 |
+| **12-month cash margin** | ₹1,20,000 - ₹25,819 - ₹800, before founder's time, travel and income tax | **₹93,381** |
 
-The price covers the running cost in the base case, but if every reply needs the larger model almost nothing is left. Keep the small model as default and cap broadcasts. The price is treated as excluding any GST the founder must charge. Payment-link charges (Razorpay: 2% plus GST on the fee) fall on the restaurant. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+- **Usage is billed at cost in Scale.** The table shows the cautious case where Tusk carries it inside the fee. Do not price several branches from this table.
+- **Caps go in the written agreement.** Above them the client pauses until next month or pays overage at cost plus 15%.
+- **Payment gateway:** the client pays the fee (Razorpay: 2% plus GST on the fee).
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+**If the group wants a small test:** the Day-7 Pilot is ₹10,000 for one branch (300 AI replies, no paid messages), credited in full against any tier if the client continues within 14 days, non-refundable after delivery.
 
 ## 7. How it helps and grows the business
 Pickup by appointment works around parking, and confirmed counts reduce wasted batches.
 
-Conservative case, all assumptions: 6 extra bulk orders a month x ₹3,000 x 12 = ₹2,16,000 in sales. At an assumed 30% contribution margin (food business assumption) that is ₹64,800 a year. Payback is about 8.3 months against ₹45,000. Break-even inside the year needs about 5 extra bulk orders a month.
+**ESTIMATE, one branch, all assumptions:** 6 extra bulk orders a month x ₹3,000 x 12 = ₹2,16,000 in sales. At an assumed 30% contribution margin that is ₹64,800 a year, or ₹5,400 a month.
+
+**Payback (estimate):** ₹1,20,000 / ₹5,400 = about **22 months on one branch. It does not pay back in 12 months.** It would need about 11 extra bulk orders a month, or the gain spread over several outlets. Suggest the ₹10,000 Pilot at one branch to test the order count before any Scale quote.
 
 **Measure in month 1:** pre-orders per day, bulk enquiries converted, leftover portions, and service scores.
 
 ## 8. How to pitch it
-> Parking illaathathu kondu pokunna customer-ude order nashtappedaruthu; WhatsApp-il pre-order cheythu vannaal udane eduthu pokaam. Hospital-um college-um tharunna bulk biriyani order ellam oru sthalathu record aakum, kitchen-inu nerathe count kittum.
+**Ask first:** "In a week, how many bulk biriyani orders come from the hospital and colleges, and on which days do you run out or have some left over?"
+"Aazhchayil hospital-il ninnum college-il ninnum ethra bulk biriyani order varum? Ethu divasam aanu theernnu pokunnathu, ethu divasam baakki varunnathu?"
 
-**First question:** "Bulk order-inte rate-um package-um theerumaanikkunnathu ivide aano, atho Azad office-il aano?" (Who decides: this branch or head office?)
+**Storefront:** "A pre-order page where parcels and bulk orders come in with a pickup time, and the kitchen gets one total."
 
-**Likely objection:** "Owner ivide illa." Answer: understood. May we show the branch manager a two-minute demo and get the right contact at the group office? One branch can be the trial.
+**Not just a website:** "The page is only the front. Behind it, agents track what sells and what is left over, suggest what to promote, plan the videos and follow up every bulk enquiry."
+
+**Close:** "Does this branch decide, or the Azad office? Please give me the right director's contact, and I will ask for an appointment."
+
+**Manglish** (say it in your own words):
+> "Parking illaathathu kondu pokunna customer-inu nerathe order cheythu vannu eduthu pokaam. Bulk order ellaam oru sthalathu varum, kitchen-inu nerathe count kittum. Ithu verum website alla; enthu pokunnu, enthu baakki ennu system nokkum. Theerumaanikkunnathu ivide aano, atho Azad office-il aano? Avarude number tharaamo?"
+
+**Likely objection:** "Owner ivide illa." **Answer:** "Understood. May I show you a two-minute demo and get the right contact at the group office? One branch can be the trial."
+
+Do not quote a price at the branch.
 
 ## Sources
 - https://wanderlog.com/place/details/1138097 : address, phone, hours, rating, dishes, parking complaint

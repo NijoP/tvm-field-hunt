@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | mostly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aruna%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5027099,76.9501371) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When an office wants poori masala or dosa for thirty people tomorrow morning, how does that order reach you, and how many such orders come in a month?"
+- Manglish: "Naale raavile muppathu perkku poori masala allengil dosa venam ennu oru office-inu thonniyaal, aa order engane aanu ningalkku kittunnathu? Maasam ethra varum?"
+
+**Storefront:** An online menu with parcel and bulk-breakfast ordering, showing what the kitchen is serving now. Staff switch items on or off, set cut-off times and bulk limits, and accept each order.
+
+**Agent loop:**
+- **Monitor:** shows which items sell on parcel (poori masala, dosa, vada), which stall, and how idle the kitchen is in mid-afternoon.
+- **Growth & Ads:** suggests promoting bulk breakfast to nearby offices, or an afternoon dosa-and-coffee parcel, only in hours the kitchen has room.
+- **Creative & Content:** scripts short videos of poori and paper roast being made, filmed by staff, with a posting plan.
+- **Conversion & Retention:** messages an office that ordered before, with consent, ahead of its next event.
+
+At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** The restaurant looks healthy and may be full at lunch, so extra walk-in demand is not the pitch. Payback is close to the 12-month limit, with little slack. Delivery apps already bring some orders. Spice preference must reach the kitchen correctly, as one reviewer complained.
+
+**Starting offer:** **Foundation Storefront, ₹25,000** for 12 months, prepaid; monthly caps 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Why: on the dossier's cautious estimate ₹25,000 is repaid in about 10.4 months, while Growth Loop at ₹45,000 would take about 18.8.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A long-standing pure vegetarian restaurant at Palayam, known in reviews for poori masala and dosa. Listings call it "Hotel Aruna (Pure veg)".
@@ -61,53 +86,77 @@ Main costs are likely provisions, gas, kitchen and service wages, and rent. Marg
 There is no evidence that business is weak. Recent reviews are warm.
 
 ## 5. The fix: an autonomous AI system
-**Bulk & Takeaway Order Desk** (sold as: Full Table Pack: WhatsApp ordering + review QR + Google Business Profile, 12 months)
+**Name: Bulk & Takeaway Order Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. An office or customer messages for the menu, a parcel or a bulk breakfast.
-2. The system shares today's menu and takes items, quantity, time and spice preference.
-3. It checks the kitchen's cut-off time and bulk limit.
-4. It totals the bill and sends the restaurant's UPI details.
-5. Staff accept the order; the system prints or shows a clear kitchen slip.
-6. It tells the customer when to collect, so they need not park for long.
-7. With consent, it messages offices again before their next event.
+1. **Storefront:** a customer or office opens today's menu and picks items, quantity, time and spice preference. The system checks the kitchen's cut-off time and bulk limit.
+2. **Order handling:** it totals the bill and shows the restaurant's UPI details. Staff accept, a clear kitchen slip appears, and the customer is told when to collect, so they need not park for long.
+3. **Monitor:** a weekly report of parcel and bulk orders by item and hour, refused orders and idle kitchen time.
+4. **Growth & Ads (from Growth Loop):** suggests what to promote and to which offices.
+5. **Creative & Content (from Creative Loop):** scripts and edits kitchen videos the staff film.
+6. **Conversion & Retention (from Growth Loop):** follows up offices that agreed to be contacted. Results feed the Monitor.
 
 **Stays with staff:** accepting bulk orders, payment checks, cooking, substitutions and complaints.
-
 **Needs:** menu with prices, bulk price rules, cut-off times, a WhatsApp number and one phone at the counter.
-
-**First 7 days:** WhatsApp menu and parcel ordering for ten items. **By 30 days:** bulk quotes, office list, review QR code and an updated Google listing.
+**First 7 days:** online menu and parcel ordering for ten items.
+**By day 30:** bulk quotes, office enquiry list, a review QR shown to every customer, updated Google listing, first weekly report.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 30-40 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and counter QR cards ₹1,000. Total ₹1,000 |
-| WhatsApp replies, monthly | 2,000; first 1,000 free, rest x ₹0.115 = ₹115 |
-| WhatsApp utility, monthly | 500 x ₹0.115 = ₹58 |
-| WhatsApp marketing, monthly | 300 x ₹0.8631 = ₹259 |
-| AI model, monthly | 2,000 x ₹0.167 = ₹334 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,561 |
-| 12-month running total | ₹18,727; with one-off outlay ₹19,727 |
-| Price to the client | ₹30,000 for 12 months |
-| Cash margin over 12 months | ₹10,273, before founder's time and income tax |
+**Recommended: Foundation Storefront, ₹25,000** for 12 months, prepaid, GST invoice.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹34,710, **above the price**: set a monthly reply cap, or charge about ₹46,000. At double the message volume the year would cost ₹32,196, also above the price. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | SIM and counter QR cards (assumed) | ₹1,000 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,000 | **₹17,050** |
+| **12-month cash margin** | ₹25,000 - ₹17,050 | **₹7,950**, before your time and tax |
+
+- **Build effort:** 30-40 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹19,266.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹36,733 a year, a loss of ₹11,733. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 2,000 replies, 500 utility and 300 marketing messages, above Foundation's caps. The extra replies and utility messages would cost about ₹274 a month at cost plus 15%, before GST. Marketing goes on a free WhatsApp Channel.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain is organised office orders in quieter kitchen hours, not more walk-ins at peak time.
 
-- **Conservative figure:** 2 extra bulk orders a month x ₹3,000 x 12 = ₹72,000 in sales. At an assumed 40% contribution, that is ₹28,800.
-- **Payback:** just short of recovering ₹30,000 in year one. Break-even is 25 bulk orders a year, so a **third** order in some months is needed.
+- **Conservative estimate:** 2 extra bulk orders a month x ₹3,000 x 12 = ₹72,000 in sales. At an assumed 40% contribution, that is ₹28,800 a year, or ₹2,400 a month.
+- **Payback at ₹25,000, estimate:** about **10.4 months**. Break-even is 21 extra bulk orders in the year.
+- One bulk order a month instead of two would not repay it. If the owner cannot name offices that order, offer the ₹10,000 Pilot.
 
-**Measure in month 1:** bulk enquiries, confirmed orders, average value, and parcel orders placed on WhatsApp instead of a delivery app.
+**Measure in month 1:** bulk enquiries, confirmed orders, average value, and parcel orders placed directly instead of on a delivery app.
 
 ## 8. How to pitch it
-> Chetta, Aruna-yile poori-yum dosa-yum ellaavarkkum ariyaam. Aduthulla office-ukalile bulk breakfast order WhatsApp-il thanne vannaal, peak time-inu munpe kitchen-inu ready aakkaam. Parcel vaangunnavarkku parking thappi nilkkenda, ready aakumbol message kittum.
+1. **Ask first:** "When an office wants poori masala or dosa for thirty people tomorrow morning, how does that order reach you, and how many such orders come in a month?" Then listen.
+2. **Storefront:** "Offices and parcel customers order from your live menu, for the hours and quantities you allow."
+3. **Not just a website:** "The menu is only the front: a Monitor Agent behind it tells you each week what sells, what stalls and when the kitchen is idle. On a bigger package, further agents suggest what to promote, script the videos and follow up the offices."
+4. **Close:** "Foundation Storefront is ₹25,000 for 12 months, prepaid, with monthly message caps in writing. Unsure? A ₹10,000 Day-7 Pilot comes first and is credited in full if you continue within 14 days."
 
-**Ask first:** "Oru maasam ethra office allengil party order kittunnundu?" (How many office or party orders do you get each month?)
+**Say plainly what is included:** At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "We are already full at lunch." **Answer:** "Then we will not add lunch rush. We take advance orders for the hours you choose."
+**Manglish version** (say it in your own words):
+
+> "Naale raavile muppathu perkku poori masala allengil dosa venam ennu oru office-inu thonniyaal, aa order engane aanu ningalkku kittunnathu? Maasam ethra varum?"
+>
+> "Office-ukalum parcel customers-um live menu-il ninnu order cheyyum, ningal vaykkunna samayavum limit-um anusarichu. Ithu website maathram alla: enthu pokunnu, enthu pokunnilla, kitchen eppol ozhinju ennu Monitor Agent aazhchathorum parayum. Valiya package-il promotion-um video-yum office follow-up-um cheyyunna agents cherkkaam."
+>
+> "Foundation Storefront oru varshathekku ₹25,000, munkoor. Samshayam undenkil aadyam ₹10,000-nte Day-7 Pilot nokkaam."
+
+**Likely objection:** "We are already full at lunch."
+**Answer:** "Then we will not add lunch rush. We take advance orders for the hours you choose."
+
+Avoid the breakfast and lunch rush.
 
 ## Sources
 - https://wanderlog.com/place/details/1186384/hotel-aruna-pure-veg : address, phone, hours, rating, ₹118 bill, reviews

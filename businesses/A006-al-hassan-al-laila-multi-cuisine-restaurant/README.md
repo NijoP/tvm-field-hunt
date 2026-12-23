@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified; the current name must be read off the signboard |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Al%20Hassan%20/%20Al%20Laila%20Multi%20Cuisine%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5142401,76.9456658) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "On a busy evening, which goes first, the chicken biriyani or the Afghani tandoor chicken, and how many parcel or party orders can nobody take down during the rush?"
+  - Manglish (say it in your own words): "Thirakkulla vaikunneram aadyam theerunnath chicken biriyani aano Afghani tandoor aano? Aa samayam ethra parcel, party order edukkaan pattaathe pokunnund?"
+- **Storefront:** A menu page and WhatsApp ordering on one number, covering biriyani, tandoor, porotta and party orders, with pickup time and a read-back before the kitchen starts. Staff mark sold-out items and update prices from the counter phone. The Google profile carries the same name and number as the signboard.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): counts orders by dish and hour, such as chicken biriyani against chicken stew and oratti, and lists party enquiries that stopped after the quote.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which dish or party pack to promote on which evening, and whether a small ad to people nearby is worth testing. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): turns that into a short video plan, for example the Afghani tandoor chicken coming out, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up a party quote that got no answer and messages past party customers who agreed to offers, then reports which ones ordered.
+- **Key risk:**
+  - Renamed: now listed as Al Laila. Read the signboard before using a name.
+  - A change of ownership is likely but not confirmed, so ask who decides today.
+  - Two phone numbers are in circulation; confirm which one is live.
+  - Rating is 3.9 with 177 one-star reviews. Software cannot fix food quality; do not suggest it can.
+  - Holiday hours for 25 Dec are not confirmed.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 6.9 months, and order capture is the first thing this counter needs.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Arabian and multicuisine restaurant with a ground-floor takeaway counter and limited seating. Popular dishes named on its listing: Afghani tandoor chicken, chicken biriyani, chicken kurma, chicken stew, oratti and porotta.
@@ -51,50 +73,76 @@ Main costs: meat and rice, kitchen wages, rent, gas and app commission. Margin p
 - No list of regular customers exists.
 
 ## 5. The fix: an autonomous AI system
-**Al Laila Order Desk** (use the name on the signboard).
+**Al Laila Order Desk** (use the name on the signboard): a working storefront with a four-agent loop behind it.**
 
+**The storefront:**
 1. A customer scans the QR or messages the restaurant's WhatsApp number.
-2. The agent sends the menu, takes items, quantity, time and pickup or delivery, and reads the order back for a yes.
-3. The confirmed order goes to the counter phone in one fixed format; nothing is cooked from an unconfirmed chat.
+2. The storefront shows the menu, takes items, quantity, time and pickup or delivery, and reads the order back for a yes.
+3. The confirmed order goes to the counter phone in one fixed format. Nothing is cooked from an unconfirmed chat.
 4. Orders above a set value go to the owner with a suggested quote.
-5. After pickup it asks for a rating. Low scores go privately to the owner; every customer gets the same Google review link.
-6. Once a month it messages only customers who agreed to offers.
+5. After pickup every customer gets the same feedback question and the same Google review link.
 
-**Stays with staff:** cooking, packing check, delivery, refunds and party prices. **Needs:** priced menu, delivery rules, a WhatsApp number and Google profile access.
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
-**7 days:** menu bot taking pickup orders, plus one consistent name and phone on Google. **30 days:** party quotes, feedback routing and the first opt-in broadcast.
+**Stays with staff:** cooking, packing check, delivery, refunds and party prices.
+**Needs:** priced menu, delivery rules, a WhatsApp number and Google profile access.
+
+**7 days:** menu and pickup ordering live on one number, plus one consistent name and phone on Google.
+**30 days:** party quotes, sold-out updates by staff, and the weekly owner report running.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 1,200 bot replies, 200 confirmations (utility), 500 broadcasts (marketing), 1,200 AI calls.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 30-40 hours + 2 a month support |
+| Build effort | founder's own time, not costed in cash | 30-40 hours + 2 a month support |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
 | One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (200 replies above 1,000 free + 200 utility) x ₹0.115 + 500 x ₹0.8631, + GST | ₹564 |
-| AI model, monthly | 1,200 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹345 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,345** |
-| **12-month total cash cost** | | **₹16,941** |
-| Price to the client | Restaurant Direct: WhatsApp order bot + Google profile clean-up + monthly offer broadcast, 1 year | ₹30,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹13,059** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹30,066, margin -₹66 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹800 | **₹8,150** |
 
-The price covers the base case but **not** the stress case. Test Malayalam quality on the small model before signing, or quote more. The base case pays only about ₹221 per hour of founder time, so ₹41,000 would be a healthier price (it pays about ₹400 an hour). The price is treated as excluding any GST the founder must charge. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹19,466. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier assumed 1,200 bot replies a month, 200 above this cap. That excess would be billed at about ₹58 a month (200 x (₹0.10 + ₹0.115), + 18% GST, + 15%), or paused. Its 500 monthly broadcasts are not in this tier.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 Read-back confirmation attacks the wrong-order complaint, direct orders avoid app commission, and party enquiries get an answer during the rush.
 
-Conservative case, all assumptions: 6 extra party or bulk orders a month x ₹2,000 x 12 = ₹1,44,000 in sales. At an assumed 30% contribution margin (food business assumption) that is ₹43,200 a year. Payback is about 8.3 months against ₹30,000. Break-even inside the year needs about 5 extra party or bulk orders a month.
+**Conservative case, all assumptions:** 6 extra party or bulk orders a month x ₹2,000 x 12 = ₹1,44,000 in sales. At an assumed 30% contribution margin (food business assumption) that is ₹43,200 a year, or ₹3,600 a month.
+
+**Payback (estimate):** ₹25,000 / ₹3,600 = about **6.9 months**. Break-even inside the year needs about 3.5, so 4, extra party or bulk orders a month.
 
 **Measure in month 1:** direct WhatsApp orders, party enquiries answered, wrong-order complaints, and the Google rating.
 
 ## 8. How to pitch it
-> Chetta, rush time-il varunna party orders-um parcel orders-um WhatsApp-il thanne edukkaam, app commission illaathe. Order customer confirm cheytha shesham maathram kitchen-il varum, appo thettu kurayum.
+**1. Ask first:** "On a busy evening, which goes first, the chicken biriyani or the Afghani tandoor chicken, and how many parcel or party orders can nobody take down during the rush?"
+> "Thirakkulla vaikunneram aadyam theerunnath chicken biriyani aano Afghani tandoor aano? Aa samayam ethra parcel, party order edukkaan pattaathe pokunnund?"
 
-**First question:** "Ippo Zomato vazhi varunna order-um phone vazhi varunna order-um ethra veetham aanu?" (How do app and phone orders split today?)
+**2. The storefront:** "Your menu and party orders on one WhatsApp number, with every order read back before the kitchen starts."
 
-**Likely objection:** "Zomato undallo." Answer: keep Zomato for new customers. This is for people who already know you, so repeat and party orders come direct.
+**3. Not just a website:** "This is not just a website: the Monitor Agent behind it tells you every week which dishes move, which stall, and where party enquiries drop. When you are ready, the other agents use that to suggest what to promote, plan the Reels and follow up customers."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months.
+
+**Manglish version (say it in your own words):**
+> "Chetta, menu-um party order-um ore WhatsApp number-il varum, customer confirm cheytha shesham maathram kitchen-il pokum. Ithu verum website alla; ethu item pokunnu, ethu nilkkunnu ennu aazhcha thorum report tharum. Pinne venamenkil promotion, Reels, follow-up okke athinte koode cherkkaam."
+
+**Likely objection:** "Zomato undallo." **Answer:** "Zomato puthiya customer-inu nallathaanu, athu thudaratte. Ithu ningale ariyunnavarude repeat order-inum party order-inum aanu, neritt." (Keep Zomato for new customers. This is for people who already know you.)
 
 ## Sources
 - https://wanderlog.com/place/details/1164450 : name, address, phone, hours, rating, dishes, ₹116 biriyani, complaints

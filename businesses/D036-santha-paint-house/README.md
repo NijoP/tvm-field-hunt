@@ -1,19 +1,43 @@
 # Santha Paint House
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | D036, left side of the road |
-| Category | Paint retail |
+| Industry | Home, Furniture & Interiors |
+| Ecosystem model | Quote-to-Site-Visit Loop |
+| Type | Paint retail |
 | Where | GPO Junction, Pulimoodu |
 | Phone | 1800 120 1960 / +91 97453 30552 |
 | Website | https://www.sphindia.com/ |
-| Open 25 Dec | unknown |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Santha%20Paint%20House%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4947543,76.9481243) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra enquiry varunnund, athil ethra order aakunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A catalogue and quote-request page with past work; staff add finished jobs and current offers.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against quotes against orders, and where prospects go silent.
+- **Growth & Ads:** Recommends which product line or project type to advertise and the neighbourhoods to target.
+- **Creative & Content:** Scripts before-and-after and showroom walkthrough videos from the jobs that drew enquiries.
+- **Conversion & Retention:** Captures every enquiry, books site visits, follows up on open quotes, and asks for referrals after delivery.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Has a website on record (https://www.sphindia.com/): pitch the agent loop, not a site.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Home, Furniture & Interiors](../../playbook/industries/home-furniture-interiors.md)
 
 ## 1. The business
 Multi-brand paint retailer since 1960 with 15 computerised colour dispensers and several sister stores
@@ -21,34 +45,18 @@ Multi-brand paint retailer since 1960 with 15 computerised colour dispensers and
 ## 2. Its market
 Area: Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Already uses live chat, WhatsApp orders and a network, so basic packages will not impress; legacy Novell network may limit reporting
 
 Growth levers: Painter loyalty, repeat orders, stock across stores
 
-## 5. The fix: WhatsApp ordering and repeat-customer agent
-AI reading of WhatsApp order photos into bills, painter loyalty tracking, multi-store stock view
-
-What it needs from the owner: menu with prices, delivery or pickup rules, the business's WhatsApp number.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 30-40 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹100,000 for 12 months (WhatsApp Order-to-Bill AI + Painter Loyalty, 12 months) |
-
-## 7. How it helps and grows the business (estimate)
-Assumption: if 2 staff-hours a day at Rs 100 are saved over 300 days: ~Rs 60,000/year in staff cost (hypothesis; owner's real numbers needed)
-
-## Opening line
-> WhatsApp-il varunna order photo thaniye bill aakum, typing thettu illa. Staff-inte divasam 2 manikkoor laabhikkaam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/14476980455; https://www.sphindia.com/

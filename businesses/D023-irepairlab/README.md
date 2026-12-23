@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=iRepairLab%2C%20Thiruvananthapuram) |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When an iPad or iPhone is waiting for a part, how does the customer find out, and how many calls a day are just "is it ready?""
+- Manglish: "iPad allengil iPhone part-inu kaathirikkumbol customer athu engane ariyum? Oru divasam ethra call 'ready aayo' ennu chodichaanu varunnathu?"
+
+**Storefront:** A repair page where a customer checks an approved price range by model and fault, and sees the live status of their job. The technician taps checking, waiting for part, or ready.
+
+**Agent loop:**
+- **Monitor:** tracks jobs stuck waiting for parts, quotes that never came back, and phones ready but not collected.
+- **Growth & Ads:** suggests which repair to promote, such as water-damage work in the monsoon or screens around a new iPhone launch, and to whom.
+- **Creative & Content:** scripts short bench videos of chip-level, screen and camera repairs, filmed by the technician.
+- **Conversion & Retention:** follows up a quote once the next day and reminds about uncollected phones on days 2, 5 and 10.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** The shop appears under two names and with two founding years, so quote neither year. The phone number is from a directory. A negative review mentions a long wait for iPad parts and unanswered calls; software reports the delay but does not get the part sooner.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹1,920 a month takes about 23 months to repay ₹45,000.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 A phone and tablet repair shop, also listed as "I Repair Lab". Its Facebook description says "Mobile Repair Experts Since 1997", while Justdial gives 2000 as the founding year. It claims a focus on Apple and other major brands, chip-level repair, same-day service, home delivery and a repair warranty.
@@ -47,48 +72,81 @@ Main costs: spare parts, technicians, rent, warranty rework. Margin leaks throug
 - Quotes are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**iRepairLab Job Tracker**
-1. Reception enters model, fault and phone number; the customer gets a job number.
-2. The technician taps a status: checking, waiting for part, ready.
-3. The customer is messaged at each change, including a revised date when a part is late.
-4. A WhatsApp enquiry with model and fault gets an approved price range and an offer to come in.
-5. A quote with no reply gets one follow-up the next day.
-6. Ready but uncollected phones are reminded on days 2, 5 and 10.
+**Name: iRepairLab Job Loop.** The storefront is the visible layer; four agents work behind it.
 
-**Staff keep:** diagnosis, final price, data and passcode handling, warranty claims. **Needs:** price ranges for the 20 commonest repairs, a WhatsApp number, one phone at the counter.
+1. **Storefront:** a customer gets an approved price range for the model and fault, and an offer to come in. Reception enters the job and the customer gets a job number and status page.
+2. **Status:** the technician taps checking, waiting for part, or ready, with a revised date when a part is late.
+3. **Conversion & Retention:** messages the customer at the key changes, follows up a quiet quote once, reminds about uncollected phones on days 2, 5 and 10, and sends every customer the same review link.
+4. **Monitor:** weekly report of jobs opened and closed, part delays, quotes won and lost.
+5. **Growth & Ads:** suggests which repair to promote from that report.
+6. **Creative & Content:** turns it into a bench video script. Results feed the Monitor.
 
-**7 days:** job form and status messages. **30 days:** price replies, quote follow-up, pickup reminders, review link after collection.
+**Stays with staff:** diagnosis, final price, data and passcode handling, warranty claims.
+**Needs:** price ranges for the 20 commonest repairs, a WhatsApp number, one phone at the counter.
+**First 7 days (the Pilot slice):** job form and a live status page the customer can open or ask about on WhatsApp.
+**By day 30 (only if they continue):** status messages, price replies, quote follow-up, pickup reminders and the first weekly report.
 
 ## 6. Cost of building it
-Assumed monthly volume: 1,200 AI replies (WhatsApp "service" messages), 900 utility and 0 marketing messages. Check it after week 1.
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 30-40 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300 (allowances) = ₹800 |
-| WhatsApp messages | 200 service after 1,000 free and 900 utility at ₹0.115; 0 marketing at ₹0.8631 = ₹126/month |
-| AI replies | 1,200 x ₹0.039 = ₹47/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹794 + 18% tax + 15% contingency = ₹1,077 |
-| 12-month running total | ₹12,924 |
-| Price to the client | ₹30,000 for 12 months (Repair Tracker + WhatsApp quotes, 12 months) |
-| **Cash margin over 12 months** | ₹30,000 - ₹12,924 - ₹800 = **₹16,276**, before founder time and income tax |
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹200 phone line + ₹800 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
 
-The listed price covers the running cost, but leaves only about ₹465 per founder hour in year one. If the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the 12-month running total becomes ₹27,507 and the margin ₹1,693. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| Phone line, monthly | allowance, tax included | ₹200 |
+| **Monthly running cost** | | **₹2,124** |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300 (allowances) | ₹800 |
+| **12-month cash cost** | ₹2,123.91 x 12 + ₹800 | **₹26,287** |
+| **12-month cash margin** | ₹45,000 - ₹26,287 | **₹18,713**, before your time and tax |
+
+- **Build effort:** 30-40 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹30,030.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹65,652 a year, a loss of ₹20,652. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 900 utility messages a month, above the cap of 500. Message only at the key changes and let the status page do the rest; the extra 400 would cost about ₹53 a month at cost plus 15%, before GST.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-Unanswered calls are the one complaint we could trace, and this answers them without another employee.
+Unanswered calls are in the one complaint we could trace, and this answers status questions without another employee.
 
-**Conservative figure:** 6 extra jobs/month x ₹800 = ₹4,800 sales, or ₹57,600/year. At an assumed 40% margin, ₹1,920/month. **Payback on ₹30,000: about 15.6 months, so this figure does not recover the price within the year.** It needs about 8 extra jobs a month at ₹800, or 6 a month at about ₹1,050. iPhone screen work may average more; ask before quoting any return. If the owner's figures are low, offer a smaller ₹20,000 tracker-only package (status messages only).
+**Conservative estimate:** 6 extra jobs a month x ₹800 = ₹4,800 sales, or ₹57,600 a year. At an assumed 40% margin, ₹1,920 a month.
 
-**Month 1 proof:** calls per day; jobs opened and closed; quotes sent and accepted; days to collection.
+**Payback at Growth Loop, estimate:** ₹45,000 / ₹1,920 = about **23.4 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot. Break-even in the year needs about 12 extra jobs a month at ₹800.
+
+**Foundation comparison:** ₹25,000 would take about 13 months, or 7 extra jobs a month to repay within the year. iPhone screen work may average more than ₹800; ask before quoting any return.
+
+**Month 1 proof:** calls per day, jobs opened and closed, quotes sent and accepted, days to collection.
 
 ## 8. How to pitch it
-> "Chetta, 'phone ready aayo?' enna call edukkaan technician pani nirthenda, status WhatsApp-il thaniye pokum. Quote chodichittu poyavare system orma peduthum. Maasam ettu job koodiyaal cost oru varshathil thirichu varum."
+1. **Ask first:** "When an iPad or iPhone is waiting for a part, how does the customer find out, and how many calls a day are just "is it ready?"" Then listen.
+2. **Storefront:** "Customers see your price range and the live status of their repair without calling the bench."
+3. **Not just a website:** "The page is only the front: behind it one agent watches stuck jobs and lost quotes, and another follows up quotes and uncollected phones. Others suggest which repair to advertise and script the bench videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you a live job-status page running on your own repairs. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Oru divasam ethra call varum, athil ethra ennam 'ready aayo' aanu?"
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Njangalkku regular customers undu, ithu venda." **Answer:** "Avarkku vendi thanne. Oru aazhcha ningalude job vechu free-aayi kaanikkaam; call kuranjillenkil edukkenda."
+**Manglish version** (say it in your own words):
+
+> "iPad allengil iPhone part-inu kaathirikkumbol customer athu engane ariyum? Oru divasam ethra call 'ready aayo' ennu chodichaanu varunnathu?"
+>
+> "Repair-inte price range-um live status-um customer online kaanum, technician call edukkaan pani nirthenda. Ithu website maathram alla: ethu job stuck aayi, ethu quote poyi ennu oru agent nokkum, vere oru agent follow-up cheyyum. Ethu repair advertise cheyyanam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ningalude swantham repair job-ukalude live status page kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Njangalkku regular customers undu, ithu venda."
+**Answer:** "Avarkku vendi thanne. Ningalude swantham job vechu Pilot-il kaanaam; call kurayunnundo ennu nokkiyittu theerumaanikkoo."
 
 Call first to confirm the shop is open on Christmas Day.
 

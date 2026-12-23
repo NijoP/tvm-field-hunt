@@ -1,36 +1,27 @@
 # Mobile N More
 
 - **Stop:** D024 (segment D), **right** side of the road
-- **Category:** Mobile / phone repair
+- **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
+- **Ecosystem model:** Enquiry-to-Sale & Service Loop
 - **Where:** Capital Towers, opposite Secretariat, Statue
 - **Phone:** +91 98953 41051
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Mobile%20N%20More%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/D024-mobile-n-more/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mobile%20N%20More%2C%20Thiruvananthapuram)
+
+## Ask first
+> Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Phone sales, accessories and repair
 
-## How this business grows
-Faster quotes, fewer 'is it ready?' calls, accessory upsell
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Job cards on paper; staff time lost in status calls
-
-## The fix
-Digital job card with WhatsApp status updates, instant repair price replies and pickup reminders
-
-## Offer
-Repair Tracker + WhatsApp quotes, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 6 more repair jobs a month at Rs 800 are closed: ~Rs 57,600/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> 'Phone ready aayo?' enna call-ukal ini varilla, status WhatsApp-il thaniye pokum. Quote vegam koduthaal job-um koodum.
-
-## Evidence
-Route km 3.22 after Vellayambalam. No map pin: position on route estimated from the address; ask locally. Phone and rating seen in web-search results for a third-party directory, not confirmed with the business. Side inferred from 'opposite Secretariat'.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://yappe.in/kerala/thiruvananthapuram/mobile-n-more/336101

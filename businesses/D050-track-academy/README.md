@@ -1,19 +1,42 @@
 # Track Academy
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | D050, unknown side of the road |
-| Category | Coaching / training |
+| Industry | Coaching, Education & Books |
+| Ecosystem model | Admission Funnel Loop |
+| Type | Coaching / training |
 | Where | Near Gandhari Amman Kovil, Pulimoodu |
 | Phone | 0471 4015510 / 9895375806 |
 | Website | none found |
-| Open 25 Dec | unlikely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | High: likely closed on Christmas Day |
 | Priority | 1/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Track%20Academy%2C%20Thiruvananthapuram) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru batch-inu ethra enquiry varunnund, athil ethra per join cheyyunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A course and batch page with seats left, fees and a demo-class or enquiry form; staff update batches.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against demo attendance against admissions, and where prospects drop off.
+- **Growth & Ads:** Recommends which batch to promote, to which age group or area, with no result or rank guarantees.
+- **Creative & Content:** Scripts short teaching clips and student-life videos; minors appear only with written parental consent.
+- **Conversion & Retention:** Answers fee and timing questions, books demo classes, follows up with parents, and reminds about renewals.
+
+**Key risk:**
+- Christmas/Friday: High: likely closed on Christmas Day
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Coaching, Education & Books](../../playbook/industries/coaching-education-books.md)
 
 ## 1. The business
 Classes and exam preparation
@@ -21,34 +44,18 @@ Classes and exam preparation
 ## 2. Its market
 Area: Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Enquiries come in bursts and are not followed up; fee collection by phone
 
 Growth levers: Admission enquiries, demo-class attendance, fee reminders
 
-## 5. The fix: WhatsApp booking and reminder agent
-Admission lead bot with demo booking, follow-up series, fee reminders and attendance messages
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹50,000 for 12 months (Admission + Fee Autopilot, 12 months) |
-
-## 7. How it helps and grows the business (estimate)
-Assumption: if 4 more admissions a year at Rs 15,000: ~Rs 60,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Enquiry cheytha kuttikale follow-up cheythu admission aakkaam. Fee reminder-um parents update-um thaniye pokum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 https://www.clearias.com/top-ias-coaching-institutes-in-trivandrum/

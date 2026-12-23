@@ -1,19 +1,43 @@
 # Bodyfit health club
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C008, left side of the road |
-| Category | gym |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Type | gym |
 | Where | Pattom-Kowdiar Road, Pattom / Marappalam stretch |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bodyfit%20health%20club%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520483,76.944732) |
+
+## Ecosystem fit
+
+**Walk-in question:** Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A booking page with live slots, services and prices; staff block or open slots from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks empty chairs and slots by day and hour, no-shows, and clients who have not rebooked.
+- **Growth & Ads:** Recommends an offer for the dead slots and a local audience to show it to.
+- **Creative & Content:** Scripts short before-and-after or routine videos (with the client's consent) around the services that need filling.
+- **Conversion & Retention:** Books and reminds on WhatsApp, fills cancellations from a waitlist, and nudges rebooking and renewals.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 Fitness centre: memberships and personal training
@@ -21,34 +45,18 @@ Fitness centre: memberships and personal training
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 renewals tracked by hand; trial enquiries not followed up; January rush leaks leads
 
 Growth levers: renewals, trial-to-member conversion, personal training upsell
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp lead follow-up, trial booking, renewal and fee reminders, absent-member alerts
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹40,000 for 12 months (Gym Renewal Annual: lead bot + renewal/fee reminders + absentee alerts) |
-
-## 7. How it helps and grows the business (estimate)
-if 3 extra joins or renewals/month at Rs 1,500 each: ~Rs 54,000/year in revenue, not profit
-
-## Opening line
-> January-il gym enquiry koodunna samayam aanu. Oru lead polum vidathe follow-up cheythu member aakkam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7019712116

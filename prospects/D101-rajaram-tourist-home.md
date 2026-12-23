@@ -1,36 +1,27 @@
 # Rajaram Tourist Home
 
 - **Stop:** D101 (segment D), **right** side of the road
-- **Category:** Hotel / lodge
+- **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
+- **Ecosystem model:** Direct Booking Loop
 - **Where:** Manorama Road, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Rajaram%20Tourist%20Home%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4911473,76.9540449)
+- [Full dossier](../businesses/D101-rajaram-tourist-home/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Rajaram%20Tourist%20Home%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4911473,76.9540449)
+
+## Ask first
+> Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Budget or mid-range rooms for train, bus, hospital and Secretariat visitors
 
-## How this business grows
-More direct bookings at zero commission; more repeat guests; quicker replies to late-night enquiries
+## Audit note
+Stale data: only a 2019 map entry. Confirm it still trades.
 
-## Likely blockers
-Likely dependence on walk-ins and booking apps; one front desk handling calls, WhatsApp and check-ins at once
-
-## The fix
-WhatsApp room-enquiry bot (tariff, photos, availability hand-off, UPI advance) plus checkout review request and repeat-guest offer
-
-## Offer
-Get Found + WhatsApp Booking, 12 months at **Rs 35,000**
-
-## Expected outcome (estimate)
-Assumption: if 3 more direct room-nights a month at Rs 1,500 are won: ~Rs 54,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Booking app-inu commission kodukkathe direct room booking kittum. Raathri 2 manikku enquiry vannaalum WhatsApp-il udane reply pokum.
-
-## Evidence
-Route km 5.30 after Vellayambalam. 29 m from route line. OSM only; no web listing found under this name, so it probably gets no online bookings.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/6203039386

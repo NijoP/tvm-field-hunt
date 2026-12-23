@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | low: one map entry from July 2023. Confirm the shop still exists |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Phone%20Fix%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4880593,76.9492068) |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When a traveller from the station needs a charger, battery or screen fixed quickly, how do they find you, and how many ask the price and walk on?"
+- Manglish: "Station-il ninnu varunna yaathrakkaar battery-yo screen-o pettennu shariyaakkaan ningale engane kandupidikkum? Vila chodichittu ethra per pokum?"
+
+**Storefront:** A quick-repair page with your price ranges, today's waiting time and live job status. Staff enter the model, fault and number at the counter and tap when the job is ready.
+
+**Agent loop:**
+- **Monitor:** tracks which quick jobs are asked about, quotes that walked away, and repaired phones not collected.
+- **Growth & Ads:** suggests what to promote to people near the station, such as quick battery or screen jobs in travel periods, if the shop does them.
+- **Creative & Content:** scripts short videos of a quick repair from start to finish, filmed at the counter.
+- **Conversion & Retention:** answers "ready aayo?", reminds on days 1, 3 and 7 to collect, and follows up a price enquiry once if they agreed.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: only a 2023 map entry. Confirm it still trades. No phone, services, prices or hours were found. Do not quote reviews of V Phone Fix, which nothing links to this shop. Travellers passing through rarely come back, so repeat business may be weak (hypothesis). Zeeq has two outlets nearby with published hours.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹2,400 a month takes about 19 months to repay ₹45,000.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 **Very little is public.** The only record found is an OpenStreetMap entry named "Phone Fix", tagged as a mobile phone shop and last edited on 13 July 2023. It gives no phone, hours or website.
@@ -56,60 +81,83 @@ Main costs are likely spare parts, rent and technician pay. Margin probably leak
 - Repaired phones sit uncollected, tying up money.
 
 ## 5. The fix: an autonomous AI system
-**Name: Phone Fix Job Tracker**
+**Name: Quick Repair Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. Staff enter the phone model, fault and customer number at the counter, in under a minute.
-2. The customer gets a WhatsApp job number and an estimate from the shop's own price list.
-3. When the technician changes the status, the customer is told automatically.
-4. The assistant answers "ready aayo?" at any hour from the job record.
-5. It reminds customers on days 1, 3 and 7 to collect the phone.
-6. It messages people who asked a price but did not leave the phone, once, if they agreed.
+1. **Storefront:** a customer sees price ranges from the shop's own list. Staff enter the phone model, fault and customer number in under a minute, and the customer gets a job number.
+2. **Status:** when the technician changes the status the page updates, and the assistant answers "ready aayo?" at any hour from the job record.
+3. **Conversion & Retention:** reminds customers on days 1, 3 and 7 to collect, and messages people who asked a price but did not leave the phone, once, if they agreed.
+4. **Monitor:** weekly report of jobs, quotes lost and phones not collected.
+5. **Growth & Ads:** suggests which quick repair to promote and when.
+6. **Creative & Content:** turns it into a repair video script. Results feed the Monitor.
 
 **Stays with staff:** diagnosis, final price, warranty decisions, handling customer data on phones.
 **Needs:** price list for common repairs, a WhatsApp number, one phone or computer at the counter.
-**First 7 days:** digital job card with "received" and "ready" messages.
-**By 30 days:** price replies, pickup reminders, price-enquiry follow-up, Google profile.
+**First 7 days (the Pilot slice):** digital job card with a live status page.
+**By day 30 (only if they continue):** "received" and "ready" messages, price replies, pickup reminders, price-enquiry follow-up, Google profile, weekly report.
 
 ## 6. Cost of building it
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
+
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹1,000 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
+
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 35-45 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 400 replies x ₹1.49 | ₹594 |
-| WhatsApp marketing messages, monthly | 150 x ₹0.8631 | ₹129 |
-| WhatsApp utility messages, monthly | 600 x ₹0.115 | ₹69 |
-| WhatsApp service replies, monthly | 800 sent, first 1,000 free, then ₹0.115 | ₹0 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹1,792 x 18% | ₹322 |
-| **Monthly running cost** | | **₹2,114** |
-| **12-month running total, with one-off cash** | ₹2,114 x 12 + ₹1,000 | **₹26,368** |
-| Price to the client | from the batch file | ₹30,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **₹3,632** |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | | **₹1,924** |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| **12-month cash cost** | ₹1,923.91 x 12 + ₹1,000 | **₹24,087** |
+| **12-month cash margin** | ₹45,000 - ₹24,087 | **₹20,913**, before your time and tax |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹18,377, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹15,051.
-
-The listed ₹30,000 covers running costs with a thin margin. Suggested price: ₹40,000, or ₹30,000 with a shared server.
+- **Build effort:** 35-45 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹32,230.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹63,452 a year, a loss of ₹18,452. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 600 utility messages a month against a cap of 500. The extra 100 would cost about ₹13 a month at cost plus 15%, before GST.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain comes from quicker quotes, fewer interruptions and phones collected sooner.
 
-- Conservative case: 6 extra jobs a month x ₹800 = ₹4,800 in sales, or ₹57,600 a year.
+- **Conservative estimate:** 6 extra jobs a month x ₹800 = ₹4,800 in sales, or ₹57,600 a year.
 - At an assumed 50% left after parts, that is ₹2,400 a month, or ₹28,800 a year.
-- **Payback at ₹30,000: about 12.5 months**, so this case just misses. It takes 7 extra jobs a month to repay within the year.
+- **Payback at Growth Loop, estimate:** ₹45,000 / ₹2,400 = about **18.8 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot. Break-even in the year needs about 10 extra jobs a month.
+- **Foundation comparison:** ₹25,000 would take about 10.4 months on the same gain, but it leaves out reminders and follow-up, so the gain may be smaller.
 
 Time saved on calls is a real benefit but is not counted.
 
 **Measure in month 1:** jobs logged, status calls per day before and after, quotes that became jobs.
 
 ## 8. How to pitch it
-> "Chetta, 'phone ready aayo?' ennu chodichu varunna call-ukal kuraykkaam. Status maarumbol customer-inu WhatsApp thaniye pokum, ningalkku pani nirthaathe cheyyaam."
+1. **Ask first:** "When a traveller from the station needs a charger, battery or screen fixed quickly, how do they find you, and how many ask the price and walk on?" Then listen.
+2. **Storefront:** "People near the station see your repair prices and the live status of their phone."
+3. **Not just a website:** "The page is only the front: behind it one agent watches the quotes that walk away, and another reminds customers to collect. Others suggest which quick repair to advertise and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you a digital job card with live status for your own repairs. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Oru divasam 'ready aayo' ennu chodichu ethra call varum?"
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Manglish version** (say it in your own words):
+
+> "Station-il ninnu varunna yaathrakkaar battery-yo screen-o pettennu shariyaakkaan ningale engane kandupidikkum? Vila chodichittu ethra per pokum?"
+>
+> "Station-inu aduthullavar ningalude repair vila-yum phone-inte live status-um online kaanum. Ithu website maathram alla: ethu quote poyi ennu oru agent nokkum, phone collect cheyyaan vere oru agent orma peduthum. Ethu repair promote cheyyanam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ningalude repair-ukalkku live status ulla digital job card kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
 
 **Likely objection:** "This is a small shop, a notebook is enough."
-**Answer:** "Notebook customer-ine vilikkilla. Oraazhcha free aayi job card try cheyyoo, pani kurayunnundo ennu nokkaam."
+**Answer:** "Notebook angane thanne vechoo. Pilot-il job card athinte koode nokkaam; pani kurayunnillenkil thudarenda."
 
-Offer the free week only if you are willing to bear its cost.
+Before going in, check that the shop is there, read the signboard and note the services displayed.
 
 ## Sources
 - https://www.openstreetmap.org/node/11044461706 : the only record found for this shop, edited 13 July 2023

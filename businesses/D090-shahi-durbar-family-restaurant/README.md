@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Shahi%20Durbar%20Family%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4891389,76.9540757) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How many party or bulk orders come in a month, who takes those calls at peak time, and which hours of your long day are quietest?
+
+*Manglish (say it in your own words):* "Oru maasam ethra party allenkil bulk order varum? Thirakkulla samayathu aa call aaraanu edukkunnathu, ettavum thirakku kuranja samayam ethaanu?"
+
+**Storefront:** A one-page menu and party-order site to replace the listed address that does not open. A guest sees the al faham, biryani and other dishes, or sends date, headcount, menu and budget for a party. Staff update prices, the party menu and finished items; the manager approves every quote.
+
+**Agent loop:**
+- **Monitor:** tracks party enquiries against confirmed orders, complaints by dish, and quiet hours between 8 am and midnight.
+- **Growth & Ads (Growth Loop and above):** suggests what to promote, for example a family al faham offer for a quiet weekday or party menus before a holiday, with a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as al faham with porotta coming off the grill, filmed by the kitchen.
+- **Conversion & Retention (Growth Loop and above):** follows up party quotes that went quiet and, with consent, contacts past party customers before the next occasion.
+
+**Key risk:** Compliance: never ask only happy customers for reviews; it breaks Google policy. Every guest gets the same link. The listed website is dead, so do not send anyone to it. 25 December is a Friday, and listings show a break from 12:30 to 1:30 pm. Margin is thin, so hold the caps.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: two extra party orders a month would recover it in about 10 months on margin, and Growth Loop would not pay back on that figure.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A family restaurant at Aristo Junction serving North Indian, South Indian and Chinese food. Reviews mention al faham with porotta, biryani and chicken nawabi.
@@ -56,54 +79,71 @@ One question that replaces the estimate: "How many bills on a normal weekday, an
 - Management hears about bad meals from Google, not from the table.
 
 ## 5. The fix: an autonomous AI system
-**Table and Party Agent** on WhatsApp.
+**Table and Party Agent: a storefront with the four-agent loop behind it**
 
-1. A table QR code opens a short feedback chat. A complaint alerts the manager while the guest is still seated.
-2. Every guest gets the same Google link, happy or not, with no reward. Google does not allow asking only satisfied customers.
-3. Someone asking for a party or bulk order gives date, headcount, menu and budget. The agent sends the set menu and a draft quote.
-4. The manager approves the price; the agent collects the confirmation and sends reminders.
-5. It drafts replies to new Google reviews for the manager to approve.
+1. **Storefront:** a one-page menu site and WhatsApp desk. Someone asking for a party or bulk order gives date, headcount, menu and budget; the agent sends the set menu and a draft quote.
+2. The manager approves the price; the agent collects the confirmation.
+3. A table QR code opens a short feedback chat. A complaint alerts the manager while the guest is still seated.
+4. Every guest gets the same Google link, whatever they said, with no reward. Google does not allow asking only satisfied customers.
+5. **Monitor Agent:** a weekly report of party enquiries, complaints by dish and quiet hours.
+6. **Added with Growth Loop:** follow-up of party quotes, reminders and weekly promotion advice. **Added with Creative Loop:** four short videos a month from the kitchen's footage.
 
 **Stays with staff:** cooking, final prices, refunds, approval of every public reply.
+
 **Needs:** menu with prices, party menu, a manager's number, access to the Google listing.
-**7 days:** table QR with manager alerts, and a one-page menu site.
-**30 days:** party orders, review replies, weekly complaint summary by dish.
+
+**First 7 days:** one-page menu site and table QR with manager alerts.
+
+**By 30 days:** party orders, the same review link for every guest, and a weekly report with complaints by dish.
 
 ## 6. Cost of building it
-| Item | Working | Amount |
-|---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 35-45 hours |
-| One-off cash | .in domain ₹899 + 18% GST = ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 600 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹566 |
-| WhatsApp, monthly | 600 service (inside the 1,000 free), 300 utility at ₹0.115, 300 marketing at ₹0.8631, + 18% GST | ₹346 |
-| Monthly running total | | ₹2,091 |
-| 12-month running total | running only | ₹25,098 |
-| Total cash cost, 12 months | running + one-off | ₹27,658 |
-| Price to the client | Review Lift + WhatsApp Ordering, 12 months | ₹35,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹7,342** |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹16,342. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 35-45 hours, plus about 2 hours a month of support |
+| One-off cash | .in domain ₹899 + 18% GST = ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,561, before the founder's time and tax | **₹6,389** |
+
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹17,705. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge. Bill WhatsApp in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
 
 ## 7. How it helps and grows the business
 **Mechanism:** more party orders are captured, and faults are fixed at the table.
 
-**Conservative 12-month figure (assumptions):** 2 extra party orders a month at ₹3,000 = **₹72,000 in sales**. At an assumed 40% margin, about ₹28,800.
+**Conservative 12-month figure (assumptions):** 2 extra party orders a month at ₹3,000 = **₹72,000 in sales**. At an assumed 40% margin, about ₹28,800, or ₹2,400 a month.
 
-**Payback:** about 6 months on sales, about 15 months on margin. Break-even at ₹35,000 is about 30 extra party orders a year, or 2 to 3 a month. ₹28,000 would pay back within the year on the cautious case.
+**Payback (estimate):** ₹25,000 / ₹2,400 = about **10.4 months on margin**. Break-even is 21 extra party orders a year, or about 2 a month.
 
 **On the rating:** from today's star counts, it would take about 131 new five-star reviews, with none lower, to show 3.9. So promise fewer repeated complaints, not a new score.
 
 **Measure in month 1:** complaints caught at the table, party enquiries, party orders confirmed.
 
 ## 8. How to pitch it
-"Sir, 1,700-il adhikam Google reviews ulla restaurant aanu. Customer-inu oru problem undenkil Google-il ezhuthunnathinu munpe thanne manager-inu ariyaan pattum, appo thanne sheriyaakkaam. Party order-um WhatsApp-il miss aakaathe kittum."
+1. **Ask first:** "How many party or bulk orders come in a month, who takes those calls at peak time, and which hours of your long day are quietest?"
+2. **Storefront:** "A working menu page and WhatsApp party desk: the customer gives date, headcount and budget, and your manager approves the quote."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows which party enquiries were lost, which dishes bring complaints and which hours are quiet. Later agents can follow up quotes, advise what to promote and plan the videos."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Oru maasam ethra party allenkil bulk order varum? Athu aaraanu edukkunnath?"
+**Manglish version (say it in your own words).** Start with: "Oru maasam ethra party allenkil bulk order varum? Thirakkulla samayathu aa call aaraanu edukkunnathu, ettavum thirakku kuranja samayam ethaanu?" Then:
 
-**Likely objection:** "Reviews come and go, we have regular customers." **Answer:** "True. So start with party orders, where you can count the money, and treat the feedback as a bonus."
+> "Sir, party order-inte date, ennam, menu ellaam WhatsApp-il eduthu manager-inu tharum. Guest-inu table-il oru problem undenkil appo thanne manager-inu ariyaam; review link ellaarkkum orupole kodukkum. Ithu verum website alla: ethu order nashtamaayi, ethu dish-inu paraathi, ethu samayam thirakku kuravu ennu aazhcha thorum kaanikkum. Pinneedu ads, Reels, follow-up agents cherkkaam. Foundation oru varshathekku ₹25,000."
 
-Never offer to hide or filter bad reviews.
+**Likely objection:** "Reviews come and go, we have regular customers."
+
+**Answer:** "True. So start with party orders, where you can count the money, and treat the feedback as a bonus."
+
+Never offer to hide, filter or prevent bad reviews.
 
 ## Sources
 - https://wanderlog.com/place/details/3055414 : 3.8 from 1,716, star breakdown, hours, phone, website address

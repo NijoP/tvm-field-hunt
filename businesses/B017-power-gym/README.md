@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Power%20Gym%2C%20Thiruvananthapuram) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+- **Walk-in question:** "Of the members whose fee ended last month, how many renewed, and how many just stopped coming?"
+  Manglish: "Kazhinja maasam fee theernna members-il ethra per renew cheythu, ethra per varavu nirthi?" (say it in your own words)
+- **Storefront:** A working gym page replaces the listed website that did not respond on 24 Dec 2026. It shows batches, the fee chart and open trial slots, and takes trial bookings. Staff update batch timings, fees, trial slots and the member expiry sheet.
+- **Agent loop:**
+  - **Monitor:** tracks trials booked against trials joined, renewals due against paid, and which hours between opening and closing are quiet.
+  - **Growth & Ads** (from Growth Loop): suggests what to push each week, such as a January joining offer or personal training, and to whom.
+  - **Creative & Content** (from Creative Loop): scripts and edits short videos from footage the gym shoots, such as a trainer showing one exercise or a walk through a quiet batch.
+  - **Conversion & Retention** (from Growth Loop): follows up trials, messages members before and after the renewal date, and checks in on absentees.
+- **Key risk:** Another gym, Zero Fitness, is listed in the same building. Confirm which one trades here; phone first. Opening on Friday 25 December is not confirmed. Rivals nearby show higher directory scores.
+- **Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 utility messages, 0 paid marketing messages a month). Why: the site is down just before joining season, and on the dossier's estimate this tier pays back in about 4 months.
+- **Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 A gym in the Vazhveli Building on Ulloor Road. Directories say it offers fitness classes and personal training.
@@ -59,50 +76,68 @@ One question that replaces the estimate: "How many paid members are active this 
 - Trial enquiries by phone are not logged.
 
 ## 5. The fix: an autonomous AI system
-**Gym Renewal Agent**, on WhatsApp with a small trial-booking page.
+**Gym storefront plus the four-agent loop.** Foundation covers the storefront and the Monitor Agent. The other three agents are upgrades, not part of the ₹25,000.
 
-1. An enquiry arrives. The agent answers on fees and timings, offers a trial slot and reminds the person.
-2. After the trial it asks if they want to join, and follows up twice at most.
-3. It reads the member sheet daily and messages members 7 days before, on, and 5 days after the renewal date, with the payment link the gym supplies.
-4. If attendance is recorded, it checks in with anyone absent for 10 days.
-5. The owner gets a daily list: due, paid, lapsed, needs a call.
+1. **Storefront (Foundation):** an enquirer sees fees and timings, asks a question on WhatsApp and books a trial slot.
+2. **Monitor (Foundation):** the owner gets a weekly report: trials booked and joined, renewals due, paid and lapsed, and quiet hours. Staff call the names on the list.
+3. **Growth & Ads (Growth Loop):** a weekly suggestion on what to promote, based on that report, with ad setup guidance.
+4. **Creative & Content (Creative Loop):** four short videos a month from the gym's own footage, with a posting calendar.
+5. **Conversion & Retention (Growth Loop):** trial follow-up, at most twice; renewal messages 7 days before, on, and 5 days after the date; a check-in after 10 days' absence if attendance is recorded. Results go back to the Monitor.
 
 **Stays with staff:** discounts, health questions, refunds, the personal call to lapsed members.
 **Needs:** member list with expiry dates and message consent, fee chart, batch timings, a WhatsApp number.
-**7 days:** website back, trial booking, January offer page.
-**30 days:** renewals, absentee check-ins, win-back of lapsed members, monthly report.
+**7 days:** gym page live with fees, timings and trial booking.
+**30 days:** Google Business Profile in order, member sheet connected, first weekly owner reports. Automated renewal messages start only if the gym moves to Growth Loop.
 
 ## 6. Cost of building it
+Recommended tier: **Foundation Storefront, ₹25,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 35-45 hours |
-| One-off cash | .in domain ₹899 + 18% GST = ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 400 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹378 |
-| WhatsApp, monthly | 400 service (inside the 1,000 free), 600 utility at ₹0.115, 400 marketing at ₹0.8631, + 18% GST | ₹489 |
-| Monthly running total | | ₹2,045 |
-| 12-month running total | running only | ₹24,543 |
-| Total cash cost, 12 months | running + one-off | ₹27,103 |
-| Price to the client | Gym Renewal Pack: renewal reminders, trial booking, website, 1 year | ₹40,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹12,897** |
+| Tier | Foundation Storefront, 12 months prepaid, GST invoice | ₹25,000 |
+| Monthly caps | 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 35-45 hours |
+| One-off cash | .in domain ₹1,061; printing and test costs ₹1,500 (assumption) | ₹2,561 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, 0 x ₹0.115 | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0.00 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | at the caps, estimate | **₹1,338** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,561, before founder's time, travel and income tax | **₹6,389** |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹15,787. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹17,705.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹13,294. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **WhatsApp billing:** open the account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- **Reseller rates:** one WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when signing up.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-**Mechanism:** fewer members drift away unnoticed, and January enquiries get an answer.
+**Mechanism:** January enquiries get an answer, and the owner sees every week who is due and who has lapsed.
 
-**Conservative 12-month figure (assumptions):** 6 extra annual renewals or joins in the year at the one reported fee of ₹14,000 = **₹84,000 in revenue**. At an assumed 90% contribution, about ₹75,600.
+**ESTIMATE, 12 months (assumptions):** 6 extra annual renewals or joins at the one reported fee of ₹14,000 = **₹84,000 in revenue**. At an assumed 90% contribution, about ₹75,600 a year, or ₹6,300 a month.
 
-**Payback:** about 6 months against ₹40,000. Break-even is about 3 to 4 extra annual members. If the real fee is lower, redo this with the owner's number.
+**Payback (estimate):** ₹25,000 / ₹6,300 = about **4 months**. Break-even is 2 extra annual members (₹12,600 contribution each). In Foundation the renewal part depends on staff calling the weekly list. With automated reminders in Growth Loop (₹45,000), the same gain pays back in about 7.1 months. If the real fee is lower, redo this with the owner's number.
 
 **Measure in month 1:** renewals due, renewals paid, trials booked, trials joined.
 
 ## 8. How to pitch it
-"Sir, January-il aanu ettavum kooduthal aalukal gym nokkunnath. Ippo ningalude website open aavunnilla. Oru aazhcha kondu trial booking ready aakkaam, pinne renewal date aayaal member-inu WhatsApp reminder thaniye pokum."
+**Ask first:** "Of the members whose fee ended last month, how many renewed, and how many just stopped coming?"
+"Kazhinja maasam fee theernna members-il ethra per renew cheythu, ethra per varavu nirthi?"
 
-**Ask first:** "Kazhinja maasam ethra perude membership theernnu, athil ethra per renew cheythu?"
+**Storefront:** "We put up a working gym page where people see fees and timings and book a trial."
 
-**Likely objection:** "My staff already message people." **Answer:** "Good, keep that. Show me last month's expired list. If everyone on it got a message, you do not need me."
+**Not just a website:** "The page is only the part people see. Behind it a Monitor Agent tells you every week who is due, who lapsed and which hours are empty, and agents for follow-up, ads and videos can be added when you want them."
+
+**Close:** "Foundation is ₹25,000 for the year. In 7 days you see your page taking trial bookings."
+
+**Manglish** (say it in your own words):
+> "Sir, January-il aanu kooduthal aalukal gym nokkunnathu, pakshe ningalude website ippo open aavunnilla. Trial book cheyyaan pattunna oru page ready aakkaam. Ithu verum website alla; aarude fee theernnu, aaru varavu nirthi ennu aazhcha thorum report varum. Oru varshathekku ₹25,000, 7 divasathil page kaanikkaam."
+
+**Likely objection:** "My staff already message people." **Answer:** "Good, keep that. Show me last month's expired list. If everyone on it got a message, you do not need that part."
 
 ## Sources
 - https://www.joonsquare.com/gym-and-fitness-centre/power-gym-thiruvananthapuram : address, phone, website, hours

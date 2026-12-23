@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Southloom%20%28Kuravankonam%20main%20showroom%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523572,76.955371) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "How many wedding, uniform or bulk quotes did you give last month, how many became orders, and which handloom stock is still sitting?"  
+Manglish (say it in your own words): "Kazhinja maasam ethra bulk quotation koduthu, athil ethra order aayi? Ethu handloom stock aanu ippozhum irikkunnath?"
+
+**Storefront:** The existing online store stays. We connect its live catalogue to WhatsApp and add a wedding, uniform and bulk enquiry page. Staff keep stock and prices current in the store as they do now, and one named person updates bulk quotes.
+
+**Agent loop:**
+- **Monitor:** tracks which sarees and set mundu move or sit, how many bulk quotes are open, and what customers ask for but do not buy.
+- **Growth & Ads:** suggests which slow handloom line or festival collection to promote before Onam, Vishu or the wedding months, with budget rules. Southloom pays Meta directly.
+- **Creative & Content:** a script and hook around live weaving at the showroom or a set mundu for a wedding party, with a posting plan.
+- **Conversion & Retention:** sorts retail, bulk, order-status and return messages, and follows up each quote on days 2, 5 and 10 until the customer answers.
+
+**Key risk:** Margin: the old Rs 75,000 flat offer cost about Rs 85,700 a year to run. Sell only with message caps and usage billed at cost. A strong website and WhatsApp number already exist. There are several outlets and the decision-maker is not known; sources disagree on the founder, so ask. Billing queues and parking are outside this offer. Hours conflict and Christmas opening is not confirmed.
+
+**Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 WhatsApp utility and 300 marketing messages a month), for this showroom and one WhatsApp number, with everything above the caps billed. Why: quote follow-up needs the Conversion Agent, and the caps keep the deal profitable. Covering the other outlets is Scale, by appointment.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 A Kerala handloom and ethnic wear brand, trading as **Southloom Handmade and Organics**.
@@ -59,57 +81,76 @@ Main costs are likely stock, staff, rent, advertising and courier. Domestic ship
 - Bulk quotes are not followed up on fixed dates.
 
 ## 5. The fix: an autonomous AI system
-**Name: Southloom Sales Desk**
+**Southloom Stock-to-Sales Loop**
 
-1. A message arrives on WhatsApp.
-2. The assistant sorts it: retail, wedding, bulk or uniform, overseas, order status, or return.
-3. For retail it shares matching products from the live catalogue with price and stock.
-4. For wedding and bulk it collects quantity, date, budget and sizes, and creates a lead for the sales team.
-5. It follows up each quote on days 2, 5 and 10 until the customer answers yes or no.
-6. For returns it collects the photo and order number, then passes the case to staff.
+**Storefront (the visible layer):** southloom.com stays. Its live catalogue is connected to WhatsApp, with a separate page for wedding, uniform and bulk enquiries.
+
+**The loop behind it**
+1. **Conversion & Retention:** each message is sorted as retail, wedding, bulk or uniform, overseas, order status, or return. Retail customers get matching products with price and stock. Bulk enquiries give quantity, date, budget and sizes, become a lead, and are followed up on days 2, 5 and 10. Returns collect the photo and order number, then go to staff.
+2. **Monitor:** a weekly report shows open quotes, lines that move, lines that sit, and requests that did not convert.
+3. **Growth & Ads:** slow lines and festival dates become a weekly suggestion on what to promote, to whom, and when to raise or stop the budget.
+4. **Creative & Content:** the suggestion becomes a script and posting idea. Orders that follow return to the Monitor Agent.
+
+**On at Growth Loop:** storefront layer, Monitor, Conversion & Retention, and Growth & Ads. Four edited videos a month need Creative Loop.
 
 **Stays with staff:** bulk pricing, colour matching, refunds, custom weaving.
+
 **Needs:** Shopify read access, bulk price rules, the WhatsApp number, one named person for bulk leads.
-**First 7 days:** message sorting and a bulk/wedding lead list with alerts.
-**By 30 days:** catalogue answers, quote follow-up, order status, festival broadcasts to opted-in customers.
+
+**First 7 days:** message sorting and a bulk/wedding lead list with alerts. **By 30 days:** answers from the main collections, quote follow-up, the first weekly stock report, and a WhatsApp Channel for festival announcements. The full catalogue is added in stages after that.
 
 ## 6. Cost of building it
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 80-100 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 2,000 replies x ₹1.49 | ₹2,970 |
-| WhatsApp marketing messages, monthly | 2,000 x ₹0.8631 | ₹1,726 |
-| WhatsApp utility messages, monthly | 500 x ₹0.115 | ₹58 |
-| WhatsApp service replies, monthly | 3,000 sent, first 1,000 free, then ₹0.115 | ₹230 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹5,983 x 18% | ₹1,077 |
-| **Monthly running cost** | | **₹7,060** |
-| **12-month running total, with one-off cash** | ₹7,060 x 12 + ₹1,000 | **₹85,718** |
-| Price to the client | from the batch file | ₹75,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **-₹10,718** |
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 80-100 hours |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Monthly running cost** | ₹1,630.43 + ₹293.48 | **₹1,924** |
+| **12-month running cost** | ₹1,923.91 x 12 | **₹23,087** |
+| Price to the client | Growth Loop, 12 months | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000 | **₹20,913** |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹45,763, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹74,402.
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹11,770. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹62,452, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
 
-**The listed ₹75,000 does not cover running costs at this volume.** Suggested price: ₹1,20,000, or ₹75,000 for the build with WhatsApp and AI usage billed at cost. The Haiku figure above does fit within ₹75,000, so test it first.
+The earlier estimate for Southloom was 2,000 AI replies on a mid-tier model, 3,000 service messages and 2,000 marketing messages a month. That is what cost about ₹85,700 a year and lost money at a flat ₹75,000. This structure is margin-safe because the default model is the cheapest one that passes a Malayalam test, broadcasts stop at 300, and everything above a cap is paused or billed at cost plus 15%. For example, 1,700 extra marketing messages would be billed at 1,700 x ₹0.8631 x 1.15 = ₹1,687 a month plus GST. A larger model is Scale or paid overage only.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-The gain comes from bulk quotes that are chased and past buyers who hear about new collections.
+The gain comes from bulk quotes that are chased and past buyers who hear about new collections. The earlier estimate counted 2,000 broadcasts a month; this one counts only the 300 included.
 
 - 1 extra bulk or wedding order a month x ₹15,000 = ₹15,000.
-- 2,000 opted-in customers messaged monthly x 1% buying x ₹1,800 = ₹36,000.
-- Total ₹51,000 a month in sales. At an assumed 25% margin, ₹12,750 a month, or ₹1,53,000 a year.
-- **Payback: about 6 months at ₹75,000, or 9.4 months at ₹1,20,000.** The bulk order alone (₹3,750 a month) would not repay either price within the year.
+- 300 opted-in customers messaged monthly x 1% buying x ₹1,800 = ₹5,400.
+- Total ₹20,400 a month in sales. At an assumed 25% margin, ₹5,100 a month, or ₹61,200 a year.
+- **Payback (estimate):** ₹45,000 / ₹5,100 = about 8.8 months. The bulk order alone (₹3,750 a month) takes the full 12 months, with no slack.
+- Overage is an extra cost to the client, so add it before quoting payback on larger broadcasts. A free WhatsApp Channel avoids that cost.
 
-**Measure in month 1:** bulk leads captured, quotes followed up, orders from each broadcast.
+**Measure in month 1:** bulk leads captured, quotes followed up, orders from messages, and slow lines sold.
 
 ## 8. How to pitch it
-> "Wedding, uniform, bulk enquiries WhatsApp-il retail message-inte idayil mungi pokaathe vere list aakki, quote koduthaal follow-up-um system cheyyum. Onam pole thirakkulla samayathum oru bulk order polum miss aavilla."
+**1. Ask first:** "How many wedding, uniform or bulk quotes did you give last month, how many became orders, and which handloom stock is still sitting?"
 
-**Ask first:** "Kazhinja maasam ethra bulk quotation koduthu, athil ethra order aayi?"
+**2. Storefront:** "Your online store stays; its live stock answers customers on WhatsApp, and wedding, uniform and bulk enquiries get their own list."
 
-**Likely objection:** "Our staff already handle WhatsApp well."
-**Answer:** "Sathyam, reviews-ilum staff-ine nalla abhiprayam aanu. Avar customer-nte koode irikkatte; sorting-um follow-up-um system nokkum."
+**3. Not just a website:** "So it is not another website. Behind it, agents track which stock sits and which quotes go quiet, suggest what to promote and film, and follow up until the customer says yes or no."
+
+**4. Close:** Growth Loop, ₹45,000 for 12 months with written message caps, or the ₹10,000 Day-7 Pilot with the bulk-lead list running.
+
+**Manglish version (say it in your own words):**
+> "Kazhinja maasam ethra bulk quotation koduthu, athil ethra order aayi? Ethu handloom stock aanu ippozhum irikkunnath?"
+>
+> "Website athu pole irikkatte; wedding, uniform, bulk enquiry retail message-inte idayil mungi pokaathe vere list aakum. Ithu verum website alla; ethu stock irikkunnu, ethu quote-inu marupadi vannilla ennu system nokkum, follow-up cheyyum. Message-inu monthly limit undu, athu munkootti ezhuthi tharum."
+
+**Likely objection:** "Our staff already handle WhatsApp well." **Answer:** "Sathyam, reviews-ilum staff-ine nalla abhiprayam aanu. Avar customer-nte koode irikkatte; sorting-um follow-up-um system nokkum."
 
 ## Sources
 - https://southloom.com/pages/contact-us : trading name, address, single call and WhatsApp number, both showrooms

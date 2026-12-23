@@ -1,19 +1,43 @@
 # Toddlers English Clinic
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C041, right side of the road |
-| Category | training |
+| Industry | Coaching, Education & Books |
+| Ecosystem model | Admission Funnel Loop |
+| Type | training |
 | Where | Pattom-Kowdiar Road, between Marappalam and Kuravankonam |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unlikely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | High: likely closed on Christmas Day |
 | Priority | 1/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Toddlers%20English%20Clinic%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.521834,76.9499) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru batch-inu ethra enquiry varunnund, athil ethra per join cheyyunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A course and batch page with seats left, fees and a demo-class or enquiry form; staff update batches.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against demo attendance against admissions, and where prospects drop off.
+- **Growth & Ads:** Recommends which batch to promote, to which age group or area, with no result or rank guarantees.
+- **Creative & Content:** Scripts short teaching clips and student-life videos; minors appear only with written parental consent.
+- **Conversion & Retention:** Answers fee and timing questions, books demo classes, follows up with parents, and reminds about renewals.
+
+**Key risk:**
+- Christmas/Friday: High: likely closed on Christmas Day
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Coaching, Education & Books](../../playbook/industries/coaching-education-books.md)
 
 ## 1. The business
 Children's English classes / pre-school
@@ -21,34 +45,18 @@ Children's English classes / pre-school
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 enquiries not followed up; fee reminders manual; closed-day calls lost
 
 Growth levers: admissions, batch filling, fee collection
 
-## 5. The fix: WhatsApp booking and reminder agent
-Admission enquiry bot, demo-class booking, fee reminders and parent updates
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹45,000 for 12 months (Admission Annual: enquiry bot + demo booking + fee reminders) |
-
-## 7. How it helps and grows the business (estimate)
-if 1 extra admission/month at Rs 5,000 each: ~Rs 60,000/year in revenue, not profit
-
-## Opening line
-> Course chodichu varunna oro enquiry-um demo class vare automatic follow-up cheyyam. Toddlers English Clinic-il admission koodum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7467464891

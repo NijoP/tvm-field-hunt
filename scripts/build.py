@@ -1,7 +1,9 @@
 """Merge segment CSVs and generate ROUTE.md, top prospects, prospect cards and the map.
 Run from the repo root:  python scripts/build.py
 """
-import csv, json, pathlib, re, urllib.parse as up
+import csv, json, pathlib, re, sys, urllib.parse as up
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from taxonomy import INDUSTRIES, TIERS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -78,8 +80,18 @@ for i, r in enumerate(rows, 1):
     r["google_maps"] = gmaps_place(r)
     r["pin"] = gmaps_pin(r)
 
+existing = {d.name.split("-")[0]: d.name for d in (ROOT / "businesses").iterdir() if d.is_dir()} if (ROOT / "businesses").exists() else {}
+for r in rows:
+    r["folder"] = existing.get(r["stop_id"], f"{r['stop_id']}-{slug(r['name'])[:50].strip('-')}")
+    price, caps = TIERS[r["starting_offer"]]
+    r["_tier"] = f"{r['starting_offer']} (₹{price:,})"
+    r["_flags"] = "; ".join(x for x in (
+        "chain/corporate" if r["decision_maker_flag"].startswith("Chain") else "",
+        "closure risk" if r["christmas_friday_risk"].startswith("High") else "",
+        "see note" if r["audit_note"] else "") if x)
+
 cols = [c for c in rows[0] if not c.startswith("_")]
-front = ["stop_id", "segment", "seq", "name", "category", "side", "priority", "open_dec25"]
+front = ["stop_id", "segment", "seq", "name", "industry_category", "category", "side", "priority", "open_dec25"]
 cols = front + [c for c in cols if c not in front]
 with open(DATA / "all_businesses.csv", "w", newline="", encoding="utf-8-sig") as fh:
     w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
@@ -95,46 +107,38 @@ pdir = ROOT / "prospects"
 for old in pdir.glob("*.md"):
     old.unlink()
 index = ["# Prospect cards (priority 4 and 5)\n",
-         "One card per business, in riding order. Everything under *Blockers* and *Expected outcome* "
-         "is an estimate unless the card says verified. Check it against what you see in the shop before you say it.\n"]
+         "One short card per business, in riding order. The full dossier is in the linked business folder. "
+         "Opening on 25 December and owner presence are unconfirmed for every stop.\n"]
 for r in top:
     fn = f"{r['stop_id']}-{slug(r['name'])}.md"
-    index.append(f"- [{r['stop_id']} {r['name']}]({fn}): {r['category']}, {r['side']} side, priority {r['_prio']}")
-    price = f"Rs {int(num(r['price_inr'])):,}" if num(r["price_inr"]) else "to be quoted"
+    index.append(f"- [{r['stop_id']} {r['name']}]({fn}): {r['industry_category']}, {r['side']} side, priority {r['_prio']}"
+                 + (f" ({r['_flags']})" if r["_flags"] else ""))
+    price, caps = TIERS[r["starting_offer"]]
     card = f"""# {r['name']}
 
 - **Stop:** {r['stop_id']} (segment {r['segment']}), **{r['side']}** side of the road
-- **Category:** {r['category']}
+- **Industry:** {r['industry_category']} ([blueprint](../playbook/industries/{r['industry_slug']}.md))
+- **Ecosystem model:** {r['ecosystem_model']}
 - **Where:** {r['landmark_or_address'] or 'see pin'}
 - **Phone:** {r['phone'] or 'not found'}
-- **Website:** {r['website'] or 'none found'}
-- **Open on 25 Dec:** {r['open_dec25']} | **Owner on site:** {r['decision_maker_on_site']}
+- **Decision-maker:** {r['decision_maker_flag']}
+- **Christmas / Friday risk:** {r['christmas_friday_risk']}
 - **Priority:** {r['_prio']}/5 | **Confidence:** {r['confidence']}
-- [Open in Google Maps]({r['google_maps']}){' | [Exact pin](' + r['pin'] + ')' if r['pin'] else ''}
+- [Full dossier](../businesses/{r['folder']}/README.md) | [Google Maps]({r['google_maps']}){' | [Exact pin](' + r['pin'] + ')' if r['pin'] else ''}
+
+## Ask first
+> {r['entry_question']}
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 {r['what_they_do']}
 
-## How this business grows
-{r['growth_levers']}
+## Audit note
+{r['audit_note'] or 'None recorded. Still confirm the name on the signboard and that the owner is in.'}
 
-## Likely blockers
-{r['likely_blockers']}
-
-## The fix
-{r['ai_fix']}
-
-## Offer
-{r['offer']} at **{price}**
-
-## Expected outcome (estimate)
-{r['expected_outcome']}
-
-## Opening line
-> {r['pitch_line_manglish']}
-
-## Evidence
-{r['evidence_notes']}
+## Starting offer
+{r['starting_offer']} at **₹{price:,}** for 12 months. Caps: {caps}. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: {r['source']}
 """
@@ -159,34 +163,70 @@ for seg, title in SEGMENTS:
     out.append(f"{len(srows)} businesses, {sum(r['_prio'] >= 4 for r in srows)} at priority 4 or 5.\n")
     if len(pts) >= 2:
         out.append(f"[Open this segment in Google Maps (two-wheeler)]({gmaps_dir(pts)})\n")
-    out.append("| Stop | Business | Category | Side | Prio | Open 25 Dec | Offer | Price (Rs) | Map |")
+    out.append("| Stop | Business | Industry | Side | Prio | Open 25 Dec | Flags | Start with | Map |")
     out.append("|---|---|---|---|---|---|---|---|---|")
     for r in srows:
         if r["_prio"] < 3:
             continue
-        price = f"{int(num(r['price_inr'])):,}" if num(r["price_inr"]) else ""
-        name = f"**{r['name']}**" if r["_prio"] >= 4 else r["name"]
+        name = f"**[{r['name']}](businesses/{r['folder']}/README.md)**" if r["_prio"] >= 4 else r["name"]
         side = {"left": "L", "right": "R"}.get(r["side"], "?")
-        offer = r["offer"].split(":")[0]
-        out.append(f"| {r['stop_id']} | {name} | {r['category']} | {side} | {r['_prio']} | {r['open_dec25']} | {offer} | {price} | [map]({r['google_maps']}) |")
+        out.append(f"| {r['stop_id']} | {name} | {r['industry_category']} | {side} | {r['_prio']} | {r['open_dec25']} | {r['_flags']} | {r['_tier']} | [map]({r['google_maps']}) |")
     out.append("")
     low = sum(r["_prio"] < 3 for r in srows)
     out.append(f"{low} lower-priority businesses on this stretch are in `data/segment_{seg}.csv` and on the map.\n")
 (ROOT / "ROUTE.md").write_text("\n".join(out), encoding="utf-8")
 
 # ---------- map ----------
-pts = [{k: r[k] for k in ("stop_id", "name", "category", "side", "open_dec25", "offer", "price_inr",
-                           "likely_blockers", "ai_fix", "expected_outcome", "pitch_line_manglish",
-                           "google_maps", "segment", "confidence")}
-       | {"lat": num(r["lat"]), "lon": num(r["lon"]), "p": r["_prio"]}
+pts = [{k: r[k] for k in ("stop_id", "name", "side", "open_dec25", "segment", "confidence", "google_maps",
+                           "industry_category", "ecosystem_model", "entry_question", "decision_maker_flag",
+                           "christmas_friday_risk", "audit_note", "folder")}
+       | {"lat": num(r["lat"]), "lon": num(r["lon"]), "p": r["_prio"], "tier": r["_tier"]}
        for r in rows if r["lat"] and r["lon"]]
 tpl = (ROOT / "scripts" / "map_template.html").read_text(encoding="utf-8")
 (ROOT / "map" / "index.html").write_text(tpl.replace("/*DATA*/[]", json.dumps(pts, ensure_ascii=False)), encoding="utf-8")
 
 # ---------- stats ----------
-stats = {"total": len(rows), "by_segment": {}, "by_priority": {}, "mapped": len(pts)}
-for r in rows:
-    stats["by_segment"][r["segment"]] = stats["by_segment"].get(r["segment"], 0) + 1
-    stats["by_priority"][str(r["_prio"])] = stats["by_priority"].get(str(r["_prio"]), 0) + 1
-(DATA / "stats.json").write_text(json.dumps(stats, indent=2), encoding="utf-8")
-print(json.dumps(stats))
+import collections
+stats = {"total": len(rows), "mapped": len(pts), "priority_4_5": len(top),
+         "by_segment": dict(collections.Counter(r["segment"] for r in rows)),
+         "by_priority": dict(sorted(collections.Counter(str(r["_prio"]) for r in rows).items())),
+         "by_industry": dict(collections.Counter(r["industry_category"] for r in rows).most_common()),
+         "by_decision_maker_flag": dict(collections.Counter(r["decision_maker_flag"] for r in rows)),
+         "christmas_friday_high_risk": sum(r["christmas_friday_risk"].startswith("High") for r in rows),
+         "with_audit_note": sum(bool(r["audit_note"]) for r in rows)}
+(DATA / "stats.json").write_text(json.dumps(stats, indent=2, ensure_ascii=False), encoding="utf-8")
+
+# ---------- industry table for the README ----------
+lines = ["| Industry | Businesses | Priority 4-5 | Ecosystem model | Lead tier |", "|---|---|---|---|---|"]
+for sl, (label, model, q, tier) in INDUSTRIES.items():
+    n = sum(r["industry_slug"] == sl for r in rows)
+    t = sum(r["industry_slug"] == sl and r["_prio"] >= 4 for r in rows)
+    lines.append(f"| [{label}](playbook/industries/{sl}.md) | {n} | {t} | {model} | {tier} |")
+table = "\n".join(lines)
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+a, b = "<!-- industries:start -->", "<!-- industries:end -->"
+if a in readme and b in readme:
+    readme = readme[:readme.index(a) + len(a)] + "\n" + table + "\n" + readme[readme.index(b):]
+    (ROOT / "README.md").write_text(readme, encoding="utf-8")
+
+# ---------- FRIDAY_CHEATSHEET.md ----------
+c = ["# Friday cheat sheet: 25 December 2026\n",
+     "Skim before each door. Nobody was phoned: opening and owner presence are unconfirmed everywhere.\n",
+     "**Flow:** ask the question, listen, storefront in one sentence, the four agents, their numbers, close on the tier or the ₹10,000 Day-7 Pilot. "
+     "[Pitch](playbook/pitch.md) | [Objections](playbook/objections.md) | [Packages](playbook/packages.md)\n",
+     "## Opener by industry\n"]
+for sl, (label, model, q, tier) in INDUSTRIES.items():
+    c.append(f"- **[{label}](playbook/industries/{sl}.md):** {q}")
+c.append("\n## Call first or skip\n")
+for r in top:
+    if r["christmas_friday_risk"].startswith("High") or r["decision_maker_flag"].startswith("Chain"):
+        why = r["christmas_friday_risk"] if r["christmas_friday_risk"].startswith("High") else "Chain or corporate: get the decision-maker's contact, do not pitch for a close"
+        c.append(f"- **{r['stop_id']} {r['name']}:** {why}")
+for seg, title in SEGMENTS:
+    c.append(f"\n## Segment {seg}: {title}\n")
+    for r in sorted((r for r in top if r["segment"] == seg), key=lambda r: (-r["_prio"], r["_seq"])):
+        side = {"left": "L", "right": "R"}.get(r["side"], "?")
+        flag = f" **[{r['_flags']}]**" if r["_flags"] else ""
+        c.append(f"- **{r['stop_id']}** P{r['_prio']} {side} [{r['name']}](businesses/{r['folder']}/README.md): {r['ecosystem_model']}, {r['_tier']}{flag}")
+(ROOT / "FRIDAY_CHEATSHEET.md").write_text("\n".join(c) + "\n", encoding="utf-8")
+print(json.dumps(stats, ensure_ascii=False))

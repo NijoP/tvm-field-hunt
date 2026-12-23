@@ -1,36 +1,27 @@
 # Estheva Salon and Spa
 
 - **Stop:** C081 (segment C), **right** side of the road
-- **Category:** salon
+- **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
+- **Ecosystem model:** Slot-Fill & Rebooking Loop
 - **Where:** First floor, above Kings Restaurant, Kuravankonam
 - **Phone:** +91 89218 04641
-- **Website:** https://estheva-salon-and-spa.yolasite.com/
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 5/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Estheva%20Salon%20and%20Spa%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.523332,76.954404)
+- [Full dossier](../businesses/C081-estheva-salon-and-spa/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Estheva%20Salon%20and%20Spa%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.523332,76.954404)
+
+## Ask first
+> Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Unisex salon and spa: hair, facials, massage, manicure and pedicure
 
-## How this business grows
-stylist-specific booking, 5-week rebooking, better review average
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-review theme: uneven stylist quality; site is on a free builder domain; hypothesis: bookings by phone
-
-## The fix
-WhatsApp booking by named stylist, reminders, 5-week rebooking, and a private feedback message to the manager after every visit
-
-## Offer
-Salon Fill Annual: stylist booking + reminders + rebooking + feedback alerts at **Rs 45,000**
-
-## Expected outcome (estimate)
-if 10 recovered or repeat appointments/month at Rs 700 each: ~Rs 84,000/year in revenue, not profit
-
-## Opening line
-> Ishtamulla stylist-ne thanne customer-nu WhatsApp-il book cheyyam. Pareathi undenkil Google-il ezhuthunnathinu munpe ningal ariyum.
-
-## Evidence
-listing shows 4.1 from 131 Google reviews: 76 five-star and 14 one-star. Praise for cleanliness and named staff; complaints about inexperienced stylists, mainly gents' haircuts, and advice to book ahead for specific staff. Open 10:00-20:30 every day including Friday. Reviews name managers, so the owner may need a call; Christmas opening inferred; the salon's own site blocked automated reading; ~12 m from route line, 1.58 km after Pattom Jn
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13919157228 ; https://wanderlog.com/place/details/12333061/estheva-salon-and-spa

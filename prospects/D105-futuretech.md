@@ -1,36 +1,27 @@
 # FutureTech
 
 - **Stop:** D105 (segment D), **left** side of the road
-- **Category:** Computer / electronics
+- **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
+- **Ecosystem model:** Enquiry-to-Sale & Service Loop
 - **Where:** Panavila Junction, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=FutureTech%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4959981,76.9551548)
+- [Full dossier](../businesses/D105-futuretech/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=FutureTech%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4959981,76.9551548)
+
+## Ask first
+> Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Computers, peripherals or electronics sales and service
 
-## How this business grows
-AMC renewals, service follow-up, quote follow-up
+## Audit note
+Two addresses are published. Confirm the location.
 
-## Likely blockers
-Quotes and AMC dates tracked by memory or spreadsheet
-
-## The fix
-Quote follow-up and AMC renewal bot with stock and billing link
-
-## Offer
-AMC + Quote Follow-up System, 12 months at **Rs 40,000**
-
-## Expected outcome (estimate)
-Assumption: if 3 more quotes a month close at Rs 2,500: ~Rs 90,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Kodutha quotation-ukal marannu pokaathe system thanne follow-up cheyyum. AMC renewal onnum miss aakilla.
-
-## Evidence
-Route km 5.88 after Vellayambalam. 10 m from route line. Existence and location from OpenStreetMap only; needs, owner and opening are category-level guesses.
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13985736020

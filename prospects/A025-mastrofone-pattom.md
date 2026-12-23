@@ -1,36 +1,27 @@
 # MASTROFONE PATTOM
 
 - **Stop:** A025 (segment A), **left** side of the road
-- **Category:** mobile
+- **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
+- **Ecosystem model:** Enquiry-to-Sale & Service Loop
 - **Where:** PATTOM; about 1.4 km from PMG Junction
 - **Phone:** +91 9633313130
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=MASTROFONE%20PATTOM%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5181367,76.9425854)
+- [Full dossier](../businesses/A025-mastrofone-pattom/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=MASTROFONE%20PATTOM%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5181367,76.9425854)
+
+## Ask first
+> Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Mobile phone sales and/or service
 
-## How this business grows
-Repairs; accessories; exchange upgrades
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Repair status calls take staff time; no follow-up on enquiries
-
-## The fix
-WhatsApp repair-status and enquiry follow-up bot linked to a job-card sheet
-
-## Offer
-Mobile Shop CRM: job cards + WhatsApp status + upgrade reminders, 1 year at **Rs 30,000**
-
-## Expected outcome (estimate)
-If 10 extra repairs/accessory bills a month at Rs 800 each: Rs 96,000 sales/year, ~Rs 38,400 gross at an assumed 40% margin
-
-## Opening line
-> 'Phone ready aayo?' enna calls-inu system thanne WhatsApp-il reply kodukkum. Pazhaya customers-ne upgrade offer-inu thirichu vilikkaam.
-
-## Evidence
-OSM lists 09:00-21:00 daily and operator Mastro Group. Directory lists Mastrofone as a Samsung service centre at TC 3/2238, Sophiya Building, Pattom. Sister branch at Plamoodu: sell both together. Blockers, owner presence, holiday opening and outcome are inferred.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/10588876969; https://www.gsmspecs.com/service-center/samsung/thiruvananthapuram

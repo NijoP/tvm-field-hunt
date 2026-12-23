@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Chinnus%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5302121,76.9390737) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "In a month, how many party orders come to you directly and how many meals go through Swiggy, and who writes down the party order when the hall is full?"
+  - Manglish (say it in your own words): "Oru maasam neritt ethra party order varum, Swiggy vazhi ethra pokum? Thirakkulla samayam party order aaraanu ezhuthi edukkunnath?"
+- **Storefront:** A party and parcel ordering page with WhatsApp, on the restaurant's own number, 0471 2540018. Staff update the party menu, minimum notice and what is available today. The Google profile and directories stop pointing people to the guest house number.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): counts orders by item and hour across breakfast, meals and party packs, and shows which party quotes were not confirmed.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which party pack or meal to promote before Onam, Christmas or wedding dates, and whether to test a small ad. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, for example porotta and beef stew being served, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages past party customers who agreed to offers, then reports who reordered.
+- **Key risk:**
+  - Part of a group: Kesavadasapuram, Ulloor, a guest house and the Venjarammoodu convention centre. Ask whether the owner or a manager decides for the whole group.
+  - Directories list the guest house number, 0471 2540019. The restaurant is 0471 2540018.
+  - The group site, hotelchinnus.in, exists but has no ordering route for this restaurant. Do not say they have no website.
+  - Margin: the old ₹30,000 offer fell just short at 1,000 broadcasts a month. This tier includes no paid marketing messages.
+  - 25 Dec opening is not confirmed.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 6.9 months, and with no paid broadcasts it covers its own running cost.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A Kerala, Chinese and North Indian restaurant open 07:30-22:00 daily, with takeaway, delivery and card payment. Restaurant Guru lists ₹200-400 per person. Swiggy's search extract shows ₹250 for two, three porottas with beef stew at ₹239, and a 4.5 rating from 38K+ ratings.
@@ -46,48 +68,76 @@ Main costs: ingredients, staff, gas, rent or upkeep, app commission. Margin leak
 - Repeat customers are not recorded.
 
 ## 5. The fix: an autonomous AI system
-**Chinnus Party Order and Feedback Desk**
+**Chinnus Party Order Desk**: a working storefront with a four-agent loop behind it.**
+
+**The storefront:**
 1. A customer messages or scans the QR card on the bill.
-2. The assistant asks date, headcount, menu and pickup or delivery, then quotes from an approved list.
+2. The storefront asks date, headcount, menu and pickup or delivery, then quotes from an approved list.
 3. The manager confirms with one tap; the customer receives a UPI link and a reminder.
-4. After the meal, the customer is asked for feedback. A complaint goes to the manager immediately. Everyone gets the same Google review link, happy or not.
-5. Opted-in customers receive one monthly offer.
-6. Hall and room enquiries are passed to the right sister unit.
+4. After the meal every customer gets the same feedback question and the same Google review link, happy or not. A complaint also goes to the manager.
+5. Hall and room enquiries are passed to the right sister unit.
 
-**Staff keep:** cooking, discounts, refunds, any food-safety complaint. **Needs:** party menu and prices, minimum notice, delivery limits, the correct number, Google profile access.
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
-**7 days:** party-order bot and corrected phone number. **30 days:** feedback alerts, monthly offer, Ulloor outlet if wanted.
+**Stays with staff:** cooking, discounts, refunds, any food-safety complaint.
+**Needs:** party menu and prices, minimum notice, delivery limits, the correct number, Google profile access.
+
+**7 days:** party-order storefront live and the phone number corrected.
+**30 days:** UPI links, feedback alerts and the weekly owner report running. Adding the Ulloor outlet is multi-branch work: Scale, by appointment.
 
 ## 6. Cost of building it
-Assumed monthly volume: 1,800 AI replies (WhatsApp "service" messages), 600 utility and 1,000 marketing messages. Check it after week 1.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300; printed QR cards ₹1,500 (allowances) = ₹2,300 |
-| WhatsApp messages | 800 service after 1,000 free and 600 utility at ₹0.115; 1,000 marketing at ₹0.8631 = ₹1,024/month |
-| AI replies | 1,800 x ₹0.039 = ₹71/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,715 + 18% tax + 15% contingency = ₹2,327 |
-| 12-month running total | ₹27,924 |
-| Price to the client | ₹30,000 for 12 months (Restaurant Direct: WhatsApp order bot + Google profile clean-up + monthly offer broadcast, 1 year) |
-| **Cash margin over 12 months** | ₹30,000 - ₹27,924 - ₹2,300 = **-₹224**, before founder time and income tax |
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 35-45 hours |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300, printed QR cards ₹1,500 (allowances) | ₹2,300 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,300 | **₹6,650** |
 
-**The listed price does not cover the cost at this volume.** **Risk:** if the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the running total becomes ₹49,799 and the result is -₹22,099. Test Malayalam replies before signing, cap monthly replies in the contract, or charge about ₹60,000. Direct connection to Meta is assumed; a reseller platform adds its own fee. **Recommended:** cap the monthly offer at 400 contacts in year one, which cuts the running total to ₹19,491; otherwise charge ₹40,000.
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹17,966. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier assumed 1,800 AI replies and 600 utility messages a month, above these caps by 800 and 300. That excess would be billed at about ₹280 a month ((800 x ₹0.215 + 300 x ₹0.115), + 18% GST, + 15%), or paused. Its 1,000 marketing messages are not in this tier.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
-The gain is direct bulk orders without app commission, plus problems reaching the manager before they become reviews.
+The gain is direct bulk orders without app commission, plus problems reaching the manager quickly.
 
-**Conservative figure:** 6 extra bulk orders/month x ₹2,000 = ₹12,000 sales; at an assumed 30% margin, ₹3,600/month or ₹43,200/year. **Payback on ₹30,000: about 8.3 months** (11.1 months at ₹40,000). Any rating improvement is a bonus and is not counted.
+**Conservative figure:** 6 extra bulk orders/month x ₹2,000 = ₹12,000 sales; at an assumed 30% margin, ₹3,600/month or ₹43,200/year.
+
+**Payback (estimate):** ₹25,000 / ₹3,600 = about **6.9 months**. Break-even inside the year needs about 3.5, so 4, such orders a month. Any rating improvement is a bonus and is not counted.
 
 **Month 1 proof:** party enquiries received, quoted and confirmed; reply time; complaints resolved the same day; new Google reviews and their average.
 
 ## 8. How to pitch it
-> "Chetta, rush time-il vilikkunna party order onnum miss aakaruthallo. WhatsApp-il headcount, menu, time ellaam eduthu ningalkku tharum, ningal OK paranjaal mathi. Maasam 6 order koodiyaal ettu-ombathu maasathil cost thirichu kittum."
+**1. Ask first:** "In a month, how many party orders come to you directly and how many meals go through Swiggy, and who writes down the party order when the hall is full?"
+> "Oru maasam neritt ethra party order varum, Swiggy vazhi ethra pokum? Thirakkulla samayam party order aaraanu ezhuthi edukkunnath?"
 
-**Ask first:** "Party order ippo aaraanu edukkunnathu, maasam ethra varum?"
+**2. The storefront:** "Party orders on WhatsApp with headcount, menu and time filled in, and your manager only taps OK."
 
-**Likely objection:** "Swiggy-il nalla order undu." **Answer:** "Athu thudaratte. Ithu commission illatha bulk order-inu maathram."
+**3. Not just a website:** "This is not just a website: the Monitor Agent behind it tells you every week which items and party packs move and which quotes went quiet. When you are ready, the other agents use that to suggest promotions, plan the Reels and follow up past party customers."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months, for this outlet only.
+
+**Manglish version (say it in your own words):**
+> "Chetta, party order WhatsApp-il headcount, menu, time ellaam eduthu tharum, ningal OK paranjaal mathi. Ithu verum website alla; ethu item pokunnu, ethu quote order aayilla ennu aazhcha thorum report kittum. Pinne venamenkil promotion, Reels, follow-up okke cherkkaam."
+
+**Likely objection:** "Swiggy-il nalla order undu." **Answer:** "Athu thudaratte. Ithu app commission illaatha bulk order-inu aanu." (Let that continue. This is for bulk orders without app commission.)
 
 Do not open with the 3.2 rating or any food-safety remark. Ask whether the owner or a manager decides for the whole group.
 

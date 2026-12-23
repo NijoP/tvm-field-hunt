@@ -1,36 +1,27 @@
 # Sri Ananthapuri Vegetarian Restaurant
 
 - **Stop:** A074 (segment A), **right** side of the road
-- **Category:** restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** NSP Nagar, opposite Kedaram shopping centre, Kesavadasapuram
 - **Phone:** +91 94461 09083
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Sri%20Ananthapuri%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5294286,76.9387317)
+- [Full dossier](../businesses/A074-sri-ananthapuri-vegetarian-restaurant/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sri%20Ananthapuri%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5294286,76.9387317)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Pure vegetarian South Indian restaurant
 
-## How this business grows
-Bulk/party orders; direct repeat orders; Google reviews
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-No website found; reviews mention slow morning service and unwanted vada being billed
-
-## The fix
-WhatsApp ordering and party-enquiry bot with menu, order capture and owner alert
-
-## Offer
-Restaurant Direct: WhatsApp order bot + Google profile clean-up + monthly offer broadcast, 1 year at **Rs 30,000**
-
-## Expected outcome (estimate)
-If 6 extra direct/bulk orders a month at Rs 2,000 each: Rs 1,44,000 sales/year, ~Rs 43,000 gross at an assumed 30% margin
-
-## Opening line
-> Chetta, rush time-il miss aakunna party orders WhatsApp-il automatic aayi edukkaam. Oru maasam 6 extra order kittiyaal thanne package cost recover aakum.
-
-## Evidence
-Wanderlog: Google 3.9 from 1,106 reviews, open daily 07:00-22:00. Blockers, owner presence, holiday opening and outcome are inferred.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/905061762; https://wanderlog.com/place/details/1164061

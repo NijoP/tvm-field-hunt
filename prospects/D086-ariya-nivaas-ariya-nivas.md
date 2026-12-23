@@ -1,36 +1,27 @@
 # Ariya Nivaas (Ariya Nivas)
 
 - **Stop:** D086 (segment D), **right** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** TC 25/T282-2, Aristo Junction, Manorama Road, Thampanoor
 - **Phone:** +91 94460 80678
-- **Website:** https://www.ariyanivaas.com
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 5/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Nivaas%20%28Ariya%20Nivas%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4887673,76.9538387)
+- [Full dossier](../businesses/D086-ariya-nivaas-ariya-nivas/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Nivaas%20%28Ariya%20Nivas%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4887673,76.9538387)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Pure-vegetarian family restaurant with hotel rooms above it, next to the station
 
-## How this business grows
-Direct room bookings; pre-orders from train passengers; group tiffin orders
+## Audit note
+The 4.6 rating was not confirmed; do not quote a rating.
 
-## Likely blockers
-Own website still says 'Website Coming Soon', so rooms and menu cannot be booked or seen there; District menu was last updated 4 years ago
-
-## The fix
-Finish the website with room enquiry + UPI advance, live menu, and a WhatsApp bot for rooms and train-passenger parcels
-
-## Offer
-Website Launch + WhatsApp Room and Parcel Desk, 12 months at **Rs 60,000**
-
-## Expected outcome (estimate)
-Assumption: if 4 more direct room-nights a month at an assumed Rs 1,500 are won: ~Rs 72,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Ningalude website ippozhum 'Coming Soon' aanu, pakshe Google-il aayirangal ningale nokkunnu. Innu thanne room booking-um menu-um live aakki commission illaatha direct booking tharaam.
-
-## Evidence
-Route km 5.04 after Vellayambalam. 19 m from route line. Own site checked 24 Dec 2026: 'Website Coming Soon', rooms + family restaurant, phone listed. District 3.9 from 68 ratings; Spinach guide quotes 4.6 from ~7,558 votes. Owner's presence is a guess.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/354065014; https://www.ariyanivaas.com; https://www.district.in/dining/trivandrum/ariya-nivaas-palayam; https://spinach.guide/venues/ariya-nivaas-238877/

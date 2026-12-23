@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MASTROFONE%20PATTOM%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5181367,76.9425854) |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "How many people a day ask a phone's price or exchange value, say they will think about it, and leave without you having their number?"
+  - Manglish (say it in your own words): "Oru divasam ethra per phone-inte vila-yo exchange-o chodichittu 'aalochikkam' ennu paranju pokunnund? Avarude number edukkaarundo?"
+- **Storefront:** A working one-page site and WhatsApp desk for the Pattom counter: price and exchange enquiries, and repair job status. It fills the gap left by mastrofone.in, which did not open when checked. Staff update the price list and each job's status from a phone form.
+- **Agent loop:**
+  - **Monitor** (included in Growth Loop): counts which models and accessories are asked about but not bought, status questions per day, and phones ready but not collected.
+  - **Growth & Ads** (included in Growth Loop): suggests which phone, accessory or exchange offer to promote, for example around Onam or a new launch, with budget rules. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as an exchange offer explained at the counter, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Conversion & Retention** (included in Growth Loop): follows up a price or exchange enquiry once after two days, and sends one upgrade offer about eleven months after purchase to customers who agreed.
+- **Key risk:**
+  - The ₹45,000 Growth Loop takes about 14.1 months to pay back on the dossier's assumptions.
+  - It has a website address, mastrofone.in, but it failed when checked on 24 Dec 2026. Say it does not open, not that there is none, and recheck first.
+  - Shop and Samsung service centre have different addresses and numbers. This stop is the shop.
+  - Samsung warranty jobs may have to stay in Samsung's own system. Do not promise a link.
+  - There appear to be linked counters, including Plamoodu. More than one branch is Scale, by appointment. 25 Dec opening is not confirmed.
+- **Starting offer:** **Day-7 Pilot, ₹10,000** (300 AI replies, no paid messages), credited in full against a tier if they continue within 14 days. The reason: the assigned Growth Loop at ₹45,000 does not pay back within 12 months on the dossier's own figures, so test the real enquiry count first.
+- **Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 Mastrofone sells phones, tablets and accessories. There appear to be three linked counters:
@@ -48,48 +70,92 @@ Main costs: stock, salaries, rent, card/EMI charges. Margin leaks through online
 - Price and exchange enquiries that do not buy the same day are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Mastrofone Repair and Upgrade Desk**
-1. A job is entered on a phone form; the customer gets a WhatsApp job number.
-2. Each status change (received, estimate, approved, ready) sends a message automatically.
-3. "Ready aayo?" messages are answered from the job sheet at any hour.
-4. A price or exchange enquiry is logged, answered from the approved price list, and followed up once after two days.
-5. Eleven months after purchase, opted-in customers get one upgrade offer.
-6. Uncollected phones are listed for the manager every evening.
+**Mastrofone Repair and Upgrade Desk**: a working storefront with a four-agent loop behind it.**
 
-**Staff keep:** diagnosis, final price, warranty decisions, complaints. **Needs:** a WhatsApp number, price list, job-card fields, one staff contact per counter. Samsung warranty jobs may have to stay in Samsung's own system; ask before promising a link.
+**The storefront:**
+1. A job is entered on a phone form and gets a job number.
+2. A customer who asks "Ready aayo?" on WhatsApp is answered from the job sheet at any hour.
+3. A price or exchange enquiry is logged and answered from the approved price list.
+4. Uncollected phones are listed for the manager every evening.
+5. On the Growth Loop, status changes (estimate, ready) are also sent automatically, inside the monthly cap.
 
-**7 days:** job form and status messages for the Pattom counter. **30 days:** enquiry follow-up, upgrade reminders, Plamoodu added, one-page replacement site.
+**The loop behind it:**
+- **Monitor Agent:** weekly owner report on what is asked for, what stalls and where people stop, from what passes through the storefront or is entered by staff.
+- **Growth & Ads Agent:** one suggested promotion a week, with ad setup guidance and budget rules.
+- **Conversion & Retention Agent:** consented follow-ups and reminders, with results fed back to the Monitor Agent.
+- **Creative & Content Loop:** four short videos a month from the client's footage, only on the Creative Loop (₹75,000).
+
+The Pilot shows one working slice of this, not the whole loop.
+
+**Stays with staff:** diagnosis, final price, warranty decisions, complaints.
+**Needs:** a WhatsApp number, price list, job-card fields, one staff contact for the counter.
+
+**7 days:** the Pilot slice: job form, "ready aayo?" answers and a logged list of price enquiries for the Pattom counter.
+**30 days:** only if they continue on the Growth Loop: automatic status messages, enquiry follow-up, upgrade reminders for customers who agreed, and a one-page replacement site.
 
 ## 6. Cost of building it
-Assumed monthly volume: 1,500 AI replies (WhatsApp "service" messages), 900 utility and 500 marketing messages. Check it after week 1.
+**Recommended: Day-7 Pilot, ₹10,000.** Cap: 300 AI replies, no paid messages. Credited in full against any tier if the client continues within 14 days; non-refundable after delivery.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300; domain for one year ₹1,000 (allowances) = ₹1,800 |
-| WhatsApp messages | 500 service after 1,000 free and 900 utility at ₹0.115; 500 marketing at ₹0.8631 = ₹593/month |
-| AI replies | 1,500 x ₹0.039 = ₹59/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,271 + 18% tax + 15% contingency = ₹1,725 |
-| 12-month running total | ₹20,705 |
-| Price to the client | ₹30,000 for 12 months (Mobile Shop CRM: job cards + WhatsApp status + upgrade reminders, 1 year) |
-| **Cash margin over 12 months** | ₹30,000 - ₹20,705 - ₹1,800 = **₹7,495**, before founder time and income tax |
+| Pilot item | Working | Amount |
+|---|---|---|
+| AI replies | 300 x ₹0.10 | ₹30.00 |
+| WhatsApp | 300 service replies, inside the 1,000 free | ₹0.00 |
+| Server | one full month | ₹999.00 |
+| GST | 18% x ₹1,029.00 | ₹185.22 |
+| **Running cost at the cap** | | **₹1,214.22** |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300, domain for one year ₹1,000 (allowances) | ₹1,800 |
+| **Pilot cash margin** | ₹10,000 - ₹1,214 - ₹1,800 | **₹6,986** |
 
-The listed price covers the running cost, but leaves only about ₹187 per founder hour in year one. **Risk:** if the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the running total becomes ₹38,933 and the result is -₹10,733. Test Malayalam replies before signing, cap monthly replies in the contract, or charge about ₹50,000. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+**If they continue: Growth Loop, ₹45,000 for 12 months** (₹35,000 more after the Pilot credit). Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages. The table is the full year, with the one-off cash counted once.
+
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 35-45 hours for the full tier |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free; 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Running cost at the caps, monthly** | ₹1,630.43 + GST | **₹1,923.91** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300, domain for one year ₹1,000 (allowances) | ₹1,800 |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,800 | **₹20,113** |
+
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹11,770 a year and the margin rises to about ₹31,430. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹62,452 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier's 1,500 AI replies fit the Growth Loop cap, but its 900 utility and 500 marketing messages do not (caps 500 and 300). Send at most two status messages per job, or bill the extra.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 Faster status replies free the counter, and follow-up recovers enquiries that go quiet.
 
-**Conservative figure:** 10 extra repair or accessory bills/month x ₹800 = ₹8,000 sales; at an assumed 40% margin, ₹3,200/month or ₹38,400/year. **Payback on ₹30,000: about 9.4 months.** At half that result (5 bills) the package does not pay back in year one, so do not promise more than the arithmetic.
+**Conservative figure:** 10 extra repair or accessory bills/month x ₹800 = ₹8,000 sales; at an assumed 40% margin, ₹3,200/month or ₹38,400/year.
 
-**Month 1 proof:** status calls per day before and after; enquiries logged; enquiries that returned and bought; phones uncollected after 7 days.
+**Payback (estimate) on the Growth Loop:** ₹45,000 / ₹3,200 = about **14.1 months**. It does **not** pay back in 12 months. Break-even needs about 12 extra bills a month.
+
+**So start with the ₹10,000 Pilot.** It is a test, not a year of service. Move to the Growth Loop only if the logged enquiries make 12 extra bills a month look realistic to the owner.
+
+**Pilot proof:** status questions per day; enquiries logged; enquiries that returned and bought; phones uncollected after 7 days.
 
 ## 8. How to pitch it
-> "Chetta, 'phone ready aayo?' enna call-inu staff samayam kalayenda, WhatsApp thanne reply kodukkum. Chodichittu poya customer-ne system thirichu vilikkum. Maasam 10 extra bill kittiyaal oru varshathinullil package cost thirichu kittum."
+**1. Ask first:** "How many people a day ask a phone's price or exchange value, say they will think about it, and leave without you having their number?"
+> "Oru divasam ethra per phone-inte vila-yo exchange-o chodichittu 'aalochikkam' ennu paranju pokunnund? Avarude number edukkaarundo?"
 
-**Ask first:** "Oru divasam ethra per 'phone ready aayo' ennu vilikkunnu?"
+**2. The storefront:** "One WhatsApp desk where a customer checks a repair or asks a price without holding up your counter."
 
-**Likely objection:** "Samsung-inu system undallo." **Answer:** "Warranty job athil thanne nilkkatte. Ithu shop-ile sales enquiry-kkum warranty illatha repair-inum aanu."
+**3. Not just a website:** "This is not just a website: agents behind it show which phones people ask about and do not buy. They then suggest what to promote, and follow up those customers on the full plan."
+
+**4. Close:** Day-7 Pilot, ₹10,000, credited in full if they continue within 14 days.
+
+**Manglish version (say it in your own words):**
+> "Chetta, 'phone ready aayo?' ennathinu WhatsApp thanne marupadi kodukkum. Ithu verum website alla; ethu phone chodichittu vaangaathe pokunnu ennu agents kaanikkum. Pinne enthu promote cheyyanam ennu parayum, full plan-il follow-up-um cheyyum. Aadyam 7 divasam cheythu kaanikkaam."
+
+**Likely objection:** "Samsung-inu system undallo." **Answer:** "Warranty job athil thanne nilkkatte. Ithu shop-ile sales enquiry-kkum warranty illaatha repair-inum aanu." (Warranty jobs stay there. This is for shop enquiries and non-warranty repairs.)
 
 Mention the website error politely: show it on your phone.
 

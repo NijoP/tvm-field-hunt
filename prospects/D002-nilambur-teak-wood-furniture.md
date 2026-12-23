@@ -1,36 +1,27 @@
 # Nilambur Teak Wood Furniture
 
 - **Stop:** D002 (segment D), **left** side of the road
-- **Category:** Furniture
+- **Industry:** Home, Furniture & Interiors ([blueprint](../playbook/industries/home-furniture-interiors.md))
+- **Ecosystem model:** Quote-to-Site-Visit Loop
 - **Where:** LMS / Corporation stretch, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Nilambur%20Teak%20Wood%20Furniture%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5080846,76.9542166)
+- [Full dossier](../businesses/D002-nilambur-teak-wood-furniture/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nilambur%20Teak%20Wood%20Furniture%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5080846,76.9542166)
+
+## Ask first
+> Oru maasam ethra enquiry varunnund, athil ethra order aakunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Wooden furniture
 
-## How this business grows
-Catalogue enquiries, quote follow-up, custom orders
+## Audit note
+Stale data: only a 2021 map entry. Confirm it still trades.
 
-## Likely blockers
-Customers visit once, compare and vanish; no follow-up
-
-## The fix
-WhatsApp catalogue with quote follow-up and delivery updates
-
-## Offer
-Showroom Follow-up Bot + catalogue page, 12 months at **Rs 35,000**
-
-## Expected outcome (estimate)
-Assumption: if 1 more order every two months at Rs 25,000: ~Rs 1,50,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Kadayil vannu nokki poya customer-ne WhatsApp follow-up vazhi thirichu konduvaraam. Oru sale mathi panam muthalaakaan.
-
-## Evidence
-Route km 1.04 after Vellayambalam. 7 m from route line. OSM location only; no web listing found for this shop, which suggests weak online visibility. No link to the Nilambur Furniture web store is confirmed.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/8747960986

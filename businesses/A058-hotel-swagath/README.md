@@ -1,19 +1,43 @@
 # Hotel Swagath
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A058, right side of the road |
-| Category | restaurant |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Type | restaurant |
 | Where | about 2.3 km from PMG Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Swagath%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5256637,76.9394778) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+- **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
+- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Dine-in and takeaway restaurant
@@ -21,34 +45,18 @@ Dine-in and takeaway restaurant
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Phone orders missed at peak hours; repeat customers not recorded
 
 Growth levers: Bulk/party orders; direct repeat orders; Google reviews
 
-## 5. The fix: WhatsApp ordering and repeat-customer agent
-WhatsApp ordering and party-enquiry bot with menu, order capture and owner alert
-
-What it needs from the owner: menu with prices, delivery or pickup rules, the business's WhatsApp number.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 30-40 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹30,000 for 12 months (Restaurant Direct: WhatsApp order bot + Google profile clean-up + monthly offer broadcast, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 6 extra direct/bulk orders a month at Rs 2,000 each: Rs 1,44,000 sales/year, ~Rs 43,000 gross at an assumed 30% margin
-
-## Opening line
-> Chetta, rush time-il miss aakunna party orders WhatsApp-il automatic aayi edukkaam. Oru maasam 6 extra order kittiyaal thanne package cost recover aakum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7351391796

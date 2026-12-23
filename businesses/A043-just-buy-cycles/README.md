@@ -1,19 +1,43 @@
 # Just Buy Cycles
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A043, left side of the road |
-| Category | bicycle shop |
+| Industry | Pet, Kids & Specialty Retail |
+| Ecosystem model | Shelf-to-Screen Loop |
+| Type | bicycle shop |
 | Where | TC 17/3285-1, opposite LIC Office, Pattom |
 | Phone | 08071639311 |
 | Website | https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home |
-| Open 25 Dec | likely |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Just%20Buy%20Cycles%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5224705,76.9407117) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ethu saadhanam aanu vegam theerunnath, ethu aanu maasangalaayi irikkunnath?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A product and service page with live availability; staff add an item with one photo.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which items sell fast, which sit for months, and what customers ask for that is not stocked.
+- **Growth & Ads:** Recommends what to stock up on, what to clear, and a small local audience to test an offer on.
+- **Creative & Content:** Scripts short product and how-to videos around the items drawing the most questions.
+- **Conversion & Retention:** Answers availability questions, takes orders and bookings, and reminds repeat buyers when it is time to reorder.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Has a website on record (https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home): pitch the agent loop, not a site.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Pet, Kids & Specialty Retail](../../playbook/industries/general-specialty-retail.md)
 
 ## 1. The business
 Showroom for high-value goods
@@ -21,34 +45,18 @@ Showroom for high-value goods
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Walk-in enquiries leave without follow-up
 
 Growth levers: Quote follow-up; service reminders
 
-## 5. The fix: WhatsApp booking and reminder agent
-Lead capture at counter with automatic WhatsApp quote and follow-up sequence
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹45,000 for 12 months (Showroom Lead Follow-up: QR lead capture + WhatsApp quotes + reminders, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 1 extra sale a month at Rs 15,000: Rs 1,80,000 sales/year, ~Rs 36,000 gross at an assumed 20% margin
-
-## Opening line
-> Vila chodichu pokunna customers-ne system thanne follow-up cheyyum. Maasam oru sale koodiyaal thanne package muthalaakum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/3898452803; https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home

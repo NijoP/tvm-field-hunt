@@ -1,36 +1,27 @@
 # Travancore Scans Pvt Ltd
 
 - **Stop:** B073 (segment B), **left** side of the road
-- **Category:** scan centre & lab
+- **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
+- **Ecosystem model:** Patient Recall Loop
 - **Where:** Oommens Building, Pazhaya Road, Medical College P.O
 - **Phone:** 0471 244 1070
-- **Website:** travancorescans.in (returned a WordPress "critical error" page when checked 24 Dec 2026)
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Scans%20Pvt%20Ltd%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519252,76.93149)
+- [Full dossier](../businesses/B073-travancore-scans-pvt-ltd/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Scans%20Pvt%20Ltd%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519252,76.93149)
+
+## Ask first
+> Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 MRI, ultrasound, ECG and lab tests; insurance and pre-employment checkups
 
-## How this business grows
-Restore online enquiries; shorten health-check queues; win more insurer/corporate checkups
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Website down (seen). A reviewer describes names on scrap paper and a 2-hour wait for fasting blood collection; others report MRI slots slipping about 1 hour for emergencies. Cause is our inference
-
-## The fix
-Repair site with booking form + WhatsApp token queue with fasting-first slots + automatic delay messages for MRI patients
-
-## Offer
-Scan Centre Flow Pack: website repair, WhatsApp slots/tokens, delay alerts, 1 year at **Rs 75,000**
-
-## Expected outcome (estimate)
-If 8 lost checkups/scans per month are recovered at Rs 1,500 each: ~Rs 144,000/year revenue (assumption, not measured)
-
-## Opening line
-> Sir, ningalude website ippo error kaanikkunnu, athu vazhi varunna booking pokunnundakum. Athu sheriyakki WhatsApp token koodi vechal fasting patients-inte queue kurayum.
-
-## Evidence
-Listed open 24 hours, 3.2/5 from 336 Google reviews (via listing). Two site requests to travancorescans.in returned HTTP 500. Listing pin is ~280 m off the route line on the left, so a short detour. Ask reception for the manager; owner presence on Christmas not known.
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://cghshospitals.com/facility/travancore-scans-pvt-ltd-2930; https://travancorescans.in

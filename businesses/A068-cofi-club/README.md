@@ -14,6 +14,28 @@
 | Priority | 5/5 |
 | Confidence | partly verified; games and hours conflict between sources |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cofi%20Club%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5275555,76.9388504) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "Which weekday evening has the most empty tables, and how many birthday or group bookings did you get last week?"
+  - Manglish (say it in your own words): "Weekday-il ettavum kooduthal table ozhinju kidakkunnath ethu vaikunneram aanu? Kazhinja aazhcha ethra birthday, group booking kitti?"
+- **Storefront:** A booking page and WhatsApp number for tables, birthdays and groups, with the menu and a pre-order option. Staff update free tables, today's menu and correct opening hours. Game slots are added only if the tables exist.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): tracks bookings by day and hour, shows empty weekday slots, and counts which dishes groups pre-order, such as Chicken Escalope against pasta or steaks.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which weekday slot or birthday package to promote, and whether to test a small ad to nearby groups. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video for the cafe's Instagram, for example a Chicken Escalope being plated or a birthday table being set, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up group enquiries that did not confirm and, with consent, messages last year's birthday guests, then reports who booked.
+- **Key risk:**
+  - Billiards, snooker and foosball appear in map tags but not on review pages. Check before offering slot booking.
+  - Listed hours conflict (12:00-22:30 and 11:00-22:00), and 25 Dec hours are not confirmed.
+  - Reviews mention slow service and inconsistent food. More bookings will not fix that.
+  - Whether the owner is on site is not known; ask.
+  - Payback is about 10 months, so there is little slack if bookings are fewer.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 9.9 months, and table and birthday booking is the visible gap.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 First-floor air-conditioned cafe selling coffee, mojitos, burgers, pasta, steaks, fish and chips and its most praised dish, Chicken Escalope.
@@ -54,49 +76,75 @@ Main costs: rent, kitchen and service wages, imported-style ingredients, power f
 - Regulars are not contacted again.
 
 ## 5. The fix: an autonomous AI system
-**Cofi Club Host.**
+**Cofi Club Host**: a working storefront with a four-agent loop behind it.**
 
+**The storefront:**
 1. A customer messages for a table, a birthday or, if tables exist, a game slot.
-2. The agent asks date, time, group size and food preference, checks the slot sheet and confirms.
+2. The storefront asks date, time, group size and food preference, checks the slot sheet and confirms.
 3. It offers a pre-order so the kitchen can start early, and reminds the guest the same day.
-4. After the visit it asks for a rating. Complaints reach the manager at once; every guest gets the same Google link.
-5. On quiet weekdays it sends an offer the manager has approved, only to guests who opted in.
+4. After the visit every guest gets the same feedback question and the same Google review link.
 
-**Stays with staff:** cooking, service, compensation and final say on large groups. **Needs:** table and game capacity, menu, birthday packages, WhatsApp number, Google profile access.
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
-**7 days:** booking bot and corrected hours. **30 days:** pre-orders, birthday reminders, feedback alerts and one weekday offer.
+**Stays with staff:** cooking, service, compensation and final say on large groups.
+**Needs:** table and game capacity, menu, birthday packages, WhatsApp number, Google profile access.
+
+**7 days:** table and birthday booking live, and corrected hours on Google.
+**30 days:** pre-orders and the weekly owner report running. Birthday messages and weekday offers start only on the Growth Loop.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 900 bot replies, 150 confirmations (utility), 500 broadcasts (marketing), 900 AI calls.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 30-40 hours + 2 a month support |
+| Build effort | founder's own time, not costed in cash | 30-40 hours + 2 a month support |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
 | One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (0 replies above 1,000 free + 150 utility) x ₹0.115 + 500 x ₹0.8631, + GST | ₹530 |
-| AI model, monthly | 900 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹259 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,225** |
-| **12-month total cash cost** | | **₹15,497** |
-| Price to the client | Cafe Repeat: WhatsApp booking + loyalty broadcast + Google profile, 1 year | ₹30,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹14,503** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹25,342, margin ₹4,658 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹800 | **₹8,150** |
 
-The price covers the running cost in the base case, but if every reply needs the larger model almost nothing is left. Keep the small model as default and cap broadcasts. The base case pays only about ₹246 per hour of founder time, so ₹39,000 would be a healthier price (it pays about ₹400 an hour). The price is treated as excluding any GST the founder must charge. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹19,466. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier's 900 bot replies and 150 confirmations a month fit inside these caps. Its 500 broadcasts are not in this tier.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 It fills weekday tables and lets the kitchen start before the group arrives, which addresses the wait complaint.
 
-Conservative case, all assumptions: 6 extra group bills a month x ₹1,200 x 12 = ₹86,400 in sales. At an assumed 35% contribution margin (cafe assumption) that is ₹30,240 a year. Payback is about 11.9 months against ₹30,000. Break-even inside the year needs about 6 extra group bills a month.
+**Conservative case, all assumptions:** 6 extra group bills a month x ₹1,200 x 12 = ₹86,400 in sales. At an assumed 35% contribution margin (cafe assumption) that is ₹30,240 a year, or ₹2,520 a month.
 
-**Measure in month 1:** bookings by weekday, group bills, complaints caught privately, and reply time.
+**Payback (estimate):** ₹25,000 / ₹2,520 = about **9.9 months**. Break-even inside the year needs about 5 extra group bills a month.
+
+**Measure in month 1:** bookings by weekday, group bills, complaints reported, and reply time.
 
 ## 8. How to pitch it
-> Weekday evening-il ozhinja table-ukal niraykkaan group-um birthday booking-um WhatsApp-il thanne confirm cheyyaam. Food nerathe pre-order cheythaal customer wait cheyyenda, ningalkku table vegam free aakum.
+**1. Ask first:** "Which weekday evening has the most empty tables, and how many birthday or group bookings did you get last week?"
+> "Weekday-il ettavum kooduthal table ozhinju kidakkunnath ethu vaikunneram aanu? Kazhinja aazhcha ethra birthday, group booking kitti?"
 
-**First question:** "Ettavum ozhinja divasavum samayavum ethaanu?" (Which day and hour is emptiest?)
+**2. The storefront:** "Table, birthday and group bookings confirmed on WhatsApp, with food pre-ordered before the group arrives."
 
-**Likely objection:** "Instagram-il message varunnundu, athu mathi." Answer: good, keep it. We put the WhatsApp link there so a message becomes a confirmed table with a reminder, without anyone typing.
+**3. Not just a website:** "This is not just a booking page: the Monitor Agent behind it tells you every week which evenings are empty and which enquiries did not book. When you are ready, the other agents use that to suggest what to promote, plan the Reels and bring birthday groups back."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months.
+
+**Manglish version (say it in your own words):**
+> "Table-um birthday booking-um WhatsApp-il confirm aakum, food nerathe pre-order cheyyaam. Ithu verum booking page alla; ethu vaikunneram ozhivaanu, ethra enquiry booking aayilla ennu aazhcha thorum report kittum. Pinne venamenkil promotion, Reels, birthday follow-up okke cherkkaam."
+
+**Likely objection:** "Instagram-il message varunnundu, athu mathi." **Answer:** "Nallathu, athu thudaratte. Avide ee link idaam, appol message confirmed table aakum, aarum type cheyyenda." (Keep Instagram. We put the link there, so a message becomes a confirmed table.)
 
 ## Sources
 - https://wanderlog.com/place/details/1280137/cofi-club : address, phone, hours, rating, stay length, review themes

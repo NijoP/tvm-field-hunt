@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | mostly verified for Aryaas Park; link to "Hotel Aryaas" not confirmed |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aryaas%20/%20Aryaas%20Park%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4882562,76.9503367) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** At lunch, when the ordinary section is full, how many people look at the crowd and leave, and which dishes could you have packed for them quickly?
+
+*Manglish (say it in your own words):* "Uchakku ordinary section full aakumbol, crowd kandu thirichu pokunnavar ethra per undaakum? Avarkku pettennu pack cheythu kodukkaan pattunna items ethokkeyaanu?"
+
+**Storefront:** A parcel and group-booking page, opened from a QR code or a WhatsApp link, showing only what is available at that hour (for example, no meals at night). A train passenger picks items and a pickup time; a group gives headcount and arrival time. Staff update the menu by time of day, packing times and sold-out items.
+
+**Agent loop:**
+- **Monitor:** counts parcel pre-orders, group enquiries and cancellations by hour, so the owner sees when the lunch rush turns people away and which quick items move.
+- **Growth & Ads (Growth Loop and above):** suggests what to push and when, for example quick parcels before the lunch rush or group meals in Sabarimala season, with an audience and a small test budget the owner approves.
+- **Creative & Content (Creative Loop only):** turns that into a short video plan, for example "order before your train, collect it packed", filmed by staff at the packing counter.
+- **Conversion & Retention (Growth Loop and above):** follows up group enquiries that did not confirm and invites past group organisers, with their consent, to book again.
+
+**Key risk:** Three similar names stand within about 65 m, so confirm you are in Aryaas Park before pitching. The owner and registered company were not found. Margin is thin at this price: keep replies and messages inside the caps, because the volume first assumed for this restaurant (2,500 replies a month) is above the Foundation cap.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: two extra group orders a month would recover it in about 10 months on the dossier's cautious estimate, and the higher tiers would not pay back on that figure alone.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Aryaas Park is a busy vegetarian restaurant near the railway station and KSRTC bus stand. It serves South Indian, North Indian and Chinese-style dishes.
@@ -61,54 +84,67 @@ Main costs are likely provisions, a large kitchen and service team, prime-locati
 - With thousands of diners, few can be contacted again.
 
 ## 5. The fix: an autonomous AI system
-**Train-Time Parcel & Group Desk** (sold as: Full Table Pack: WhatsApp ordering + review QR + Google Business Profile, 12 months)
+**Train-Time Parcel & Group Desk: a storefront with the four-agent loop behind it**
 
-1. A traveller scans a QR code or messages before arriving.
-2. The system asks for items, number of people and pickup or train time.
-3. It shows only what is available then, for example no meals at night.
-4. It totals the bill and sends the restaurant's UPI details.
-5. Staff accept; the system shows a timed packing slip and tells the customer when it is ready.
-6. For groups, it collects numbers and arrival time so tables can be planned.
-7. It asks diners for an honest review afterwards.
+1. **Storefront:** a traveller scans a QR code or messages before arriving, and gives items, number of people and pickup or train time.
+2. It shows only what is available then, totals the bill and sends the restaurant's UPI details.
+3. Staff accept; the system shows a timed packing slip and tells the customer when it is ready. For groups, it collects numbers and arrival time so tables can be planned.
+4. Every diner gets the same honest-review link afterwards.
+5. **Monitor Agent:** each week the owner sees parcels and groups by hour, slow items, and orders not accepted in time.
+6. **Added with Growth Loop:** weekly advice on what to promote, and follow-up of group enquiries. **Added with Creative Loop:** four short videos a month from footage the staff shoot.
 
 **Stays with staff:** accepting orders, payment checks, seating, food and complaints.
 
 **Needs:** menu by time of day, packing times, group rules, a WhatsApp number and a counter phone.
 
-**First 7 days:** parcel pre-orders for ten quick items. **By 30 days:** group bookings, a menu by time, review QR and a daily order report.
+**First 7 days:** parcel pre-orders for ten quick items.
+
+**By 30 days:** group bookings, a menu by time of day, one review QR for all diners, and the weekly owner report.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 30-40 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM, counter and table QR cards ₹1,500. Total ₹1,500 |
-| WhatsApp replies, monthly | 2,500; first 1,000 free, rest x ₹0.115 = ₹172 |
-| WhatsApp utility, monthly | 500 x ₹0.115 = ₹58 |
-| WhatsApp marketing, monthly | 300 x ₹0.8631 = ₹259 |
-| AI model, monthly | 2,500 x ₹0.167 = ₹418 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,727 |
-| 12-month running total | ₹20,724; with one-off outlay ₹22,224 |
-| Price to the client | ₹30,000 for 12 months |
-| Cash margin over 12 months | ₹7,776, before founder's time and income tax |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹40,953, **above the price**: set a monthly reply cap, or charge about ₹54,000. At double the message volume the year would cost ₹36,690, also above the price. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 30-40 hours |
+| One-off cash | SIM, counter and table QR cards | ₹1,500 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,500, before the founder's time and tax | **₹7,450** |
+
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹18,766. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge. Bill WhatsApp in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
 
 ## 7. How it helps and grows the business
 The gain is serving hurried travellers without using a table, and preparing for groups.
 
-- **Conservative figure:** 2 extra group orders a month x ₹3,000 x 12 = ₹72,000 in sales. At an assumed 40% contribution, that is ₹28,800.
-- **Payback:** just short of recovering ₹30,000. Break-even needs 25 group orders a year.
-- **Parcels could close the gap:** only 2 extra ₹150 parcels a day x 360 days = ₹1,08,000 in sales. This is an assumption to test, not a promise.
+- **Conservative figure:** 2 extra group orders a month x ₹3,000 x 12 = ₹72,000 in sales. At an assumed 40% contribution, that is ₹28,800 a year, or ₹2,400 a month.
+- **Payback (estimate):** ₹25,000 / ₹2,400 = about **10.4 months**. Break-even needs 21 group orders a year.
+- **Parcels are extra and not counted:** 2 more ₹150 parcels a day x 360 days would be ₹1,08,000 in sales. This is an assumption to test, not a promise.
 
 **Measure in month 1:** parcel pre-orders, group enquiries, average value, orders accepted on time and cancellations.
 
 ## 8. How to pitch it
-> Sir, train pidikkaan thirakkil varunnavar crowd kandu thirichu pokaathirikkaan oru vazhi undu. Avar WhatsApp-il parcel order cheyyum, ethumbol ready aayirikkum, table-um venda. Group varunnundenkil munpe ariyaam.
+1. **Ask first:** "At lunch, when the ordinary section is full, how many people look at the crowd and leave, and which dishes could you have packed for them quickly?"
+2. **Storefront:** "A parcel and group page on WhatsApp: the passenger orders before arriving, and your staff accept and pack."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows you each week which hours and items lose customers. When you are ready, the other agents advise what to promote, plan the videos and follow up group enquiries."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Lunch time-il crowd kandu thirichu pokunnavar oru divasam ethra per undaakum?" (How many people leave at lunch because of the crowd?)
+**Manglish version (say it in your own words).** Start with: "Uchakku ordinary section full aakumbol, crowd kandu thirichu pokunnavar ethra per undaakum? Avarkku pettennu pack cheythu kodukkaan pattunna items ethokkeyaanu?" Then:
 
-**Likely objection:** "We are busy enough already." **Answer:** "That is why we start with parcels. They bring sales without needing a seat, and you can switch it off in the rush."
+> "Sir, train pidikkaan thirakkil varunnavar WhatsApp-il munpe parcel order cheyyum, ethumbol ready aayirikkum, table-um venda. Ithu verum website alla: ethu samayathu, ethu item-il customer nashtamaakunnu ennu aazhcha thorum report kittum. Pinneedu ads, Reels, follow-up agents koode cherkkaam. Foundation oru varshathekku ₹25,000 aanu."
+
+**Likely objection:** "We are busy enough already."
+
+**Answer:** "That is why we start with parcels. They bring sales without needing a seat, and you can switch it off in the rush."
 
 ## Sources
 - https://wanderlog.com/place/details/1483881 : address, phone, hours, rating, dated reviews

@@ -1,19 +1,43 @@
 # Paul's Creamery
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C116, right side of the road |
-| Category | cafe |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Type | cafe |
 | Where | PMG TTC Road |
 | Phone | +91 7594921545 |
 | Website | https://paulscreamery.com/ |
-| Open 25 Dec | likely |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paul%27s%20Creamery%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519328,76.95991) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+- **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
+- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Has a website on record (https://paulscreamery.com/): pitch the agent loop, not a site.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Ice cream outlet
@@ -21,34 +45,18 @@ Ice cream outlet
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 no loyalty record; Instagram enquiries answered late; weekday gaps
 
 Growth levers: evening footfall, birthdays and groups, repeat visits
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp loyalty and group-booking bot with Instagram DM capture
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹30,000 for 12 months (Cafe Repeat Annual: loyalty + group booking bot + Google profile) |
-
-## 7. How it helps and grows the business (estimate)
-if 10 extra group/repeat bills/month at Rs 500 each: ~Rs 60,000/year in revenue, not profit
-
-## Opening line
-> Birthday, group booking enquiry Instagram-il vannal udane reply pokum. Paul's Creamery-nu oru booking polum miss aavilla.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7469356467 ; https://paulscreamery.com/

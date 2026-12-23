@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | mostly verified from its own site and booking sites |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Safire%20Residency%2C%20Thiruvananthapuram) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** When a guest comes back a second time, do they call you directly or book through the app again, and how many room-nights a month go that way?
+
+*Manglish (say it in your own words):* "Thirichu varunna guests direct aayi vilikkumo, atho app-il thanne book cheyyumo? Maasam ethra room-night angane pokunnu?"
+
+**Storefront:** Keep the live website and booking page; do not sell a new site. Add a WhatsApp desk that gives room type, today's price and every charge, then sends the guest to the existing booking page or the front desk. Staff update daily rates, availability and one approved set of house rules.
+
+**Agent loop:**
+- **Monitor:** tracks enquiries by hour, room types that stay empty, questions about charges, and how many repeat guests book direct.
+- **Growth & Ads:** suggests which nights and room types to promote, for example AC or deluxe rooms in the Sabarimala and exam periods, with an audience and a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as a room walk-through or how the 24-hour stay rule helps a train passenger.
+- **Conversion & Retention:** follows up unanswered enquiries, warns the desk about late arrivals and, with consent, invites past guests to book direct next time.
+
+**Key risk:** It already has a live website with online booking: pitch the agent loop, not a site. A Managing Director is mentioned on the site but not named, and nobody knows if they are on site. Linking to the booking software would be a custom integration (Scale). The case depends on moving repeat guests to direct booking. House rules on child charges conflict and must be settled first.
+
+**Starting offer:** **Growth Loop, ₹45,000 for 12 months** (caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages a month). Why: the storefront already exists, so the value is in follow-up and repeat guests, and the dossier's estimate recovers the price in about 7 months.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 A small rooms-only hotel about 0.4 km from Thiruvananthapuram Central station. **It has its own website and booking page**, contrary to earlier notes.
@@ -60,39 +83,44 @@ No public figures or filing found.
 - Regular guests rebook through an app because nobody offers a direct route.
 
 ## 5. The fix: an autonomous AI system
-**Name: Direct Desk**
+**Direct Desk: the existing site as storefront, with the four-agent loop behind it**
 
-1. A guest messages at any hour. The assistant gives room types, AC or non-AC, today's price and the full rules, including every extra charge.
-2. It takes dates and arrival time, then checks the desk's availability sheet or asks the desk.
-3. It sends a UPI link and a confirmation that repeats room type and total payable.
-4. On arrival day it asks for the train time and warns the desk about late arrivals.
-5. It passes complaints such as smoke or missing blankets to the desk at once.
-6. After checkout it sends everyone the review link and an offer to book direct next time.
+1. **Storefront:** the current website and booking page stay. A guest messages at any hour and gets room types, AC or non-AC, today's price and the full rules, including every extra charge.
+2. It takes dates and arrival time, checks the desk's availability sheet or asks the desk, then sends a UPI link and a confirmation that repeats room type and total payable.
+3. **Monitor Agent:** a weekly report of enquiries by hour, empty room types, charge questions and direct bookings. Complaints such as smoke or missing blankets go to the desk at once.
+4. **Growth & Ads Agent:** weekly advice on which nights and rooms to promote, and help setting up ads in the hotel's own account.
+5. **Conversion & Retention Agent:** asks for the train time on arrival day, follows up open enquiries, and after checkout sends every guest the review link and an offer to book direct next time.
+6. **Added with Creative Loop:** four short videos a month from footage the staff shoot.
 
 **Stays with staff:** prices, ID checks, fines, refunds, room allocation.
+
 **Needs:** daily rates and availability, one approved set of rules, website access. Linking to the existing booking software is not included.
-**First 7 days:** WhatsApp replies with clear charges; dead link removed.
-**By day 30:** advance payments, late-arrival alerts, repeat-guest offer.
+
+**First 7 days:** WhatsApp replies with clear charges; dead booking link removed.
+
+**By 30 days:** advance payments, late-arrival alerts, repeat-guest offer, and the first weekly reports and promotion advice.
 
 ## 6. Cost of building it
-The hotel already has a site and booking page, so the package should improve them, not replace them.
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages a month.
 
-Volume assumed per month: 1,500 bot replies (service messages), 300 utility templates, 200 marketing templates.
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 35-45 hours |
+| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500 (allowances, not quotes) | ₹1,700 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹58 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹259 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,630 x 18% | ₹293 |
+| **Monthly running cost at the caps** | | **₹1,924** |
+| **12-month running total** | ₹1,924 x 12, before rounding | **₹23,087** |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,700, before the founder's time and tax | **₹20,213** |
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,500 - 1,000 free) x ₹0.115 + 300 x ₹0.115 + 200 x ₹0.8631] + 18% GST assumed = ₹312 |
-| AI model, monthly | 1,500 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹76 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,295** |
-| **12-month total, including one-off** | **₹17,241** |
-| Price to the client | **₹45,000** for 12 months |
-| **Cash margin over 12 months** | **₹27,759** before your time and taxes |
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹31,530. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹62,452, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,520 a month and the margin becomes ₹10,425. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge. Bill WhatsApp in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
 
 ## 7. How it helps and grows the business
 **Mechanism:** some app guests move to direct booking, and clear charges reduce disputes.
@@ -102,16 +130,23 @@ The price covers the running cost. Test Malayalam quality first: if replies need
 - 20 nights a month moved from apps x ₹1,000 x 15% = ₹3,000 commission saved.
 - Together ₹6,750 a month, or **₹81,000 a year**. Night counts and running cost are assumptions.
 
-**Payback:** ₹45,000 / ₹6,750 = about **6.7 months**. With extra nights alone it takes the full 12 months, so the case depends on shifting repeat guests.
+**Payback (estimate):** ₹45,000 / ₹6,750 = about **6.7 months**. With extra nights alone it takes the full 12 months, so the case depends on shifting repeat guests. If few guests return, start with the ₹10,000 Pilot.
 
 **Prove it in month 1:** direct bookings, share of repeat guests booking direct, charge disputes, late-night enquiries answered.
 
 ## 8. How to pitch it
-> "Sir, thaazhnna rate-il ithrayum nalla cleanliness score ulla hotel ivide kuravaanu. Pakshe thirichu varunna guest-um app vazhi book cheythaal commission pokum. Avare WhatsApp-il direct aakkaam. Maasam irupathu night maariyaal thanne moovaayiram roopa ningalkku."
+1. **Ask first:** "When a guest comes back a second time, do they call you directly or book through the app again, and how many room-nights a month go that way?"
+2. **Storefront:** "Your website and booking page stay; we add a WhatsApp desk that answers with today's price and every charge, and sends the guest to that page."
+3. **Not just a website:** "This is not another website: one agent watches which enquiries and nights are lost, and another follows up and invites past guests to book direct. A third advises which nights to promote, and short videos can be added later."
+4. **Close:** "Growth Loop, ₹45,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Thirichu varunna guests direct aayi vilikkumo, atho app-il thanne book cheyyumo?"
+**Manglish version (say it in your own words).** Start with: "Thirichu varunna guests direct aayi vilikkumo, atho app-il thanne book cheyyumo? Maasam ethra room-night angane pokunnu?" Then:
 
-**Likely objection:** "Njangalkku website-um online booking-um undu." **Answer:** "Undu, athu maattunnilla. Guest-inte chodyathinu raathriyum marupadi kodukkaanum, aa page-ilekku ethikkaanumaanu ithu."
+> "Sir, website-um booking-um ningalkku undu, athu maattunnilla. Thirichu varunna guest-um app vazhi book cheythaal commission pokum. Raathriyum WhatsApp-il marupadi kodukkaam, pazhaya guests-ne direct aayi vilikkaam, ethu room ozhinju kidakkunnu ennum ethu divasam promote cheyyanam ennum agents parayum. Growth Loop oru varshathekku ₹45,000."
+
+**Likely objection:** "Njangalkku website-um online booking-um undu. (We already have a website and online booking.)"
+
+**Answer:** "Yes, and we do not change it. This answers the guest at night and brings them to that page."
 
 Raise the ₹1,350 reviews only after they show interest, as a question.
 

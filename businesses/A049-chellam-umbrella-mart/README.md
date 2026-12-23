@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chellam%20Umbrella%20Mart%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5238479,76.939873) |
+| Industry | Home, Furniture & Interiors |
+| Ecosystem model | Quote-to-Site-Visit Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "In a week, how many people try a mattress, say they will think about it, and never hear from the shop again?"
+  - Manglish (say it in your own words): "Aazhchayil ethra per mattress try cheythittu 'aalochikkam' ennu paranju pokunnund? Avare pinne aarenkilum vilikkaarundo?"
+- **Storefront:** Chellam's own catalogue page with WhatsApp, covering the mattresses on display, pillows, umbrellas and bags, and a "book a visit" option. Staff update prices, what is on display and umbrella stock. The Duroflex store page stays as it is.
+- **Agent loop:**
+  - **Monitor** (included in Growth Loop): tracks which mattress people ask about, such as LiveIn or Back Magic Pro, where they stop, and which umbrella stock is not moving before the season ends.
+  - **Growth & Ads** (included in Growth Loop): suggests what to promote and when, such as umbrellas before the monsoon and school reopening, with budget rules. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as comparing two mattresses in the hub, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Conversion & Retention** (included in Growth Loop): follows up on day 2 and day 6 with visitors who agreed, and sends one umbrella offer in May to customers who opted in.
+- **Key risk:**
+  - Margin: the old ₹30,000 offer only broke even at assumed volumes. Sell with message caps.
+  - The ₹45,000 Growth Loop takes about 18.8 months to pay back on the dossier's assumptions.
+  - Duroflex's agreement is needed if its name, prices or offers are used.
+  - The 4.8 rating from 347 reviews belongs to the Duroflex hub, not the umbrella counter.
+  - 25 Dec opening is not confirmed. The Pazhavangadi shop of the same name may have different owners.
+- **Starting offer:** **Day-7 Pilot, ₹10,000** (300 AI replies, no paid messages), credited in full against a tier if they continue within 14 days. The reason: the assigned Growth Loop at ₹45,000 does not pay back within 12 months on the dossier's own figures, so count the undecided visitors first.
+- **Blueprint:** [Home, Furniture & Interiors](../../playbook/industries/home-furniture-interiors.md)
 
 ## 1. The business
 An umbrella and bag shop that also hosts a Duroflex Experience Hub.
@@ -56,55 +78,90 @@ Main costs are likely stock, rent, staff and unsold seasonal stock. Margin proba
 - Past umbrella buyers are not on any contact list, so each monsoon starts from zero.
 
 ## 5. The fix: an autonomous AI system
-**Name: Chellam Follow-up Assistant**
+**Chellam Follow-up Assistant**: a working storefront with a four-agent loop behind it.**
 
+**The storefront:**
 1. A visitor scans a QR code at the mattress display and agrees to WhatsApp messages.
-2. The assistant asks size, budget and firmness, then sends the matching models at prices the shop has approved.
-3. It follows up on day 2 and day 6, answers questions, and offers a time to visit.
+2. The storefront asks size, budget and firmness, then shows the matching models at prices the shop has approved.
+3. The shop gets a daily list of undecided visitors to call.
 4. When someone is ready to buy, it alerts the shop with a short summary.
-5. In May it sends one umbrella offer to customers who opted in.
+5. On the Growth Loop, the day 2 and day 6 follow-ups and the May umbrella offer go out automatically, inside the monthly cap.
+
+**The loop behind it:**
+- **Monitor Agent:** weekly owner report on what is asked for, what stalls and where people stop, from what passes through the storefront or is entered by staff.
+- **Growth & Ads Agent:** one suggested promotion a week, with ad setup guidance and budget rules.
+- **Conversion & Retention Agent:** consented follow-ups and reminders, with results fed back to the Monitor Agent.
+- **Creative & Content Loop:** four short videos a month from the client's footage, only on the Creative Loop (₹75,000).
+
+The Pilot shows one working slice of this, not the whole loop.
 
 **Stays with staff:** discounts, stock confirmation, payment, delivery, complaints.
 **Needs:** price list, a WhatsApp number, and Duroflex's agreement if its name or offers are used.
-**First 7 days:** QR capture and one automatic follow-up for mattress enquiries.
-**By 30 days:** full catalogue answers, umbrella customer list, weekly summary to the owner.
+
+**7 days:** the Pilot slice: QR capture, matching quotes on WhatsApp and the daily call-back list for mattress enquiries.
+**30 days:** only if they continue on the Growth Loop: automatic follow-ups, full catalogue answers, an umbrella customer list and the weekly owner report.
 
 ## 6. Cost of building it
+**Recommended: Day-7 Pilot, ₹10,000.** Cap: 300 AI replies, no paid messages. Credited in full against any tier if the client continues within 14 days; non-refundable after delivery.
+
+| Pilot item | Working | Amount |
+|---|---|---|
+| AI replies | 300 x ₹0.10 | ₹30.00 |
+| WhatsApp | 300 service replies, inside the 1,000 free | ₹0.00 |
+| Server | one full month | ₹999.00 |
+| GST | 18% x ₹1,029.00 | ₹185.22 |
+| **Running cost at the cap** | | **₹1,214.22** |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| **Pilot cash margin** | ₹10,000 - ₹1,214 - ₹1,000 | **₹7,786** |
+
+**If they continue: Growth Loop, ₹45,000 for 12 months** (₹35,000 more after the Pilot credit). Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages. The table is the full year, with the one-off cash counted once.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 40-50 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 400 replies x ₹1.49 | ₹594 |
-| WhatsApp marketing messages, monthly | 500 x ₹0.8631 | ₹432 |
-| WhatsApp utility messages, monthly | 150 x ₹0.115 | ₹17 |
-| WhatsApp service replies, monthly | 600 sent, first 1,000 free, then ₹0.115 | ₹0 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹2,042 x 18% | ₹368 |
-| **Monthly running cost** | | **₹2,409** |
-| **12-month running total, with one-off cash** | ₹2,409 x 12 + ₹1,000 | **₹29,913** |
-| Price to the client | from the batch file | ₹30,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **₹87** |
+| Build effort | founder's own time, not costed in cash | 40-50 hours for the full tier |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free; 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Running cost at the caps, monthly** | ₹1,630.43 + GST | **₹1,923.91** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000 | **₹20,913** |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹21,921, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹18,596.
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹11,770 a year and the margin rises to about ₹32,230. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹62,452 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
 
-The listed ₹30,000 barely covers running costs, leaving almost nothing for 40-50 hours of work. Suggested price: ₹45,000, or keep ₹30,000 only with a shared server and the cheaper model.
+The dossier's 400 AI replies and 150 utility messages a month fit inside the Growth Loop caps, but its 500 marketing messages exceed the 300 cap. Keep to 300, or bill the extra.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from mattress shoppers who leave undecided and are reminded while still choosing.
 
-- Conservative case: 1 extra mattress a month x ₹12,000 = ₹1,44,000 a year in sales.
-- At an assumed 20% margin that is ₹2,400 a month, or ₹28,800 a year.
-- **Payback at ₹30,000: about 12.5 months**, so this case alone does not repay the fee within the year. It takes 13 extra mattresses. Umbrella sales would be on top, but are unproven.
+- **Conservative case:** 1 extra mattress a month x ₹12,000 = ₹1,44,000 a year in sales. At an assumed 20% margin that is ₹2,400 a month, or ₹28,800 a year.
+- **Payback (estimate) on the Growth Loop:** ₹45,000 / ₹2,400 = about **18.8 months**. It does **not** pay back in 12 months. It takes 19 extra mattresses in the year. Umbrella sales would be on top, but are unproven.
+- **So start with the ₹10,000 Pilot.** It is a test, not a year of service. Continue only if the count of undecided visitors makes about 19 extra sales a year look realistic to the owner.
 
-**Measure in month 1:** people who scanned, quotes sent, and purchases by those people.
+**Pilot proof:** people who scanned, quotes sent, and purchases by those people.
 
 ## 8. How to pitch it
-> "Chetta, mattress try cheythittu 'aalochikkam' ennu paranju pokunnavare WhatsApp-il nammal thanne follow-up cheyyum. Oru maasam onno rando sale koodi kittiyaal mathi. Mazhakkaalathinu munpu pazhaya customers-inu umbrella offer-um ayakkaam."
+**1. Ask first:** "In a week, how many people try a mattress, say they will think about it, and never hear from the shop again?"
+> "Aazhchayil ethra per mattress try cheythittu 'aalochikkam' ennu paranju pokunnund? Avare pinne aarenkilum vilikkaarundo?"
 
-**Ask first:** "Mattress nokkiyittu vaangathe pokunnavar aazhchayil ethra per undu?"
+**2. The storefront:** "Your own catalogue page, where a mattress visitor scans, gets the right models and prices on WhatsApp, and lands on your call-back list."
 
-**Likely objection:** "Duroflex already sends us leads."
-**Answer:** "Athu Duroflex-inte list aanu. Ithu kadayil neritt vannavarude, ningalude swantham list aanu."
+**3. Not just a website:** "This is not just an online shop: agents behind it show which mattress people try and do not buy, and which umbrellas are not moving. On the full plan they follow up those visitors and suggest what to promote."
+
+**4. Close:** Day-7 Pilot, ₹10,000, credited in full if they continue within 14 days.
+
+**Manglish version (say it in your own words):**
+> "Chetta, mattress nokki pokunnavarude list ningalude kayyil varum, model-um vila-yum WhatsApp-il pokum. Ithu verum online shop alla; ethu mattress nokkiyittu vaangunnilla, ethu umbrella nilkkunnu ennu agents kaanikkum. Full plan-il follow-up-um cheyyum. Aadyam 7 divasam cheythu kaanikkaam."
+
+**Likely objection:** "Duroflex already sends us leads." **Answer:** "Athu Duroflex-inte list aanu. Ithu kadayil neritt vannavarude, ningalude swantham list aanu." (That is Duroflex's list. This is your own list, of people who walked in.)
 
 ## Sources
 - https://stores.duroflexworld.com/mattress-shop/thiruvananthapuram/pattom/duroflex-experience-hub-in-pattom-thiruvananthapuram--7RAZio/home : address, phone, prices, 4.8 from 347 reviews, review dates

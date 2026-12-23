@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | mostly verified; Treebo link unclear |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Goodland%20Residency%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.490431,76.9540647) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** Does Treebo control your bookings now, what share is direct, and what happens to an enquiry that comes at 1 am?
+
+*Manglish (say it in your own words):* "Ippol Treebo vazhi aano booking control cheyyunnathu, direct booking ethra shathamaanam undu? Raathri oru manikku varunna enquiry-kku aaraanu marupadi kodukkunnathu?"
+
+**Storefront:** Keep the existing website and connect its request form and WhatsApp button to one booking desk that replies at once. It quotes Deluxe, Premium and Luxury rooms from a sheet and holds a room until staff confirm. The front desk updates availability and rate rules daily.
+
+**Agent loop:**
+- **Monitor:** tracks enquiries by hour, reply time, held rooms that lapse, and which of the 32 rooms by type stay empty.
+- **Growth & Ads:** suggests which nights and room types to promote, for example Premium rooms in Sabarimala season or wedding dates, with a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as the walk from the station or a look inside each room type.
+- **Conversion & Retention:** follows up unpaid holds and quiet enquiries, sends arrival messages and, with consent, invites past guests to book direct.
+
+**Key risk:** Treebo status is unclear: travel sites still use the Treebo name, so ask who controls bookings and rates before offering anything. An earlier guest complaint in the notes was not found and must not be quoted. It already has a website and WhatsApp button. Linking to a hotel booking system or channel manager is a custom integration (Scale).
+
+**Starting offer:** **Growth Loop, ₹45,000 for 12 months** (caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages a month). Why: the site and WhatsApp button exist already, so follow-up is the missing part, and the dossier's estimate recovers the price in 7 to 8 months.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 A 32-room budget hotel at Aristo Junction, within walking distance of the railway station and KSRTC terminal.
@@ -59,56 +82,71 @@ Main costs are likely staff, power, laundry, rent or loan payments, and travel-s
 - Late-night enquiries wait until someone is free.
 - Repeat guests book through travel sites because direct booking is slower.
 
-**Do not quote** the earlier note about a missing booking confirmation. It did not appear in the seven Trip.com reviews checked this time.
+An earlier note about a guest complaint was not found in the seven Trip.com reviews checked, so it has been removed.
 
 ## 5. The fix: an autonomous AI system
-**Direct Booking Night Desk** (sold as: Never-Miss Booking Desk: confirmation + enquiry bot, 12 months)
+**Direct Booking Night Desk: the existing site as storefront, with the four-agent loop behind it**
 
-1. A guest messages, or submits the website form.
-2. The system replies at once, day or night, and asks for dates, guests and room type.
-3. It checks a room sheet updated by the front desk, then quotes the approved rate.
-4. It sends payment details and holds the room for a fixed time.
-5. After staff confirm, it sends the booking, map, check-in time and ID reminder.
-6. After checkout it asks for a review and offers a direct-booking contact for next time.
+1. **Storefront:** a guest messages, or submits the website form. The system replies at once, day or night, and asks for dates, guests and room type.
+2. It checks a room sheet updated by the front desk, quotes the approved rate, sends payment details and holds the room for a fixed time.
+3. After staff confirm, it sends the booking, map, check-in time and ID reminder.
+4. **Monitor Agent:** a weekly report of enquiries by hour, reply time, lapsed holds and empty room types.
+5. **Growth & Ads Agent:** weekly advice on which nights and rooms to promote, and help setting up ads in the hotel's own account.
+6. **Conversion & Retention Agent:** follows up unpaid holds; after checkout it asks every guest for a review and offers a direct-booking contact for next time.
+7. **Added with Creative Loop:** four short videos a month from footage the staff shoot.
 
 **Stays with staff:** final room confirmation, special rates, refunds, ID checks and complaints.
 
 **Needs:** room types, daily availability, rate rules, any Treebo contract limits, a WhatsApp number and access to the form's inbox.
 
-**First 7 days:** instant replies and written confirmations, with staff approving each booking. **By 30 days:** payment follow-up, arrival messages, review requests and a direct-booking report.
+**First 7 days:** instant replies and written confirmations, with staff approving each booking.
+
+**By 30 days:** payment follow-up, arrival messages, review requests to every guest, a direct-booking report and the first promotion advice.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and front-desk QR cards ₹1,000. Total ₹1,000 |
-| WhatsApp replies, monthly | 1,500; first 1,000 free, rest x ₹0.115 = ₹58 |
-| WhatsApp utility, monthly | 1,200 x ₹0.115 = ₹138 |
-| WhatsApp marketing, monthly | 200 x ₹0.8631 = ₹173 |
-| AI model, monthly | 1,500 x ₹0.167 = ₹251 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,387 |
-| 12-month running total | ₹16,647; with one-off outlay ₹17,647 |
-| Price to the client | ₹50,000 for 12 months |
-| Cash margin over 12 months | ₹32,353, before founder's time and income tax |
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages a month.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹28,885, still below the price. Linking to a hotel booking system or channel manager is **not** included; price that separately. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 35-45 hours |
+| One-off cash | SIM and front-desk QR cards | ₹1,000 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹58 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹259 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,630 x 18% | ₹293 |
+| **Monthly running cost at the caps** | | **₹1,924** |
+| **12-month running total** | ₹1,924 x 12, before rounding | **₹23,087** |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000, before the founder's time and tax | **₹20,913** |
+
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹32,230. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹62,452, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge. Bill WhatsApp in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
 
 ## 7. How it helps and grows the business
 The gain is winning direct enquiries that now go cold, especially at night.
 
-- **Conservative figure:** 3 extra direct room-nights a month x ₹2,500 x 12 = ₹90,000 in sales. If 80% remains after cleaning and supplies (assumed), that is ₹72,000.
-- **Payback:** about 8-9 months against ₹50,000. Break-even is 25 extra room-nights a year.
+- **Conservative figure:** 3 extra direct room-nights a month x ₹2,500 x 12 = ₹90,000 in sales. If 80% remains after cleaning and supplies (assumed), that is ₹72,000 a year, or ₹6,000 a month.
+- **Payback (estimate):** ₹45,000 / ₹6,000 = about **7.5 months**. Break-even is 23 extra room-nights a year.
 - Count only nights that would have stayed empty. A guest moved from a travel site saves only the commission.
 
 **Measure in month 1:** enquiries by hour, reply time, direct bookings, room-nights sold and cancelled holds.
 
 ## 8. How to pitch it
-> Sir, station-inu aduthu raathri room thirayunna guest-inu udane reply kittiyaal avar vere hotel nokkilla. Ningalude WhatsApp-il 24 manikkoorum reply-um booking confirmation-um thaniye pokum. Direct booking koodiyaal commission-um laabhikkaam.
+1. **Ask first:** "Does Treebo control your bookings now, what share is direct, and what happens to an enquiry that comes at 1 am?"
+2. **Storefront:** "Your website form and WhatsApp button lead to one booking desk that replies at once, quotes from your sheet and waits for staff to confirm."
+3. **Not just a website:** "This is not another website: one agent watches when enquiries come and why they are lost, and another follows up unpaid holds and past guests. A third advises which nights to promote, and short videos can be added later."
+4. **Close:** "Growth Loop, ₹45,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Ippol Treebo vazhi aano booking control cheyyunnathu, direct booking ethra shathamaanam undu?" (Does Treebo control bookings now, and what share is direct?)
+**Manglish version (say it in your own words).** Start with: "Ippol Treebo vazhi aano booking control cheyyunnathu, direct booking ethra shathamaanam undu? Raathri oru manikku varunna enquiry-kku aaraanu marupadi kodukkunnathu?" Then:
 
-**Likely objection:** "We already have WhatsApp." **Answer:** "Yes, I saw the button. This answers it when the desk is busy or it is 1 am, and staff still approve the booking."
+> "Sir, raathri room thirayunna guest-inu udane reply kittiyaal booking kittaan saadhyatha koodum. Ningalude form-um WhatsApp-um orumichu 24 manikkoorum marupadi kodukkum, confirm cheyyunnathu staff thanne. Ithu verum website alla: ethu enquiry nashtamaayi ennu kaanikkum, follow-up cheyyum, ethu divasam promote cheyyanam ennum parayum. Growth Loop oru varshathekku ₹45,000."
+
+**Likely objection:** "We already have WhatsApp."
+
+**Answer:** "Yes, I saw the button. This answers it when the desk is busy or it is 1 am, and staff still approve the booking."
 
 ## Sources
 - http://goodlandresidency.com/ and http://goodlandresidency.com/rooms/index.html : tariff, phones, WhatsApp button

@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Salkkaram%20Idavazhi%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4994763,76.9484683) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "By 10:30 you know the day's fish. How do the office people find out before lunch, and how much fish is left when you close?"
+- Manglish: "Raavile pathara aakumbol innathe meen ethaanennu ningalkku ariyaam. Office-kaar athu engane ariyum? Adaykkumbol meen baaki varaarundo?"
+
+**Storefront:** A page showing today's meals, fish and prices, with parcel pre-orders and a pick-up time. The owner updates it with one voice note or photo each morning and sets how many of each item can be sold.
+
+**Agent loop:**
+- **Monitor:** reports parcels by item and time, which fish sells out, and what is left at closing.
+- **Growth & Ads:** suggests what to promote and when, such as parcel meals to offices on a weekday, and only when the kitchen has room.
+- **Creative & Content:** scripts a short video of the day's fish and the banana-leaf meal, filmed by the shop for its Instagram.
+- **Conversion & Retention:** follows up office groups that pre-ordered before, if they agreed. The daily menu itself goes on a free WhatsApp Channel.
+
+At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Margin: never include daily menu broadcasts in a flat fee (about ₹1.21 lakh a year for 300 people). Use a free WhatsApp Channel. No evidence of long queues; do not claim it. The office crowd will be away on 25 December, so call first. The gain holds only if the kitchen has spare capacity before 12:30. Published hours differ between directories. Reviewers say the wait is short.
+
+**Starting offer:** **Foundation Storefront, ₹25,000** for 12 months, prepaid; monthly caps 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Why: on the dossier's estimate of three extra parcels a day, ₹25,000 is repaid in about 5.1 months.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A lunch-only Kerala meals restaurant down a narrow lane off MG Road, also spelled "Salkkaram Edavazhi" and "Salkaram".
@@ -52,56 +77,77 @@ No public figures or company registration were found.
 - Fish left at closing is a real loss.
 
 ## 5. The fix: an autonomous AI system
-**Name: Innathe Meen Desk**
+**Name: Innathe Meen Desk.** The storefront is the visible layer; four agents work behind it.
 
-1. At 10 am the owner sends one voice note or photo listing the day's fish and prices.
-2. The system writes a clean menu and prepares the post for a free WhatsApp Channel and Instagram.
-3. Customers message to order; the assistant takes items, pick-up time and name.
-4. It stops taking an item when the set quantity is reached, and gives the kitchen one list by 11:45.
-5. It sends a token and a "ready" message, then a daily count of orders and leftovers.
+1. **Storefront:** at 10 am the owner sends one voice note or photo with the day's fish and prices, and the page updates. The same text is prepared for the owner to post on a **free WhatsApp Channel** and Instagram.
+2. **Orders:** a customer picks items, a pick-up time and a name. An item closes when its set quantity is reached, and the kitchen gets one list by 11:45. The customer gets a token and a "ready" message.
+3. **Monitor:** a weekly report of orders, sell-outs and leftovers.
+4. **Growth & Ads (from Growth Loop):** suggests which day and dish to promote.
+5. **Creative & Content (from Creative Loop):** scripts and edits the fish-of-the-day videos.
+6. **Conversion & Retention (from Growth Loop):** follows up office groups who agreed. Results feed the Monitor.
 
 **Stays with staff:** cooking, prices, stock limits, payment disputes.
-
 **Needs:** 10 minutes of the owner's time each morning, a WhatsApp number, parcel prices, a kitchen printer or phone.
-
-**7 days:** daily menu post and parcel orders by WhatsApp. **30 days:** stock limits, group orders, ready alerts, leftover report.
+**First 7 days:** daily menu page, a WhatsApp Channel post, and parcel pre-orders.
+**By day 30:** stock limits, group orders, ready alerts, leftover count in the weekly report.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 30-40 founder hours (estimate, not cash) |
-| One-off: SIM, QR cards, travel | ₹1,000 (assumed) |
-| Monthly: 1,200 WhatsApp service replies (1,000 free, then ₹0.115) | ₹23 |
-| Monthly: 300 utility messages x ₹0.115 | ₹34 |
-| Monthly: 0 marketing messages x ₹0.8631 | ₹0 |
-| Monthly: Claude Haiku 5.5, 1,200 replies (3,000 in + 800 out tokens each) | ₹78 |
-| Monthly: Server, $6 | ₹557 |
-| Monthly: 18% GST (assumed on all) | ₹125 |
-| **Monthly running total** | **₹817** |
-| **12-month cash cost (one-off + running)** | **₹10,804** |
-| Price to the client | ₹30,000 for 12 months (Lunch Token + Daily Menu Broadcast, 12 months) |
-| **Cash margin over 12 months** | **₹19,196** before own time and tax |
+**Recommended: Foundation Storefront, ₹25,000** for 12 months, prepaid, GST invoice.
 
-Volumes are assumed; $1 = ₹92.82. The price covers the running cost **only if the daily menu is posted on a free WhatsApp Channel or sent as a reply to people who ask.** Payment-gateway fees and ad spend are extra, paid by the client.
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
 
-**Warning on the "daily broadcast" in the batch offer:** a menu sent to each person is a marketing message. 300 people x 30 days x ₹0.8631 + GST = ₹9,166 a month. The 12-month cash cost would be ₹1,20,798, against a price of ₹30,000. Do not include it. If the owner insists, charge about ₹1,50,000 a year or bill the messages at cost.
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | SIM, QR cards, travel (assumed) | ₹1,000 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,000 | **₹17,050** |
+| **12-month cash margin** | ₹25,000 - ₹17,050 | **₹7,950**, before your time and tax |
+
+- **Build effort:** 30-40 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹19,266.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹36,733 a year, a loss of ₹11,733. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 1,200 replies a month, 200 above the cap; the extra would cost about ₹49 a month at cost plus 15%, before GST. A token and a ready message use two utility messages, so 300 covers about 150 parcels a month; beyond that show the token on the page. **The daily menu is never a paid message inside this fee.** Sent to 300 people for 30 days it would cost ₹9,166 a month with GST, so it goes on a free WhatsApp Channel.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain is parcels sold outside the seating limit.
 
-- **Conservative case:** 3 extra parcels a day x ₹180 x 26 days x 12 = ₹1,68,480 a year in sales. At an assumed 35% margin after food and packing, that is ₹58,968.
-- **Payback:** about 6 months. **Break-even:** about 1.5, so 2 extra parcels a day.
+- **Conservative estimate:** 3 extra parcels a day x ₹180 x 26 days x 12 = ₹1,68,480 a year in sales. At an assumed 35% margin after food and packing, that is ₹58,968, or ₹4,914 a month.
+- **Payback at ₹25,000, estimate:** about **5.1 months**. **Break-even:** about 1.3, so 2 extra parcels a day.
 - This only holds if the kitchen has spare capacity before 12:30.
-- **Month 1 proof:** pre-orders a day, pick-up time, fish left at closing, repeat customers.
+- **Message volume:** 3 parcels a day is about 78 a month, inside the utility cap.
+
+**Month 1 proof:** pre-orders a day, pick-up time, fish left at closing, repeat customers.
 
 ## 8. How to pitch it
-> "4.7 rating, naalaayirathil kooduthal reviews: ningalude oonu ellaavarkkum ariyaam. Pakshe innu enthu meen aanennu varunnathinu munpu ariyaan pattilla. Raavile oru voice note ayachaal menu thaniye pokum, office-kaar parcel munkootti book cheyyum."
+1. **Ask first:** "By 10:30 you know the day's fish. How do the office people find out before lunch, and how much fish is left when you close?" Then listen.
+2. **Storefront:** "Your voice note each morning becomes today's fish menu online, and people book parcels up to the limit you set."
+3. **Not just a website:** "The menu is only the front: a Monitor Agent behind it tells you each week what sold out and what was left. On a bigger package, further agents suggest what to promote, script the fish videos and follow up office groups."
+4. **Close:** "Foundation Storefront is ₹25,000 for 12 months, prepaid, with monthly message caps in writing. Unsure? A ₹10,000 Day-7 Pilot comes first and is credited in full if you continue within 14 days."
 
-**Ask first:** "Uchakku 12 manikku munpu kooduthal parcel undaakkaan kitchen-il pattumo?"
+**Say plainly what is included:** At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Ippol thanne thirakkaanu, kooduthal venda." **Answer:** "Athukondaanu parcel limit ningal vaykkunnath. Thirakkinu munpu order kittiyaal thirakku kurayum, meen baaki varilla."
+**Manglish version** (say it in your own words):
 
-Go before 11 am or after 4 pm, never at lunch.
+> "Raavile pathara aakumbol innathe meen ethaanennu ningalkku ariyaam. Office-kaar athu engane ariyum? Adaykkumbol meen baaki varaarundo?"
+>
+> "Raavile oru voice note ayachaal innathe meen menu online varum, ningal vaykkunna limit vare parcel book cheyyaam. Ithu website maathram alla: enthu theernnu, enthu baaki vannu ennu Monitor Agent aazhchathorum parayum. Valiya package-il promotion, video, office follow-up cheyyunna agents cherkkaam."
+>
+> "Foundation Storefront oru varshathekku ₹25,000, munkoor. Samshayam undenkil aadyam ₹10,000-nte Day-7 Pilot nokkaam."
+
+**Likely objection:** "Ippol thanne thirakkaanu, kooduthal venda."
+**Answer:** "Athukondaanu parcel limit ningal vaykkunnath. Thirakkinu munpe order kittiyaal kitchen-inu munkootti ariyaam."
+
+Go before 11 am or after 4 pm, never at lunch. Do not mention queues.
 
 ## Sources
 - https://wanderlog.com/place/details/2271609/salkkaram-idavazhi: rating, count, hours, phone, review themes, ₹180 meals

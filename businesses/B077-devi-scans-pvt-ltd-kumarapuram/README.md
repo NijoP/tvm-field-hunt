@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Devi%20Scans%20Pvt%20Ltd%20%28Kumarapuram%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.518329,76.92826) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "When the MRI runs late, who tells the waiting patients, and what happens to a slot that someone gives up?"
+  Manglish: "MRI late aayaal kaathirikkunna patients-ine aaraanu ariyikkunnathu? Oraal slot venda ennu paranjaal aa slot-inu enthu pattum?" (say it in your own words)
+- **Storefront:** Devi already has deviscans.com with "Book Now" and a results portal, so do not offer a site. The visible layer here is a live slot board for one MRI machine at Kumarapuram, with a page where a patient sees or changes the time. The MRI desk updates slots, delays and faults.
+- **Agent loop:**
+  - **Monitor:** tracks delays, unused MRI slots, how long complaints stay open, and busy and quiet hours. Counts only, no patient details.
+  - **Growth & Ads:** suggests which quiet slots or services, such as DEXA or home collection, to promote.
+  - **Creative & Content** (Creative Loop upgrade): short videos on how to prepare or how a delay notice works, approved by the centre. No patients shown.
+  - **Conversion & Retention:** delay messages with accept, move or cancel, waiting-list offers, and the same feedback request to every patient.
+- **Key risk:** Already has a website (deviscans.com). Pitch the agent loop, not a site. This is the head office of a chain listing about 40 locations, so the Managing Director may have to decide. The first costing assumed 3,000 replies and 4,000 utility messages a month, above this tier's caps. Listed hours conflict; call first about Christmas Day.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month), for one MRI machine at this centre. Why: delay messages and slot refilling need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 5.4 months, or 6 with overage. More branches or a link to their booking software is Scale, by appointment.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 The head office of a Kerala diagnostic chain that says it began in 1984. Its website lists about 40 locations. The earlier note that no official website exists was wrong: it is deviscans.com.
@@ -55,48 +72,67 @@ One question that replaces the estimate: "How many MRI slots a day do you have, 
 - Complaints reach Google before they reach management.
 
 ## 5. The fix: an autonomous AI system
-**Slot and Feedback Agent** for the MRI and CT desk at Kumarapuram.
+**Live slot board plus the agent loop** for one MRI machine at Kumarapuram, beside the existing website and software. Growth Loop covers steps 1, 2, 3 and 5.
 
-1. Staff enter the day's slots, or the agent reads them from the booking software if access is given.
-2. When staff mark a delay or fault, the agent messages every affected patient with the new time and a choice: accept, move or cancel.
-3. A cancelled slot is offered to the waiting list at once.
-4. When a report is ready, the patient gets a notice, not the medical result itself.
-5. Every patient is asked for feedback. Urgent complaints go to the duty manager with a timer. The Google link goes to everyone, never only to happy patients.
+1. **Storefront:** staff enter the day's slots on a simple board; patients see their time on a page.
+2. **Monitor:** a weekly report on delays, unused slots, refilled slots and open complaints.
+3. **Growth & Ads:** weekly suggestions for quiet slots and services, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short preparation videos, approved by the centre.
+5. **Conversion & Retention:** when staff mark a delay or fault, affected patients get the new time and a choice: accept, move or cancel. A cancelled slot is offered to the waiting list. When a report is ready the patient gets a notice, not the result. Every patient is asked for feedback, urgent complaints go to the duty manager with a timer, and the Google link goes to everyone. Results go back to the Monitor.
 
 **Stays with staff:** medical questions, contrast and implant safety checks, priority for emergencies, reports.
-**Needs:** the slot list, a duty-manager contact, patient consent, data-protection sign-off, vendor agreement if software is linked.
+**Needs:** the slot list, a duty-manager contact, patient consent, data-protection sign-off. Linking to their booking software needs a vendor agreement and is Scale work.
 **7 days:** manual slot board with delay messages for one MRI machine.
-**30 days:** waiting list, report-ready notices, complaint timer, monthly management report.
+**30 days:** waiting list, report-ready notices, complaint timer, first weekly reports.
 
 ## 6. Cost of building it
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 70-90 hours |
-| One-off cash | no domain needed; printing and test costs ₹1,500 (assumption) | ₹1,500 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 3,000 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹2,832 |
-| WhatsApp, monthly | 3,000 service (first 1,000 free, rest at ₹0.115), 4,000 utility at ₹0.115, 0 marketing at ₹0.8631, + 18% GST | ₹814 |
-| Monthly running total | | ₹4,825 |
-| 12-month running total | running only | ₹57,900 |
-| Total cash cost, 12 months | running + one-off | ₹59,400 |
-| Price to the client | Slot & Feedback Pack: WhatsApp slot updates, QR complaint alerts, monthly report, 1 year | ₹80,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹20,600** |
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 70-90 hours in the first costing, which also covered CT; one MRI machine should need less |
+| One-off cash | no domain needed; printing and test costs (assumption) | ₹1,500 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,500, before founder's time, travel and income tax | **₹20,413** |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹48,084. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹31,730.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹18,952. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **This client may exceed the caps.** At 3,000 replies and 4,000 utility messages, the excess is 1,000 replies (₹100 AI + ₹115 service) and 3,500 utility (₹402.50) = ₹617.50. At plus 15% that is ₹710 a month, or about ₹838 with GST, billed to the client. One MRI machine alone may stay lower; check after week 1.
+- **WhatsApp billing:** open the account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- **Reseller rates:** one WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when signing up.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-**Mechanism:** fewer patients walk out during a delay, and freed slots are refilled.
+**Mechanism:** fewer patients walk out during a delay, and freed slots are offered again.
 
-**Conservative 12-month figure (assumptions):** 3 saved MRI scans a month at ₹3,500 = **₹1,26,000 in revenue**. At an assumed 80% contribution, about ₹1,00,800.
+**ESTIMATE, 12 months (assumptions):** 3 saved MRI scans a month at ₹3,500 = **₹1,26,000 in revenue**. At an assumed 80% contribution, about ₹1,00,800 a year, or ₹8,400 a month.
 
-**Payback:** about 9 to 10 months against ₹80,000. One saved scan a week is enough to beat it.
+**Payback (estimate):** ₹45,000 / ₹8,400 = about **5.4 months**, or about 6 months if the client also pays the overage of about ₹838 a month. Break-even is about 17 saved scans in the year before overage.
 
 **Measure in month 1:** patients delayed, patients told before arrival, slots refilled, complaints closed within a day.
 
 ## 8. How to pitch it
-"Sir, 1984 muthal ulla peru aanu Devi. MRI machine delay aayaal patient ivide vannu kaathirikkunnathinu munpe thanne puthiya time WhatsApp-il ariyikkaam, ozhivaaya slot waiting list-inu kodukkaam. Slot-um rating-um randum safe aakum."
+**Ask first:** "When the MRI runs late, who tells the waiting patients, and what happens to a slot that someone gives up?"
+"MRI late aayaal kaathirikkunna patients-ine aaraanu ariyikkunnathu? Oraal slot venda ennu paranjaal aa slot-inu enthu pattum?"
 
-**Ask first:** "MRI delay aayaal ippo patient-ine aaraanu vilichu parayunnath?"
+**Storefront:** "You keep your website; we add a live slot board for one MRI machine that patients can see on the phone."
+
+**Not just a website:** "You already have a website, so I am not selling one. Behind the slot board, agents track delays and unused slots, suggest what to promote, and message the waiting patient and the waiting list."
+
+**Close:** "Growth Loop is ₹45,000 for the year, for one MRI machine. In 7 days you see delay messages working. Who should approve it?"
+
+**Manglish** (say it in your own words):
+> "Sir, website ningalkku undallo, athu maattanda. MRI delay aayaal patient-ine nerathe WhatsApp-il ariyikkaam, ozhivaaya slot waiting list-inu kodukkaam. Ethra delay, ethra slot veruthe poyi ennu aazhcha thorum report varum. Oru MRI machine-il thudangaam, oru varshathekku ₹45,000."
 
 **Likely objection:** "We already have software and a customer care team." **Answer:** "Keep both. This only covers the gap between the machine desk and the waiting patient. Try it on one MRI machine first."
 

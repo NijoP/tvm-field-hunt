@@ -14,6 +14,27 @@
 | Priority | 4/5 |
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Square%20One%20Homemade%20Treats%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5253244,76.9391254) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+- **Walk-in question:** "For a birthday design cake, how many calls does it take before the order is final, and how many customers drop off in between?"
+  - Manglish (say it in your own words): "Oru birthday design cake order final aakaan ethra thavana vilikkanam? Athinidayil ethra per vendennu vekkunnund?"
+- **Storefront:** Keep the shop's own website. Add a WhatsApp cake-order channel linked from it, taking date, size, flavour, cake message and pickup or delivery. Staff update the available cakes, lead times and daily limit, so nobody lands on an empty pre-book page.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): counts enquiries and orders by cake, from ₹45 pieces to design cakes from ₹2,350, and shows where people stop: price, date or design.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which cake to promote before which occasion, and whether to test a small ad. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video of one cake being finished, such as the Checkerboard Cake, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up unfinished design-cake enquiries and, with consent, messages before next year's birthday, then reports which customers reordered.
+- **Key risk:**
+  - It already has a website with an online shop and mobile-number login. Never say it has none; the offer is to connect and fill the gaps.
+  - The empty pre-book page and broken Christmas link were seen on 24 December 2026. Check both on your phone before mentioning them.
+  - 25 Dec opening is unknown: Friday is a normal working day here, but no holiday notice was found. This is also its busiest cake week, so keep it short.
+  - No owner's name was found; ask who decides.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 8.9 months, whereas the old ₹45,000 price did not pay back in year one.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A Pattom bakery selling homemade-style cakes, snacks, savouries, takeaway meals and condiments. Directories date it to 2004 and describe it as created by "a group of enterprising ladies". No individual owner's name was found.
@@ -59,52 +80,79 @@ Main costs are likely ingredients, kitchen wages, rent, power and packaging. Mar
 - Birthday customers are not reminded the next year.
 
 ## 5. The fix: an autonomous AI system
-**Cake Order Desk** (sold as: Bakery Pre-Order: WhatsApp cake/snack ordering + reminder for repeat birthdays, 1 year)
+**Cake Order Desk**: a working storefront with a four-agent loop behind it.**
 
-1. A customer messages the shop's WhatsApp, or scans a QR code at the counter.
-2. The system asks for date, size, flavour, message on the cake, and pickup or delivery.
+**The storefront:**
+1. A customer messages the shop's WhatsApp, taps the link on the existing website, or scans a QR code at the counter.
+2. The storefront asks for date, size, flavour, message on the cake, and pickup or delivery.
 3. It checks the shop's lead times and daily limit, then quotes from the approved price list.
 4. It sends the shop's UPI details and marks the order "awaiting confirmation".
 5. After staff confirm payment, it sends the order slip and a pickup reminder.
-6. With consent, it messages the customer before next year's birthday.
+6. After pickup every customer gets the same feedback question and the same Google review link.
+
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
 **Stays with staff:** unusual designs, allergy questions, payment checks, refunds and baking.
-
 **Needs:** price list, lead times, daily capacity, a WhatsApp number and one person to approve orders.
 
-**First 7 days:** WhatsApp ordering for the ten best-selling cakes, plus a list of website faults to fix. **By 30 days:** full cake menu, party orders, birthday reminders and a weekly order report.
+**7 days:** WhatsApp ordering for the ten best-selling cakes, plus a list of website faults to fix.
+**30 days:** full cake menu, party orders and the weekly owner report running. Birthday messages start only on the Growth Loop.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | new SIM and counter QR cards ₹1,000. Total ₹1,000 |
-| WhatsApp replies, monthly | 1,500; first 1,000 free, rest x ₹0.115 = ₹58 |
-| WhatsApp utility, monthly | 300 x ₹0.115 = ₹34 |
-| WhatsApp marketing, monthly | 400 x ₹0.8631 = ₹345 |
-| AI model, monthly | 1,500 x ₹0.167 = ₹251 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,469 |
-| 12-month running total | ₹17,626; with one-off outlay ₹18,626 |
-| Price to the client | ₹45,000 for 12 months |
-| Cash margin over 12 months | ₹26,374, before founder's time and income tax |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹29,864, still below the price. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 35-45 hours (estimate) |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
+| One-off cash | new SIM and counter QR cards (assumed) | ₹1,000 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,000 | **₹7,950** |
+
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹19,266. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier assumed 1,500 bot replies a month, 500 above this cap. That excess would be billed at about ₹146 a month (500 x (₹0.10 + ₹0.115), + 18% GST, + 15%), or paused. Its 400 marketing messages are not in this tier. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
-The gain is orders captured after hours and birthdays that return each year.
+The gain is orders captured after hours and design-cake enquiries that no longer drop off. Birthdays that return each year come with the Growth Loop, not this tier.
 
-- **Conservative figure:** 10 extra pre-orders a month x ₹800 x 12 = ₹96,000 in sales. At an assumed 35% margin, that is ₹33,600 gross profit.
-- **Payback:** this does **not** recover ₹45,000 in year one. Break-even needs about 161 extra orders a year, or 13-14 a month, at ₹280 profit each.
+- **Conservative figure:** 10 extra pre-orders a month x ₹800 x 12 = ₹96,000 in sales. At an assumed 35% margin, that is ₹33,600 gross profit a year, or ₹2,800 a month.
+- **Payback (estimate):** ₹25,000 / ₹2,800 = about **8.9 months**. Break-even needs about 90 extra orders a year, so 8 a month, at ₹280 profit each.
+- **Caution:** the 10 orders were assumed with birthday reminders included. Without them the count may be lower, so check it against the first month.
 
 **Measure in month 1:** WhatsApp orders, how many arrived outside shop hours, average value, and how many customers were new.
 
 ## 8. How to pitch it
-> Chechi, ningalude cake-inu nalla peru undu, Google-il 4.5 rating. Birthday cake order WhatsApp-il thanne full details-odu varum, shop adachaalum order miss aavilla. Adutha varsham aa birthday-kku munpe customer-ne system thanne ormippikkum.
+**1. Ask first:** "For a birthday design cake, how many calls does it take before the order is final, and how many customers drop off in between?"
+> "Oru birthday design cake order final aakaan ethra thavana vilikkanam? Athinidayil ethra per vendennu vekkunnund?"
 
-**Ask first:** "Oru divasam ethra cake order phone-il varum, athil ethra ennam miss aakum?" (How many cake orders come by phone each day, and how many are missed?)
+**2. The storefront:** "Your website stays, and cake orders come on WhatsApp with date, size, flavour and message already filled in."
 
-**Likely objection:** "We already have a website." **Answer:** "Yes, and we keep it. Today its pre-book page shows no items. WhatsApp takes the order while the site is put right." Check the page on your phone just before saying this. Use "Chechi" only if it suits the person you meet.
+**3. Not just a website:** "This is not just another online shop: the Monitor Agent behind it tells you every week which cakes are asked for, which are not ordered, and where people drop off. When you are ready, the other agents use that to suggest promotions, plan the Reels and remind birthday customers who agreed."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months.
+
+**Manglish version (say it in your own words):**
+> "Chechi, website avide thanne nilkkatte. Cake order WhatsApp-il full details-odu varum, shop adachaalum enquiry nashtamaakilla. Ithu verum online shop alla; ethu cake chodikkunnu, evide vechu customer nirthunnu ennu aazhcha thorum report kittum. Pinne venamenkil promotion, Reels, birthday reminder okke cherkkaam."
+
+**Likely objection:** "We already have a website." **Answer:** "Yes, and we keep it. When I checked on 24 December its pre-book page showed no items. WhatsApp takes the order while the site is put right." Check the page on your phone just before saying this.
+
+Use "Chechi" only if it suits the person you meet.
 
 ## Sources
 - https://squareonetreats.com/contactus : address, phones, hours

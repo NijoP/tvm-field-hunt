@@ -1,19 +1,43 @@
 # Lens & Frames Opticians
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | D037, right side of the road |
-| Category | Optician |
+| Industry | Jewellery, Footwear, Opticians & Accessories |
+| Ecosystem model | Catalogue-to-Occasion Loop |
+| Type | Optician |
 | Where | GPO Lane, Pulimoodu Junction |
 | Phone | +91 98464 23471 |
 | Website | https://lensandframes.com |
-| Open 25 Dec | likely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Lens%20%26%20Frames%20Opticians%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4948109,76.9476442) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ethu design/model aanu ettavum kooduthal aalukal chodikkunnath, pakshe stock-il illaathath?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A catalogue of current designs and models with availability; staff add a piece with a photo.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks the designs most viewed and asked about, the ones not in stock, and stock that has not moved.
+- **Growth & Ads:** Recommends which pieces to feature for upcoming occasions and the audience for each.
+- **Creative & Content:** Scripts occasion-led videos (weddings, festivals, school reopening) around the pieces that draw interest.
+- **Conversion & Retention:** Answers availability and price questions, books a visit or try-on, and reminds past buyers before occasions.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Has a website on record (https://lensandframes.com): pitch the agent loop, not a site.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Jewellery, Footwear, Opticians & Accessories](../../playbook/industries/jewellery-footwear-opticians-accessories.md)
 
 ## 1. The business
 Kerala optician chain outlet with computerised eye clinic and contact-lens clinic
@@ -21,34 +45,18 @@ Kerala optician chain outlet with computerised eye clinic and contact-lens clini
 ## 2. Its market
 Area: Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Multi-branch company with head office probably in Kochi, so the branch may not be able to pay; one review raised lens quality control
 
 Growth levers: Yearly eye-test recall, contact-lens refills, ready-for-pickup messages
 
-## 5. The fix: WhatsApp booking and reminder agent
-Customer and prescription database with WhatsApp recall at 12 months, order-ready alerts and eye-test booking
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹40,000 for 12 months (Branch pilot: Eye-Test Recall System, 12 months) |
-
-## 7. How it helps and grows the business (estimate)
-Assumption: if 5 old customers a month return and spend Rs 1,500: ~Rs 90,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Oru varsham munpu kannada vaangiya customers-ine Lenskart-il pokaathe ningalude kadayil thirichu konduvaraam. Eye test reminder automatic aayi pokum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 way/1190021888; https://lensandframes.com; https://yappe.in/kerala/thiruvananthapuram/lens-and-frames-opticians/1756668; https://www.quickerala.com/trivandrum/pulimoodu/lens-frames-opticians/376110

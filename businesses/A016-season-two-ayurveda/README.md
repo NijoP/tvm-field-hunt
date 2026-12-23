@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "In a month, how many people ask about the post-natal or the 7, 14 and 21-day packages, and how many of them book?"
+  - Manglish (say it in your own words): "Oru maasam post-natal package-um 7, 14, 21 divasathe package-um ethra per chodikkum, athil ethra per book cheyyum?"
+- **Storefront:** Keep the existing site and its Book Now links. Connect them, and a WhatsApp number, to the therapists' real free slots and the package list. Staff update slots, durations and package details, including the post-natal page that has none today.
+- **Agent loop:**
+  - **Monitor** (part of any group proposal): tracks which treatments and packages are asked about, such as abhyanga or the 14-day stay, where enquiries stop, and which therapist hours stay empty.
+  - **Growth & Ads** (part of any group proposal): suggests which service page or slot to promote and which audience to test, with no health claims and no patient data in ads. The group approves, and pays Meta or Google directly.
+  - **Creative & Content** (part of any group proposal): plans short videos of the rooms, the yoga session or how a stay works, with scripts and a posting calendar. No cures, no patient stories.
+  - **Conversion & Retention** (part of any group proposal): replies to package enquiries, and reminds clients of booked or unfinished sessions only if they consented, then reports who came back.
+- **Key risk:**
+  - Part of the Season Two senior-living group (A.S. Carehomes Pvt Ltd). The centre probably cannot sign; the group office is on the 6th floor of the same building.
+  - Its site already has Book Now links. Do not say it has no website or no booking.
+  - At one centre's assumed volume the ₹45,000 Growth Loop does not pay back in 12 months.
+  - Health business: no medical claims, and reminders only with consent.
+  - 25 Dec opening is not confirmed; call first. The group office may be closed on the holiday.
+- **Starting offer:** **get the decision-maker's contact only.** Any later proposal is Scale, by appointment (quoted, from ₹1,20,000). The reason: the group decides, not the centre, and a single-centre Growth Loop at ₹45,000 does not pay back within 12 months on the dossier's own figures.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 An Ayurveda wellness centre on the 1st floor of Koluthara Towers. The site lists treatments (60-minute abhyanga, udwarthanam, 30-minute head and neck massage), a wellness menu, an Ayurveda-based beauty salon for women and men, yoga, post-natal care and stay-in packages of 7, 14 and 21 days. It says packages include airport pick-up, non-AC room and food.
@@ -42,7 +64,7 @@ An Ayurveda wellness centre on the 1st floor of Koluthara Towers. The site lists
 **Observed**
 - The home page advertises special rates for a post-natal package, but the post-natal page carries no details at all.
 - Package pages show no price and send people to a form.
-- No WhatsApp link was found in the Ayurveda home page code, and no working "Book Now" button is visible (an earlier note said there was one).
+- No WhatsApp link was found in the Ayurveda home page code. "Book Now" links are visible on the site, so do not say it has no booking.
 - The footer still says 2022-2023.
 
 **Hypothesis**
@@ -50,51 +72,77 @@ An Ayurveda wellness centre on the 1st floor of Koluthara Towers. The site lists
 - Clients who finish one session are not invited back systematically.
 
 ## 5. The fix: an autonomous AI system
-**Name: Season Two Care Desk**
+**Season Two Care Desk**: a working storefront with a four-agent loop behind it.**
 
-1. A visitor taps WhatsApp on the site or scans a QR code.
+**The storefront:**
+1. A visitor uses the existing Book Now link, taps WhatsApp or scans a QR code.
 2. The assistant asks what they need, preferred day and therapist gender, in Malayalam or English.
 3. It offers free slots from the centre's calendar and confirms the booking.
-4. It sends a reminder the day before and the approved after-care note later.
-5. It follows up unfinished courses and unanswered package enquiries, then reports weekly.
+4. With consent, it sends a reminder the day before and the approved after-care note later.
+5. It answers package enquiries from approved text only. Any symptom question goes to the doctor.
 
-**Stays with staff:** all medical advice, diagnosis, contraindications, final package price. Any symptom question goes to the doctor.
+**The loop behind it:**
+- **Monitor Agent:** weekly view of enquiries, bookings and idle therapist hours.
+- **Growth & Ads Agent:** suggests what to promote, without health claims.
+- **Creative & Content Loop:** scripts and a posting plan from footage the group shoots.
+- **Conversion & Retention Agent:** follows up only people who gave consent, and feeds results back to the Monitor Agent.
 
-**Needs:** service list with prices and durations, therapist roster, a WhatsApp number, site access, and client consent for health-related messages.
+**Stays with staff:** all medical advice, diagnosis, contraindications, final package price.
+**Needs:** group approval, service list with prices and durations, therapist roster, a WhatsApp number, site access, and client consent for health-related messages.
 
-**7 days:** WhatsApp button, enquiry bot and post-natal answers live. **30 days:** calendar booking, reminders, course follow-up, weekly report.
+**7 days:** after group approval only: an enquiry assistant answering post-natal and package questions from approved text.
+**30 days:** calendar booking, consented reminders, course follow-up and the weekly report, for this one centre. Other group sites are planned separately.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 founder hours (estimate, not cash) |
-| One-off: SIM, QR cards, travel | ₹1,000 (assumed) |
-| Monthly: 1,200 WhatsApp service replies (1,000 free, then ₹0.115) | ₹23 |
-| Monthly: 300 utility messages x ₹0.115 | ₹34 |
-| Monthly: 200 marketing messages x ₹0.8631 | ₹173 |
-| Monthly: Claude Haiku 5.5, 1,200 replies (3,000 in + 800 out tokens each) | ₹78 |
-| Monthly: Server, $6 | ₹557 |
-| Monthly: 18% GST (assumed on all) | ₹156 |
-| **Monthly running total** | **₹1,021** |
-| **12-month cash cost (one-off + running)** | **₹13,249** |
-| Price to the client | ₹45,000 for 12 months (Wellness Bookings: WhatsApp assistant + package follow-up, 1 year) |
-| **Cash margin over 12 months** | **₹31,751** before own time and tax |
+**Recommended: no price at the counter. Scale, by appointment, quoted from ₹1,20,000.** Scale caps are agreed in writing and usage is billed at cost, so its running cost and margin cannot be worked out until the group agrees volumes.
 
-Volumes are assumed; $1 = ₹92.82. The price covers the running cost. Payment-gateway fees and ad spend are extra, paid by the client.
+**Reference only, one centre on the Growth Loop.** Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages.
+
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 35-45 founder hours for one centre (estimate, not cash) |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free; 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Running cost at the caps, monthly** | ₹1,630.43 + GST | **₹1,923.91** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| One-off cash | SIM, QR cards, travel (assumed) | ₹1,000 |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000 | **₹20,913** |
+
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹11,770 a year and the margin rises to about ₹32,230. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹62,452 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%. Payment-gateway fees are also the client's.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from answering package enquiries at once and filling idle slots.
 
-- **Conservative case:** 4 extra sessions a month x ₹1,000 = ₹48,000 a year in revenue. At an assumed 60% contribution that is ₹28,800, which does **not** repay ₹45,000 in 12 months.
-- **Break-even:** about 6.2 sessions, so 7 a month. One stay-in package could change this, but its price is not public.
+- **Conservative case:** 4 extra sessions a month x ₹1,000 = ₹48,000 a year in revenue. At an assumed 60% contribution that is ₹28,800 a year, or ₹2,400 a month.
+- **Payback (estimate) at the ₹45,000 reference tier:** ₹45,000 / ₹2,400 = about **18.8 months**. It does **not** pay back in 12 months.
+- **At the Scale floor of ₹1,20,000:** about 50 months on this centre alone, so Scale makes sense only if the group uses it across several services or sites.
+- **Break-even at ₹45,000:** about 6.2 sessions, so 7 a month. One stay-in package could change this, but its price is not public.
+- If the group wants proof first, the ₹10,000 Day-7 Pilot is the smaller step.
 - **Month 1 proof:** enquiries received, reply time, bookings made, sessions completed. Compare with the previous month's register.
 
 ## 8. How to pitch it
-> "Post-natal package-nu special rate undennu website-il kandu, pakshe aa page-il details onnum illa. Aa enquiry WhatsApp-il vannaal appol thanne reply koduthu, slot book cheyyunna oru system njangal set cheythu tharaam. Therapist-inte free time fill aakum."
+**1. Ask first:** "In a month, how many people ask about the post-natal or the 7, 14 and 21-day packages, and how many of them book?"
+> "Oru maasam post-natal package-um 7, 14, 21 divasathe package-um ethra per chodikkum, athil ethra per book cheyyum?"
 
-**Ask first:** "Oru maasam ethra package enquiry varunnundu, athil ethra per book cheyyunnu?"
+**2. The storefront:** "Your site and Book Now links stay; we connect them and WhatsApp to the therapists' real free slots."
 
-**Likely objection:** "Head office aanu decide cheyyunnath." **Answer:** "Sheri, 6th floor-il aare kaananam? 7 divasathe demo aadyam ivide kaanikkaam."
+**3. Not just a website:** "This is not just another website: agents behind it show which packages people ask about and do not book, and which therapist hours stay empty. They then suggest what to promote, plan the videos and follow up clients who gave consent."
+
+**4. Close:** Do not quote or close here. Ask for the name and number of the person who decides at the 6th-floor office, and request an appointment.
+
+**Manglish version (say it in your own words):**
+> "Website-um Book Now-um avide thanne nilkkatte. Athu therapist-inte free slot-umaayi connect cheyyaam. Ithu verum website alla; ethu package chodichittu book cheyyunnilla ennu agents kaanikkum, consent thannavare follow-up cheyyum. Ithu group-il aaraanu theerumaanikkunnath? Avarude number tharaamo?"
+
+**Likely objection:** "Head office aanu decide cheyyunnath." **Answer:** "Sheri, 6th floor-il aare kaananam? Oru appointment eduthu avarodu samsaarikkaam." (Fine, whom should I meet on the 6th floor? I will take an appointment.)
 
 Do not quote the ₹72,000 figure from the earlier notes; it assumed ₹1,500 a session.
 

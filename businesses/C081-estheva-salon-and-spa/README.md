@@ -14,6 +14,28 @@
 | Priority | 5/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Estheva%20Salon%20and%20Spa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523332,76.954404) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "When a client wants a particular stylist for a cut or colour, how do they book today, and which weekday hours are chairs empty?"  
+Manglish (say it in your own words): "Client-inu oru prathyeka stylist-ine venamenkil ippo engane aanu book cheyyunnathu? Ethu divasam, ethu samayam aanu chair ozhinju kidakkunnath?"
+
+**Storefront:** A booking page that shows services, prices, free times and the stylists who do each service, linked from the salon's existing free-builder website and Google profile. Managers update the rota, prices and blocked hours.
+
+**Agent loop:**
+- **Monitor:** shows empty chair hours, no-shows, and which services such as colour, facial or massage are asked for but not booked, by stylist.
+- **Growth & Ads:** suggests which quiet weekday hours or which service, such as balayage or glass hair, to promote nearby. The salon pays for ads directly.
+- **Creative & Content:** a script and shot list for a stylist explaining a colour service, using clients only with their permission.
+- **Conversion & Retention:** reminds the client the day before, offers freed slots to a waiting list, and invites consenting clients back to the same stylist when a cut or colour is due.
+
+**Key risk:** No audit note. A basic website already exists. Reviews mention uneven service, hygiene and privacy concerns, which need management action and not software. Who can decide is not confirmed; a review refers to managers. Payback depends on repeat visits. Sunday hours conflict and Christmas opening is not confirmed.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month). Why: booking by stylist answers the clearest complaint, and the dossier's estimate repays it in about 6 months.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 A unisex salon and spa: haircuts, colour, facials, massage, manicure and pedicure. It appears in L'Oréal Professionnel's salon directory, with balayage, iNOA and glass-hair services listed.
@@ -57,53 +79,78 @@ No public figures or filing found.
 - Managers learn of bad visits from Google.
 
 ## 5. The fix: an autonomous AI system
-**Name: Chair Filler**
+**Chair Filler Loop**
 
-1. A client messages for a service. The assistant shows prices, free times and stylists who actually do that service.
-2. It books the chosen stylist and confirms.
-3. It reminds the client the day before; a "can't come" reply frees the slot, which it offers to the waiting list.
-4. Two hours after the visit it asks how it went. A poor answer alerts the manager immediately with the stylist and service. Everyone gets the same Google review link.
-5. After the interval the salon sets (for example five weeks for a cut), it invites opted-in clients back to the same stylist.
-6. On Monday it sends the manager a list: empty hours, no-shows, scores by stylist.
+**Storefront (the visible layer):** a booking page tied to the staff rota, with services, prices, durations and the stylists who actually do each one, plus the Google Business Profile.
+
+**The loop behind it**
+1. **Conversion & Retention:** a client picks a service, stylist and time, and gets a confirmation. After the visit every client gets the same feedback question and the same Google review link.
+2. **Monitor:** a weekly report shows empty hours, no-shows, and feedback by stylist and service, so the manager can act on it.
+3. **Growth & Ads:** the emptiest hours and strongest services become one weekly suggestion.
+4. **Creative & Content:** the suggestion becomes a stylist-led clip script. New bookings return to the Monitor Agent.
+
+**On at Foundation:** storefront, booking capture and Monitor Agent. Staff call clients who are due, using the weekly report. Automatic rebooking after the interval the salon sets (for example five weeks for a cut) and waiting-list offers start at Growth Loop; edited videos start at Creative Loop.
 
 **Stays with staff:** the service, patch tests, refunds, training, hygiene checks.
+
 **Needs:** service list with prices and durations, staff rota, WhatsApp number, client list with consent.
-**First 7 days:** booking by stylist, plus reminders.
-**By day 30:** rebooking, manager alerts, weekly report.
+
+**First 7 days:** booking by stylist for the main services. **By 30 days:** full service list, rota updates by the manager, and weekly reports.
 
 ## 6. Cost of building it
-Volume assumed per month: 1,200 bot replies (service messages), 500 utility templates, 300 marketing templates.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,200 - 1,000 free) x ₹0.115 + 500 x ₹0.115 + 300 x ₹0.8631] + 18% GST assumed = ₹401 |
-| AI model, monthly | 1,200 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹61 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,368** |
-| **12-month total, including one-off** | **₹18,118** |
-| Price to the client | **₹45,000** for 12 months |
-| **Cash margin over 12 months** | **₹26,882** before your time and taxes |
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 35-45 hours |
+| One-off cash | WhatsApp number/SIM ₹500, QR counter cards ₹700, local travel ₹500 (allowances) | ₹1,700 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,700 | **₹7,250** |
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,216 a month and the margin becomes ₹13,015. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate was 1,200 replies, 500 utility and 300 marketing messages a month, above Foundation's caps. Check the real count in month 1 and agree in writing whether to pause or pay overage.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026. Payment-gateway fees, where used, are the client's own cost. Razorpay lists 2% plus GST on the fee.
 
 ## 7. How it helps and grows the business
 **Mechanism:** fewer empty chairs, and clients matched to a stylist they like.
 
-**Conservative 12-month figure:** 10 recovered or repeat visits a month x ₹700 = ₹84,000 sales a year. At an assumed 60% contribution (after product and commission) that is **₹50,400**.
+- **Conservative estimate:** 10 recovered or repeat visits a month x ₹700 = ₹84,000 sales a year. At an assumed 60% contribution (after product and commission) that is ₹50,400, or ₹4,200 a month.
+- **Payback (estimate):** ₹25,000 / ₹4,200 = about 6 months. Break-even is about 5 visits a month.
+- **Condition:** at Foundation, staff must contact due clients themselves. With automatic rebooking on Growth Loop, payback is ₹45,000 / ₹4,200 = about 10.7 months, which is thin.
 
-**Payback:** ₹45,000 / ₹4,200 a month = about **10.7 months**. That is thin: break-even needs 9 visits a month. Offer two instalments if the owner hesitates, and never call the ₹84,000 profit.
+Never call the ₹84,000 profit.
 
-**Prove it in month 1:** no-show rate, slots refilled, rebookings made, and poor visits caught before they reached Google.
+**Measure in month 1:** no-show rate, empty hours, bookings by stylist, repeat visits, and feedback answered by the manager.
 
 ## 8. How to pitch it
-> "Chechi, ozhinja chair-inu rent kodukkunnathu ningalaanallo. Ishtappetta stylist-ine client-inu WhatsApp-il book cheyyaam, anchu aazhcha kazhinjaal system thanne thirichu vilikkum. Maasam onpathu visit kooduthal vannaal cost cover aakum."
+**1. Ask first:** "When a client wants a particular stylist for a cut or colour, how do they book today, and which weekday hours are chairs empty?"
 
-**Ask first:** "Client-inu oru prathyeka stylist-ine venamenkil ippo engane aanu book cheyyunnathu?"
+**2. Storefront:** "Clients choose the service, the stylist and a free time on one page, and your managers control the rota."
 
-**Likely objection:** "Njangalkku regular customers undu." **Answer:** "Athu thanneyaanu asset. Avar oru varsham oru visit kooduthal vannaal mathi, puthiya customer-ine thedenda."
+**3. Not just a website:** "The booking page is only what clients see. Behind it, agents show which chairs and hours stay empty and why, suggest what to promote and film, and help bring clients back to the same stylist."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot with stylist booking for your main services.
+
+**Manglish version (say it in your own words):**
+> "Client-inu oru prathyeka stylist-ine venamenkil ippo engane aanu book cheyyunnathu? Ethu divasam, ethu samayam aanu chair ozhinju kidakkunnath?"
+>
+> "Ishtappetta stylist-ine client-inu thanne book cheyyaam, rota ningal nokkiyaal mathi. Ithu verum website alla; ethu chair, ethu samayam ozhinju kidakkunnu ennu system aazhcha thorum kaanikkum. Athu niraykkaan enthu promote cheyyanam, aare vilikkanam ennum parayum."
+
+**Likely objection:** "Njangalkku regular customers undu." **Answer:** "Athu thanneyaanu asset. Avar thirichu varaan samayam aayo ennu ithu kaanikkum; puthiya customer-ine maathram aashrayikkenda."
 
 Do not quote the towel or privacy reviews at the counter. Use "chetta" or "chechi" as fits the person.
 

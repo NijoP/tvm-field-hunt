@@ -1,19 +1,43 @@
 # Electro Electronics
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A004, left side of the road |
-| Category | electronics repair |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Type | electronics repair |
 | Where | about 0.8 km from PMG Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Electro%20Electronics%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5137493,76.9458746) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live price and stock page with a repair-status tracker; staff update prices and job status.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
+- **Growth & Ads:** Recommends which models or repair services to advertise and to whom, and when an ad is wasting money.
+- **Creative & Content:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
+- **Conversion & Retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 Local service / repair business
@@ -21,34 +45,18 @@ Local service / repair business
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Calls and job tracking on paper
 
 Growth levers: Status updates; repeat jobs
 
-## 5. The fix: Custom automation (scope first)
-WhatsApp job-status bot with simple job register
-
-What it needs from the owner: a 30-minute walkthrough of how the work is done today.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | to be scoped of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹25,000 for 12 months (Service Desk: job register + WhatsApp updates, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 5 extra jobs a month at Rs 700 each: ~Rs 42,000 sales/year
-
-## Opening line
-> Customer calls kurayum, job status WhatsApp-il thanne pokum. Ningalkku joli-yil shraddhikkaam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7925702877

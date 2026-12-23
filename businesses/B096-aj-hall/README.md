@@ -1,19 +1,43 @@
 # AJ Hall
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | B096, unknown side of the road |
-| Category | event hall |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Type | event hall |
 | Where | ~80 m after Kumarapuram Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=AJ%20Hall%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5122951,76.9277571) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
+- **Growth & Ads:** Recommends which empty dates to discount for direct bookers and which search terms or audiences to test.
+- **Creative & Content:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
+- **Conversion & Retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 Function hall
@@ -21,34 +45,18 @@ Function hall
 ## 2. Its market
 Area: Kesavadasapuram, Ulloor and Medical College: dominated by the Government Medical College campus and the hospitals around it, so patients, attendants, students and medical staff are the main footfall.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Date enquiries handled by phone (assumed)
 
 Growth levers: Off-season date sales; instant availability replies
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp date-availability bot + advance payment link + event photo page
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹45,000 for 12 months (Hall Booking Pack: availability bot, advance link, web page, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 3 extra bookings/year at Rs 20,000 each: ~Rs 60,000/year revenue (assumption, not measured)
-
-## Opening line
-> Date free aano ennu chodikkunnavarkku udane reply-um advance link-um pokum; booking vere hall-ilekku pokilla.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7130302724

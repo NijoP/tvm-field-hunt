@@ -1,36 +1,27 @@
 # Ray World
 
 - **Stop:** D040 (segment D), **unknown** side of the road
-- **Category:** Textile / clothing
+- **Industry:** Clothing, Textiles & Boutiques ([blueprint](../playbook/industries/clothing-textiles-boutiques.md))
+- **Ecosystem model:** Live Stock-to-Reels Loop
 - **Where:** MG Road, Pulimoodu
 - **Phone:** +91 75919 10191
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Ray%20World%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/D040-ray-world/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ray%20World%2C%20Thiruvananthapuram)
+
+## Ask first
+> Ippol shop-il ettavum kooduthal kettikidakkunna stock ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Boutique, bridal wear, tailoring, alteration and embroidery
 
-## How this business grows
-Festival and wedding repeat sales, size/stock replies, customer database
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Custom stitching means many status calls and fitting dates to track
-
-## The fix
-Order and measurement book with fitting reminders, ready alerts and design photos on WhatsApp
-
-## Offer
-Boutique Order Tracker, 12 months at **Rs 35,000**
-
-## Expected outcome (estimate)
-Assumption: if 4 more repeat bills a month at Rs 1,200: ~Rs 57,600/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Stitching ready aayo enna call-ukal ini varilla, fitting date reminder thaniye pokum. Wedding season-il kooduthal order dhairyamaayi edukkaam.
-
-## Evidence
-Route km 3.54 after Vellayambalam. No map pin: position on route estimated from the address; ask locally. 4.7 from 916 reviews in directory search results, some complaints about service and price. Phone and rating seen in web-search results for a third-party directory, not confirmed with the business.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://yappe.in/kerala/thiruvananthapuram/ray-world/1759016

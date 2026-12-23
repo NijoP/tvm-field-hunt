@@ -1,36 +1,27 @@
 # statue medical stores
 
 - **Stop:** D018 (segment D), **left** side of the road
-- **Category:** Pharmacy
+- **Industry:** Pharmacy & Medical Supplies ([blueprint](../playbook/industries/pharmacy-medical-supplies.md))
+- **Ecosystem model:** Refill & Reorder Loop
 - **Where:** MG Road, Statue Junction, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=statue%20medical%20stores%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4979619,76.9482885)
+- [Full dossier](../businesses/D018-statue-medical-stores/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=statue%20medical%20stores%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4979619,76.9482885)
+
+## Ask first
+> Maasam thorum marunnu vaangunna regular customers ethra per und?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Medicines and health supplies
 
-## How this business grows
-Monthly refill orders, home delivery, expiry control
+## Audit note
+Stale data: a single map entry. Confirm it still trades.
 
-## Likely blockers
-Refills depend on walk-ins; expiry losses
-
-## The fix
-Refill reminders on WhatsApp with expiry and stock alerts
-
-## Offer
-Refill Reminder + Expiry Alert, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 15 more refills a month at Rs 300: ~Rs 54,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Sugar, BP marunnu theerunnathinu munpu customer-kku reminder pokum. Ellaa maasavum refill ningalude kadayil thanne.
-
-## Evidence
-Route km 3.02 after Vellayambalam. 22 m from route line. Existence and location from OpenStreetMap only; needs, owner and opening are category-level guesses.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/800224805

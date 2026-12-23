@@ -1,36 +1,27 @@
 # Quilon Mobiles
 
 - **Stop:** D007 (segment D), **unknown** side of the road
-- **Category:** Mobile / phone repair
+- **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
+- **Ecosystem model:** Enquiry-to-Sale & Service Loop
 - **Where:** Shop 111, Ground Floor, Annas Arcade, Spencer Junction, MG Road
 - **Phone:** +91 96882 82823
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 5/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Quilon%20Mobiles%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/D007-quilon-mobiles/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Quilon%20Mobiles%2C%20Thiruvananthapuram)
+
+## Ask first
+> Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Phone repair shop known for replacing broken edge glass without changing the display
 
-## How this business grows
-More glass-only repairs from Google searches; courier jobs from other towns
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Specialist service that customers must phone to price; one reviewer found it expensive, so the saving against a full display is not explained
-
-## The fix
-WhatsApp photo quote (model + crack photo), price comparison with full display change, job status updates
-
-## Offer
-Photo Quote + Repair Tracker, 12 months at **Rs 35,000**
-
-## Expected outcome (estimate)
-Assumption: if 4 more glass repairs a month at Rs 1,500: ~Rs 72,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Potthiya phone-inte photo ayachaal udane quote pokum, full display maattunnathinekkaal ethra laabham ennum kaanikkum. Kooduthal job ningalkku kittum.
-
-## Evidence
-Route km 2.63 after Vellayambalam. No map pin: position on route estimated from the address; ask locally. Search results show 4.5 from 68 reviews and 10:00-20:00 seven days (directory). Phone and rating seen in web-search results for a third-party directory, not confirmed with the business.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://yappe.in/kerala/thiruvananthapuram/quilon-mobiles-trivandrum/1704339; https://wanderlog.com/place/details/1762161

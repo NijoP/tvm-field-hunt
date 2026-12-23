@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | location verified on the map (October 2025); almost nothing else is published about this outlet |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Natesh%20Bakers%20%26%20Restaurant%2C%20Kowdiar%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519751,76.96065) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "How many custom cake orders do you take in a month, at what average bill, and which bakery items are left over at closing?"  
+Manglish (say it in your own words): "Oru maasam ethra custom cake order edukkunnundu, average ethra roopa? Raathri adaykkumbol ethu item aanu baakki varunnath?"
+
+**Storefront:** A mobile menu and cake-order page for the Kowdiar outlet, opened from a counter QR or WhatsApp. Staff mark items sold out, set daily cake capacity and lead time, and keep the price list by weight. No website, menu or phone for this outlet was found online.
+
+**Agent loop:**
+- **Monitor:** tracks cake orders by flavour, weight and date, which bakery items sell out, and which are left at closing.
+- **Growth & Ads:** suggests which cake or snack box to promote to nearby households and offices before a festival, and which quiet hour suits the restaurant. The bakery pays for ads directly.
+- **Creative & Content:** a script for a short counter clip, such as a custom cake being finished, with a festival posting plan.
+- **Conversion & Retention:** confirms the cake design, spelling and pickup time, and messages consenting customers before the same date next year.
+
+**Key risk:** No audit note. Almost nothing is published about this outlet, and shared ownership with Peroorkada is likely but not confirmed. Christmas is the peak, so nobody may have time to talk. The payback is thin. Payment-link fees fall on the bakery.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month). Why: written cake orders are the clearest need, and the dossier's estimate just repays it, in about 11 months.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Bakery and restaurant sharing a ground-floor site at Kowdiar. The map entries, checked in October 2025, show Indian food, outdoor seating, and payment by card, cash, UPI and Google Pay.
@@ -52,50 +74,79 @@ Main costs: flour, butter, eggs, dry fruit, bakers' wages, rent and power. The s
 - Customers who bought a birthday cake last year are not contacted this year.
 
 ## 5. The fix: an autonomous AI system
-**Natesh Cake Desk.**
+**Natesh Cake Desk Loop**
 
-1. A customer scans the counter QR or messages on WhatsApp.
-2. The agent collects weight, flavour, egg or eggless, message spelling, photo, date and pickup time.
-3. It gives the price from the shop's own list and sends a summary for a yes.
-4. For custom cakes it sends a payment link; the order counts as confirmed once the advance arrives.
-5. Every evening the baker gets the next day's production list.
-6. The customer gets a pickup reminder, and a note before the same date next year if they agreed.
+**Storefront (the visible layer):** a menu and cake-order page tied to the outlet's price list, daily capacity and sold-out items.
 
-**Stays with staff:** baking, design judgement, unusual requests and refunds. **Needs:** price list by weight, daily capacity, lead times, a WhatsApp number and a payment account.
+**The loop behind it**
+1. **Conversion & Retention:** a customer scans the counter QR or messages. The agent collects weight, flavour, egg or eggless, message spelling, photo, date and pickup time, gives the price from the shop's own list and asks for a yes. Custom cakes can carry the bakery's own payment link for the advance.
+2. **Monitor:** every evening the baker gets the next day's production list. Every week the owner sees best sellers, leftovers and orders lost.
+3. **Growth & Ads:** leftovers and strong cakes become one weekly suggestion on what to promote or reduce.
+4. **Creative & Content:** the suggestion becomes a counter-clip script. Orders that follow return to the Monitor Agent.
 
-**7 days:** order capture and a daily list. **30 days:** advances, reminders, festival hampers and office snack orders.
+**On at Foundation:** storefront, order capture, production list and Monitor Agent. Next-year birthday reminders and ad guidance start at Growth Loop; edited videos start at Creative Loop.
+
+**Stays with staff:** baking, design judgement, unusual requests and refunds.
+
+**Needs:** price list by weight, daily capacity, lead times, a WhatsApp number and a payment account.
+
+**First 7 days:** cake-order capture and a daily list. **By 30 days:** menu with sold-out marking, advance links, office snack enquiries and weekly reports.
 
 ## 6. Cost of building it
-Assumed monthly volume, not measured: 1,200 bot replies, 300 confirmations (utility), 500 broadcasts (marketing), 1,200 AI calls.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
 
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | Founder's time, estimate | 30-40 hours + 2 a month support |
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 30-40 hours |
 | One-off cash | SIM ₹300, QR standee ₹500 (allowances) | ₹800 |
-| WhatsApp, monthly | (200 replies above 1,000 free + 300 utility) x ₹0.115 + 500 x ₹0.8631, + GST | ₹577 |
-| AI model, monthly | 1,200 calls, 4,000 in + 300 out tokens; 80% Claude Haiku 5.5, 20% Sonnet 5.6; ₹92.4/USD, + GST | ₹345 |
-| Hosting, monthly | $4 DigitalOcean server + GST | ₹436 |
-| **Running cost, monthly** | | **₹1,359** |
-| **12-month total cash cost** | | **₹17,103** |
-| Price to the client | Cake Order Annual: WhatsApp order bot + advance link + production sheet | ₹35,000 |
-| **Cash margin over 12 months** | Before founder time and income tax | **₹17,897** |
-| Stress case | Every AI call on Sonnet 5.6 | cost ₹30,229, margin ₹4,771 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹800 | **₹8,150** |
 
-The price covers the running cost in the base case, but if every reply needs the larger model almost nothing is left. Keep the small model as default and cap broadcasts. The price is treated as excluding any GST the founder must charge. Payment-link charges (Razorpay: 2% plus GST on the fee) fall on the bakery. Bill WhatsApp in INR; Meta's deadline is 31 December 2026.
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate was 1,200 replies and 500 marketing messages a month, above Foundation's caps. Use a free WhatsApp Channel for festival news. Payment-link charges (Razorpay: 2% plus GST on the fee) fall on the bakery.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026.
 
 ## 7. How it helps and grows the business
-Written confirmation reduces remakes, advances cut no-shows, and next-year reminders create repeat orders.
+Written confirmation should reduce remakes, and advances should cut no-shows.
 
-Conservative case, all assumptions: 8 extra cake orders a month x ₹700 x 12 = ₹67,200 in sales. At an assumed 40% contribution margin (bakery assumption) that is ₹26,880 a year. **That does not recover the ₹35,000 price within 12 months** (payback about 16 months). Break-even inside the year needs about 11 extra cake orders a month.
+- **Conservative estimate:** 8 extra cake orders a month x ₹700 x 12 = ₹67,200 in sales. At an assumed 40% contribution margin that is ₹26,880 a year, or ₹2,240 a month.
+- **Payback (estimate):** ₹25,000 / ₹2,240 = about 11.2 months. Break-even is about 90 extra cake orders in the year, or 7 to 8 a month.
+- **This is thin.** The estimate also counted next-year reminders, which need Growth Loop. If the owner's real cake count is low, start with the ₹10,000 Day-7 Pilot.
+- **Growth Loop at ₹45,000** would take about 20 months on the same assumptions, so do not offer it yet.
 
-**Measure in month 1:** cake orders captured, mistakes or remakes, advances collected, and calls the counter no longer takes.
+**Measure in month 1:** cake orders captured, mistakes or remakes, advances collected, leftovers, and calls the counter no longer takes.
 
 ## 8. How to pitch it
-> Cake order-inte design, peru, date, advance ellam WhatsApp-il thanne ezhuthi confirm aakum, thettu kurayum. Kazhinja varsham birthday cake vaangiyavarkku ee varsham nerathe oru message pokum, order thirichu varum.
+**1. Ask first:** "How many custom cake orders do you take in a month, at what average bill, and which bakery items are left over at closing?"
 
-**First question:** "Oru maasam ethra custom cake order edukkunnundu, average ethra roopa?" (How many custom cakes a month, and at what average bill?)
+**2. Storefront:** "Customers order a cake from a QR or WhatsApp page, and your baker gets a clear list the evening before."
 
-**Likely objection:** "Ippo Christmas thirakkaanu, pinne varu." Answer: of course. Take only the owner's name and a time in the first week of January, and leave.
+**3. Not just a website:** "It is not just an online menu. Behind it, agents track what sells and what is left over, suggest what to promote or film next, and help bring birthday customers back as you switch them on."
+
+**4. Close:** On Christmas Day, take only the owner's name and a time in the first week of January. Then offer Foundation Storefront, ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot for cake orders.
+
+**Manglish version (say it in your own words):**
+> "Oru maasam ethra custom cake order edukkunnundu, average ethra roopa? Raathri adaykkumbol ethu item aanu baakki varunnath?"
+>
+> "Cake-inte design, peru, date ellam ezhuthi confirm aakum, baker-inu thaleennu vaikittu list kittum. Ithu verum online menu alla; ethu item pokunnu, ethu baakki varunnu ennu system nokkum. Athu vechu enthu kooduthal undaakkanam, enthu promote cheyyanam ennu parayum."
+
+**Likely objection:** "Ippo Christmas thirakkaanu, pinne varu." **Answer:** "Theerchayaayum. Owner-ude perum January aadya aazhcha oru samayavum paranjaal mathi, appol varaam."
+
+Handle the Peroorkada review about stale cake gently; it is about the other outlet.
 
 ## Sources
 - https://www.openstreetmap.org/node/13188737199 : restaurant, outdoor seating, payments (October 2025)

@@ -1,36 +1,27 @@
 # City Saloon
 
 - **Stop:** D045 (segment D), **right** side of the road
-- **Category:** Salon / barber
+- **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
+- **Ecosystem model:** Slot-Fill & Rebooking Loop
 - **Where:** MG Road, Pulimoodu / GPO, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=City%20Saloon%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4943498,76.9475929)
+- [Full dossier](../businesses/D045-city-saloon/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=City%20Saloon%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4943498,76.9475929)
+
+## Ask first
+> Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Haircuts and grooming
 
-## How this business grows
-Appointment slots, repeat reminders
+## Audit note
+Stale data: a single map entry. Confirm it still trades.
 
-## Likely blockers
-Walk-in only; empty weekday hours
-
-## The fix
-WhatsApp slot booking and 4-week haircut reminder
-
-## Offer
-Salon Booking + Reminder Bot, 12 months at **Rs 25,000**
-
-## Expected outcome (estimate)
-Assumption: if 8 more visits a month at Rs 300: ~Rs 28,800/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> 4 aazhcha kazhinjaal customer-kku haircut reminder thaniye pokum. Weekday-il ozhinja chair-ukal niraykkaam.
-
-## Evidence
-Route km 3.58 after Vellayambalam. 37 m from route line. Existence and location from OpenStreetMap only; needs, owner and opening are category-level guesses.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/774874547

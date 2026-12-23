@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | mostly verified (own website read) |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paisley%20Designer%20Boutique%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52171,76.94969) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "Which designs are sitting longest right now, and how many "is it ready?" calls do you get about stitching in a day?"  
+Manglish (say it in your own words): "Ippol ethu design aanu kooduthal naal irikkunnath? Oru divasam 'ready aayo' ennu chodichu ethra call varunnu?"
+
+**Storefront:** The existing website and online store stay. We add a stitching-order tracker and a live new-arrivals view fed from that store. Staff enter an order once, tap each stage (cutting, stitching, ready) and mark designs that are sold out.
+
+**Agent loop:**
+- **Monitor:** tracks which sarees, kurtis and salwar sets sell or stall, late stitching orders, and how many orders come back for alteration.
+- **Growth & Ads:** suggests one slow design or a customisation-included set to promote each week, with audience and budget guidance; Paisley pays Meta directly.
+- **Creative & Content:** a script and hook showing one "Styled by Paisley" outfit from fabric to finish, with a posting plan.
+- **Conversion & Retention:** answers order-status questions, books a trial when an order is ready, and tells consenting past buyers when something suits their saved measurements.
+
+**Key risk:** No audit note. A website, online store, WhatsApp, Instagram and YouTube already exist, so never pitch a website. The payback margin is thin. Opening hours, owner presence and Christmas opening are not confirmed.
+
+**Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 WhatsApp utility and 300 marketing messages a month). Why: the storefront already exists and the value is in follow-up; the dossier's estimate repays it in just over 11 months, so say openly that it is tight.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 A designer boutique opposite Indian Overseas Bank, Kuravankonam (695004), trading as Paisley Trivandrum and Paisley Designer Boutique. It sells sarees, dress materials, kurtis, salwar sets and a men's shirt line (Yugen), and designs outfits for occasions under "Styled by Paisley".
@@ -56,49 +78,78 @@ No public figures found. Public filings: not found. No registered company name c
 - Past customers do not hear about new arrivals unless they follow on Instagram.
 
 ## 5. The fix: an autonomous AI system
-**Name: Paisley Order Tracker**
+**Paisley Stock-and-Stitch Loop**
 
-1. Staff enter an order once: customer, measurements, design photo, promised date, agreed terms.
-2. The customer gets a WhatsApp summary and confirms it.
-3. As staff tap a stage (cutting, stitching, ready), the customer is told automatically.
-4. "Is it ready?" messages are answered from the tracker.
-5. Two days before a promised date, any late order is flagged to the owner.
-6. On "ready", it books a trial or alteration slot.
-7. After delivery it asks for a review; with consent, it sends new arrivals to past buyers.
+**Storefront (the visible layer):** the current website keeps selling. An order tracker and a new-arrivals view are connected to it and to the stitching room.
+
+**The loop behind it**
+1. **Conversion & Retention:** staff enter customer, measurements, design photo, promised date and agreed terms once, and the customer confirms a WhatsApp summary. Status questions are answered from the tracker, and "ready" books a trial or alteration slot.
+2. **Monitor:** two days before a promised date, any late order is flagged to the owner. Each week it lists designs that sell, designs that sit, and alteration returns.
+3. **Growth & Ads:** slow or strong designs become a weekly suggestion on what to promote, to whom, and when to raise or stop the budget.
+4. **Creative & Content:** the suggestion becomes a script and posting idea. Orders that follow are reported back to the Monitor Agent.
+
+After delivery every customer gets the same review request.
+
+**On at Growth Loop:** storefront layer, Monitor, Conversion & Retention, and Growth & Ads. Four edited videos a month need Creative Loop.
 
 **Stays with staff:** design advice, measuring, pricing, exchange decisions.
+
 **Needs:** WhatsApp number, current order book, stage names, alteration terms, product feed from the site.
-**7 days:** tracker with confirmation and "ready" messages for new orders.
-**30 days:** late-order alerts, trial booking, saved measurements, first new-arrival broadcast.
+
+**First 7 days:** tracker with confirmation and "ready" messages for new orders. **By 30 days:** late-order alerts, trial booking, saved measurements, the first weekly stock report with an ad suggestion, and one new-arrival message within the cap.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 2 hours a month of support (planning assumption) |
-| One-off cash | ₹1,000: no domain needed, SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹465 (500 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹679 (500 utility messages at ₹0.115 and 600 marketing messages at ₹0.8631, + 18% GST; the 500 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹2,323 |
-| 12-month running total | ₹27,879; with one-off cash ₹28,879 |
-| Price to the client | ₹50,000 for 12 months (Boutique Order Annual: stitching tracker + WhatsApp updates + broadcasts) |
-| Cash margin over 12 months | ₹21,121, before paying for the founder's time: about ₹306-₹358 per hour |
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages.
 
-The price covers the running cost. Payback for the client is tight at 4 orders a month (section 7), so ₹45,000 would be easier to defend. Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 35-45 hours |
+| One-off cash | SIM, QR stand and local travel (assumption); no domain needed | ₹1,000 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Monthly running cost** | ₹1,630.43 + ₹293.48 | **₹1,924** |
+| **12-month running cost** | ₹1,923.91 x 12 | **₹23,087** |
+| Price to the client | Growth Loop, 12 months | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000 | **₹20,913** |
+
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹11,770. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹62,452, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate assumed 600 marketing messages a month. The cap is 300, so the rest go to a WhatsApp Channel or are billed.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Payment-gateway fees, where used, are the client's own cost.
 
 ## 7. How it helps and grows the business
 **Mechanism:** saved measurements make the second order easy, and fewer status calls free staff for customers.
 
-**Conservative 12-month figure:** 4 extra repeat orders a month x ₹2,500 = ₹10,000 in sales; at an assumed 40% gross margin, ₹4,000 a month, **about ₹48,000 a year**. That falls just short of the ₹50,000 price. Break-even is about **5 orders a month** (₹60,000 a year, payback in 10 months). Say this openly rather than quoting revenue as gain.
+- **Conservative estimate:** 4 extra repeat orders a month x ₹2,500 = ₹10,000 in sales. At an assumed 40% gross margin that is ₹4,000 a month, about ₹48,000 a year.
+- **Payback (estimate):** ₹45,000 / ₹4,000 = about 11.3 months. Break-even is 45 extra orders in the year, just under 4 a month.
+- **This is tight.** Say it openly rather than quoting revenue as gain. If the owner doubts 4 orders a month, start with the ₹10,000 Day-7 Pilot.
 
-**Measure in month 1:** status calls per day before and after, late orders, repeat orders from messages.
+**Measure in month 1:** status calls per day before and after, late orders, repeat orders from messages, and slow designs sold.
 
 ## 8. How to pitch it
-> "Oru thavana vanna customer veendum varum, kaaranam measurement ellaam ready aayi undaakum. Stitching evide ethi ennu WhatsApp-il thaniye ariyikkum, 'ready aayo' ennulla call kurayum. Late aakaan saadhyathayulla order ningal munpe ariyum."
+**1. Ask first:** "Which designs are sitting longest right now, and how many "is it ready?" calls do you get about stitching in a day?"
 
-**Ask first:** "Oru divasam 'ready aayo' ennu chodichu ethra call varunnu?"
+**2. Storefront:** "Your website stays; we connect a stitching tracker and live new arrivals to it, so customers see their order stage without calling."
 
-**Likely objection:** "Njangalkku website-um WhatsApp-um already und." **Answer:** "Athu nannaayittund, athu maattunnilla. Website vilkkum; ithu order eduthathinu sheshamulla kaaryam nokkum."
+**3. Not just a website:** "The tracker is only what the customer sees. Behind it, agents spot slow designs and late orders, suggest what to promote and film, and bring past customers back using saved measurements."
+
+**4. Close:** Growth Loop, ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot with the tracker running on new orders.
+
+**Manglish version (say it in your own words):**
+> "Ippol ethu design aanu kooduthal naal irikkunnath? Oru divasam 'ready aayo' ennu chodichu ethra call varunnu?"
+>
+> "Website athu pole thanne irikkatte; stitching evide ethi ennu customer-inu WhatsApp-il ariyaam. Ithu verum website alla; ethu design irikkunnu, ethu order late aakum ennu system munpe parayum. Pazhaya customer-inte measurement ready aayi undaakum, veendum order edukkaan eluppam."
+
+**Likely objection:** "Njangalkku website-um WhatsApp-um already und." **Answer:** "Athu nannaayittund, athu maattunnilla. Website vilkkum; ithu order eduthathinu sheshamulla kaaryavum pazhaya customers-ineyum nokkum."
 
 ## Sources
 - https://www.paisleygetdesigned.com/ : products, prices, customisation, rating claim, social links, hiring notice

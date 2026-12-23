@@ -1,19 +1,43 @@
 # Baskin-Robbins (Ulloor)
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | B014, right side of the road |
-| Category | eatery |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Type | eatery |
 | Where | ~280 m before Ulloor Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 1/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Baskin-Robbins%20%28Ulloor%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529755,76.9312633) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+- **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
+- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Ice-cream franchise outlet
@@ -21,34 +45,18 @@ Ice-cream franchise outlet
 ## 2. Its market
 Area: Kesavadasapuram, Ulloor and Medical College: dominated by the Government Medical College campus and the hospitals around it, so patients, attendants, students and medical staff are the main footfall.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Small ticket size; owner busy at the counter (assumed from category)
 
 Growth levers: Google visibility; bulk snack orders
 
-## 5. The fix: WhatsApp ordering and repeat-customer agent
-Google profile + WhatsApp bulk-order line
-
-What it needs from the owner: menu with prices, delivery or pickup rules, the business's WhatsApp number.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 30-40 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹25,000 for 12 months (Starter Pack: Google profile and WhatsApp orders, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 10 extra bulk/parcel orders/month arrive at Rs 250 each: ~Rs 30,000/year revenue (assumption, not measured)
-
-## Opening line
-> Aduthulla office-ukalude chaya-kadi bulk order WhatsApp-il sthiramayi kittan ithu mathi.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/7074987283

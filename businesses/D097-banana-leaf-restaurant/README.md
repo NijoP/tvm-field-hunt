@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** In the lunch rush, how many calls for parcels or party orders go unanswered, and which dishes are left over on a slow day?
+
+*Manglish (say it in your own words):* "Uchakku thirakkil varunna parcel, party call ellaam edukkaan pattunnundo? Thirakku kuranja divasam ethu item aanu baakki varunnathu?"
+
+**Storefront:** A WhatsApp menu and pickup page showing today's biriyani, porotta, puttu and curries, with a party-order form. A train passenger orders and pays before arriving. Staff update prices and mark items sold out each day; the owner sets party prices.
+
+**Agent loop:**
+- **Monitor:** tracks which dishes sell and stall, pre-orders by hour, and party enquiries that did not confirm.
+- **Growth & Ads (Growth Loop and above):** suggests what to push, for example a fusion biriyani special around Eid or a parcel combo on slow days, with a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as the "Bruce Lee" biriyani being plated or kappa with fish curry, filmed in the kitchen.
+- **Conversion & Retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
+
+**Key risk:** Margin: the earlier flat offer cost more to run than it earned, about ₹32,260 a year, so sell only with the caps below. One listing gives a different door number at the same junction; confirm the shopfront. Public review proof is thin. Party orders alone would not repay the price in a year.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: it is the tier with no paid marketing messages, so its running cost stays below its price, and the dossier's estimate recovers it in about six months.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A Kerala and multi-cuisine restaurant at Aristo Junction, near the central railway station.
@@ -61,39 +84,44 @@ Main costs are likely ingredients, staff, rent, gas and delivery-app commission.
 - Travellers leave when they think food will take too long.
 
 ## 5. The fix: an autonomous AI system
-**Name: Banana Leaf Order Assistant**
+**Banana Leaf Order Assistant: a storefront with the four-agent loop behind it**
 
-1. A customer scans a QR code or messages on WhatsApp.
-2. The assistant shows today's menu and takes a pickup order with a time.
-3. It sends a UPI link and passes the paid order to the kitchen phone.
-4. For party orders it collects date, headcount, menu and budget, then alerts the owner.
-5. After the meal it invites every customer to leave an honest review, with one link.
-6. It tells opted-in customers about specials twice a month.
+1. **Storefront:** a customer scans a QR code or messages on WhatsApp, sees today's menu and places a pickup order with a time.
+2. It sends a UPI link and passes the paid order to the kitchen phone.
+3. For party orders it collects date, headcount, menu and budget, then alerts the owner.
+4. After the meal every customer gets the same honest-review link.
+5. **Monitor Agent:** a weekly report of dishes that sell or stall, order times and lost party enquiries. Specials go out on a free WhatsApp Channel, not as paid broadcasts.
+6. **Added with Growth Loop:** party follow-up and weekly promotion advice. **Added with Creative Loop:** four short videos a month from the kitchen's footage.
 
 **Stays with staff:** party prices, allergy questions, refunds, cooking times.
+
 **Needs:** menu with prices, UPI account, kitchen phone, daily "sold out" updates.
-**First 7 days:** WhatsApp menu, party-order form, review QR code.
-**By 30 days:** paid pre-orders, party follow-up, specials to opted-in customers.
+
+**First 7 days:** WhatsApp menu, party-order form and one review QR code for all customers.
+
+**By 30 days:** paid pre-orders, a free WhatsApp Channel for specials, and the weekly owner report.
 
 ## 6. Cost of building it
-| Item | Working | Amount |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
+
+| Item | Working, at the monthly cap | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 40-50 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 500 replies x ₹1.49 | ₹743 |
-| WhatsApp marketing messages, monthly | 500 x ₹0.8631 | ₹432 |
-| WhatsApp utility messages, monthly | 300 x ₹0.115 | ₹34 |
-| WhatsApp service replies, monthly | 900 sent, first 1,000 free, then ₹0.115 | ₹0 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹2,208 x 18% | ₹397 |
-| **Monthly running cost** | | **₹2,605** |
-| **12-month running total, with one-off cash** | ₹2,605 x 12 + ₹1,000 | **₹32,260** |
-| Price to the client | from the batch file | ₹30,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **-₹2,260** |
+| Build effort | founder's own time, earlier estimate, not costed in cash | 40-50 hours |
+| One-off cash | QR cards and local travel (assumption, get a quote) | ₹1,000 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,000, before the founder's time and tax | **₹7,950** |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹22,271, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹20,943.
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹19,266. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
 
-**The listed ₹30,000 does not cover running costs at this volume.** Suggested price: ₹45,000. A shared server or the cheaper model also brings it under ₹30,000, but with little left for the work.
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from party orders captured and travellers who pre-order for a train.
@@ -101,17 +129,23 @@ The gain comes from party orders captured and travellers who pre-order for a tra
 - 2 extra party orders a month x ₹3,000 = ₹6,000.
 - 1 extra pre-order a day x ₹250 x 30 days = ₹7,500.
 - Total ₹13,500 a month in sales. At an assumed 30% margin, ₹4,050 a month, or ₹48,600 a year.
-- **Payback: about 7.4 months at ₹30,000, or 11 months at ₹45,000.** Party orders alone would not repay either within the year.
+- **Payback (estimate):** ₹25,000 / ₹4,050 = about **6.2 months**. Party orders alone (₹1,800 a month) would take about 14 months, so the pre-orders matter.
 
 **Measure in month 1:** WhatsApp orders, party enquiries and conversions, new reviews.
 
 ## 8. How to pitch it
-> "Chetta, train pidikkaan povunnavar WhatsApp-il munkootti order cheythu paisa adachaal, varumbol parcel ready. Party order-um lunch thirakkil miss aavilla."
+1. **Ask first:** "In the lunch rush, how many calls for parcels or party orders go unanswered, and which dishes are left over on a slow day?"
+2. **Storefront:** "A WhatsApp menu where a train passenger orders and pays before arriving, and a party customer leaves full details."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows which dishes sell, which are left over and which party enquiries were lost. Later agents can follow up, advise what to promote and plan the videos."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-**Ask first:** "Uchakku thirakkil varunna call ellaam edukkaan pattunnundo?"
+**Manglish version (say it in your own words).** Start with: "Uchakku thirakkil varunna parcel, party call ellaam edukkaan pattunnundo? Thirakku kuranja divasam ethu item aanu baakki varunnathu?" Then:
+
+> "Chetta, train pidikkaan povunnavar WhatsApp-il munkootti order cheythu paisa adachaal, varumbol parcel ready. Party order-inte vivaravum ezhuthi vekkum. Ithu verum website alla: ethu item pokunnu, ethu baakki varunnu ennu aazhcha thorum kaanikkum. Pinneedu ads, Reels, follow-up agents cherkkaam. Foundation oru varshathekku ₹25,000."
 
 **Likely objection:** "Zomato is already there."
-**Answer:** "Zomato-yil commission undu, customer number-um kittilla. Ithu ningalude swantham customer list aanu."
+
+**Answer:** "Zomato takes a commission, and you do not get the customer's number. This is your own customer list."
 
 Praise the biriyani and porotta; do not open with the 3.4 rating.
 

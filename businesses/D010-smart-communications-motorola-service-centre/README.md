@@ -1,19 +1,42 @@
 # Smart Communications (Motorola service centre)
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | D010, unknown side of the road |
-| Category | Mobile / phone repair |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Type | Mobile / phone repair |
 | Where | Ground Floor, Annas Arcade, Spencer Junction, MG Road |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Smart%20Communications%20%28Motorola%20service%20centre%29%2C%20Thiruvananthapuram) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live price and stock page with a repair-status tracker; staff update prices and job status.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
+- **Growth & Ads:** Recommends which models or repair services to advertise and to whom, and when an ad is wasting money.
+- **Creative & Content:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
+- **Conversion & Retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 Phone sales, accessories and repair
@@ -21,34 +44,18 @@ Phone sales, accessories and repair
 ## 2. Its market
 Area: Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Low 3.2 rating from 179 reviews suggests customers unhappy with delay or updates
 
 Growth levers: Faster quotes, fewer 'is it ready?' calls, accessory upsell
 
-## 5. The fix: WhatsApp booking and reminder agent
-Digital job card with WhatsApp status updates, instant repair price replies and pickup reminders
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹30,000 for 12 months (Repair Tracker + WhatsApp quotes, 12 months) |
-
-## 7. How it helps and grows the business (estimate)
-Assumption: if 6 more repair jobs a month at Rs 800 are closed: ~Rs 57,600/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> 'Phone ready aayo?' enna call-ukal ini varilla, status WhatsApp-il thaniye pokum. Quote vegam koduthaal job-um koodum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 https://yappe.in/kerala/thiruvananthapuram/smart-communications/1704336

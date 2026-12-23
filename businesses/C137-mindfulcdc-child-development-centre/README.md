@@ -1,19 +1,42 @@
 # MindfulCDC (child development centre)
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C137, left side of the road |
-| Category | therapy clinic |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Type | therapy clinic |
 | Where | TC 9/706/1, Prasanthi, Madancovil Lane, opposite SBI Home Loans, Vellayambalam |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unlikely |
-| Owner on site | unknown |
+| Decision-maker | Independent |
+| Christmas / Friday risk | High: likely closed on Christmas Day |
 | Priority | 3/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MindfulCDC%20%28child%20development%20centre%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512379,76.963537) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** An appointment page with doctors, tests, timings and report-ready status; reception updates slots.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks missed follow-ups, no-shows, unanswered calls and which services are asked about most.
+- **Growth & Ads:** Recommends which service or health package to make visible locally, within advertising rules for healthcare.
+- **Creative & Content:** Drafts doctor-approved educational videos and posts; no patient data and no medical claims.
+- **Conversion & Retention:** Books, reminds and recalls patients who have consented, and passes anything clinical to staff.
+
+**Key risk:**
+- Christmas/Friday: High: likely closed on Christmas Day
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 Child development centre: speech, behaviour and learning therapy
@@ -21,34 +44,18 @@ Child development centre: speech, behaviour and learning therapy
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 no-shows; reception phone load; no recall system
 
 Growth levers: recall visits, no-show reduction, faster enquiry response
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp appointment booking, reminders and recall with clear consent and human handover (no medical advice by bot)
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹50,000 for 12 months (Clinic Flow Annual: booking + reminders + recall + review requests) |
-
-## 7. How it helps and grows the business (estimate)
-if 8 missed sessions/month at Rs 600 each are recovered: ~Rs 57,600/year in revenue, not profit
-
-## Opening line
-> Miss aakunna therapy sessions kurakkam. Parents-nu reminder-um progress update-um WhatsApp-il automatic aayi kittum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 way/1574352553 ; https://discover.lyfskills.com/listing/137069

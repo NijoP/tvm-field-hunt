@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | low: one map entry from 2020, nothing else found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=statue%20medical%20stores%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4979619,76.9482885) |
+| Industry | Pharmacy & Medical Supplies |
+| Ecosystem model | Refill & Reorder Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "How many customers buy the same medicine from you every month, and how do you find stock that is close to expiry?"
+- Manglish: "Ellaa maasavum ore marunnu vaangunna sthiram customers ethra per und? Expiry aakaaraaya stock engane aanu kandupidikkunnathu?"
+
+**Storefront:** A refill-request page where a regular sends a prescription photo and sees when to collect. Staff approve or decline each request and upload the stock export with expiry dates.
+
+**Agent loop:**
+- **Monitor:** reports refill requests, busy hours, regulars who stopped, and stock expiring within 90 days, in totals with no patient names.
+- **Growth & Ads:** suggests promoting the pickup service, opening hours or non-prescription supplies the shop confirms it stocks. Prescription medicines are never advertised.
+- **Creative & Content:** scripts simple service videos, such as how to send a refill request. No medical claims, no patients.
+- **Conversion & Retention:** with consent only, asks a regular five days before the supply runs out whether to keep the refill ready.
+
+The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: a single map entry. Confirm it still trades. Its map tag is "medical supply", so it may be a surgical or equipment shop with no monthly refills at all. No phone was found. Retail margins of 16-20% leave little to share, and health data needs consent.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Foundation Storefront at ₹25,000 (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹9,700 a year takes about 31 months to repay even ₹25,000.
+
+**Blueprint:** [Pharmacy & Medical Supplies](../../playbook/industries/pharmacy-medical-supplies.md)
 
 ## 1. The business
 **Very little is public.** The shop appears as "statue medical stores" on OpenStreetMap, on MG Road at Statue Junction. The entry was last edited in May 2020 and is tagged *medical supply*, not *pharmacy*. Two searches found no directory page, phone, website, reviews or hours.
@@ -53,50 +78,82 @@ No public figures found. Public filings: not found. No registered company name c
 - Prescription photos arrive on a personal WhatsApp and get buried.
 
 ## 5. The fix: an autonomous AI system
-**Name: Refill Reminder Desk**
+**Name: Refill & Expiry Desk.** The storefront is the visible layer; four agents work behind it.
 
-1. At the counter, staff add a willing customer: name, number, medicine, days supplied.
-2. Five days before it runs out, the agent asks on WhatsApp whether to keep the refill ready.
-3. The customer replies yes, changes the quantity, or sends a new prescription photo.
-4. The pharmacist gets a pick list and approves it.
-5. The customer is told when it is ready to collect.
-6. Each week the agent lists stock expiring within 90 days for return to the distributor.
+1. **Storefront:** a customer sends a refill request or prescription photo through the page or WhatsApp.
+2. **Pharmacist queue:** the pharmacist gets a pick list and approves it, and the customer is told when it is ready.
+3. **Monitor:** each week it lists stock expiring within 90 days for return to the distributor, and counts requests and lapsed regulars.
+4. **Conversion & Retention (from Growth Loop):** staff add a willing customer with medicine and days supplied; the agent asks five days before it runs out whether to keep the refill ready.
+5. **Growth & Ads (from Growth Loop):** suggests which service to promote, never a prescription medicine.
+6. **Creative & Content (from Creative Loop):** scripts how-to videos. Results feed the Monitor.
 
 **Stays with staff:** the pharmacist checks every prescription, dispenses and advises. The agent never recommends a medicine or dose.
-**Needs:** WhatsApp number, a refill list built with customer consent, and a stock export with expiry dates from the billing software.
-**7 days:** Google profile corrected, and refill reminders for the first 30 regulars.
-**30 days:** prescription inbox, pick list, weekly expiry report.
+**Needs:** WhatsApp number, customer consent, and a stock export with expiry dates from the billing software.
+**First 7 days (the Pilot slice):** either the refill-request page with the pharmacist queue, or one expiry list from the shop's own stock export. Pick one with the owner.
+**By day 30 (only if they continue):** the other half, Google profile corrected, and the weekly report.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 1.5 hours a month of support (planning assumption) |
-| One-off cash | ₹1,000: no domain needed, SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹186 (200 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹54 (400 utility messages at ₹0.115; no marketing messages, + 18% GST; the 200 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹1,419 |
-| 12-month running total | ₹17,032; with one-off cash ₹18,032 |
-| Price to the client | ₹30,000 for 12 months (Refill Reminder + Expiry Alert, 12 months) |
-| Cash margin over 12 months | ₹11,968, before paying for the founder's time: about ₹190-₹226 per hour |
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-The price covers the running cost. The problem is the client's payback, not our cost: see section 7. About ₹18,000 would be fairer, but only on a server shared with other clients, and the client still needs about 17 extra ₹500 bills a month to break even. Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹1,000 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
+
+**If they continue: Foundation Storefront, ₹25,000** for 12 months, prepaid (₹15,000 to pay after the Pilot credit).
+
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | SIM, QR stand and local travel (assumption) | ₹1,000 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,000 | **₹17,050** |
+| **12-month cash margin** | ₹25,000 - ₹17,050 | **₹7,950**, before your time and tax |
+
+- **Build effort:** 35-45 hours plus about 1.5 a month support of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹19,266.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹36,733 a year, a loss of ₹11,733. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 400 utility messages a month against a cap of 300. The extra 100 would cost about ₹13 a month at cost plus 15%, before GST.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 **Mechanism:** regulars refill here instead of elsewhere, and near-expiry stock goes back in time.
 
-**Conservative 12-month figure:** 15 extra refills a month x ₹300 x 18% margin = ₹810 a month, **about ₹9,700 a year. This does not repay ₹30,000.** The earlier ₹54,000 figure was sales, not profit. Break-even at ₹30,000 needs about **28 extra refill bills a month at ₹500 each**, or an equal saving on expired stock.
+**Conservative 12-month estimate:** 15 extra refills a month x ₹300 x 18% margin = ₹810 a month, **about ₹9,700 a year**.
 
-**Recommendation:** do not quote ₹30,000 until the owner confirms at least 100 monthly regulars or a real expiry loss. Otherwise offer the smaller price in section 6.
+**Payback at Foundation, estimate:** ₹25,000 / ₹810 = about **31 months. It does not pay back within 12 months**, so offer only the ₹10,000 Pilot. Break-even in the year needs about 24 extra refill bills a month at ₹500 each, or an equal saving on expired stock.
 
-**Measure in month 1:** customers enrolled, reminders answered, refills collected, value of stock returned before expiry.
+**Growth Loop**, which adds automatic reminders, would take about 56 months on the same gain. Do not quote either tier until the owner confirms at least 100 monthly regulars or a real expiry loss.
+
+**Measure in month 1:** requests received, refills collected, value of stock returned before expiry.
 
 ## 8. How to pitch it
-> "Sugar, BP marunnu edukkunna customer ellaa maasavum ningalude kadayil thanne varum. Marunnu theerunnathinu 5 divasam munpe WhatsApp reminder pokum. Expiry aakaaraaya stock-um munpe ariyaam."
+1. **Ask first:** "How many customers buy the same medicine from you every month, and how do you find stock that is close to expiry?" Then listen.
+2. **Storefront:** "Regulars send a refill request online, your pharmacist approves it, and they see when to collect."
+3. **Not just a website:** "The page is only the front: a Monitor Agent behind it lists near-expiry stock and shows how many regulars stopped coming. On a bigger package, agents can remind customers who gave consent and suggest which service to promote, never a prescription medicine."
+4. **Close:** "Foundation Storefront is ₹25,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you either refill requests reaching your pharmacist or an expiry list from your own stock file, whichever you choose. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Ellaa maasavum ore marunnu vaangunna sthiram customers ethra per und?"
+**Say plainly what is included:** The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Marunninu margin kuravaanu, ithinu paisa illa." **Answer:** "Shariyaanu. Athukondu aadyam regulars-inte ennavum expiry loss-um nokkaam. Kanakku shariyaayaal maathram thudangaam."
+**Manglish version** (say it in your own words):
+
+> "Ellaa maasavum ore marunnu vaangunna sthiram customers ethra per und? Expiry aakaaraaya stock engane aanu kandupidikkunnathu?"
+>
+> "Regular customer refill request online ayakkum, pharmacist approve cheyyum. Ithu website maathram alla: expiry aakaaraaya stock-um varaathe aaya regulars-um Monitor Agent parayum. Valiya package-il sammatham thannavarkku reminder ayakkunna agent-um cherkkaam."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil refill request pharmacist-inu varunnatho, allengil ningalude stock file-il ninnulla expiry list-o, ethaanu vendathennu vechaal athu kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Marunninu margin kuravaanu, ithinu paisa illa."
+**Answer:** "Shariyaanu. Athukondu aadyam regulars-inte ennavum expiry loss-um nokkaam. Kanakku shariyaayaal maathram thudangaam."
+
+Read the board first. If it sells surgical supplies and not medicines, drop the refill question and ask about repeat orders instead.
 
 ## Sources
 - https://www.openstreetmap.org/way/800224805 : the only record of the shop: name, position, medical-supply tag, 2020 edit date

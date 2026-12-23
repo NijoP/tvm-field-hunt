@@ -1,36 +1,27 @@
 # Hotel Safa Inn (OYO)
 
 - **Stop:** B057 (segment B), **unknown** side of the road
-- **Category:** lodging
+- **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
+- **Ecosystem model:** Direct Booking Loop
 - **Where:** T.C. 1/418-34, Ulloor Road, near Medical College Junction
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/B057-hotel-safa-inn-oyo/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram)
+
+## Ask first
+> Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Lodge / rooms near Medical College
 
-## How this business grows
-Direct bookings from patient bystanders; repeat stays
+## Audit note
+Listed under three OYO names. Confirm the name and who controls pricing.
 
-## Likely blockers
-Sold through OYO; no own website found. OYO contract may limit direct selling: ask first
-
-## The fix
-24x7 WhatsApp room-enquiry and booking bot + one-page site + Google profile
-
-## Offer
-Direct Booking Pack: 24x7 WhatsApp booking assistant, website, Google profile, 1 year at **Rs 45,000**
-
-## Expected outcome (estimate)
-If 10 extra direct room nights/month are sold at Rs 900 each: ~Rs 108,000/year revenue (assumption, not measured)
-
-## Opening line
-> Medical College-il varunna bystanders Google-il room thirayumbol ningalude lodge kandu direct WhatsApp cheyyum.
-
-## Evidence
-3.7/5 from 234 ratings on OYO per search result. Published numbers look like central booking lines, so phone left blank. Pin not sourced; position estimated from address.
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://www.oyorooms.com/104305/; https://www.hotelscombined.in/Hotel/OYO_10259_Hotel_Safa_INN.htm

@@ -1,19 +1,43 @@
 # Fish Daily Organic
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | B037, right side of the road |
-| Category | grocery |
+| Industry | Grocery, Fresh & Specialty Food |
+| Ecosystem model | Daily Basket & Standing-Order Loop |
+| Type | grocery |
 | Where | ~110 m after Ulloor Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 2/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Fish%20Daily%20Organic%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529199049999999,76.9284495) |
+
+## Ecosystem fit
+
+**Walk-in question:** Divasavum ethra saadhanam vilkkaathe baakki aakunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A daily availability and order page; staff post today's stock and prices in under a minute.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks what sells out, what is left over each day, and which regulars have gone quiet.
+- **Growth & Ads:** Recommends what to push before it spoils and which nearby households to reach.
+- **Creative & Content:** Scripts short videos of today's arrivals and offers for Status and Instagram.
+- **Conversion & Retention:** Takes standing and repeat orders on WhatsApp and confirms pickup or delivery slots.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Grocery, Fresh & Specialty Food](../../playbook/industries/grocery-fresh-specialty-food.md)
 
 ## 1. The business
 Fresh fish shop
@@ -21,34 +45,18 @@ Fresh fish shop
 ## 2. Its market
 Area: Kesavadasapuram, Ulloor and Medical College: dominated by the Government Medical College campus and the hospitals around it, so patients, attendants, students and medical staff are the main footfall.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Orders by phone; stock and expiry checked by eye (assumed from category)
 
 Growth levers: Home-delivery orders; repeat monthly lists; less stock loss
 
-## 5. The fix: WhatsApp ordering and repeat-customer agent
-WhatsApp order list + low-stock/expiry alerts linked to billing
-
-What it needs from the owner: menu with prices, delivery or pickup rules, the business's WhatsApp number.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 30-40 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹25,000 for 12 months (Store Order & Stock Pack: WhatsApp orders, stock alerts, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 25 extra delivery orders/month arrive at Rs 600 each: ~Rs 180,000/year revenue (assumption, not measured)
-
-## Opening line
-> Innathe fresh meen list raavile WhatsApp-il ellarkkum pokum; varunnathinu munpe order urappakum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 way/801667223

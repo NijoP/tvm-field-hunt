@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Gopinath%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "How many scan patients leave each day because of the wait, and which afternoon hours are the scan rooms idle?"
+  Manglish: "Scan-inu vannittu wait cheyyaan pattaathe thirichu pokunnavar oru divasam ethra per undaakum? Uchakku shesham ethu samayam aanu scan room ozhinju kidakkunnathu?" (say it in your own words)
+- **Storefront:** A live token page for the Medical College centre, linked from drgopinaths.com, where a patient picks the scan type, gets a token and sees the queue. Online reports and home collection already work, so leave them alone. Front-desk staff tap "next" and update scan types, preparation notes and hours.
+- **Agent loop:**
+  - **Monitor:** tracks tokens issued and not served, average wait by scan type, and idle afternoon hours. Counts only, no patient details.
+  - **Growth & Ads:** suggests which health package (₹1,000, ₹2,000 or ₹3,500) or quiet slot to promote, and to which area.
+  - **Creative & Content** (Creative Loop upgrade): short videos on how the token works or how to prepare for a test, using notes the centre approves. No patients shown.
+  - **Conversion & Retention:** turn alerts, missed-token handling, and a yearly checkup reminder for patients who agreed to it.
+- **Key risk:** The first costing assumed 3,100 utility messages a month; Growth Loop includes 500, so turn alerts must be limited or paid as overage. The owner's presence is unknown, and branch lists and Sunday hours disagree on the website. Christmas Day opening is likely but not confirmed.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: turn alerts and checkup recall need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 7 months.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 A long-running Trivandrum diagnostic group. It began in 1991 as an ultrasound centre near the Medical College, led by radiologist Dr. G. Gopinath, named on its site as Chief Executive.
@@ -61,51 +78,67 @@ Main costs are likely radiologists, technicians, reagents, machines and rent. Ma
 Online reports and home collection already work, so do not pitch those as missing.
 
 ## 5. The fix: an autonomous AI system
-**Scan Turn & Recall Desk** (sold as: Token & Recall Pack: scan tokens, turn alerts, recall, 1 year)
+**Live token page plus the agent loop** for the Medical College centre. Growth Loop covers steps 1, 2, 3 and 5.
 
-1. A patient scans a QR code or messages before coming and picks the scan type.
-2. The system gives a token and approved preparation notes, such as fasting or a full bladder.
-3. Staff tap "next" on a simple screen after each patient.
-4. The system recalculates the wait and alerts patients when their turn is near.
-5. Missed tokens are moved according to the centre's rule.
-6. Patients who agreed get a yearly checkup reminder.
+1. **Storefront:** a patient scans a QR code, picks the scan type, gets a token and approved preparation notes, and watches the queue on the page. Staff tap "next" after each patient.
+2. **Monitor:** a weekly report on waits, unserved tokens and idle hours by scan type.
+3. **Growth & Ads:** weekly suggestions for quiet slots and health packages, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short preparation and "how the token works" videos, approved by the centre.
+5. **Conversion & Retention:** a WhatsApp alert when the turn is near, missed tokens moved by the centre's rule, and yearly checkup reminders with consent. Results go back to the Monitor.
 
 **Stays with staff:** emergencies, priority patients, all medical advice, results and billing. The system must never discuss findings or fetal sex.
 
 **Needs:** scan types and usual durations, preparation notes, a front-desk screen, a WhatsApp number and written patient consent. Collect only name, phone and scan type.
 
-**First 7 days:** live tokens for ultrasound at this one centre. **By 30 days:** Doppler and X-ray, recall messages and a daily waiting-time report. Add other branches only after this works.
+**First 7 days:** live tokens for ultrasound at this one centre. **By 30 days:** Doppler and X-ray, turn alerts within the cap, first weekly reports, and checkup reminders for patients who agreed. Other branches only after this works, as a Scale quote.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 45-60 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and QR signs ₹1,500; staff training printouts ₹500. Total ₹2,000 |
-| WhatsApp replies, monthly | 2,000; first 1,000 free, rest x ₹0.115 = ₹115 |
-| WhatsApp utility, monthly | 3,100 x ₹0.115 = ₹356 |
-| WhatsApp marketing, monthly | 1,000 x ₹0.8631 = ₹863 |
-| AI model, monthly | 2,000 x ₹0.167 = ₹334 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹2,626 |
-| 12-month running total | ₹31,516; with one-off outlay ₹33,516 |
-| Price to the client | ₹65,000 for 12 months |
-| Cash margin over 12 months | ₹31,484, before founder's time and income tax |
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹48,499, still below the price. The 3,100 utility messages are about 40 scans a day x 26 days x 3 messages. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 45-60 hours |
+| One-off cash | SIM and QR signs ₹1,500; staff printouts ₹500 (assumed) | ₹2,000 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹2,000, before founder's time, travel and income tax | **₹19,913** |
+
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹31,230.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹19,452. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **This client will probably exceed the utility cap.** 40 scans a day x 26 days x 3 messages = about 3,100. The 2,600 over the cap cost ₹299; at plus 15% that is ₹344 a month, or about ₹406 with GST, billed to the client. The queue page itself uses no messages.
+- **WhatsApp billing:** open the account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 Patients can wait outside or nearby and return on time, so fewer leave and the small waiting area is less crowded.
 
-- **Conservative figure:** 12 patients a month kept x ₹900 x 12 = ₹1,29,600 in revenue. At an assumed 60% contribution, that is ₹77,760.
-- **Payback:** about 10 months against ₹65,000. Break-even is about 121 retained patients a year.
-- Both the walk-away count and ₹900 bill are assumptions.
+- **ESTIMATE:** 12 patients a month kept x ₹900 x 12 = ₹1,29,600 in revenue. At an assumed 60% contribution, that is ₹77,760 a year, or ₹6,480 a month.
+- **Payback (estimate):** ₹45,000 / ₹6,480 = about **6.9 months**, or about 7.4 months if the client also pays the message overage of about ₹406 a month. Break-even is about 84 retained patients a year before overage.
+- Both the walk-away count and the ₹900 bill are assumptions.
 
 **Measure in month 1:** tokens issued, tokens not served, average wait, and turn-status enquiries at the desk. Count walk-aways for one week **before** starting, or the gain cannot be proved.
 
 ## 8. How to pitch it
-> Doctor, ivide service-ine patti nalla reviews aanu, pakshe scan-inu waiting kooduthal ennu chilar parayunnu. Token WhatsApp-il koduthaal patient-inu purathu wait cheyyaam, turn aakumbol message varum. Thirakku kurayum, scan cheyyaathe pokunnavarum kurayum.
+**Ask first:** "How many scan patients leave each day because of the wait, and which afternoon hours are the scan rooms idle?"
+"Scan-inu vannittu wait cheyyaan pattaathe thirichu pokunnavar oru divasam ethra per undaakum? Uchakku shesham ethu samayam aanu scan room ozhinju kidakkunnathu?"
 
-**Ask first:** "Scan-inu vannittu wait cheyyaan pattaathe thirichu pokunnavar oru divasam ethra per undaakum?" (How many scan patients leave each day because of the wait?)
+**Storefront:** "A live token page where patients see their turn on the phone."
+
+**Not just a website:** "You already have a website; the token page is only the part patients see. Behind it, agents track waits and idle hours, suggest which package to promote, and send turn alerts and checkup reminders to patients who agreed."
+
+**Close:** "Growth Loop is ₹45,000 for the year. In 7 days we show live ultrasound tokens at this centre."
+
+**Manglish** (say it in your own words):
+> "Doctor, token phone-il kaanichaal patient-inu purathu wait cheyyaam, turn adukkumbol message varum. Ithu verum website alla; ethra wait, ethu samayam ozhivu ennu system nokkum, sammatham thanna patients-ine checkup-inu ormippikkum. Oru varshathekku ₹45,000, 7 divasathil ultrasound token kaanikkaam."
 
 **Likely objection:** "Emergency cases will upset the tokens." **Answer:** "Staff can put any patient first. The system then updates everyone else's waiting time."
 

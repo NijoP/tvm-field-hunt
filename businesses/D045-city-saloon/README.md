@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | low: one map entry (edited June 2024), nothing else found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=City%20Saloon%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4943498,76.9475929) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "Which weekday mornings do the chairs sit empty, and on a full Saturday how many people look in and leave?"
+- Manglish: "Aazhchayil ethu divasam raavile aanu chair ozhinju kidakkunnathu? Saturday thirakkil ethra per nokkiyittu pokum?"
+
+**Storefront:** A simple booking page showing free chair times today and this week, with services, price and minutes. Staff block a chair or mark it free with one tap, and walk-ins carry on as they are.
+
+**Agent loop:**
+- **Monitor:** tracks empty chair hours by day, busy hours, and booked customers who did not come.
+- **Growth & Ads:** suggests which quiet slot to promote, such as weekday mid-morning haircuts to nearby office staff.
+- **Creative & Content:** scripts short haircut or before-and-after videos, filmed with the customer's permission.
+- **Conversion & Retention:** with consent, reminds a regular about four weeks after a haircut, quiet slots first, and offers a cancelled slot to someone waiting.
+
+The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: a single map entry. Confirm it still trades. No phone, prices, hours or number of chairs were found. Booking may not suit a walk-in barber shop at all, and barbers will not run a screen. Central Saloon Barbershop has a similar name.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Foundation Storefront at ₹25,000 (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹11,500 a year takes about 26 months to repay even ₹25,000.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 **Very little is public.** "City Saloon" is mapped as a hairdresser off MG Road near Pulimoodu and the GPO; the entry was last edited in June 2024. No directory page, phone, website, reviews, prices or hours were found.
@@ -54,53 +79,82 @@ No public figures found. Public filings: not found. No registered company name c
 - No record of who the regulars are or when they last came.
 
 ## 5. The fix: an autonomous AI system
-**Name: City Saloon Chair Filler**
+**Name: Chair Filler Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. A customer scans the QR code at the mirror, or gives a number at billing, and agrees to reminders.
-2. Four weeks after a visit the agent messages: "Time for a haircut?" and offers quiet weekday slots first.
-3. The customer taps a slot; the agent confirms and updates the day's list.
-4. One hour before, it sends a reminder.
-5. If someone cancels, it offers that slot to a waiting customer.
-6. After the visit it asks for a Google review.
-7. Each night the owner gets tomorrow's list on WhatsApp.
+1. **Storefront:** a customer scans the QR at the mirror or opens the page, sees free times and taps a slot. The day's list updates.
+2. **Monitor:** the owner sees tomorrow's list each night, and a weekly report of empty hours and missed bookings.
+3. **Conversion & Retention (from Growth Loop):** four weeks after a visit it asks consenting customers if it is time for a haircut, quiet slots first, and refills a cancelled slot.
+4. **Growth & Ads (from Growth Loop):** suggests which quiet hours to promote and to whom.
+5. **Creative & Content (from Creative Loop):** scripts and edits haircut videos.
+6. **Feedback:** every customer is shown the same Google review link, and visits feed back to the Monitor.
 
 **Stays with staff:** the haircut, walk-ins, prices, choice of barber.
 **Needs:** a WhatsApp number, services with price and minutes, working hours, number of chairs.
-**7 days:** Google profile set up, QR code at the mirror, reminders running.
-**30 days:** slot booking, cancellation refill, review requests.
-
-Keep walk-ins as they are. A barber shop should not have to run a screen.
+**First 7 days (the Pilot slice):** a live booking page with your chairs and services, and a QR at the mirror.
+**By day 30 (only if they continue):** Google profile set up, booking confirmations, nightly list, weekly empty-chair report. Automatic reminders only on Growth Loop.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 1 hours a month of support (planning assumption) |
-| One-off cash | ₹1,000: no domain needed, SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹186 (200 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹54 (400 utility messages at ₹0.115; no marketing messages, + 18% GST; the 200 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹1,419 |
-| 12-month running total | ₹17,032; with one-off cash ₹18,032 |
-| Price to the client | ₹25,000 for 12 months (Salon Booking + Reminder Bot, 12 months) |
-| Cash margin over 12 months | ₹6,968, before paying for the founder's time: about ₹122-₹148 per hour |
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-The price covers the running cost. The problem is the client's payback, not our cost: see section 7. About ₹15,000 would be fairer, but only on a server shared with other clients, and the client still needs 10-11 extra visits a month to break even. Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹1,000 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
+
+**If they continue: Foundation Storefront, ₹25,000** for 12 months, prepaid (₹15,000 to pay after the Pilot credit).
+
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | SIM, QR stand and local travel (assumption) | ₹1,000 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,000 | **₹17,050** |
+| **12-month cash margin** | ₹25,000 - ₹17,050 | **₹7,950**, before your time and tax |
+
+- **Build effort:** 35-45 hours plus about 1 a month support of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹19,266.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹36,733 a year, a loss of ₹11,733. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 400 utility messages a month against a cap of 300. The extra 100 would cost about ₹13 a month at cost plus 15%, before GST.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-**Mechanism:** regulars come back every 4 weeks instead of every 6, on quieter days.
+**Mechanism:** quiet weekday chairs get filled, and regulars come back every 4 weeks instead of every 6. The second part needs reminders, which start at Growth Loop.
 
-**Conservative 12-month figure:** 8 extra visits a month x ₹200 = ₹1,600; if 60% stays after the barber's share (assumed), ₹960 a month, **about ₹11,500 a year. This does not repay ₹25,000.** The earlier ₹28,800 was sales at ₹300 a visit. Break-even at ₹25,000 needs about **17-18 extra visits a month**.
+**Conservative 12-month estimate:** 8 extra visits a month x ₹200 = ₹1,600; if 60% stays after the barber's share (assumed), ₹960 a month, **about ₹11,500 a year**.
 
-**Recommendation:** ask about chairs and daily customers first. Quote ₹25,000 only to a shop with 4 or more chairs; otherwise use the smaller price in section 6.
+**Payback at Foundation, estimate:** ₹25,000 / ₹960 = about **26 months. It does not pay back within 12 months**, so offer only the ₹10,000 Pilot. Break-even in the year needs about 18 extra visits a month.
 
-**Measure in month 1:** numbers collected, reminders sent, visits from reminders, weekday visits before and after.
+**Growth Loop** at ₹45,000 would take about 47 months on the same gain. Ask about chairs and daily customers first; discuss a yearly tier only with a shop of 4 or more chairs.
+
+**Measure in month 1:** slots booked, empty chair hours, weekday visits before and after.
 
 ## 8. How to pitch it
-> "Weekday-il ozhinju kidakkunna chair niraykkaam. Naalu aazhcha kazhinjaal customer-kku reminder thaniye pokum, avar slot edutthu varum. Ningal onnum type cheyyenda."
+1. **Ask first:** "Which weekday mornings do the chairs sit empty, and on a full Saturday how many people look in and leave?" Then listen.
+2. **Storefront:** "Customers see which chair is free and when, and walk-ins continue as now."
+3. **Not just a website:** "The page is only the front: a Monitor Agent behind it shows which hours sit empty each week. On a bigger package, agents can remind regulars who agreed, suggest which quiet hours to promote and script the videos."
+4. **Close:** "Foundation Storefront is ₹25,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you a live booking page with your own chairs, services and free times. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Aazhchayil ethu divasam aanu chair kooduthal ozhinju kidakkunnathu?"
+**Say plainly what is included:** The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Ente customers ellaam sthiram varunnavar aanu, ithu venda." **Answer:** "Nalla kaaryam. Avar aaru aazhchakku pakaram naalu aazhchayil vannaal athu thanne laabham. Aadyam 30 perkku nokki, result kandittu theerumaanikkaam."
+**Manglish version** (say it in your own words):
+
+> "Aazhchayil ethu divasam raavile aanu chair ozhinju kidakkunnathu? Saturday thirakkil ethra per nokkiyittu pokum?"
+>
+> "Ethu chair eppol free aanennu customer online kaanum, walk-in pazhayathu pole thanne. Ithu website maathram alla: ethu samayam chair ozhinju kidakkunnu ennu Monitor Agent aazhchathorum parayum. Valiya package-il regulars-ine orma peduthunna agent-um cherkkaam."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ningalude chair, service, ozhinja samayam ulla live booking page kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Ente customers ellaam sthiram varunnavar aanu, ithu venda."
+**Answer:** "Nalla kaaryam. Appol weekday ozhinja samayam maathram nokkaam. Pilot kandittu theerumaanikkoo."
+
+Count the chairs from the door before you quote anything.
 
 ## Sources
 - https://www.openstreetmap.org/way/774874547 : the only record of the shop: name, position, hairdresser tag, 2024 edit date

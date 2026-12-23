@@ -14,6 +14,33 @@
 | Priority | 5/5 |
 | Confidence | facilities good; current trading status not confirmed |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Pankaj%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4958271,76.9479098) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | High: one listing marks it Temporarily Closed (undated, unconfirmed) |
+
+## Ecosystem fit
+> **WARNING: this hotel may be temporarily closed.** Wanderlog marks it "Temporarily Closed" (undated, unconfirmed). Phone +91 471 2464645 or 2464815 before riding there. Do not sign or collect payment until it is confirmed as trading.
+
+**Walk-in question:**
+- English: "Is the hotel fully running now? When someone asks for the 150-seat hall and does not confirm, who follows up?"
+- Manglish: "Hotel ippol full aayi pravarthikkunnundo? 150 perude hall chodichittu confirm cheyyaathavare pinne aaraanu vilikkunnathu?"
+
+**Storefront:** A working page to replace the dead link: rooms with the approved tariff, and hall enquiries with date, guest count and menu type. The front desk updates tariff and availability, and the banquet manager updates the hall calendar.
+
+**Agent loop:**
+- **Monitor:** tracks empty hall dates, hall quotes that went quiet, direct room requests, and repeated linen or noise complaints.
+- **Growth & Ads:** suggests which hall dates and room nights to promote, such as wedding-season functions for the 150 and 40 seat halls.
+- **Creative & Content:** scripts short videos of the rooftop view and the hall set for a small function, filmed by staff.
+- **Conversion & Retention:** follows up unanswered hall quotes on days 2 and 5 and alerts the duty manager to a complaint during the stay.
+
+Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** May be shut altogether. Phone before riding there. The old website link leads to a page with no hotel content. Reviews cite stained linen and bathroom smell, which software will not fix. The owner was not found, and hall capacities differ between listings. Any billing or property-system link is Scale, not this price.
+
+**Starting offer:** **Growth Loop, ₹45,000** for 12 months, prepaid; monthly caps 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Why: if it is trading, the dossier's estimate of ₹8,600 a month repays ₹45,000 in about 5.2 months; if not, sell nothing and leave a contact.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 > **Call first: +91 471 2464645.** Wanderlog marks this hotel "Temporarily Closed", with no date or reason. A booking site still showed prices for 24 December 2026, but such pages can lag. No news report of a closure was found.
@@ -61,61 +88,79 @@ Main costs are likely staff, power for central AC, maintenance, food and travel-
 - Room complaints reach the manager only after a bad review.
 
 ## 5. The fix: an autonomous AI system
-**Name: Pankaj Front Desk Assistant**
+**Name: Pankaj Front Desk Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. A guest or event planner writes through the new website or WhatsApp.
-2. For rooms, the assistant shares the approved tariff and availability and takes the request.
-3. For halls, it collects date, guest count, menu type and budget, then alerts the banquet manager.
-4. It follows up unanswered hall quotes on days 2 and 5.
-5. During a stay it asks if everything is fine. A cleanliness or noise complaint alerts the duty manager at once and is repeated until closed.
+1. **Storefront:** a guest or event planner uses the new page or WhatsApp. For rooms the assistant shares the approved tariff and availability and takes the request.
+2. **Hall desk:** it collects date, guest count, menu type and budget, then alerts the banquet manager.
+3. **Conversion & Retention:** follows up unanswered hall quotes on days 2 and 5. During a stay it asks if everything is fine; a cleanliness or noise complaint goes to the duty manager and is repeated until closed.
+4. **Monitor:** weekly report of hall dates, quotes, direct room requests and complaints.
+5. **Growth & Ads:** suggests which hall dates or room nights to promote.
+6. **Creative & Content (from Creative Loop):** edits and plans the rooftop and hall videos. Results feed the Monitor.
 
 **Stays with staff:** final hall price, refunds, room changes, alcohol service, housekeeping itself.
-**Needs:** tariff, hall calendar, photos, a WhatsApp number, domain access or a new domain.
-**First 7 days:** one-page website with hall enquiry form and WhatsApp button; corrected listings.
-**By 30 days:** room and hall assistant, quote follow-up, complaint alerts, weekly report.
+**Needs:** confirmation that the hotel is trading, tariff, hall calendar, photos, a WhatsApp number, domain access or a new domain.
+**First 7 days:** one-page site with a hall enquiry form and WhatsApp button; corrected listings.
+**By day 30:** room and hall assistant, quote follow-up, complaint alerts, weekly report.
 
 ## 6. Cost of building it
+**Recommended: Growth Loop, ₹45,000** for 12 months, prepaid, GST invoice.
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, not costed in cash | 70-90 hours |
-| One-off cash: QR cards and local travel | assumption, get a quote | ₹1,000 |
-| One-off cash: domain for one year | assumption, get a quote | ₹1,000 |
-| AI replies, monthly | 800 replies x ₹1.49 | ₹1,188 |
-| WhatsApp marketing messages, monthly | 300 x ₹0.8631 | ₹259 |
-| WhatsApp utility messages, monthly | 200 x ₹0.115 | ₹23 |
-| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
-| Server, monthly | one small VPS at its renewal rate | ₹999 |
-| GST at 18% on the monthly items | ₹2,469 x 18% | ₹444 |
-| **Monthly running cost** | | **₹2,913** |
-| **12-month running total, with one-off cash** | ₹2,913 x 12 + ₹2,000 | **₹36,961** |
-| Price to the client | from the batch file | ₹90,000 |
-| **Cash margin over 12 months** | before the founder's time and tax | **₹53,039** |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | | **₹1,924** |
+| One-off cash | QR cards and travel ₹1,000, domain ₹1,000 (assumptions) | ₹2,000 |
+| **12-month cash cost** | ₹1,923.91 x 12 + ₹2,000 | **₹25,087** |
+| **12-month cash margin** | ₹45,000 - ₹25,087 | **₹19,913**, before your time and tax |
 
-The volumes are assumptions. An AI reply is budgeted at 6,000 input and 400 output tokens on Claude Sonnet 5.6 ($2 / $10 per million tokens) at ₹92.82 per dollar. Two ways to lower the total: Claude Haiku 5.5 ($0.10 / $0.50) brings it to ₹20,979, if its Malayalam passes your own test; sharing one server across five clients brings it to ₹25,645.
-
-The listed ₹90,000 covers running costs comfortably. Do not sign or collect payment until the hotel is confirmed as trading.
+- **Build effort:** 70-90 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹31,230.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹64,452 a year, a loss of ₹19,452. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 1,000 service replies, 200 utility and 300 marketing messages a month, which uses the full marketing cap.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain comes from hall enquiries captured and rooms booked without commission. It applies only if the hotel is open.
 
 - 1 extra small function every two months x ₹25,000 = ₹12,500 a month. At an assumed 40% margin, ₹5,000.
 - 10 room nights a month moved to direct x ₹2,400 x 15% assumed commission = ₹3,600.
-- Total: ₹8,600 a month, or ₹1,03,200 a year.
-- **Payback at ₹90,000: about 10.5 months.**
+- Total estimate: ₹8,600 a month, or ₹1,03,200 a year.
+- **Payback at Growth Loop, estimate: ₹45,000 / ₹8,600 = about 5.2 months.** With no extra functions, the room saving alone would take 12.5 months.
 
 Software will not fix linen or bathrooms. If upkeep is unchanged, expect less.
 
 **Measure in month 1:** hall enquiries logged, quotes followed up, direct room requests, complaints closed the same day.
 
 ## 8. How to pitch it
-> "Sir, Secretariat-inte munnil ithrayum nalla location-um hall-um undu. Pakshe pazhaya website link ippol hotel page-ilekku pokunnilla. Hall enquiry-um room enquiry-um neritt ningalkku kittaan puthiya site-um WhatsApp assistant-um vekkaam."
+1. **Ask first:** "Is the hotel fully running now? When someone asks for the 150-seat hall and does not confirm, who follows up?" Then listen.
+2. **Storefront:** "A working page replaces the old link, so room and hall enquiries come straight to you."
+3. **Not just a website:** "The page is only the front: behind it one agent watches empty hall dates and lost quotes, and another follows up every hall enquiry. Others suggest which dates to advertise and script the videos, and each result goes back in."
+4. **Close:** "If the hotel is running: Growth Loop is ₹45,000 for 12 months, prepaid, with monthly message caps in writing, and you pay Meta directly for any ads. If you are under renovation, let us fix a date before reopening. I will not take payment today."
 
-**Ask first:** "Hotel ippol full aayi pravarthikkunnundo, atho renovation nadakkunnundo?"
+**Say plainly what is included:** Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Manglish version** (say it in your own words):
+
+> "Hotel ippol full aayi pravarthikkunnundo? 150 perude hall chodichittu confirm cheyyaathavare pinne aaraanu vilikkunnathu?"
+>
+> "Pazhaya website link ippol hotel page-ilekku pokunnilla; puthiya page-il room-um hall-um nerittu chodikkaam. Ithu website maathram alla: ethu hall date ozhinju, ethu quote poyi ennu oru agent nokkum, vere oru agent follow-up cheyyum. Ethu date promote cheyyanam ennum paranju tharum."
+>
+> "Hotel pravarthikkunnundenkil Growth Loop oru varshathekku ₹45,000, munkoor; ad-inte paisa ningal nerittu Meta-kku. Renovation aanenkil reopening-inu munpu oru date vekkaam, innu paisa venda."
 
 **Likely objection:** "Guests come through travel sites anyway."
-**Answer:** "Room-inu sheri. Pakshe hall booking neritt aanu varunnathu; athu thudangaan oru form polum ippol illa."
+**Answer:** "Room-inu sheri. Pakshe ningalude pazhaya website link-il hall chodikkaan oru form polum ippol illa."
 
-If it is closed for renovation, offer the website and hall enquiry list as a reopening package.
+If it is closed for renovation, take the decision-maker's number and offer to return before reopening.
 
 ## Sources
 - https://wanderlog.com/place/details/1743397 : "Temporarily Closed" label, 3.7 from 1,126 with star breakdown, review themes, address

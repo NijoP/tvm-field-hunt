@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | trading confirmed by October 2026 reviews; exact door address needs a call |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How many biryanis do you sell in a day, how many are parcels, and how often do you run out or have some left over?
+
+*Manglish (say it in your own words):* "Oru divasam ethra biriyani pokum, athil ethra parcel? Theernnu pokunnatho baakki varunnatho ethra divasam undaakum?"
+
+**Storefront:** A WhatsApp order page for chicken, mutton, beef and vegetable biryani with the correct map pin, a pickup time and a party-order form. Large orders wait for the manager's approval. Staff update prices and tap once when biryani is nearly finished.
+
+**Agent loop:**
+- **Monitor:** tracks biryani sold by type and hour, sold-out times, leftovers noted by staff, and party enquiries not confirmed.
+- **Growth & Ads (Growth Loop and above):** suggests what to promote, for example party biryani for offices before Onam or Eid, or a slow type on a quiet day, with a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as a dum biryani pot being opened, for the restaurant's existing Instagram page.
+- **Conversion & Retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
+
+**Key risk:** Two addresses are published; ring 95679 02777 first to confirm the door address, Christmas hours and who decides. Branches are reported across Kerala and the owner of this one was not found. The volume first assumed here (2,500 replies, 1,200 utility messages) is above the Foundation caps, so start with party orders only and hold the caps.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: two extra party orders a month would recover it in about 10 months on the dossier's estimate, and any higher tier would not pay back on that figure.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Listed on Google-based sites as **Ajwa Biriyani**, a Malabar/Thalassery-style dum biryani restaurant open 11:30-22:00 daily. The two addresses share the mobile number 95679 02777, so they appear to be one business; whether it moved or one address is outdated is unknown.
@@ -49,54 +72,66 @@ Main costs: meat, rice, cooks, rent, packing, app commission. Margin leaks throu
 - Calls are missed at lunch.
 
 ## 5. The fix: an autonomous AI system
-**Ajwa Biriyani Order Desk**
-1. A customer messages or scans the QR on a parcel.
-2. The assistant takes item, quantity and pickup time, and shows the correct location.
-3. Regular orders get a UPI link and a timed pickup slot, so cars do not queue.
-4. Orders above an agreed size go to the manager for approval and an advance.
-5. The kitchen receives tomorrow's confirmed quantities each evening.
-6. When biryani is nearly finished, staff tap once and the assistant stops taking orders.
+**Ajwa Biriyani Order Desk: a storefront with the four-agent loop behind it**
+
+1. **Storefront:** a customer messages or scans the QR on a parcel. The assistant takes item, quantity and pickup time, and shows the correct location.
+2. Orders above an agreed size go to the manager for approval and an advance. Regular orders get a UPI link and a timed pickup slot, so cars do not queue.
+3. The kitchen receives tomorrow's confirmed quantities each evening. When biryani is nearly finished, staff tap once and the assistant stops taking orders.
+4. **Monitor Agent:** a weekly report of biryani by type and hour, sold-out times and lost party enquiries. Friday offers go on a free WhatsApp Channel, not as paid broadcasts.
+5. **Added with Growth Loop:** party follow-up, reminders and weekly promotion advice. **Added with Creative Loop:** four short videos a month from the kitchen's footage.
 
 **Staff keep:** cooking, delivery, large-order approval, complaints. **Needs:** current prices, advance rule, minimum notice, delivery area, UPI details, one kitchen phone.
 
-**7 days:** party-order assistant with the correct map pin. **30 days:** pickup slots, evening quantity sheet, opted-in Friday offer.
+**First 7 days:** party-order assistant with the correct map pin.
+
+**By 30 days:** pickup slots within the message cap, evening quantity sheet and the weekly owner report.
 
 ## 6. Cost of building it
-Assumed monthly volume: 2,500 AI replies (WhatsApp "service" messages), 1,200 utility and 800 marketing messages. Check it after week 1.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300; printed QR cards ₹1,500 (allowances) = ₹2,300 |
-| WhatsApp messages | 1,500 service after 1,000 free and 1,200 utility at ₹0.115; 800 marketing at ₹0.8631 = ₹1,001/month |
-| AI replies | 2,500 x ₹0.039 = ₹98/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,719 + 18% tax + 15% contingency = ₹2,333 |
-| 12-month running total | ₹27,995 |
-| Price to the client | ₹40,000 for 12 months (Biryani Bulk Order Bot, 12 months) |
-| **Cash margin over 12 months** | ₹40,000 - ₹27,995 - ₹2,300 = **₹9,705**, before founder time and income tax |
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 35-45 hours |
+| One-off cash | test SIM and recharge ₹500; test messages ₹300; printed QR cards ₹1,500 (allowances) | ₹2,300 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,300, before the founder's time and tax | **₹6,650** |
 
-The listed price covers the running cost, but leaves only about ₹243 per founder hour in year one. **Risk:** if the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the running total becomes ₹58,377 and the result is -₹20,677. Test Malayalam replies before signing, cap monthly replies in the contract, or charge about ₹70,000. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹17,966. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 Direct orders avoid app commission, and advance orders let the kitchen cook the right quantity.
 
-**Batch assumption:** 2 more party orders/month x ₹4,000 = ₹8,000 sales, or ₹96,000/year. At an assumed 30% margin, ₹2,400/month. **Payback on ₹40,000: about 16.7 months, so this alone does not recover the price in a year.**
+**Conservative figure:** 2 more party orders a month x ₹4,000 = ₹8,000 in sales, or ₹96,000 a year. At an assumed 30% margin, ₹2,400 a month.
 
-**Break-even:** about 34 party orders a year, or 3 a month. At 4 a month the margin is ₹4,800 and payback is 8.3 months. Do not promise that until the owner gives current party volumes. Do not discount to fix this: the running cost leaves little room.
+**Payback (estimate):** ₹25,000 / ₹2,400 = about **10.4 months**. Break-even is 21 party orders a year, or about 2 a month. Do not promise it until the owner gives current party volumes.
 
 **Month 1 proof:** party enquiries, confirmations and advances; direct against app orders; pickup waiting time; unsold biryani.
 
 ## 8. How to pitch it
-> "Ikka allenkil chetta, party biriyani order lunch rush-il miss aakaruthallo. WhatsApp-il quantity, time, advance ellaam thaniye edukkum, ningal cook cheythaal mathi. App commission illaathe direct order-um koodum."
+1. **Ask first:** "How many biryanis do you sell in a day, how many are parcels, and how often do you run out or have some left over?"
+2. **Storefront:** "A WhatsApp biryani order page with the right map pin, a pickup time and a party form your manager approves."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows which biryani runs out, which is left over and which party enquiries were lost. Later agents can follow up, advise what to promote and plan the videos."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-Use the owner's preferred form of address; do not guess.
+**Manglish version (say it in your own words).** Start with: "Oru divasam ethra biriyani pokum, athil ethra parcel? Theernnu pokunnatho baakki varunnatho ethra divasam undaakum?" Then:
 
-**Ask first:** "Party order maasam ethra varum, minimum ethra biriyani muthal edukkum?"
+> "Party biriyani order lunch rush-il miss aakaruthallo. WhatsApp-il quantity, time, advance ellaam edukkum, ningal approve cheythaal mathi. Ithu verum website alla: ethu biriyani theerunnu, ethu baakki varunnu ennu aazhcha thorum kaanikkum. Pinneedu ads, Reels, follow-up agents cherkkaam. Foundation oru varshathekku ₹25,000."
 
-**Likely objection:** "Swiggy, Zomato mathi." **Answer:** "Puthiya customers-inu athu nallathu. Ningale already ariyunnavar enthinu commission vazhi varanam?"
+**Likely objection:** "Swiggy, Zomato mathi. (Swiggy and Zomato are enough.)"
 
-Ring 95679 02777 before going, to confirm the door address, Christmas hours and who decides.
+**Answer:** "They are good for new customers. But why should people who already know you come through a commission?"
+
+Use the owner's preferred form of address; do not guess. Ring 95679 02777 before going.
 
 ## Sources
 - https://wanderlog.com/place/details/1163700/ajwa-biriyani : address, phone, hours, 4.0 from 5,051, dated 2026 reviews

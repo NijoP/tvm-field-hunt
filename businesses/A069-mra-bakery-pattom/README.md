@@ -1,19 +1,43 @@
 # MRA Bakery (Pattom)
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A069, unknown side of the road |
-| Category | bakery |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Type | bakery |
 | Where | Kesavadasapuram Junction Road, near Big Bazaar, NSP Nagar |
 | Phone | +91 90208 22255 |
 | Website | www.mrabakery.com |
-| Open 25 Dec | likely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 2/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MRA%20Bakery%20%28Pattom%29%2C%20Thiruvananthapuram) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+- **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
+- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Has a website on record (www.mrabakery.com): pitch the agent loop, not a site.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Bakery, sweets and snacks
@@ -21,34 +45,18 @@ Bakery, sweets and snacks
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Advance orders taken by phone and paper
 
 Growth levers: Pre-booked cakes and festival boxes; office bulk orders
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp pre-order bot with date, message, advance payment link and kitchen list
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹30,000 for 12 months (Bakery Pre-Order: WhatsApp cake/snack ordering + reminder for repeat birthdays, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 10 extra pre-orders a month at Rs 800 each: Rs 96,000 sales/year, ~Rs 33,600 gross at an assumed 35% margin
-
-## Opening line
-> New Year cake orders WhatsApp-il thanne vannu advance-um kittum. Kazhinja varshathe birthday customers-ne system thanne ormippikkum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 https://yappe.in/kerala/thiruvananthapuram/mra-bakery-pattom/590845; https://wanderlog.com/place/details/1416278/mra-bakery-pattom

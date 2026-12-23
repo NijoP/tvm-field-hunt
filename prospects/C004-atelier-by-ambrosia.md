@@ -1,36 +1,27 @@
 # Atelier by Ambrosia
 
 - **Stop:** C004 (segment C), **right** side of the road
-- **Category:** restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** Ground Floor, Koluthara Towers, Marappalam Rd, Pattom
 - **Phone:** +91 93870 87066
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Atelier%20by%20Ambrosia%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519919,76.944152)
+- [Full dossier](../businesses/C004-atelier-by-ambrosia/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Atelier%20by%20Ambrosia%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.519919,76.944152)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Cafe-restaurant serving Chinese and European food
 
-## How this business grows
-direct table bookings, celebration packages, repeat diners
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-hypothesis: bookings go through a discount platform, so guest data and margin leave the restaurant
-
-## The fix
-Direct WhatsApp table and celebration booking with deposit link, plus a guest list for repeat invitations
-
-## Offer
-Direct Dining Annual: WhatsApp booking + party packages + guest CRM at **Rs 45,000**
-
-## Expected outcome (estimate)
-if 5 party bookings/month at Rs 2,500 come direct instead of being lost: ~Rs 1,50,000/year in revenue, not profit
-
-## Opening line
-> Birthday, family party bookings discount app vazhi allathe nere ningalude WhatsApp-il varuthaam. Guest list-um margin-um ningalkku thanne.
-
-## Evidence
-EazyDiner lists it with table booking, 4.0 from 3.6K ratings, Rs 1,000 for two; reviewers praise ambience, one notes limited vegetarian choice. Phone is directory-listed and not confirmed. Christmas will be a peak day: visit before 11:30 or 16:00-18:00. Search also shows an Ambrosia outlet at Bakery Junction, so the owner may be elsewhere; ~32 m from route line, 0.31 km after Pattom Jn
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/7003507561 ; https://yappe.in/kerala/thiruvananthapuram/ambrosia-pattom/130956 ; https://www.eazydiner.com/thiruvananthapuram/atelier-by-ambrosia-pattom-thiruvananthapuram-689694

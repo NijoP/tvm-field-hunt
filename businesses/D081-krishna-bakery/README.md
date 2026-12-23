@@ -1,19 +1,43 @@
 # Krishna Bakery
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | D081, left side of the road |
-| Category | Bakery / cafe |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Type | Bakery / cafe |
 | Where | Thampanoor bus terminal area, Thiruvananthapuram |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Krishna%20Bakery%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4883993,76.9517352) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+- **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
+- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Foundation Storefront at ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 Cakes, snacks and beverages
@@ -21,34 +45,18 @@ Cakes, snacks and beverages
 ## 2. Its market
 Area: Museum, Palayam, Statue, MG Road and Thampanoor: the old commercial centre, with the Secretariat, the railway and bus stations, tourists, office workers and heavy walk-in retail traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Phone orders written by hand; no reminder to last year's birthday customers
 
 Growth levers: Advance cake orders, birthday reminders, fewer phone mistakes in cake orders
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp cake-order bot (size, flavour, message, pickup time, UPI advance) with yearly birthday reminders
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹35,000 for 12 months (Cake Order Autopilot, 12 months) |
-
-## 7. How it helps and grows the business (estimate)
-Assumption: if 2 more cake orders a week at Rs 700 are won: ~Rs 72,800/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Kazhinja varsham birthday cake vaangiya ellavarkkum ee varshavum reminder pokum. Order automatic aayi thirichu varum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/8869446023

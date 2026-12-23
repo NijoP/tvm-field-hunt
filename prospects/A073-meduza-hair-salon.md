@@ -1,36 +1,27 @@
 # Meduza Hair Salon
 
 - **Stop:** A073 (segment A), **right** side of the road
-- **Category:** salon
+- **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
+- **Ecosystem model:** Slot-Fill & Rebooking Loop
 - **Where:** GWHQ+ MGF, NSP nagar road; about 2.7 km from PMG Junction
 - **Phone:** 09446889977
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 5/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Meduza%20Hair%20Salon%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5291354,76.9388036)
+- [Full dossier](../businesses/A073-meduza-hair-salon/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Meduza%20Hair%20Salon%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5291354,76.9388036)
+
+## Ask first
+> Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Hair salon; directory lists hair colour, spa, straightening, keratin, beard trim
 
-## How this business grows
-Appointment fill rate; repeat visits; bridal packages
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-No website or online booking found; bookings probably by phone (hypothesis)
-
-## The fix
-WhatsApp booking bot with slots, reminders and 30-day rebooking nudge
-
-## Offer
-Salon Always-Booked: WhatsApp booking + reminders + rebooking + Google profile, 1 year at **Rs 30,000**
-
-## Expected outcome (estimate)
-If 8 missed bookings a month at Rs 600 each are recovered: ~Rs 57,600/year
-
-## Opening line
-> Oru maasam 8 missed booking thirichu kittiyaal varsham ₹57,000 extra varum. Booking-um reminder-um WhatsApp thanne nokkikkolum.
-
-## Evidence
-OSM gives phone and card/GPay acceptance. Web search summary gives a matching directory listing. No reviews or booking page found. Blockers, owner presence, holiday opening and outcome are inferred.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13086399232; https://magicpin.in/india/Thiruvananthapuram/Kesavadasapuram/Beauty/?feat=MALE

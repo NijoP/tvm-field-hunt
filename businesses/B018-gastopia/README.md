@@ -14,6 +14,23 @@
 | Priority | 4/5 in the plan; suggest 2/5, as the target business appears to be gone |
 | Confidence | high that the map changed; not confirmed on the ground |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gastopia%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5294934,76.93061535) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "On a busy evening, how many parcels go out from this branch, and how many come back because the portion or piece was wrong?"
+  Manglish: "Thirakkulla vaikunneram ethra parcel pokum, athil portion-o piece-o maari poyathu ethra?" (say it in your own words)
+- **Storefront:** A priced menu and parcel page for the Ulloor branch, with a party-pack enquiry form; the chain's site now lists dishes without prices and shows no party-order route. Each order gets a number shared by the customer and the kitchen. Staff update prices, sold-out items and pickup times.
+- **Agent loop:**
+  - **Monitor:** tracks full, half and quarter mandi sales, wrong-parcel counts, waiting time and slow hours.
+  - **Growth & Ads:** suggests what to push, such as party packs for groups or alfaham on a slow weekday.
+  - **Creative & Content:** scripts and edits short videos from branch footage, such as a full mandi being opened for four people.
+  - **Conversion & Retention:** follows up party-pack enquiries, collects the advance by the branch's UPI link and sends a pickup-day reminder.
+- **Key risk:** The building is now mapped as Mandi Manzil, Ulloor, a chain branch. Check the signboard: Gastopia, the original target, appears to be gone. A branch manager probably cannot buy. Christmas Day opening is likely for this type of business but nobody confirmed it, and the listed opening time is about 12:30.
+- **Starting offer:** Get the decision-maker's contact only; Scale, by appointment (quoted from ₹1,20,000, caps agreed in writing). Why: head office of a chain decides, not this branch. If Gastopia is still trading and its owner is present, offer the ₹10,000 Day-7 Pilot, because there is no payback figure for that bakery.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 **Look at the signboard before going in. Gastopia appears to have been replaced.** The map entry this stop was built on was named "Gastopia", a bakery, in December 2021. On 1 November 2026 the same building was changed to "Mandi Manzil, Ulloor", a restaurant. No website, review page or phone was found for Gastopia, and whether it closed or moved is not known.
@@ -57,61 +74,75 @@ No public figures found for either name.
 - The branch manager cannot buy software; head office decides.
 
 ## 5. The fix: an autonomous AI system
-**Name: Parcel Check**, only if Mandi Manzil is confirmed and a decision-maker can be reached. The cake-order offer planned for Gastopia does not fit.
+**Branch storefront plus the four-agent loop**, only if Mandi Manzil is confirmed and a decision-maker agrees. Start with one branch.
 
-1. A customer messages the branch number to order a parcel or a party pack.
-2. The assistant asks portion, dish, piece preference and pickup time, then reads the order back for confirmation.
-3. It sends the kitchen a numbered ticket and the customer the same number.
-4. At handover, staff match the number; the customer is told when it is ready.
-5. For groups, it collects an advance by UPI link and reminds them on the day.
-6. Complaints go straight to the manager with the ticket number.
+1. **Storefront:** a customer picks dish, portion, piece preference and pickup time. The order is read back and gets a number; the kitchen sees the same number, and staff match it at handover.
+2. **Monitor:** a weekly report on what sells, waiting time, wrong parcels and slow hours. Complaints reach the manager with the order number.
+3. **Growth & Ads:** weekly suggestions on which dish or party pack to promote, and when.
+4. **Creative & Content:** short videos from the branch's own footage, tied to those suggestions.
+5. **Conversion & Retention:** party-pack follow-up, advance by UPI link and a reminder on the day. Results go back to the Monitor.
 
 **Stays with staff:** cooking, packing, refunds, prices.
 **Needs:** priced menu, portion rules, branch WhatsApp number, head-office approval.
-**First 7 days:** numbered parcel orders at Ulloor only.
-**By day 30:** party packs with advance, complaint log, a one-page result for head office.
+**First 7 days after approval:** numbered parcel orders at Ulloor only.
+**By day 30:** party packs with advance, complaint log, first weekly reports and a one-page result for head office. Ads and videos follow once there is data.
 
-If Gastopia is in fact still trading, use the cake-order pack from the original plan: booking form, advance link, birthday reminder.
+If Gastopia is in fact still trading, use a cake-order slice as the Pilot: booking form, advance link and order list.
 
 ## 6. Cost of building it
-Costed for one branch at the planned price.
+Recommended route: **Scale, quoted from ₹1,20,000**, only after a meeting with the decision-maker. Never a walk-in close. Scale has no fixed caps, so this table uses the first costing's assumed volume for one branch (1,500 replies, 200 utility, 400 marketing a month). Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-Volume assumed per month: 1,500 bot replies (service messages), 200 utility templates, 400 marketing templates.
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Scale, quoted by appointment, 12 months prepaid, GST invoice | from ₹1,20,000 |
+| Monthly caps | agreed in writing; no standard cap | |
+| Build effort | founder's own time, estimate carried over from the first costing | 35-45 hours for one branch |
+| One-off cash | SIM ₹500; QR counter cards ₹700; local travel ₹500 (allowances) | ₹1,700 |
+| AI replies, monthly | 1,500 x ₹0.10 (cheapest hosted model, upper rate) | ₹150.00 |
+| WhatsApp service replies, monthly | 1,500 sent, first 1,000 free, 500 x ₹0.115 | ₹57.50 |
+| WhatsApp utility, monthly | 200 x ₹0.115 | ₹23.00 |
+| WhatsApp marketing, monthly | 400 x ₹0.8631 | ₹345.24 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,574.74 x 18% | ₹283.45 |
+| **Monthly running cost** | at the dossier's one-branch volume, estimate | **₹1,858** |
+| 12-month running cost | ₹1,858.19 x 12 | ₹22,298 |
+| **12-month cash margin** | ₹1,20,000 - ₹22,298 - ₹1,700, before founder's time, travel and income tax | **₹96,002** |
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,500 - 1,000 free) x ₹0.115 + 200 x ₹0.115 + 400 x ₹0.8631] + 18% GST assumed = ₹502 |
-| AI model, monthly | 1,500 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹76 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,485** |
-| **12-month total, including one-off** | **₹19,523** |
-| Price to the client | **₹30,000** for 12 months |
-| **Cash margin over 12 months** | **₹10,477** before your time and taxes |
+- **Usage is billed at cost in Scale.** The table shows the cautious case where Tusk carries it inside the fee. Do not price several branches from this table.
+- **Caps go in the written agreement.** Above them the client pauses until next month or pays overage at cost plus 15%.
+- **WhatsApp billing:** open the account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- **Payment gateway:** the client pays the fee (Razorpay: 2% plus GST on the fee).
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,520 a month and the margin becomes -₹6,856, so **this price would no longer cover running cost**; cap replies, use caching or charge more. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
-
-For a chain, quote one paid branch trial first. Do not price 14 branches from this table.
+**If only one slice is approved:** the Day-7 Pilot is ₹10,000 (300 AI replies, no paid messages), credited in full against any tier if the client continues within 14 days, non-refundable after delivery.
 
 ## 7. How it helps and grows the business
 **Mechanism:** fewer wrong parcels, and party packs captured with an advance.
 
-**Conservative 12-month figure:** 6 extra party packs a month for 8 people x ₹200 = ₹1,600 each, so ₹1,15,200 sales a year. At an assumed 30% contribution that is **₹34,560**. All three inputs are assumptions except the ₹200 a head.
+**ESTIMATE, 12 months, one branch:** 6 extra party packs a month for 8 people x ₹200 = ₹1,600 each, so ₹1,15,200 sales a year. At an assumed 30% contribution that is **₹34,560**, or ₹2,880 a month. All inputs are assumptions except the ₹200 a head.
 
-**Payback:** ₹30,000 / ₹2,880 a month = about **10.4 months**. This is thin. The stronger argument is avoided wrong orders, which only the branch can count.
+**Payback (estimate):** ₹1,20,000 / ₹2,880 = about **42 months on one branch. It does not pay back in 12 months.** It would need about 21 extra party packs a month, or the gain spread over several branches. So do not sell Scale on this branch's numbers: let head office test one branch with the ₹10,000 Pilot first. The stronger argument is avoided wrong orders, which only the branch can count.
 
-**Prove it in month 1:** wrong-parcel count before and after, average wait, party packs booked.
+**Measure in month 1:** wrong-parcel count before and after, average wait, party packs booked.
 
 ## 8. How to pitch it
-> "Sir, parcel maari pokunnathum late aakunnathum review-il kaanunnundu. Oro order-inum WhatsApp-il number confirm cheythaal thettu kurayum, review nannaakum. Ulloor branch-il oru trial cheythu kaanikkatte?"
+**Check first:** "Ivide munpu Gastopia aayirunno?" (Was this Gastopia before?)
 
-**Ask first:** "Ivide munpu Gastopia aayirunno? Software kaaryam theerumaanikkunnathu aaraanu, ivideyo head office-o?"
+**Ask first:** "On a busy evening, how many parcels go out from this branch, and how many come back because the portion or piece was wrong?"
+"Thirakkulla vaikunneram ethra parcel pokum, athil portion-o piece-o maari poyathu ethra?"
+
+**Storefront:** "A priced parcel page where every order gets one number that the customer and the kitchen both see."
+
+**Not just a website:** "The page is only the front. Behind it, agents watch what sells and what goes wrong, suggest what to promote, plan the videos and follow up party orders."
+
+**Close:** "Who decides this at head office? May I have the name and number, and an appointment to show one branch as a trial?"
+
+**Manglish** (say it in your own words):
+> "Sir, oro parcel-inum oru number, customer-um kitchen-um kaanunnathu orae number. Ithu verum website alla; enthu pokunnu, enthu maari pokunnu ennu system nokkum, party order follow-up-um cheyyum. Ithu theerumaanikkunnathu head office-il aaraanu? Aa number tharaamo?"
 
 **Likely objection:** "Head office aanu theerumaanikkunnathu." **Answer:** "Sheri, aa number tharaamo? Njan oru page proposal ayakkaam."
 
-If only a manager is present, take the contact and move on within two minutes.
+If only a manager is present, take the contact and move on within two minutes. Do not quote a price.
 
 ## Sources
 - https://www.openstreetmap.org/way/1016479350/history - "Gastopia" (29 Dec 2021) renamed "Mandi Manzil, Ulloor" (1 Nov 2026)

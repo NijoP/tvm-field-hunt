@@ -1,36 +1,27 @@
 # Sharma's Punjabi Dhaba
 
 - **Stop:** D089 (segment D), **left** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** TC 81/2795, Aristo Junction, Thampanoor
 - **Phone:** +91 98951 15187
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Sharma%27s%20Punjabi%20Dhaba%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4891359,76.953762)
+- [Full dossier](../businesses/D089-sharma-s-punjabi-dhaba/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sharma%27s%20Punjabi%20Dhaba%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4891359,76.953762)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 North Indian dhaba popular with station travellers and vegetarians
 
-## How this business grows
-Bulk and party orders, repeat visits, more good Google reviews, fewer missed calls at peak time
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Reviews mention slow service and a wrong dish served
-
-## The fix
-QR table ordering straight to the kitchen, instant bad-experience alert, review request
-
-## Offer
-QR Table Order + Review Guard, 12 months at **Rs 40,000**
-
-## Expected outcome (estimate)
-Assumption: if 4 more tables a week at Rs 400: ~Rs 83,200/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Customer QR scan cheythu order cheythaal thettaaya dish pokilla, waiter-kku kaathirikkanda. Service vegam, review-um nannaakum.
-
-## Evidence
-Route km 5.07 after Vellayambalam. 6 m from route line. District 4.0 from 59 ratings; listings mix several branches, so complaints may refer to another outlet.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/7057896385; https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam; https://www.swiggy.com/city/thiruvananthapuram/sharma-dhaba-since-1990-sasthamangalam-rest699603; https://restaurant-guru.in/Sharma-Punjabi-Dhaba-Thiruvananthapuram

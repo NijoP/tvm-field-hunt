@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sharma%27s%20Punjabi%20Dhaba%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4891359,76.953762) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How many group orders, like that order for 50, come in a month, who takes them, and how many enquiries never get confirmed?
+
+*Manglish (say it in your own words):* "50 perude order pole ulla group order maasam ethra varum? Aaraanu athu edukkunnathu, ethra enquiry confirm aakaathe pokunnu?"
+
+**Storefront:** A group-order page and a QR menu tied to the current dish list. An office or tour group gives headcount, time, menu and spice level, and the owner approves the quote. Staff update prices, group rates and dishes that are finished.
+
+**Agent loop:**
+- **Monitor:** tracks group enquiries against confirmed orders, dishes that are often ordered or ignored, and quiet hours for tables.
+- **Growth & Ads (Growth Loop and above):** suggests what to promote, for example group vegetarian meals before a conference or holiday, with an audience and a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as a 50-meal takeaway being packed, or how dal makhani is made.
+- **Conversion & Retention (Growth Loop and above):** follows up group quotes that were not confirmed and, with consent, contacts past group customers before their next event.
+
+**Key risk:** Similarly named Sharma and Punjabi Dhaba restaurants are close by or in the city; check the board. Public opening hours conflict. Extra table turnover alone barely reaches break-even in a year, so lead with group orders. A kitchen tablet is not included in the price.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: two extra group orders a month would recover it in about six months on the dossier's cautious estimate.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A North Indian restaurant near the railway station; Restaurant Guru describes it as vegetarian. District lists about ₹500 for two and Restaurant Guru ₹200-400 per person. Older reviews describe a simple room with about 40 seats; a November 2026 review mentions working air conditioning and clean washrooms.
@@ -49,54 +72,67 @@ Main costs: dairy, vegetables, cooks, rent, gas, app commission. Margin leaks th
 - Group orders depend on whoever answers the phone.
 
 ## 5. The fix: an autonomous AI system
-**Sharma's Group Order and Table Desk**
-1. A tour group, office or family messages; the assistant collects headcount, time, menu and spice level.
-2. It quotes from the approved list; the owner confirms with one tap.
-3. The customer gets a UPI link, a reminder and pickup details.
-4. At the table, a QR menu sends the exact dish and table number to a kitchen screen.
-5. "Need help" alerts the floor manager; unanswered alerts repeat after three minutes.
-6. Every diner gets the same review link; complaints also reach the owner.
+**Sharma's Group Order and Table Desk: a storefront with the four-agent loop behind it**
 
-**Staff keep:** cooking, serving, refunds, anyone who prefers a waiter. **Needs:** current menu, group rates, kitchen tablet, table numbers, Wi-Fi.
+1. **Storefront:** a tour group, office or family messages; the assistant collects headcount, time, menu and spice level.
+2. It quotes from the approved list; the owner confirms with one tap. The customer gets a UPI link and pickup details.
+3. At the table, a QR menu sends the exact dish and table number to a kitchen phone, so rajma and dal makhani are not confused. A kitchen screen is optional and bought by the restaurant.
+4. Every diner gets the same review link; complaints also reach the owner.
+5. **Monitor Agent:** a weekly report of group enquiries, confirmations, dish movement and wrong-dish notes.
+6. **Added with Growth Loop:** group-quote follow-up, reminders and weekly promotion advice. **Added with Creative Loop:** four short videos a month from the restaurant's own footage.
 
-**7 days:** group-order assistant and corrected online hours. **30 days:** QR ordering on all tables, kitchen screen, owner alerts.
+**Staff keep:** cooking, serving, refunds, anyone who prefers a waiter. **Needs:** current menu, group rates, a kitchen phone (or a tablet the restaurant buys), table numbers, Wi-Fi.
+
+**First 7 days:** group-order assistant and corrected online hours.
+
+**By 30 days:** QR menu tested on a few tables, then all tables if staff are comfortable, and the weekly owner report.
 
 ## 6. Cost of building it
-Assumed monthly volume: 1,500 AI replies (WhatsApp "service" messages), 600 utility and 500 marketing messages. Check it after week 1.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-| Item | Amount |
-|---|---|
-| Build effort | 45-55 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300; printed QR cards ₹1,500; basic kitchen tablet ₹9,000 (allowances) = ₹11,300 |
-| WhatsApp messages | 500 service after 1,000 free and 600 utility at ₹0.115; 500 marketing at ₹0.8631 = ₹558/month |
-| AI replies | 1,500 x ₹0.039 = ₹59/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,237 + 18% tax + 15% contingency = ₹1,679 |
-| 12-month running total | ₹20,143 |
-| Price to the client | ₹40,000 for 12 months (QR Table Order + Review Guard, 12 months) |
-| **Cash margin over 12 months** | ₹40,000 - ₹20,143 - ₹11,300 = **₹8,557**, before founder time and income tax |
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 45-55 hours |
+| One-off cash | test SIM and recharge ₹500; test messages ₹300; printed QR cards ₹1,500 (allowances) | ₹2,300 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,300, before the founder's time and tax | **₹6,650** |
 
-The listed price covers the running cost, but leaves only about ₹171 per founder hour in year one. **Risk:** if the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the running total becomes ₹38,372 and the result is -₹9,672. Test Malayalam replies before signing, cap monthly replies in the contract, or charge about ₹60,000. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹17,966. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 Lead with group orders, not with table ordering.
 
-**Batch assumption:** 4 more tables/week x ₹400 = ₹83,200/year in sales. At an assumed 30% margin that is ₹2,080/month and a **19-month payback, which fails the 12-month test.**
-
-**Better conservative case:** 2 extra group orders/month x 50 meals x ₹150 (assumed) = ₹15,000 sales, or ₹1,80,000/year. At 30%, ₹4,500/month. **Payback on ₹40,000: about 8.9 months.** One recent order of 50 shows the demand exists, not how often it occurs.
+- **Conservative case, group orders:** 2 extra a month x 50 meals x ₹150 (assumed) = ₹15,000 in sales, or ₹1,80,000 a year. At an assumed 30% margin, ₹4,500 a month. One recent order of 50 shows the demand exists, not how often it occurs.
+- **Payback (estimate):** ₹25,000 / ₹4,500 = about **5.6 months**. Break-even is 12 such orders a year.
+- **Table orders alone:** 4 more tables a week x ₹400 = ₹83,200 a year in sales, or ₹2,080 a month at 30%. That takes just over 12 months, so do not rest the case on it.
 
 **Month 1 proof:** group enquiries and confirmations; wrong-dish count; order-to-serve time; new review average.
 
 ## 8. How to pitch it
-> "Bhaiya, 50 perude order time-il koduthu ennu oru customer review ezhuthiyittundu, nalla kaaryam. Angane ulla group order WhatsApp-il thaniye edukkaan system undaakkaam. Maasam randu order koodiyaal ombathu maasathil cost thirichu kittum."
+1. **Ask first:** "How many group orders, like that order for 50, come in a month, who takes them, and how many enquiries never get confirmed?"
+2. **Storefront:** "A group-order page and QR menu: the customer gives headcount, time and dishes, and you approve the quote with one tap."
+3. **Not just a website:** "This is not just a website: the Monitor Agent behind it shows which group enquiries were lost and which dishes move. Later agents can follow up those groups, advise what to promote and plan the videos."
+4. **Close:** "Foundation Storefront, ₹25,000 for 12 months, prepaid, with the monthly caps written in the agreement."
 
-Be ready to pitch in Hindi if the owner prefers it.
+**Manglish version (say it in your own words).** Start with: "50 perude order pole ulla group order maasam ethra varum? Aaraanu athu edukkunnathu, ethra enquiry confirm aakaathe pokunnu?" Then:
 
-**Ask first:** "Group order maasam ethra varum, aaraanu athu edukkunnathu?"
+> "Bhaiya, 50 perude order time-il koduthu ennu oru customer review ezhuthiyittundu, nalla kaaryam. Angane ulla group order WhatsApp-il vivaram ellaam eduthu tharum, ningal approve cheythaal mathi. Ithu verum website alla: ethu order nashtamaayi, ethu dish pokunnu ennu aazhcha thorum kaanikkum. Pinneedu ads, Reels, follow-up agents cherkkaam. Foundation oru varshathekku ₹25,000."
 
-**Likely objection:** "Customers QR use cheyyilla." **Answer:** "Venda enkil waiter thanne edukkatte. Aadyam group order maathram thudangaam."
+**Likely objection:** "Customers QR use cheyyilla. (Customers will not use the QR.)"
 
-Do not open with the bad reviews.
+**Answer:** "Then let the waiter take the order as now. We can start with group orders only."
+
+Be ready to pitch in Hindi if the owner prefers it. Do not open with the bad reviews.
 
 ## Sources
 - https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam : address, phone, price, 4.0 from 59 ratings, complaint themes

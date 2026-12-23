@@ -1,19 +1,43 @@
 # Raymond
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A008, right side of the road |
-| Category | menswear (branded outlet) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Type | menswear (branded outlet) |
 | Where | about 0.9 km from PMG Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | likely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 1/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Raymond%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5146504,76.9457129) |
+
+## Ecosystem fit
+
+**Walk-in question:** Ippol shop-il ettavum kooduthal kettikidakkunna stock ethaanu?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A catalogue web app synced to real stock; staff add a garment with one photo and mark it sold.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks which garments move, which stall, at what price and size, and why (seen but not asked about, asked but not bought).
+- **Growth & Ads:** Recommends which stalled stock to promote or bundle, the audience for it, and when to raise or stop the ad budget.
+- **Creative & Content:** Feeds the winning garments and hooks into Reels scripts and an Instagram posting calendar.
+- **Conversion & Retention:** Answers size and price questions, takes holds and orders, and tells past buyers when similar stock arrives.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 Branded outlet; may be owner-run franchise (not confirmed)
@@ -21,34 +45,18 @@ Branded outlet; may be owner-run franchise (not confirmed)
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Brand head office may control systems and spend
 
 Growth levers: Local repeat customers
 
-## 5. The fix: Customer list and broadcast agent
-Local WhatsApp customer list, if the franchisee may run one
-
-What it needs from the owner: billing export or customer register, product categories, offer calendar.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 30-40 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹25,000 for 12 months (Franchise Local Reach: WhatsApp list + offers, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 20 extra repeat bills a month at Rs 600 each: Rs 1,44,000 sales/year, ~Rs 36,000 gross at an assumed 25% margin; only if a franchisee can decide
-
-## Opening line
-> Franchise owner aanenkil, ningalude local customers-ne WhatsApp vazhi thirichu konduvaraam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/11064295010

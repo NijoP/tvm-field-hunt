@@ -14,6 +14,31 @@
 | Priority | 4/5 in the plan; suggest 3/5, as nothing recent proves it is trading |
 | Confidence | low: one 2021 map entry |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nilambur%20Teak%20Wood%20Furniture%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5080846,76.9542166) |
+| Industry | Home, Furniture & Interiors |
+| Ecosystem model | Quote-to-Site-Visit Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When someone asks the price of a teak piece and leaves to compare shops, who contacts them again, and when?"
+- Manglish: "Teak piece-inte vila chodichittu vere kada nokkaan pokunnavare pinne aaru, eppozhaa vilikkunnathu?"
+
+**Storefront:** An online teak catalogue where each piece shows photos, wood, size and price band, with a button to ask for a quote or a custom size. Staff mark a piece sold, add new pieces, and update the stage of each custom order.
+
+**Agent loop:**
+- **Monitor:** counts which pieces get price requests, which display pieces nobody asks about, and which quotes went quiet.
+- **Growth & Ads:** suggests which display piece or custom-size service to promote before Onam and the wedding months, to whom, and with what budget.
+- **Creative & Content:** scripts short videos from the workshop: cutting, polishing, and a finished piece leaving for delivery, filmed by the shop.
+- **Conversion & Retention:** follows up a quote on days 2, 7 and 15, then stops, and tells the customer when a custom piece reaches cutting, polishing and dispatch.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: only a 2021 map entry. Confirm it still trades. No website, reviews, prices or hours were found under this name, and the only phone number may belong to a different shop. Do not link it to the Nilambur Furniture brand. Orders are few and large, so one weak month changes the maths.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹37,500 a year takes about 14.4 months to repay ₹45,000.
+
+**Blueprint:** [Home, Furniture & Interiors](../../playbook/industries/home-furniture-interiors.md)
 
 ## 1. The business
 **Check that the shop is still there.** The only direct evidence is one map point added in May 2021 and not updated since. No website, review page, photo, price list or hours were found under this exact name at this place.
@@ -55,53 +80,82 @@ No public figures or filing found.
 - Customers phone repeatedly to ask when a custom piece will be ready.
 
 ## 5. The fix: an autonomous AI system
-**Name: Quote Chaser**
+**Name: Teak Quote Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. A visitor scans a QR on a piece, or messages the shop. The assistant sends photos, wood, size and the owner's price band.
-2. It asks what is needed, the size, the budget and the date, and accepts a room photo.
-3. The owner replies with one final price, by voice note if easier; the assistant turns it into a written quote.
-4. It follows up on day 2, day 7 and day 15, then stops. It tells the owner who is still interested.
-5. On acceptance it sends the advance link and records the delivery date.
-6. It updates the customer at cutting, polishing and dispatch, and asks for a photo and review after delivery.
+1. **Storefront:** a visitor scans the QR on a piece or opens the catalogue, and sees photos, wood, size and price band.
+2. **Enquiry:** the assistant asks what is needed, the size, budget and date, and accepts a room photo. The owner gives one final price, by voice note if easier, and it becomes a written quote.
+3. **Conversion & Retention:** follows up on days 2, 7 and 15, then stops. On acceptance it sends the advance link, records the delivery date and updates the customer at cutting, polishing and dispatch. Every customer is asked for a review after delivery.
+4. **Monitor:** a weekly report of pieces asked about, pieces ignored, and quotes won, lost and waiting.
+5. **Growth & Ads:** picks the piece or service to promote from that report.
+6. **Creative & Content:** turns the pick into a video script and posting plan. What sells feeds back to the Monitor.
 
 **Stays with staff:** final price, wood quality claims, measurement, workmanship.
 **Needs:** 30 product photos with size and price band, a WhatsApp number, carpenters' lead times.
-**First 7 days:** Google profile claimed, 30-item catalogue, QR tags.
-**By day 30:** quote follow-up, advance link, order updates, one catalogue page.
+**First 7 days (the Pilot slice):** a catalogue page with the first pieces photographed, QR tags, and quote requests reaching the owner.
+**By day 30 (only if they continue):** 30-item catalogue, Google profile claimed, quote follow-up, advance link, order updates, first weekly report.
 
 ## 6. Cost of building it
-Volume assumed per month: 600 bot replies (service messages), 100 utility templates, 100 marketing templates.
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 40-50 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500; domain for the catalogue page ₹1,000. Total **₹2,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(600 - 1,000 free) x ₹0.115 + 100 x ₹0.115 + 100 x ₹0.8631] + 18% GST assumed = ₹115 |
-| AI model, monthly | 600 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹30 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,053** |
-| **12-month total, including one-off** | **₹15,332** |
-| Price to the client | **₹35,000** for 12 months |
-| **Cash margin over 12 months** | **₹19,668** before your time and taxes |
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹200 phone line + ₹2,700 one-off = ₹4,114. Cash left: **₹5,886** before your time and tax.
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹608 a month and the margin becomes ₹12,735. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| Phone line, monthly | allowance, tax included | ₹200 |
+| **Monthly running cost** | | **₹2,124** |
+| One-off cash | SIM ₹500, QR cards ₹700, travel ₹500, catalogue domain ₹1,000 (allowances) | ₹2,700 |
+| **12-month cash cost** | ₹2,123.91 x 12 + ₹2,700 | **₹28,187** |
+| **12-month cash margin** | ₹45,000 - ₹28,187 | **₹16,813**, before your time and tax |
+
+- **Build effort:** 40-50 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹28,130.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹67,552 a year, a loss of ₹22,552. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 600 replies, 100 utility and 100 marketing messages a month, well inside the caps.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 **Mechanism:** some people who would have bought elsewhere come back because someone wrote to them.
 
-**Conservative 12-month figure:** 1 extra order every two months x ₹25,000 = ₹1,50,000 sales a year. At an assumed 25% gross margin that is **₹37,500**.
+**Conservative 12-month estimate:** 1 extra order every two months x ₹25,000 = ₹1,50,000 sales a year. At an assumed 25% gross margin that is **₹37,500**, or ₹3,125 a month.
 
-**Payback:** ₹35,000 / ₹3,125 a month = about **11.2 months**. The margin for error is small: 5.6 extra orders are needed in the year. If the owner's average order is under ₹25,000, reduce the price or walk away.
+**Payback at Growth Loop, estimate:** ₹45,000 / ₹3,125 = about **14.4 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot. Break-even in the year needs 7.2 extra orders, so 8.
+
+**Foundation comparison:** ₹25,000 would take about 8 months on the same gain, but the gain comes from follow-up, which Foundation does not include. If the owner's average order is under ₹25,000, stop at the Pilot or walk away.
 
 **Prove it in month 1:** visitors recorded, quotes sent, replies to follow-ups, and orders from a follow-up.
 
 ## 8. How to pitch it
-> "Chetta, vila chodichu poyavaril ethra per thirichu varunnundu? Avarkku photo-yum quote-um WhatsApp-il poyi, randu divasam kazhinju system thanne chodikkum. Varsham aaru order kooduthal kittiyaal cost cover aakum."
+1. **Ask first:** "When someone asks the price of a teak piece and leaves to compare shops, who contacts them again, and when?" Then listen.
+2. **Storefront:** "Your teak pieces go online with photo, size and price band, and buyers ask for a quote from there."
+3. **Not just a website:** "The page is only the front: behind it one agent watches which pieces get asked about and which stand unsold, and another follows up the quotes. Others suggest what to advertise and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you a live catalogue of your own pieces, with quote requests coming to your phone. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Kazhinja maasam vila chodichu vaangaathe poyavarude number kayyil undo?"
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Furniture nerittu kandaale aalukal vaangoo." **Answer:** "Sheriyaanu. Ithu vilkkaan alla, avare veendum shop-il ethikkaanaanu."
+**Manglish version** (say it in your own words):
+
+> "Teak piece-inte vila chodichittu vere kada nokkaan pokunnavare pinne aaru, eppozhaa vilikkunnathu?"
+>
+> "Ningalude teak piece-ukal photo, size, price band sahitham online varum. Ithu website maathram alla: ethu piece chodikkunnu, ethu kettikidakkunnu ennu oru agent nokkum, quote koduthavare vere oru agent follow-up cheyyum. Enthu promote cheyyanam, ethu video venam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ningalude piece-ukalude live catalogue-um, quote request phone-il varunnathum kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Furniture nerittu kandaale aalukal vaangoo."
+**Answer:** "Sheriyaanu. Ithu online vilkkaan alla, avare veendum shop-il ethikkaanaanu."
 
 If the shutter is down or the name has changed, note it and move on.
 

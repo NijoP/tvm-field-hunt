@@ -1,19 +1,43 @@
 # Kerala Travels Interserve Ltd
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C127, right side of the road |
-| Category | travel agency |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Type | travel agency |
 | Where | Yaathrika, Vellayambalam Junction |
 | Phone | +91 471 4021630 |
 | Website | https://keralatravels.in |
-| Open 25 Dec | unlikely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | High: likely closed on Christmas Day |
 | Priority | 2/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kerala%20Travels%20Interserve%20Ltd%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511649,76.963116) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
+- **Growth & Ads:** Recommends which empty dates to discount for direct bookers and which search terms or audiences to test.
+- **Creative & Content:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
+- **Conversion & Retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
+
+**Key risk:**
+- Christmas/Friday: High: likely closed on Christmas Day
+- Has a website on record (https://keralatravels.in): pitch the agent loop, not a site.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 Travel management: tours, visa, MICE, business and maritime travel
@@ -21,34 +45,18 @@ Travel management: tours, visa, MICE, business and maritime travel
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 hypothesis: package and visa enquiries need repeated manual follow-up
 
 Growth levers: holiday packages, visa cases
 
-## 5. The fix: Lead capture and follow-up agent
-Package enquiry assistant, visa document checklist and quote follow-up
-
-What it needs from the owner: current enquiry sources, price list or tariff, the person who closes sales.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 40-50 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹90,000 for 12 months (Travel Lead Annual: enquiry assistant + visa checklist + follow-up) |
-
-## 7. How it helps and grows the business (estimate)
-if 3 extra package bookings/month at an assumed Rs 3,000 margin: ~Rs 1,08,000/year
-
-## Opening line
-> Tour enquiry-kku udane itinerary-um follow-up-um pokum, visa documents list-um automatic. Team-inu booking-il shraddhikkam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 way/573006898 ; https://keralatravels.in

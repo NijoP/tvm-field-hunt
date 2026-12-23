@@ -1,36 +1,27 @@
 # Salkkaram Idavazhi
 
 - **Stop:** D015 (segment D), **right** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** Koder Lane, opposite AG's Office, Statue
 - **Phone:** +91 70124 13245
-- **Website:** none found
-- **Open on 25 Dec:** unknown | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Medium: opening not confirmed
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Salkkaram%20Idavazhi%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4994763,76.9484683)
+- [Full dossier](../businesses/D015-salkkaram-idavazhi/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Salkkaram%20Idavazhi%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4994763,76.9484683)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Lunch-only Kerala meals restaurant known for seafood and beef
 
-## How this business grows
-Pre-booked lunches, group meals, parcel orders before noon
+## Audit note
+Margin: never include daily menu broadcasts in a flat fee (about Rs 1.21 lakh a year for 300 people). Use a free WhatsApp Channel. No evidence of long queues; do not claim it.
 
-## Likely blockers
-Open roughly 11 am to 4 pm with waits of about 15 minutes and no reservations, so sales are capped by the queue
-
-## The fix
-WhatsApp lunch token and parcel pre-order with daily fish menu broadcast
-
-## Offer
-Lunch Token + Daily Menu Broadcast, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 5 more parcels a working day at Rs 150 over 250 days: ~Rs 1,87,500/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Queue kandu thirichu pokunnavar ini parcel pre-order cheyyum. Innathe meen menu raavile WhatsApp-il ellaavarkkum pokum.
-
-## Evidence
-Route km 2.79 after Vellayambalam. 43 m from route line. Search results show 4.7 from 920 reviews. Relies on office crowd (AG's Office shut on Christmas), so check it is open. Phone and rating seen in web-search results for a third-party directory, not confirmed with the business.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/13993983351; https://wanderlog.com/place/details/2271609/salkkaram-idavazhi; https://yappe.in/kerala/thiruvananthapuram/salkaram-idavazhi/2194604

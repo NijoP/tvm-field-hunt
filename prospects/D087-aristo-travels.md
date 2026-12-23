@@ -1,36 +1,27 @@
 # Aristo Travels
 
 - **Stop:** D087 (segment D), **right** side of the road
-- **Category:** Travel agency
+- **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
+- **Ecosystem model:** Direct Booking Loop
 - **Where:** Manorama Road, Aristo Junction, Thiruvananthapuram
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Aristo%20Travels%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4887852,76.9539767)
+- [Full dossier](../businesses/D087-aristo-travels/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aristo%20Travels%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4887852,76.9539767)
+
+## Ask first
+> Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Bus, taxi and tour bookings at the Aristo bus boarding point
 
-## How this business grows
-Fast package replies, follow-up on undecided leads, repeat holiday offers
+## Audit note
+Directory calls it Aristo Tours & Travels; map entry last edited in 2017.
 
-## Likely blockers
-Seat and taxi enquiries by phone and walk-in; no website found
-
-## The fix
-WhatsApp bot for route, date and seat enquiries, taxi quotes and departure reminders
-
-## Offer
-Ticket + Taxi Enquiry Bot, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 4 more taxi/tour trips a month at Rs 800 margin: ~Rs 38,400/year in margin (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Holiday season-il taxi, bus enquiry kooduthalaanu. Ellaathinum WhatsApp udane reply kodukkum, oru trip polum nashtamaakilla.
-
-## Evidence
-Route km 5.05 after Vellayambalam. 32 m from route line. OSM location; a directory search result describes taxi, bus and tour services in Thampanoor. Holiday travel makes opening plausible.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/4681354930; https://www.quickerala.com/trivandrum/tours-and-travels/travel-agency/sbct-1376-dt-12

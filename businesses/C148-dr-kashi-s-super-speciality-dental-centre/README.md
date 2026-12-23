@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Kashi%27s%20Super%20Speciality%20Dental%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511446,76.967554) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+**Walk-in question:** "When an implant or aligner plan is given and the patient has not decided, is there a list today, and how many are on it?"  
+Manglish (say it in your own words): "Implant allengil aligner plan koduthittu decide cheyyaatha patients-inte list ippo undo? Athil ethra per undaakum?"
+
+**Storefront:** The existing website stays. Its appointment form, which now opens a WhatsApp message for staff to confirm by hand, is replaced with slot requests by specialist. Reception updates the doctor timetable and approves each request.
+
+**Agent loop:**
+- **Monitor:** tracks slot requests by specialty, reply time after 20:00, empty chair hours, open treatment plans and recalls due.
+- **Growth & Ads:** suggests which specialty has free chair time and could be featured. It uses no patient data for audiences, and the clinic pays for ads directly.
+- **Creative & Content:** scripts for general, doctor-approved clips such as how the 3D scanner visit works. No medical claims, and no patient or before/after images without written consent.
+- **Conversion & Retention:** sends consenting patients a recall at the interval the dentist sets, and up to three approved messages about an open plan, then stops.
+
+**Key risk:** No audit note. A website, WhatsApp and strong stated reviews already exist, so do not pitch basic booking. Patient data needs consent and careful access. At 30-60 patients a day (an estimate) message volume can exceed the caps. The website lists daily hours but does not mention holidays, so Christmas opening is not confirmed.
+
+**Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 WhatsApp utility and 300 marketing messages a month). Why: the gap is follow-up of open plans and recalls, which needs the Conversion & Retention Agent; the dossier's estimate repays it in about 6 months.
+
+**Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 Founded in 1990 by Dr. Kashi Vishwanath; the Sasthamangalam super-speciality wing opened in 2012. Older listings use the name Dr Kashi's Ashwathi Super Speciality Dental Clinic. The site names 19 doctors across implants, orthodontics, root canal, gum, children's, cosmetic and oral surgery care, plus a 3D scanner and Invisalign.
@@ -48,50 +70,79 @@ Main costs: specialist fees, implant and lab costs, staff, equipment, premises. 
 - Pending implant and aligner plans are not chased.
 
 ## 5. The fix: an autonomous AI system
-**Dr Kashi Recall and Treatment-Plan Assistant**
-1. A WhatsApp enquiry is answered at once and offered slots for the right specialist.
-2. Reception approves; the patient gets a confirmation and a reminder the day before.
-3. After a check-up, a recall is scheduled at the interval the dentist sets.
-4. When a plan is given but not accepted, the patient gets up to three approved messages over 30 days, each offering a call with the clinic.
-5. A question about pain, medicine or risk goes straight to staff.
-6. The founder receives a weekly list of open plans.
+**Dr Kashi Recall and Treatment-Plan Loop**
 
-**Staff keep:** diagnosis, quotations, emergencies, all clinical answers. **Needs:** doctor timetable, recall intervals, a simple list of pending plans, patient consent, access to the existing WhatsApp number.
+**Storefront (the visible layer):** the clinic's website, with slot requests by specialist connected to the doctor timetable. Reception approves every slot.
 
-**7 days:** pending-plan and recall lists running from a spreadsheet. **30 days:** slot offers, reminders, after-hours replies, weekly report.
+**The loop behind it**
+1. **Conversion & Retention:** an enquiry is answered at once and offered slots for the right specialist. With consent, a recall is scheduled at the dentist's interval, and an undecided plan gets up to three approved messages over 30 days, each offering a call with the clinic. "No" stops them immediately.
+2. **Monitor:** the founder receives a weekly list of open plans, recalls due, late replies and empty chair hours.
+3. **Growth & Ads:** free chair time by specialty becomes a suggestion on what to feature, with no patient data used.
+4. **Creative & Content:** the suggestion becomes a general script that a doctor approves before use. Enquiry results return to the Monitor Agent.
+
+A question about pain, medicine or risk goes straight to staff.
+
+**On at Growth Loop:** storefront layer, Monitor, Conversion & Retention, and Growth & Ads. Four edited videos a month need Creative Loop.
+
+**Staff keep:** diagnosis, quotations, emergencies, all clinical answers, and approval of all public content.
+
+**Needs:** doctor timetable, recall intervals, a simple list of pending plans, patient consent, access to the existing WhatsApp number.
+
+**First 7 days:** pending-plan and recall lists running from a spreadsheet. **By 30 days:** slot requests by specialist, consented recalls and plan follow-ups, after-hours replies, and weekly reports.
 
 ## 6. Cost of building it
-Assumed monthly volume: 3,000 AI replies (WhatsApp "service" messages), 2,500 utility and 500 marketing messages. Check it after week 1.
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 45-60 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300 (allowances) = ₹800 |
-| WhatsApp messages | 2,000 service after 1,000 free and 2,500 utility at ₹0.115; 500 marketing at ₹0.8631 = ₹949/month |
-| AI replies | 3,000 x ₹0.039 = ₹118/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,687 + 18% tax + 15% contingency = ₹2,289 |
-| 12-month running total | ₹27,469 |
-| Price to the client | ₹75,000 for 12 months (Dental Recall Annual: AI front desk + recall + treatment-plan follow-up) |
-| **Cash margin over 12 months** | ₹75,000 - ₹27,469 - ₹800 = **₹46,731**, before founder time and income tax |
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 45-60 hours |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300 (allowances) | ₹800 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Monthly running cost** | ₹1,630.43 + ₹293.48 | **₹1,924** |
+| **12-month running cost** | ₹1,923.91 x 12 | **₹23,087** |
+| Price to the client | Growth Loop, 12 months | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹800 | **₹21,113** |
 
-The listed price covers the running cost, but leaves only about ₹890 per founder hour in year one. If the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the 12-month running total becomes ₹63,927 and the margin ₹10,273. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹11,770. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹62,452, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate was 3,000 replies, 2,500 utility and 500 marketing messages a month, above these caps. Use the included 500 utility messages for recalls and open plans first. Reminders for every appointment would need paid overage: 2,000 extra utility messages x ₹0.115 x 1.15 = ₹265 a month plus GST.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Direct connection to Meta is assumed; a reseller platform adds its own fee.
 
 ## 7. How it helps and grows the business
-The clinic already attracts patients. The gain is finishing care that has been recommended.
+The clinic already attracts patients. The gain is helping patients decide on, and return for, care the dentist has recommended.
 
-**Conservative figure:** 1 extra implant case/month x ₹20,000 (below the ₹25,000-40,000 a city competitor lists) = ₹2,40,000/year in revenue. At an assumed 40% contribution after materials, lab and specialist fees, ₹8,000/month. **Payback on ₹75,000: about 9.4 months.** Recall visits are not counted.
+- **Conservative estimate:** 1 extra implant case a month x ₹20,000 (below the ₹25,000-40,000 a city competitor lists) = ₹2,40,000 a year in revenue. At an assumed 40% contribution after materials, lab and specialist fees, ₹8,000 a month.
+- **Payback (estimate):** ₹45,000 / ₹8,000 = about 5.6 months. Break-even is 6 extra cases in the year. Recall visits are not counted, and any overage is extra.
 
-**Month 1 proof:** open plans at the start; plans contacted; plans accepted; recall visits booked; reply time after 20:00.
+**Measure in month 1:** open plans at the start; plans contacted with consent; plans accepted; recall visits booked; reply time after 20:00.
 
 ## 8. How to pitch it
-> "Doctor, puthiya patients-ne kondu varaan alla, plan vaangi pinne varaatha patients-ne maryaadayode follow-up cheyyaan aanu. Maasam oru implant case koodiyaal thanne ombathu-pathu maasathil cost thirichu kittum. Clinical chodyam ellaam staff-inu thanne varum."
+**1. Ask first:** "When an implant or aligner plan is given and the patient has not decided, is there a list today, and how many are on it?"
 
-**Ask first:** "Implant plan koduthittu decide cheyyaatha patients-inte list ippo undo?"
+**2. Storefront:** "Your website stays; patients request a slot with the right specialist and reception approves it."
+
+**3. Not just a website:** "So it is not another website. Behind it, agents show open plans, recalls due and free chair time, suggest what to feature with doctor-approved content, and follow up consenting patients politely."
+
+**4. Close:** Growth Loop, ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot with your pending-plan and recall lists running.
+
+**Manglish version (say it in your own words):**
+> "Implant allengil aligner plan koduthittu decide cheyyaatha patients-inte list ippo undo? Athil ethra per undaakum?"
+>
+> "Doctor, website athu pole irikkatte; patient specialist-inte slot chodikkum, reception approve cheyyum. Ithu verum website alla; plan vaangi theerumaanikkaatha patients, recall samayam aayavar, ellaam system aazhcha thorum kaanikkum. Sammatham thanna patients-ne maathram maryaadayode ormippikkum, clinical chodyam ellaam staff-inu thanne varum."
 
 **Likely objection:** "Patients-ne pressure cheyyaan ishtamilla." **Answer:** "Ella message-um doctor approve cheythathu maathram; moonnennam kazhinjaal nirthum, 'venda' ennu paranjaal udane nirthum."
 
-Open with respect for the reviews. Do not pitch basic booking.
+Open with respect for the clinic's work. Do not pitch basic booking.
 
 ## Sources
 - https://my-dentist.org/ : services, doctors, implants, rating claim, hours

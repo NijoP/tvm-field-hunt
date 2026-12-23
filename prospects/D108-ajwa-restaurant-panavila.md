@@ -1,36 +1,27 @@
 # Ajwa Restaurant (Panavila)
 
 - **Stop:** D108 (segment D), **unknown** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** TC 26/859-4, Ground Floor, Twinkle Plaza, Panavila Junction
 - **Phone:** +91 471 2331410
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/D108-ajwa-restaurant-panavila/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Malabar / Mughlai restaurant known for mutton dum biryani; takes delivery orders by phone
 
-## How this business grows
-Bulk and party orders, repeat visits, more good Google reviews, fewer missed calls at peak time
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Delivery appears to run on a landline; online menu last updated 4 years ago
-
-## The fix
-WhatsApp biryani order bot with bulk/party quotes, UPI and location pin
-
-## Offer
-Biryani Bulk Order Bot, 12 months at **Rs 40,000**
-
-## Expected outcome (estimate)
-Assumption: if 2 more party orders a month at Rs 4,000: ~Rs 96,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Party-kku biryani order landline busy aayathukondu pokaruthu. WhatsApp-il quantity, location, UPI ellaam thaniye edukkum, ningal cook cheythaal mathi.
-
-## Evidence
-Route km 5.94 after Vellayambalam. No map pin: position on route estimated from the address; ask locally. District: 4.4 from 111 ratings, latest visible review 11 months old. Other Ajwa outlets exist; confirm this branch is trading and whether it is owner-run.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://www.district.in/dining/trivandrum/ajwa-restaurant-thycaud; https://www.technoparktoday.com/ajwa-the-special-taste-of-malabari-biriyani-in-trivandrum/

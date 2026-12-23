@@ -14,6 +14,29 @@
 | Priority | 5/5 |
 | Confidence | verified (own site and press) |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sanchi%20Bags%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4959563,76.9550973) |
+| Industry | Jewellery, Footwear, Opticians & Accessories |
+| Ecosystem model | Catalogue-to-Occasion Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How many bulk quotes do you send in a month, how many become orders, and which clients order again for the same event every year?
+
+*Manglish (say it in your own words):* "Oru maasam ethra bulk quote ayakkunnu, athil ethra order aakunnu? Ella varshavum athe event-inu veendum order tharunna clients aarokkeyaanu?"
+
+**Storefront:** Keep the Shopify site and add a bulk-quote desk for conference kits, jute shoppers, laptop bags and gift boxes. A buyer gives quantity, logo, colours, event date and budget and gets an approved price range. Staff update price bands, lead times and the catalogue; the sales person sends the final quote.
+
+**Agent loop:**
+- **Monitor:** tracks which bulk products are asked for, which quotes stall and at what quantity, and which showroom lines are slow.
+- **Growth & Ads (Growth Loop and above):** suggests what to promote and when, for example 2027 diaries now or delegate bags before conference season, with an audience and a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as screen printing a logo or stitching a delegate bag, shot at the unit or showroom.
+- **Conversion & Retention (Growth Loop and above):** follows up quotes on day 2 and day 5 and writes to past bulk clients ten months later, before the event returns.
+
+**Key risk:** It already has a Shopify site, so do not pitch a website. The average bulk order value is unknown and decides the payback. The founder may or may not be at the Panavila showroom. The contact page gives two PIN codes for it. Reading live stock from Shopify by custom integration would be Scale; the first version uses a price and catalogue sheet.
+
+**Starting offer:** **Day-7 Pilot, ₹10,000** (300 AI replies, no paid messages; credited in full against a tier if they continue within 14 days; non-refundable after delivery). Why: Growth Loop at ₹45,000, the tier this business would need for follow-ups, takes about 15 months to pay back on the dossier's cautious estimate; move to it once real order values support it.
+
+**Blueprint:** [Jewellery, Footwear, Opticians & Accessories](../../playbook/industries/jewellery-footwear-opticians-accessories.md)
 
 ## 1. The business
 A Trivandrum maker and seller of cloth, jute and laptop bags with its own unit.
@@ -57,52 +80,79 @@ Every input is an assumption. The claimed 500 bags a day was not used, because i
 - Yearly events are not contacted before their next edition.
 
 ## 5. The fix: an autonomous AI system
-**Name: Sanchi Bulk Quote Desk**
+**Sanchi Bulk Quote Desk: the Shopify site as storefront, with the four-agent loop behind it**
 
-1. A buyer messages on WhatsApp or fills the site form.
-2. The assistant asks product, quantity, logo, colours, event date and budget.
-3. It returns an approved price range, matching catalogue pages and a realistic delivery date.
-4. It hands the full brief to the sales person, who confirms the final quote.
-5. It follows up on day 2 and day 5, then writes to past clients ten months later, before the event returns.
+1. **Storefront:** a buyer messages on WhatsApp or fills the site form. The assistant asks product, quantity, logo, colours, event date and budget.
+2. It returns an approved price range, matching catalogue pages and a realistic delivery date, then hands the full brief to the sales person, who confirms the final quote.
+3. **Monitor Agent:** a weekly report of enquiries by product, quote-to-order rate and stalled quotes.
+4. **Conversion & Retention Agent (Growth Loop):** follow-up on day 2 and day 5, then a message to past clients ten months later.
+5. **Growth & Ads Agent (Growth Loop):** weekly advice on which product and buyer group to promote each season.
+6. **Creative & Content Loop (Creative Loop):** four short videos a month from footage shot at the unit or showroom.
 
 **Stays with staff:** final price, artwork approval, samples, production dates, credit.
 
 **Needs:** price bands by quantity, lead times, catalogue, Shopify access, last two years of bulk clients, a WhatsApp number.
 
-**7 days:** quote assistant for the five main bulk products. **30 days:** follow-ups, past-client reminders, quote-to-order report.
+**First 7 days:** (the Pilot) quote assistant for up to five main bulk products.
+
+**By 30 days:** (only if they continue) follow-ups, past-client reminders, quote-to-order report and the first promotion advice.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 founder hours (estimate, not cash) |
-| One-off: SIM, QR cards, travel | ₹1,000 (assumed) |
-| Monthly: 1,200 WhatsApp service replies (1,000 free, then ₹0.115) | ₹23 |
-| Monthly: 150 utility messages x ₹0.115 | ₹17 |
-| Monthly: 200 marketing messages x ₹0.8631 | ₹173 |
-| Monthly: Claude Haiku 5.5, 1,200 replies (3,000 in + 800 out tokens each) | ₹78 |
-| Monthly: Server, $6 | ₹557 |
-| Monthly: 18% GST (assumed on all) | ₹153 |
-| **Monthly running total** | **₹1,000** |
-| **12-month cash cost (one-off + running)** | **₹13,004** |
-| Price to the client | ₹60,000 for 12 months (Bulk Order Quote Bot + yearly reorder reminders on their Shopify site, 12 months) |
-| **Cash margin over 12 months** | **₹46,996** before own time and tax |
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice shown in 7 days. Cap: 300 AI replies, no paid messages. Non-refundable after delivery.
 
-Volumes are assumed; $1 = ₹92.82. The price covers the running cost. Payment-gateway fees and ad spend are extra, paid by the client. The Shopify subscription is already the client's.
+| Pilot item | Working | Amount |
+|---|---|---|
+| AI replies | 300 x ₹0.10 (cheapest hosted model) | ₹30 |
+| WhatsApp service replies | 300, inside the 1,000 free | ₹0 |
+| Server, one month | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% | ₹1,029 x 18% | ₹185 |
+| One-off cash | SIM, QR cards, travel | ₹1,000 |
+| **Pilot cash cost** | | **₹2,214** |
+| **Pilot cash margin** | ₹10,000 - ₹2,214, before the founder's time and tax | **₹7,786** |
+
+**If they continue within 14 days: Growth Loop, ₹45,000 for 12 months.** The ₹10,000 is credited, so they pay ₹35,000 more. Caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages a month.
+
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 35-45 hours |
+| One-off cash | SIM, QR cards, travel | ₹1,000 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹58 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹259 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,630 x 18% | ₹293 |
+| **Monthly running cost at the caps** | | **₹1,924** |
+| **12-month running total** | ₹1,924 x 12, before rounding | **₹23,087** |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,000, before the founder's time and tax | **₹20,913** |
+
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹32,230. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹62,452, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
+
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge.
 
 ## 7. How it helps and grows the business
 The gain comes from faster quotes, steady follow-up and repeat events.
 
-- **Conservative case:** 1 extra bulk order every two months x ₹20,000 = ₹1,20,000 a year in sales. At an assumed 30% margin that is ₹36,000, which does **not** repay ₹60,000.
-- **Break-even:** 10 extra orders a year at ₹20,000, or 4 at ₹50,000. Learn the real order size before giving a payback promise.
-- If typical orders are small, offer a lower first-year price of about ₹35,000, which still clears the cash cost.
-- **Month 1 proof:** bulk enquiries, time to first quote, quotes chased, orders won and their value.
+- **Conservative case:** 1 extra bulk order every two months x ₹20,000 = ₹1,20,000 a year in sales. At an assumed 30% margin that is ₹36,000, or ₹3,000 a month.
+- **Payback (estimate):** Growth Loop at ₹45,000 / ₹3,000 = about **15 months. It does not pay back within 12 months** on this case, so start with the Pilot. Its ₹10,000 is covered by 2 extra orders of ₹20,000.
+- **Break-even for Growth Loop:** 8 extra orders a year at ₹20,000, or 3 at ₹50,000. Learn the real order size before giving a payback promise.
+
+**Month 1 proof:** bulk enquiries, time to first quote, quotes chased, orders won and their value.
 
 ## 8. How to pitch it
-> "Film festival-inte delegate bag cheytha team alle? Bulk enquiry varumbol quantity-um date-um logo-yum chodichu, randu minute-il price range-um catalogue-um pokunna oru system aanu njangal cheyyunnath. Follow-up-um thaniye nadakkum, final quote ningal thanne kodukkum."
+1. **Ask first:** "How many bulk quotes do you send in a month, how many become orders, and which clients order again for the same event every year?"
+2. **Storefront:** "Your Shopify site stays; we add a bulk-quote desk that collects quantity, logo and date and gives your approved price range."
+3. **Not just a website:** "This is not another website: one agent shows which quotes stall, and another chases them and writes to past clients before their next event. The others advise what to promote each season and plan short videos from your unit."
+4. **Close:** "The Day-7 Pilot at ₹10,000: one working slice in seven days, credited in full if you continue within 14 days, and non-refundable once delivered."
 
-**Ask first:** "Oru maasam ethra bulk enquiry varunnu, average order ethra roopa?"
+**Manglish version (say it in your own words).** Start with: "Oru maasam ethra bulk quote ayakkunnu, athil ethra order aakunnu? Ella varshavum athe event-inu veendum order tharunna clients aarokkeyaanu?" Then:
 
-**Likely objection:** "Oro order-um vyathyastham aanu, bot-inu rate parayaan pattilla." **Answer:** "Sheriyaanu, athukondu range maathram. Final rate ningal approve cheythitte pokoo."
+> "Film festival-inte delegate bag cheytha team alle? Bulk enquiry varumbol quantity, date, logo chodichu price range-um catalogue-um pokum, final quote ningal thanne kodukkum. Ithu verum website alla: ethu quote thanuthu poyi ennu kaanikkum, follow-up cheyyum, aduttha varsham event-inu munpu client-ine ormippikkum. Aadyam ezhu divasathe Pilot, ₹10,000; thudarnnaal athu package-il kurakkum."
+
+**Likely objection:** "Oro order-um vyathyastham aanu, bot-inu rate parayaan pattilla. (Every order is different; a bot cannot give a rate.)"
+
+**Answer:** "Correct, so it gives only a range. The final rate goes out after you approve it."
 
 Do not say "one order covers the cost": at ₹20,000 an order it does not.
 

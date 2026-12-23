@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | low: existence supported by map and directory listings only; no phone, hours or menu found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Delta%20Bakers%20And%20Fresh%20Juice%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4908822,76.9465553) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "Do you take custom birthday cake orders here? How many in a week, and what is usually left at closing time?"
+- Manglish: "Ivide custom birthday cake order edukkaarundo? Oru aazhcha ethra varum, adaykkumbol enthaanu baaki varunnathu?"
+
+**Storefront:** A small menu page with today's bakes and juices, phone and hours, and a cake order form if the shop takes custom cakes. Staff mark items sold out and accept each cake order.
+
+**Agent loop:**
+- **Monitor:** tracks which bakes and juices sell or are left at closing, and how many cake requests become orders.
+- **Growth & Ads:** suggests what to promote and when, such as an afternoon juice, or cakes before Christmas and New Year.
+- **Creative & Content:** scripts short videos of a cake being finished or a fresh juice being made, filmed by staff.
+- **Conversion & Retention:** with consent, sends a pickup reminder and one reminder before the same date next year.
+
+The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: nothing confirms it is trading and no phone was found. Hours and menu were not found either, and custom cakes are not confirmed; the cake half of this plan depends on that. Christmas week is busy for bakeries, so keep it short.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Foundation Storefront at ₹25,000 (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of about ₹14,600 a year takes about 21 months to repay even ₹25,000.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A bakery and juice shop on Kunnumpuram Road. Very little is public, so treat this as a walk-in discovery visit, not a prepared pitch.
@@ -57,52 +82,83 @@ One question that replaces the estimate: "How many bills do you make on a normal
 - Regular customers ask by phone whether items are available.
 
 ## 5. The fix: an autonomous AI system
-**Cake Order Agent** on WhatsApp. Only offer this if the shop takes custom cake orders.
+**Name: Counter & Cake Order Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. A customer scans the counter QR code or messages the shop.
-2. The agent asks for size, flavour, message, date and pickup time, then repeats the order back.
-3. It sends the shop's UPI details for an advance; staff confirm the money arrived.
-4. The kitchen gets the day's order list each morning, and the customer gets a pickup reminder.
-5. With consent, it saves the date and sends one reminder the next year.
+1. **Storefront:** a customer scans the counter QR or opens the page and sees the menu, phone and hours.
+2. **Cake orders, only if the shop takes them:** the assistant asks size, flavour, message, date and pickup time, repeats the order back and shows the shop's UPI details. Staff confirm the money arrived, and the kitchen gets the day's list each morning.
+3. **Monitor:** weekly report of orders, items sold out and items left.
+4. **Growth & Ads (from Growth Loop):** suggests what to promote and when.
+5. **Creative & Content (from Creative Loop):** scripts and edits cake and juice videos.
+6. **Conversion & Retention (from Growth Loop):** with consent, saves the date and reminds once the next year. Results feed the Monitor.
 
 **Stays with staff:** baking, unusual designs, refunds, checking payments.
-**Needs:** cake menu with prices, notice period, daily capacity, a phone number for WhatsApp.
-**7 days:** correct Google listing with phone and hours, plus QR ordering.
-**30 days:** order list, pickup reminders, date reminders.
+**Needs:** menu with prices, notice period, daily capacity, a phone number for WhatsApp.
+**First 7 days (the Pilot slice):** menu page with phone and hours, a counter QR, and the cake order form if it applies.
+**By day 30 (only if they continue):** correct Google listing, morning order list, pickup messages, first weekly report.
 
 ## 6. Cost of building it
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
+
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹1,500 one-off = ₹2,714. Cash left: **₹7,286** before your time and tax.
+
+**If they continue: Foundation Storefront, ₹25,000** for 12 months, prepaid (₹15,000 to pay after the Pilot credit).
+
+Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 25-35 hours |
-| One-off cash | no domain needed; printing and test costs ₹1,500 (assumption) | ₹1,500 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 300 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹283 |
-| WhatsApp, monthly | 300 service (inside the 1,000 free), 200 utility at ₹0.115, 150 marketing at ₹0.8631, + 18% GST | ₹180 |
-| Monthly running total | | ₹1,642 |
-| 12-month running total | running only | ₹19,703 |
-| Total cash cost, 12 months | running + one-off | ₹21,203 |
-| Price to the client | Cake Order Autopilot, 12 months | ₹35,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹13,797** |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free, then ₹0.115 | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 x ₹0.8631 | ₹0 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,133.50 x 18% | ₹204.03 |
+| **Monthly running cost** | | **₹1,338** |
+| One-off cash | printing and test costs (assumption) | ₹1,500 |
+| **12-month cash cost** | ₹1,337.53 x 12 + ₹1,500 | **₹17,550** |
+| **12-month cash margin** | ₹25,000 - ₹17,550 | **₹7,450**, before your time and tax |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹9,886. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+- **Build effort:** 25-35 hours plus about 2 a month support of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹18,766.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹37,233 a year, a loss of ₹12,233. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 150 marketing messages a month. Foundation includes none, so use a free WhatsApp Channel or Status; paid, they would cost about ₹149 a month at cost plus 15%, before GST.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 **Mechanism:** the shop becomes findable, and cake orders come in complete and on time.
 
-**Conservative 12-month figure (assumptions):** 1 extra cake a week at ₹700 = **₹36,400 in sales**. At an assumed 40% margin, about ₹14,600. Yearly birthday reminders cannot earn anything until the second year.
+**Conservative 12-month estimate:** 1 extra cake a week at ₹700 = **₹36,400 in sales**. At an assumed 40% margin, about ₹14,600. Yearly birthday reminders cannot earn anything until the second year.
 
-**Payback:** about 12 months on sales, about 29 months on margin. At ₹35,000 the shop needs about **125 extra cakes a year** to break even. **The listed price is too high for this shop on cautious numbers.** Offer a one-time Google listing and QR menu setup first, at about ₹5,000 to ₹8,000 (suggestion), and move to the yearly plan only if cake orders are already regular.
+**Payback at Foundation, estimate:** about **21 months on margin. It does not pay back within 12 months**, so offer only the ₹10,000 Pilot. Break-even in the year needs about **90 extra cakes**. Move to a yearly tier only if cake orders are already regular.
 
-**Measure in month 1:** orders through WhatsApp, order mistakes, calls from the Google listing.
+The Pilot alone needs about 36 extra cakes to repay ₹10,000. If the shop takes no custom cakes, do not sell even that; leave a card.
+
+**Measure in month 1:** orders through the page, order mistakes, calls from the Google listing.
 
 ## 8. How to pitch it
-"Chetta, Google-il nokkiyaal ningalude phone number-um time-um kaanunnilla. Athu aadyam sheriyaakkaam, pinne cake order WhatsApp-il thanne size-um peru-um date-um cheerthu kittum."
+1. **Ask first:** "Do you take custom birthday cake orders here? How many in a week, and what is usually left at closing time?" Then listen.
+2. **Storefront:** "Your menu, phone and hours go online, and cake orders come in with size, name and date complete."
+3. **Not just a website:** "The page is only the front: a Monitor Agent behind it shows what sells and what is left each week. On a bigger package, agents can suggest what to promote, script the videos and remind last year's birthday customers who agreed."
+4. **Close:** "Foundation Storefront is ₹25,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you your menu page with phone, hours and cake orders working. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-Check the listing on your own phone before you say this; only web directories were checked, not Google Maps itself.
+**Say plainly what is included:** The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
-**Ask first:** "Ivide custom birthday cake order edukkaarundo? Oru aazhcha ethra varum?" If the answer is no, thank them and move on.
+**Manglish version** (say it in your own words):
 
-**Likely objection:** "My customers are all walk-in." **Answer:** "Then let us only fix the listing so more people walk in. No yearly plan needed."
+> "Ivide custom birthday cake order edukkaarundo? Oru aazhcha ethra varum, adaykkumbol enthaanu baaki varunnathu?"
+>
+> "Menu-um phone number-um time-um online kaanum, cake order size-um peru-um date-um cheerthu kittum. Ithu website maathram alla: enthu pokunnu, enthu baaki varunnu ennu Monitor Agent aazhchathorum parayum. Valiya package-il promotion-um birthday reminder-um cheyyunna agents cherkkaam."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil phone, time, cake order ellaam ulla ningalude menu page kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "My customers are all walk-in."
+**Answer:** "Then there is no need for a yearly plan. Let us first see whether people nearby can find your phone number and hours."
+
+Check Google Maps on your own phone before you say the shop is hard to find; only web directories were checked. If it takes no custom cakes, thank them and move on.
 
 ## Sources
 - https://api.openstreetmap.org/api/0.6/way/800941235.json : name, street, 695001, bakery, last edited September 2020

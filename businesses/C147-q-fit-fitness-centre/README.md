@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Q-Fit%20Fitness%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511927,76.967317) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+**Walk-in question:** "How many memberships ended last month, how many renewed, and which hours are quiet for weights, Pilates or boxing?"  
+Manglish (say it in your own words): "Kazhinja maasam ethra perude membership theernnu, athil ethra per renew cheythu? Weights, Pilates, boxing, ithil ethu samayam aanu aalu kuravu?"
+
+**Storefront:** A first website with plans, hours and live trial slots for weights, Pilates and boxing, connected to the member sheet. Staff update slots, fees and expiry dates. No website or social page was found.
+
+**Agent loop:**
+- **Monitor:** tracks trials booked and joined, memberships close to expiry, lapses, and quiet hours by activity.
+- **Growth & Ads:** suggests whether to promote a Pilates, boxing or weights trial in January, with a small test budget the gym pays directly.
+- **Creative & Content:** scripts for trainer clips on Pilates or boxing, which set Q-Fit apart from a weights-only gym.
+- **Conversion & Retention:** follows up after a trial, reminds members 7 days before expiry, on the day and 3 days after, and checks in after 10 days' absence.
+
+**Key risk:** No audit note. Two names are used at the same address, so check the signboard. The phone is directory-listed only and the rating came from a search summary. Gold's Gym is about 200 m away with published prices. Q-Fit's fees are unknown. Listings disagree on Sunday hours and Christmas opening is not confirmed; call first.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month). Why: it has no website found and no visible price or trial booking, and the dossier's estimate repays it in about 5 months.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 A gym at Hussain's Plaza on the Vellayambalam-Sasthamangalam road, offering weight training, Pilates and boxing. Its QuickErala listing says it is the first ISO-certified gym in Trivandrum and the first in the city with Hoist machines. Those are the gym's own claims.
@@ -55,48 +77,76 @@ No public figures found. Public filings: not found. No registered company name c
 - Expiry dates are checked by hand, and nobody contacts a member who has missed two weeks.
 
 ## 5. The fix: an autonomous AI system
-**Name: Q-Fit Member Desk**
+**Q-Fit Member Loop**
 
-1. A prospect messages or taps "Free trial" on the new page.
-2. The agent asks goal, preferred time and interest (weights, Pilates, boxing) and books a slot.
-3. It reminds the prospect, then follows up after the trial with the right plan.
-4. Every morning it checks expiry dates and sends reminders 7 days before, on the day and 3 days after, with a payment link.
-5. If a member has not checked in for 10 days, it sends a friendly message and tells the trainer.
-6. Every Monday the owner gets joins, renewals, lapses and members at risk.
+**Storefront (the visible layer):** a website with one correct name, clear hours, plans and live trial slots, connected to the member sheet and the Google Business Profile.
+
+**The loop behind it**
+1. **Conversion & Retention:** a prospect taps "Free trial", gives a goal, preferred time and interest (weights, Pilates, boxing), and books a slot.
+2. **Monitor:** a weekly report shows trials, joins, renewals, lapses, members near expiry and members who have not checked in for 10 days.
+3. **Growth & Ads:** quiet hours and weak activities become one weekly suggestion on what to promote.
+4. **Creative & Content:** the suggestion becomes a trainer-clip script. Trials that follow return to the Monitor Agent.
+
+**On at Foundation:** storefront, trial capture and Monitor Agent. Staff contact members on the weekly expiry list. Automatic renewal reminders, trial follow-up and absentee messages start at Growth Loop; edited videos start at Creative Loop.
 
 **Stays with staff:** training, health advice, discounts, freezes and refunds.
-**Needs:** member list with expiry dates, fee table, trial slots, attendance data (register photo, sheet or biometric export).
-**7 days:** trial booking and renewal reminders from the member sheet.
-**30 days:** website, payment links, absentee follow-up, weekly report.
+
+**Needs:** member list with expiry dates and consent, fee table, trial slots, attendance data (register photo, sheet or biometric export).
+
+**First 7 days:** trial booking page with live slots. **By 30 days:** full website, member sheet connected, and the weekly expiry and at-risk list.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 1.5 hours a month of support (planning assumption) |
-| One-off cash | ₹2,061: .in domain ₹1,061 (₹899 + 18% GST), SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹465 (500 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹285 (600 utility messages at ₹0.115 and 200 marketing messages at ₹0.8631, + 18% GST; the 500 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹1,929 |
-| 12-month running total | ₹23,153; with one-off cash ₹25,214 |
-| Price to the client | ₹40,000 for 12 months (Gym Renewal Annual: website + trial booking + renewal reminders) |
-| Cash margin over 12 months | ₹14,786, before paying for the founder's time: about ₹235-₹279 per hour |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
 
-The price covers the running cost.  Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 35-45 hours |
+| One-off cash | .in domain ₹1,061 (₹899 + 18% GST); SIM, QR stand and local travel ₹1,000 (assumption) | ₹2,061 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹2,061 | **₹6,889** |
+
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate assumed 600 utility and 200 marketing messages a month, above Foundation's caps. Automatic renewal messages at that volume need Growth Loop or paid overage.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Payment-gateway fees, where used, are the client's own cost.
 
 ## 7. How it helps and grows the business
 **Mechanism:** fewer silent lapses, and more trials turned into members.
 
-**Conservative 12-month figure:** 4 extra joins or renewals a month x ₹1,500, counting only one month's fee each = ₹6,000; at an assumed 80% contribution (few extra costs per member), ₹4,800 a month, **about ₹57,600 a year**. Payback on ₹40,000 takes about **8.3 months**. The ₹1,500 is an assumption close to Gold's monthly equivalent; replace it with Q-Fit's real fee.
+- **Conservative estimate:** 4 extra joins or renewals a month x ₹1,500, counting only one month's fee each = ₹6,000. At an assumed 80% contribution, ₹4,800 a month, about ₹57,600 a year. The ₹1,500 is an assumption close to Gold's monthly equivalent; replace it with Q-Fit's real fee.
+- **Payback (estimate):** ₹25,000 / ₹4,800 = about 5.2 months. Break-even is about 21 extra joins or renewals in the year, roughly 2 a month.
+- **Condition:** at Foundation, staff must contact the members on the weekly list. With automatic reminders on Growth Loop, payback is ₹45,000 / ₹4,800 = about 9.4 months.
 
-**Measure in month 1:** trials booked, trials converted, renewals paid within 3 days of the reminder, absent members who came back.
+**Measure in month 1:** trials booked, trials converted, renewals from the weekly list, and absent members who came back.
 
 ## 8. How to pitch it
-> "January-il varunna puthiya aalukal trial-il nirthaathe member aakum. Fee theerunnathinu 7 divasam munpe reminder-um payment link-um pokum. 10 divasam varaatha member-ne system kandupidikkum, trainer-kku ariyikkum."
+**1. Ask first:** "How many memberships ended last month, how many renewed, and which hours are quiet for weights, Pilates or boxing?"
 
-**Ask first:** "Kazhinja maasam ethra perude membership theernnu, athil ethra per renew cheythu?"
+**2. Storefront:** "People see your plans, hours and trial slots for weights, Pilates and boxing on one page and book a trial."
 
-**Likely objection:** "Njangal WhatsApp group-il parayaarund." **Answer:** "Group message ellaarkkum pokum, aarum sradhikkilla. Ithu oro aalkkum avarude date anusarichu pokum."
+**3. Not just a website:** "It is not just a website. Behind it, agents show whose membership is ending, who has stopped coming and which hours are quiet, then suggest what to promote and film and help bring members back."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot with trial booking ready for January.
+
+**Manglish version (say it in your own words):**
+> "Kazhinja maasam ethra perude membership theernnu, athil ethra per renew cheythu? Weights, Pilates, boxing, ithil ethu samayam aanu aalu kuravu?"
+>
+> "Plan-um samayavum trial slot-um oru page-il kaanaam, avide thanne book cheyyaam. Ithu verum website alla; aarude fee theeraaraayi, aaru 10 divasamaayi varunnilla ennu system aazhcha thorum list tharum. January-il varunnavare member aakkaan enthu promote cheyyanam ennum parayum."
+
+**Likely objection:** "Njangal WhatsApp group-il parayaarund." **Answer:** "Group message ellaarkkum orupole pokum. Ithu aarude date aanu aduthathennu perode kaanikkum, avare maathram vilichaal mathi."
 
 ## Sources
 - https://www.quickerala.com/trivandrum/vellayambalam/q-fit-fitness-centre/457571 : address, ISO and Hoist claims (read as a search-result summary; the page itself refused automated fetching)

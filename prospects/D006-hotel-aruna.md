@@ -1,36 +1,27 @@
 # Hotel Aruna
 
 - **Stop:** D006 (segment D), **right** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** MG Road, Palayam / Saphalyam, Thiruvananthapuram
 - **Phone:** +91 471 247 5893
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aruna%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5027099,76.9501371)
+- [Full dossier](../businesses/D006-hotel-aruna/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aruna%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.5027099,76.9501371)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Dine-in and takeaway meals
 
-## How this business grows
-Bulk and party orders, repeat visits, more good Google reviews, fewer missed calls at peak time
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Calls likely missed during the lunch and dinner rush; no customer list to call back; menu may be outdated online
-
-## The fix
-WhatsApp menu and pre-order bot with UPI, party/bulk order capture, automatic review request by QR at the counter
-
-## Offer
-Full Table Pack: WhatsApp ordering + review QR + Google Business Profile, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 2 more bulk/party orders a month at Rs 3,000 are captured: ~Rs 72,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Lunch rush-il miss aakunna call-ukal ini order aayi maarum. Party order-um repeat customers-um WhatsApp vazhi thanne varum.
-
-## Evidence
-Route km 2.39 after Vellayambalam. 25 m from route line. OSM gives a phone; no web listing found in a search by name.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/3434931894

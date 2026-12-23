@@ -1,36 +1,27 @@
 # Southloom (Kuravankonam main showroom)
 
 - **Stop:** C085 (segment C), **left** side of the road
-- **Category:** boutique
+- **Industry:** Clothing, Textiles & Boutiques ([blueprint](../playbook/industries/clothing-textiles-boutiques.md))
+- **Ecosystem model:** Live Stock-to-Reels Loop
 - **Where:** Prasanthi, TC 4/1228, Kowdiar-Kuravankonam Main Road
 - **Phone:** +91 81380 77377
-- **Website:** https://southloom.com
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Southloom%20%28Kuravankonam%20main%20showroom%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.523572,76.955371)
+- [Full dossier](../businesses/C085-southloom-kuravankonam-main-showroom/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Southloom%20%28Kuravankonam%20main%20showroom%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.523572,76.955371)
+
+## Ask first
+> Ippol shop-il ettavum kooduthal kettikidakkunna stock ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Kerala handloom and ethnic wear: online store, showroom, wedding and uniform/bulk orders
 
-## How this business grows
-bulk and wedding orders, overseas buyers, repeat festival sales
+## Audit note
+Margin: the old Rs 75,000 flat offer cost about Rs 85,700 a year to run. Sell only with message caps and usage billed at cost.
 
-## Likely blockers
-hypothesis: one WhatsApp number carries retail, bulk, uniform and overseas enquiries
-
-## The fix
-AI WhatsApp assistant that answers catalogue questions, separates bulk/wedding leads and follows up quotes
-
-## Offer
-Handloom Sales Annual: catalogue assistant + bulk lead pipeline + broadcasts at **Rs 75,000**
-
-## Expected outcome (estimate)
-if 1 extra bulk or wedding order/month at Rs 15,000: ~Rs 1,80,000/year in revenue, not profit
-
-## Opening line
-> Wedding, uniform, bulk enquiries WhatsApp-il mungi pokathe vere list aakki follow-up cheyyam. Oru bulk order mathi cost thirichu pidikkan.
-
-## Evidence
-address on Southloom's own contact page (Prasanthi, TC 4/1228, Kowdiar-Kuravankonam Main Road) matches the OSM building used for this pin, which OSM labels Burger Kitchen. Large online catalogue with an active 2026 code and Christmas collection. A second showroom is at Pulayanarkotta. Call to confirm the owner is at this branch; ~16 m from route line, 1.68 km after Pattom Jn; OSM hours: 09:00-17:00
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: way/1208319728 ; https://southloom.com/pages/contact-us

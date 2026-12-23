@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | low; one directory listing only |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pulimoodu%20Textiles%2C%20Thiruvananthapuram) |
+| Industry | Clothing, Textiles & Boutiques |
+| Ecosystem model | Live Stock-to-Reels Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When a wedding family looks at bridal wear and leaves without buying, do you know the wedding date and what they liked? How many come back?"
+- Manglish: "Kalyana purchase-inu vannu nokkiyittu pokunna family-yude date-um ishtappettathum ezhuthi vaykkaarundo? Ethra per thirichu varum?"
+
+**Storefront:** An online catalogue of current bridal and clothing stock where a family can shortlist pieces and book a visit. Staff add photos of new arrivals and mark pieces sold.
+
+**Agent loop:**
+- **Monitor:** tracks which pieces are viewed, shortlisted and ignored, and how many wedding enquiries end without a visit.
+- **Growth & Ads:** suggests which stock to promote before Onam, Christmas, Vishu, Eid or the wedding months, and to whom.
+- **Creative & Content:** scripts short videos of new bridal stock and pieces that are not moving, filmed in the shop.
+- **Conversion & Retention:** follows up a wedding family once or twice before their date, with consent, then stops.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Stale data: one directory listing only. Confirm it still trades. Hours, owner and prices were not found, and the 3.2 rating is second-hand, so do not quote it. Pulimoottil is a different brand; read the signboard. Pothys, with far more choice, is nearby.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹14,400 a year takes about 37.5 months to repay ₹45,000.
+
+**Blueprint:** [Clothing, Textiles & Boutiques](../../playbook/industries/clothing-textiles-boutiques.md)
 
 ## 1. The business
 **Very little is public.** A directory listing noted in the earlier pass describes a bridal and clothing shop on MG Road near the GPO, with the phone number above.
@@ -61,54 +86,84 @@ Main costs are likely stock, rent, staff and power. Margin usually leaks through
 Software cannot fix how staff treat customers. If reviews on service are fair, training must come first.
 
 ## 5. The fix: an autonomous AI system
-**Wedding Family Follow-up Desk** (sold as: Review Lift + Wedding Customer Follow-up, 12 months)
+**Name: Wedding Family Loop.** The storefront is the visible layer; four agents work behind it.
 
-1. A customer scans a QR code at billing, or messages the shop.
-2. The system records the name, occasion, date and what they want, with consent.
-3. It sends staff-approved photos from current stock and offers a visit time.
-4. If the family does not reply, it follows up once or twice, then stops.
-5. After each purchase, it asks **every** customer for an honest Google review.
-6. Unhappy replies go straight to the owner the same day.
-7. Before festivals, it tells past customers about relevant new stock.
+1. **Storefront:** a customer opens the catalogue from a counter QR or a message, shortlists pieces and picks a visit time.
+2. **Enquiry book:** name, occasion, date and what they want are recorded with consent. Staff approve every photo sent.
+3. **Conversion & Retention:** follows up once or twice, then stops. After each purchase it asks **every** customer for an honest Google review, and any complaint goes to the owner the same day. Never offer rewards for reviews.
+4. **Monitor:** weekly report of enquiries, visits, pieces shortlisted and stock nobody opens.
+5. **Growth & Ads:** suggests which stock to promote before a festival.
+6. **Creative & Content:** turns that stock into a video script and posting plan. Results feed the Monitor.
 
 **Stays with staff:** choosing photos, prices, discounts, alterations and handling complaints.
-
-**Needs:** a WhatsApp number, stock photos, billing contacts collected with consent, and the owner's phone for alerts. Never offer rewards for reviews or ask only happy customers.
-
-**First 7 days:** billing-counter QR, enquiry list and owner complaint alerts. **By 30 days:** wedding follow-up, festival messages and a monthly rating report.
+**Needs:** a WhatsApp number, stock photos, billing contacts collected with consent, and the owner's phone for alerts.
+**First 7 days (the Pilot slice):** a small live catalogue of current bridal stock with a wedding enquiry form.
+**By day 30 (only if they continue):** wedding follow-up, owner complaint alerts, one festival message inside the cap, weekly report.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 40-50 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and counter QR cards ₹1,000. Total ₹1,000 |
-| WhatsApp replies, monthly | 800; first 1,000 free, rest x ₹0.115 = ₹0 |
-| WhatsApp utility, monthly | 200 x ₹0.115 = ₹23 |
-| WhatsApp marketing, monthly | 1,000 x ₹0.8631 = ₹863 |
-| AI model, monthly | 800 x ₹0.167 = ₹134 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,860 |
-| 12-month running total | ₹22,326; with one-off outlay ₹23,326 |
-| Price to the client | ₹35,000 for 12 months |
-| Cash margin over 12 months | ₹11,674, before founder's time and income tax |
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹29,319, still below the price. At double the message volume the year would cost ₹38,743, also above the price. Because the first-year case is weak, a three-month trial before the festival or wedding season is easier to defend. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹1,000 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
+
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | | **₹1,924** |
+| One-off cash | SIM and counter QR cards (assumed) | ₹1,000 |
+| **12-month cash cost** | ₹1,923.91 x 12 + ₹1,000 | **₹24,087** |
+| **12-month cash margin** | ₹45,000 - ₹24,087 | **₹20,913**, before your time and tax |
+
+- **Build effort:** 40-50 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹32,230.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹63,452 a year, a loss of ₹18,452. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 1,000 marketing messages a month against a cap of 300. The extra 700 would cost about ₹695 a month at cost plus 15%, before GST; use a free WhatsApp Channel for new-stock news.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain is recovering wedding enquiries and bringing past buyers back.
 
-- **Conservative figure:** 4 more bills a month x ₹1,200 x 12 = ₹57,600 in sales. At an assumed 25% margin, that is ₹14,400.
-- **Payback:** this does **not** recover ₹35,000. Break-even needs about 117 extra bills a year, nearly 10 a month, or a few large wedding purchases.
-- **Rating:** if 3.2 from 151 is right, 100 new reviews averaging 4.5 would lift it to about 3.7. That is arithmetic, not a promise.
+- **Conservative estimate:** 4 more bills a month x ₹1,200 x 12 = ₹57,600 in sales. At an assumed 25% margin, that is ₹14,400 a year, or ₹1,200 a month.
+- **Payback at Growth Loop, estimate:** ₹45,000 / ₹1,200 = about **37.5 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot, ideally before a festival or wedding season.
+- **Break-even:** 150 extra bills a year, about 13 a month, or a few large wedding purchases.
+- **Foundation comparison:** ₹25,000 would take about 20.8 months, so it does not pay back within the year either.
 
-**Measure in month 1:** wedding enquiries recorded, visits, sales from follow-up, new reviews and complaints solved.
+Software cannot fix how staff treat customers. If complaints about service are fair, training must come first.
+
+**Measure in month 1:** wedding enquiries recorded, visits, sales from follow-up, and complaints solved.
 
 ## 8. How to pitch it
-> Chetta, kalyana purchase-inu vannu nokkiyittu pokunna family-kale pinne aaru vilikkum? Avarude date-um ishtavum system save cheythu, WhatsApp-il follow-up cheyyum. Puthiya stock vannaal pazhaya customers-um ariyum.
+1. **Ask first:** "When a wedding family looks at bridal wear and leaves without buying, do you know the wedding date and what they liked? How many come back?" Then listen.
+2. **Storefront:** "Families see your current bridal stock online, shortlist it and book a visit."
+3. **Not just a website:** "The catalogue is only the front: behind it one agent watches what is liked and what does not move, and another follows up the wedding families. Others suggest what to advertise before each festival and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you a live catalogue of your current bridal stock, with wedding enquiries coming to your phone. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Kalyana purchase nokkaan vannavaril ethra per thirichu vannu vaangum?" (Of the wedding families who look, how many come back and buy?)
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Customers come to MG Road anyway." **Answer:** "Yes, but they also visit the bigger shops. A follow-up gives them a reason to return here." Do not open with the 3.2 rating; raise it only if the owner does, and after checking the live figure.
+**Manglish version** (say it in your own words):
+
+> "Kalyana purchase-inu vannu nokkiyittu pokunna family-yude date-um ishtappettathum ezhuthi vaykkaarundo? Ethra per thirichu varum?"
+>
+> "Ippozhathe bridal stock family-kal online kandu ishtappettathu theranjeduthu varum. Ithu website maathram alla: ethu ishtappedunnu, ethu kettikidakkunnu ennu oru agent nokkum, kalyana family-kale vere oru agent follow-up cheyyum. Festival-inu munpu enthu promote cheyyanam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ippozhathe bridal stock-inte live catalogue-um, wedding enquiry phone-il varunnathum kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Customers come to MG Road anyway."
+**Answer:** "Yes, but they also visit the bigger shops. A follow-up gives them a reason to return here."
+
+Do not open with the 3.2 rating; raise it only if the owner does, and after checking the live figure.
 
 ## Sources
 - Third-party directory result recorded in the earlier pass (yappe.in, not opened again) : address, phone, category, 3.2 from 151

@@ -1,36 +1,27 @@
 # Devi Scans Pvt Ltd (Kumarapuram)
 
 - **Stop:** B077 (segment B), **right** side of the road
-- **Category:** scan centre & lab
+- **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
+- **Ecosystem model:** Patient Recall Loop
 - **Where:** Medical College-Kumarapuram Road, opp. Medical College High School
 - **Phone:** 0471 407 2786
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Independent
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Devi%20Scans%20Pvt%20Ltd%20%28Kumarapuram%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.518329,76.92826)
+- [Full dossier](../businesses/B077-devi-scans-pvt-ltd-kumarapuram/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Devi%20Scans%20Pvt%20Ltd%20%28Kumarapuram%29%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.518329,76.92826)
+
+## Ask first
+> Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 MRI, CT, ultrasound and laboratory; more than one branch
 
-## How this business grows
-Protect rating and referrals; fill MRI slots; fewer angry waits
+## Audit note
+Already has a website (deviscans.com), and this is the head office of a group with about 40 locations. Pitch the agent loop for one machine or one centre, not a site.
 
-## Likely blockers
-Reviewer reports MRI rescheduled from 6:30 am to late evening with poor communication; another says top management does not monitor washroom/changing-room upkeep. Individual reviews, not measured
-
-## The fix
-Live MRI slot board with automatic WhatsApp delay/reschedule notices + QR feedback alerts straight to management
-
-## Offer
-Slot & Feedback Pack: WhatsApp slot updates, QR complaint alerts, monthly report, 1 year at **Rs 80,000**
-
-## Expected outcome (estimate)
-If 5 cancelled MRI/CT scans per month are saved at Rs 3,000 each: ~Rs 180,000/year revenue (assumption, not measured)
-
-## Opening line
-> Sir, MRI time maariyal patient-inu udane WhatsApp pokum, complaint Google-il varum munpe management-inu kittum. Rating-um referral-um safe aakum.
-
-## Evidence
-Listed open 24 hours, 4.2/5 from 1,491 Google reviews (via listing); another directory shows 7:00-19:30. Company with several branches, so the counter may refer you to management. No official website found.
+## Starting offer
+Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://cghshospitals.com/facility/devi-scans-private-limited-2884

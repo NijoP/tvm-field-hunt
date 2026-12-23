@@ -14,6 +14,23 @@
 | Priority | 5/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Guardian%20Health%20Care%2C%20Thiruvananthapuram) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "How many wheelchairs, beds and oxygen concentrators are out on rent today, and how many are past their due date?"
+  Manglish: "Innu ethra wheelchair, bed, oxygen concentrator rental-il undu? Athil due date kazhinjathu ethra?" (say it in your own words)
+- **Storefront:** Guardian's own page, since the only one found sits on a shared directory. It shows care services and rental items with availability, and takes enquiries at any hour. Staff update approved price ranges, items in stock and carer availability.
+- **Agent loop:**
+  - **Monitor:** tracks enquiries by hour, which services are asked for, idle equipment, overdue rentals and unfilled shifts. No health details in reports.
+  - **Growth & Ads:** suggests what to promote, such as idle wheelchairs and beds, elderly care or the patient taxi, and in which areas.
+  - **Creative & Content** (Creative Loop upgrade): short videos from the agency's own footage, such as how a bed rental works. No patients shown and no medical claims.
+  - **Conversion & Retention:** follows up care enquiries, reminds families 3 days before a rental is due, and asks every family for a review, with consent.
+- **Key risk:** No prices, reviews, licences or registered name were found, so ask rather than assume. Payback depends on the agency's real margin: at 10% instead of 20% it does not pay back on one placement a month. Christmas Day opening is likely but not confirmed.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: enquiry follow-up and rental reminders are the main need, and the dossier's estimate pays it back in about 8.7 months.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 A home-care agency at Pazhaya Road, near Arya's Hotel, Medical College (695011). Its directory page lists 24/7 nursing and patient care, palliative and elderly care, maternity and baby care, physiotherapy at home, blood-sample collection, a patient taxi, and rental of wheelchairs, hospital beds, oxygen concentrators and surgical instruments.
@@ -56,49 +73,69 @@ No public figures found. Public filings: not found. No registered company name c
 - Rental due dates and duty rosters are kept in a notebook or in one person's head.
 
 ## 5. The fix: an autonomous AI system
-**Name: Guardian Care Desk**
+**Care and rental desk plus the agent loop.** Growth Loop covers steps 1, 2, 3 and 5.
 
-1. A family messages at any hour.
-2. The agent replies at once and asks: what care, which area, from when, how many hours, male or female carer.
-3. If the message suggests an emergency, it says to call 108 and alerts the on-call person. It never gives medical advice.
-4. It sends the approved price range and a summary to the coordinator.
-5. The coordinator confirms a carer; the agent sends the family the details.
-6. For rentals it records item, deposit and due date, then reminds the family 3 days before, offering renewal or pickup.
-7. Each evening it sends tomorrow's duty list and flags unfilled shifts.
+1. **Storefront:** a family messages at any hour. The assistant asks what care, which area, from when, how many hours, and male or female carer, or which item to rent. It sends the approved price range to the family and a summary to the coordinator.
+2. **Monitor:** a weekly report on night enquiries, cases won, idle and overdue items, and unfilled shifts.
+3. **Growth & Ads:** weekly suggestions on which service or idle item to promote, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short explainer videos from the agency's own footage, approved by the agency.
+5. **Conversion & Retention:** enquiry follow-up, and rental reminders 3 days before the due date with a choice of renewal or pickup. Results go back to the Monitor.
+
+If a message suggests an emergency, the assistant says to call 108 and alerts the on-call person. It never gives medical advice.
 
 **Stays with staff:** choosing and checking carers, clinical questions, final price, collecting money.
 **Needs:** the WhatsApp number, price ranges, carer list, rental register, one on-call contact. Health details need consent and limited access.
 **7 days:** 24-hour enquiry capture with coordinator alerts.
-**30 days:** rental reminders, roster, own website, review requests.
+**30 days:** own page with the rental list, rental reminders, first weekly reports, review requests to every family. A simple duty list follows if the carer list is ready.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 2 hours a month of support (planning assumption) |
-| One-off cash | ₹2,061: .in domain ₹1,061 (₹899 + 18% GST), SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹559 (600 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹41 (300 utility messages at ₹0.115; no marketing messages, + 18% GST; the 600 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹1,778 |
-| 12-month running total | ₹21,337; with one-off cash ₹23,398 |
-| Price to the client | ₹50,000 for 12 months (Home Care Growth Pack: enquiry assistant, rental reminders, roster, website, 1 year) |
-| Cash margin over 12 months | ₹26,602, before paying for the founder's time: about ₹386-₹451 per hour |
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-The price covers the running cost.  Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 35-45 hours, plus about 2 hours a month of support |
+| One-off cash | .in domain ₹1,061; SIM, QR stand and local travel ₹1,000 (assumption) | ₹2,061 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹2,061, before founder's time, travel and income tax | **₹19,852** |
+
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹31,169.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹19,513. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **Card or UPI gateway fees**, where used, are the client's own cost.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-**Mechanism:** a fast answer at night wins cases, and reminders keep rentals paid or returned.
+**Mechanism:** a fast answer at night can win cases, and reminders keep rentals paid or returned.
 
-**Conservative 12-month figure:** 1 extra month-long placement a month x ₹26,000 x 20% agency margin (assumed) = ₹5,200 a month, **about ₹62,400 a year gross**. Payback on ₹50,000 takes about **9.6 months**. Rental recoveries would be extra and are not counted. If the agency margin is nearer 10%, it needs 2 such placements a month.
+**ESTIMATE, 12 months:** 1 extra month-long placement a month x ₹26,000 x 20% agency margin (assumed) = ₹5,200 a month, **about ₹62,400 a year gross**.
+
+**Payback (estimate):** ₹45,000 / ₹5,200 = about **8.7 months**. Break-even is about 9 extra month-long placements in the year. Rental recoveries would be extra and are not counted. If the agency margin is nearer 10%, one placement a month takes about 17 months, so it needs 2 a month. If the owner says the margin is that low, start with the ₹10,000 Pilot.
 
 **Measure in month 1:** enquiries between 8 pm and 8 am, reply time, enquiries turned into cases, overdue rentals recovered.
 
 ## 8. How to pitch it
-> "Raathri 2 manikku varunna enquiry-kkum udane reply pokum, case vere aalkku pokilla. Wheelchair, bed, oxygen rental-inte due date system thanne orkkum. Final decision eppozhum ningaludethu thanne."
+**Ask first:** "How many wheelchairs, beds and oxygen concentrators are out on rent today, and how many are past their due date?"
+"Innu ethra wheelchair, bed, oxygen concentrator rental-il undu? Athil due date kazhinjathu ethra?"
 
-**Ask first:** "Raathri varunna WhatsApp message-inu ippol aaraanu reply cheyyunnathu, ethra neram edukkum?"
+**Storefront:** "Your own page where families see services and rental items and get an answer at any hour."
 
-**Likely objection:** "Patient kaaryam aanu, machine samsaarichaal shariyaakilla." **Answer:** "Medical advice onnum system parayilla. Details eduthu ningale vilikkum; emergency aanenkil 108 vilikkaan parayum."
+**Not just a website:** "The page is only the front. Behind it, agents track idle items and overdue rentals, suggest what to promote, and follow up every enquiry until your coordinator closes it."
+
+**Close:** "Growth Loop is ₹45,000 for the year. In 7 days you see night enquiries being answered and sent to your coordinator."
+
+**Manglish** (say it in your own words):
+> "Raathri 2 manikku varunna enquiry-kkum udane reply pokum, details ningalkku varum. Wheelchair, bed, oxygen rental-inte due date system orkkum. Ithu verum website alla; ethu item veruthe irikkunnu ennum nokkum. Final decision eppozhum ningaludethu thanne. Oru varshathekku ₹45,000."
+
+**Likely objection:** "Patient kaaryam aanu, machine samsaarichaal shariyaakilla." **Answer:** "Medical advice onnum system parayilla. Details eduthu ningale ariyikkum; emergency aanenkil 108 vilikkaan parayum."
 
 ## Sources
 - https://hitvm.in/business/guardianhealthcare.html : services, address, all phone numbers, WhatsApp link

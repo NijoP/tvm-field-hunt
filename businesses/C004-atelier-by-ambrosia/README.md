@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | mostly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Atelier%20by%20Ambrosia%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519919,76.944152) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "Of the birthday and office group enquiries you get in a month, how many turn into a confirmed table, and which days still have empty tables?"  
+Manglish (say it in your own words): "Oru maasam varunna birthday, office group enquiry-il ethra confirm aakum? Ethu divasam aanu table ozhinju kidakkunnath?"
+
+**Storefront:** A mobile menu and table page for Atelier where a guest picks date, time, group size and occasion, or a set party package. Staff update table limits, today's unavailable dishes and package details. The parent Ambrosia site and its cake shop stay as they are.
+
+**Agent loop:**
+- **Monitor:** counts table and party enquiries by day and hour, which were confirmed, and which dishes and packages get asked for but not booked.
+- **Growth & Ads:** suggests which quiet weekday slot or party package to promote to families and offices around Pattom, Kuravankonam and Kowdiar, with a small test budget the restaurant pays itself.
+- **Creative & Content:** a short script and shot list for one European dish with Kerala ingredients, or a birthday table set-up, filmed by staff.
+- **Conversion & Retention:** follows up an unconfirmed birthday enquiry, reminds confirmed groups, and invites consenting guests back near the same date next year.
+
+**Key risk:** No audit note. Ambrosia is a multi-outlet brand with a central kitchen, so the person on the floor may need the owner's approval. EazyDiner already takes some bookings. Reviews mention long waits and forgotten orders, which software will not fix. Christmas Day service may be too busy to talk; opening is not confirmed.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month). Why: on the dossier's own estimate it pays back in about 4 months, and capturing group enquiries is the first gap to close.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 The restaurant arm of Ambrosia, a Trivandrum bakery brand dated to 1996 by a directory. Ambrosia's site says Atelier opened in 2019 as a "fine dining fusion restaurant" serving European food with Kerala ingredients.
@@ -60,50 +82,74 @@ Main costs are likely ingredients, kitchen and service wages, rent and power. Ma
 - Bakery customers are not invited to Atelier, although the brand already knows them.
 
 ## 5. The fix: an autonomous AI system
-**Direct Table & Celebration Host** (sold as: Direct Dining Annual: WhatsApp booking + party packages + guest CRM)
+**Direct Table & Celebration Loop**
 
-1. A guest messages about a table, birthday or office lunch.
-2. The system asks for date, time, number of guests, occasion and food preference.
-3. It checks table limits set by the manager and offers a slot or a set package.
-4. For groups, it sends the deposit details and holds the slot for a fixed time.
-5. After staff confirm the deposit, it sends the booking and a reminder.
-6. After the visit it asks for feedback and, with consent, invites the guest back.
+**Storefront (the visible layer):** a mobile menu, table and party-package page linked to the table limits the manager sets, plus the Google Business Profile and WhatsApp enquiry capture.
+
+**The loop behind it**
+1. **Conversion & Retention:** a guest asks about a table, birthday or office lunch. The system collects date, time, guests, occasion and food preference, and offers a slot or set package. Staff confirm any deposit.
+2. **Monitor:** every enquiry is logged as confirmed, lost or waiting, by day and hour. The owner gets one report a week.
+3. **Growth & Ads:** the report's quiet slots and most-asked packages become one weekly promotion suggestion.
+4. **Creative & Content:** that suggestion becomes a script, hook and shot list. Results return to the Monitor Agent.
+
+**On at Foundation:** storefront, enquiry capture and Monitor Agent. Automatic follow-ups and ad guidance start at Growth Loop; edited videos start at Creative Loop.
 
 **Stays with staff:** custom menus, special discounts, complaints, deposit checks and final table plan.
 
 **Needs:** table capacity, two or three celebration packages, deposit rule, menu and a WhatsApp number.
 
-**First 7 days:** WhatsApp table and birthday enquiries with a manager's approval step. **By 30 days:** deposits, reminders, guest list, cake add-on from Ambrosia and a weekly report.
+**First 7 days:** table and birthday enquiries captured, with a manager's approval step. **By 30 days:** full menu and packages live, a cake add-on option from Ambrosia if the brand agrees, and the first weekly reports.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and table QR cards ₹1,500. Total ₹1,500 |
-| WhatsApp replies, monthly | 1,500; first 1,000 free, rest x ₹0.115 = ₹58 |
-| WhatsApp utility, monthly | 300 x ₹0.115 = ₹34 |
-| WhatsApp marketing, monthly | 500 x ₹0.8631 = ₹432 |
-| AI model, monthly | 1,500 x ₹0.167 = ₹251 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,571 |
-| 12-month running total | ₹18,848; with one-off outlay ₹20,348 |
-| Price to the client | ₹45,000 for 12 months |
-| Cash margin over 12 months | ₹24,652, before founder's time and income tax |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹31,586, still below the price. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 35-45 hours |
+| One-off cash | SIM and table QR cards | ₹1,500 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,500 | **₹7,450** |
+
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate for this restaurant was 1,500 replies a month, above the 1,000 cap. Check the real count in month 1 and agree in writing whether to pause or pay overage.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026.
 
 ## 7. How it helps and grows the business
 The gain is group bookings that would otherwise be lost, plus the guest's contact details staying with the restaurant.
 
-- **Conservative figure:** 5 party bookings a month x ₹2,500 x 12 = ₹1,50,000 in sales. At an assumed 50% contribution after food cost, that is ₹75,000.
-- **Payback:** about 7 months against ₹45,000. Break-even is 36 extra parties a year, or 3 a month.
+- **Conservative estimate:** 5 party bookings a month x ₹2,500 x 12 = ₹1,50,000 in sales. At an assumed 50% contribution after food cost, that is ₹75,000 a year, or ₹6,250 a month.
+- **Payback (estimate):** ₹25,000 / ₹6,250 = about 4 months. Break-even is 20 extra parties a year, or about 2 a month.
+- **If they later move to Growth Loop:** ₹45,000 / ₹6,250 = about 7 months on the same assumptions.
 
 **Measure in month 1:** group enquiries, confirmed bookings, average party bill, no-shows, and the share coming directly rather than through EazyDiner.
 
 ## 8. How to pitch it
-> Sir, Atelier-inte ambience-ine patti reviews nallathaanu. Birthday, office party enquiry WhatsApp-il vannaal udane reply-um booking-um kittum, guest list ningalude kayyil thanne irikkum. Ambrosia cake-um athinte koode add cheyyaam.
+**1. Ask first:** "Of the birthday and office group enquiries you get in a month, how many turn into a confirmed table, and which days still have empty tables?"
 
-**Ask first:** "Oru maasam ethra birthday allengil group enquiry varum, athil ethra confirm aakum?" (How many group enquiries come each month, and how many are confirmed?)
+**2. Storefront:** "Your menu, tables and party packages go on one page where a guest can ask for a date and your manager approves it."
+
+**3. Not just a website:** "The page is only the visible part. Behind it, agents track which enquiries and slots are not converting, suggest what to promote, prepare the Reel idea and follow up the guest, and we switch them on step by step."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months. If you want to see it first, take the ₹10,000 Day-7 Pilot for birthday enquiries.
+
+**Manglish version (say it in your own words):**
+> "Oru maasam varunna birthday, office group enquiry-il ethra confirm aakum? Ethu divasam aanu table ozhinju kidakkunnath?"
+>
+> "Menu-um table-um party package-um oru page-il varum, guest date chodikkum, manager approve cheyyum. Ithu verum website alla; ethu enquiry nashtappedunnu, ethu divasam table ozhivaanu ennu system nokkum. Athu vechu enthu promote cheyyanam ennum parayum."
 
 **Likely objection:** "EazyDiner already sends us bookings." **Answer:** "Keep it. This handles people who already know Ambrosia and message you directly, and you keep their contact."
 

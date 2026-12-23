@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pattom%20Royal%20Hotel%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5177832,76.9436289) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "Of your 45 rooms, how many were filled last night through booking sites and how many direct, and which weekdays stay emptiest?"
+  - Manglish (say it in your own words): "45 room-il innale ethra ennam booking site vazhi, ethra direct aayi poyi? Ettavum ozhinju kidakkunnath ethu divasangal aanu?"
+- **Storefront:** The hotel's own direct-booking page with WhatsApp, showing room types, approved rates and free rooms. The front desk updates availability and rates daily in a sheet, or it is read from the booking software if that is agreed later. The booking sites stay on for new guests.
+- **Agent loop:**
+  - **Monitor** (included in Growth Loop): compares direct nights with booking-site nights, shows empty weekdays by room type such as the Royal Standard, and lists enquiries that stopped at the rate.
+  - **Growth & Ads** (included in Growth Loop): suggests which empty dates to promote to which guests, such as exam or office visitors, and sets rules for raising or stopping a budget. The hotel approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a room or location video with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Conversion & Retention** (included in Growth Loop): follows up unanswered date enquiries, sends pre-arrival details, asks on the first evening whether all is fine, and offers past guests who agreed a direct rate next time.
+- **Key risk:**
+  - Payback is tight: about 11.8 months at 10 shifted room-nights a month. Below 10 it does not pay back; use the ₹10,000 Day-7 Pilot.
+  - The phone number appears on Kayak and Trip.com only; no hotel-owned page confirms it.
+  - Whether the owner is on site is unknown, and the registered company was not identified. Ask who decides.
+  - Reviews mention service, lock and hot-water problems. Software only reports these faster.
+  - The restaurant, banquet hall and bar are from booking-site listings; ask which run today. 25 Dec opening is not confirmed.
+- **Starting offer:** **Growth Loop, ₹45,000 for 12 months** (2,000 AI replies, 500 utility and 300 marketing messages a month). The reason: moving 10 room-nights a month from booking sites to direct just repays it in about 11.8 months, on the dossier's assumptions.
+- **Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 A 45-room, 3-star-class hotel at Pattom Junction, opened in 2012 according to Trip.com. It has a restaurant; OTA listings also mention a banquet hall and conference room, and one mentions bars, so ask which of these run today.
@@ -54,49 +76,78 @@ No public figures found. Public filings: not found. No registered company name c
 - Complaints reach reviews before they reach the manager.
 
 ## 5. The fix: an autonomous AI system
-**Name: Direct Stay Desk**
+**Direct Stay Desk**: a working storefront with a four-agent loop behind it.**
 
-1. A guest messages on WhatsApp or taps "Book direct" on the new site.
-2. The agent asks for dates, guests and room type, in Malayalam, English or Hindi.
-3. It reads availability from a sheet or the hotel's booking software and quotes the approved rate.
+**The storefront:**
+1. A guest messages on WhatsApp or taps "Book direct" on the new page.
+2. The storefront asks for dates, guests and room type, in Malayalam, English or Hindi.
+3. It reads availability from the front desk's sheet and quotes the approved rate.
 4. It sends a payment link and confirms once payment lands.
 5. The day before, it sends directions and check-in time.
 6. On the first evening it asks "Is everything fine?" and alerts the duty manager about any problem.
-7. After checkout it asks for a review and, with consent, offers a direct rate next time.
+7. After checkout every guest gets the same review link and, with consent, the offer of a direct rate next time.
+
+**The loop behind it:**
+- **Monitor Agent:** weekly owner report on what is asked for, what stalls and where people stop, from what passes through the storefront or is entered by staff.
+- **Growth & Ads Agent:** one suggested promotion a week, with ad setup guidance and budget rules.
+- **Conversion & Retention Agent:** consented follow-ups and reminders, with results fed back to the Monitor Agent.
+- **Creative & Content Loop:** four short videos a month from the client's footage, only on the Creative Loop (₹75,000).
 
 **Stays with staff:** rates, refunds, group and banquet quotes, ID checks at the desk.
 **Needs:** WhatsApp number, room list and rate limits, daily availability, a payment-gateway account in the hotel's name.
+
 **7 days:** one-page site and WhatsApp enquiry capture with staff confirming rooms.
-**30 days:** payment links, pre-arrival and mid-stay messages, monthly direct-versus-OTA report.
+**30 days:** payment links, pre-arrival and mid-stay messages, enquiry follow-up, the first weekly promotion suggestion, and a monthly direct-versus-booking-site report.
 
 ## 6. Cost of building it
-| Item | Figure |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time, plus about 2 hours a month of support (planning assumption) |
-| One-off cash | ₹2,061: .in domain ₹1,061 (₹899 + 18% GST), SIM, QR stand and local travel ₹1,000 (assumption) |
-| Monthly: server | ₹1,179 (Hostinger KVM 1 at the ₹999 renewal rate + 18% GST, not shared with other clients) |
-| Monthly: AI | ₹559 (600 AI replies at ₹0.93 each: 3,000 input + 250 output tokens on Claude Sonnet 5.6 at $2/$10 per million, ₹92.82 per dollar, + 18% GST) |
-| Monthly: WhatsApp | ₹272 (500 utility messages at ₹0.115 and 200 marketing messages at ₹0.8631, + 18% GST; the 600 replies fit in the 1,000 free service messages a month) |
-| Monthly total | ₹2,009 |
-| 12-month running total | ₹24,107; with one-off cash ₹26,168 |
-| Price to the client | ₹50,000 for 12 months (Hotel Direct: booking website + WhatsApp assistant + Google profile, 1 year) |
-| Cash margin over 12 months | ₹23,832, before paying for the founder's time: about ₹345-₹404 per hour |
+**Recommended: Growth Loop, ₹45,000 for 12 months, prepaid.** Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages and 300 paid marketing messages.
 
-The price covers the running cost. Because a hotel gains little below about 11 shifted nights a month (section 7), ₹40,000 or a pay-on-results top-up would be easier to defend than ₹50,000. Volumes are assumptions; the server can be shared across clients, which would cut the largest line. Card or UPI gateway fees, where used, are the client's own cost.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 35-45 hours, plus about 2 hours a month of support (planning assumption) |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free; 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,630.43 | ₹293.48 |
+| **Running cost at the caps, monthly** | ₹1,630.43 + GST | **₹1,923.91** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| One-off cash | .in domain ₹1,061 (₹899 + 18% GST); SIM, QR stand and local travel ₹1,000 (assumption) | ₹2,061 |
+| Price to the client | Growth Loop, 12 months, prepaid | ₹45,000 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹2,061 | **₹19,852** |
+
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹11,770 a year and the margin rises to about ₹31,169. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹62,452 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier's 600 AI replies, 500 utility and 200 marketing messages a month fit inside these caps. Card or UPI gateway fees, where used, are the client's own cost. Linking to the hotel's booking software is a custom integration, which is Scale work.
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
-**Mechanism:** repeat and phone-in guests move from OTA to direct, so the commission stays with the hotel.
+**Mechanism:** repeat and phone-in guests move from booking sites to direct, so the commission stays with the hotel.
 
-**Conservative 12-month figure:** 10 room-nights a month x ₹2,126 x 18% assumed commission = ₹3,827 a month, **about ₹45,900 a year**. That is slightly less than the ₹50,000 price, so do not promise payback at 10 nights. Break-even is about **11 room-nights a month**; at 20 a month the saving is about ₹91,800 and payback takes about 6.5 months.
+**Conservative 12-month figure:** 10 room-nights a month x ₹2,126 x 18% assumed commission = ₹3,827 a month, **about ₹45,900 a year**.
+
+**Payback (estimate):** ₹45,000 / ₹3,827 = about **11.8 months**. That is inside the year with almost nothing to spare. Break-even is about 10 room-nights a month; at 20 a month the saving is about ₹91,800 and payback takes about 5.9 months. Gateway fees and any ad spend would lengthen it. If the owner does not think 10 nights is realistic, sell the ₹10,000 Day-7 Pilot first.
 
 **Measure in month 1:** direct room-nights, their value, and complaints caught before checkout.
 
 ## 8. How to pitch it
-> "OTA-kku pokunna commission-il oru bhaagam ningalude kayyil thanne nilkkum. Guest WhatsApp-il direct book cheyyum, payment link-um confirmation-um system ayakkum. Room-il problem undenkil review varunnathinu munpe manager ariyum."
+**1. Ask first:** "Of your 45 rooms, how many were filled last night through booking sites and how many direct, and which weekdays stay emptiest?"
+> "45 room-il innale ethra ennam booking site vazhi, ethra direct aayi poyi? Ettavum ozhinju kidakkunnath ethu divasangal aanu?"
 
-**Ask first:** "Oru maasam ethra room-night OTA vazhi varunnu, commission ethra percent aanu?"
+**2. The storefront:** "Your own booking page and WhatsApp, so a returning guest can book you direct with a payment link."
 
-**Likely objection:** "OTA illaathe room fill aakilla." **Answer:** "OTA nirtthanda. Already vannu poya guest-ine maathram adutha thavana direct aakkaam. Maasam 11 night maariyaal cost recover aakum."
+**3. Not just a website:** "This is not just a website: agents behind it show which nights stay empty and which enquiries stop at the rate. They then suggest what to promote and follow up those guests, and past guests who agreed."
+
+**4. Close:** Growth Loop, ₹45,000 for 12 months. If the owner cannot see 10 direct nights a month, close on the ₹10,000 Day-7 Pilot.
+
+**Manglish version (say it in your own words):**
+> "Ningalude swantham booking page-um WhatsApp-um, vannu poya guest-inu direct book cheyyaam. Ithu verum website alla; ethu divasam room ozhivaanu, ethu enquiry book aayilla ennu agents kaanikkum. Pinne enthu promote cheyyanam ennu parayum, guest-ine follow-up cheyyum."
+
+**Likely objection:** "OTA illaathe room fill aakilla." **Answer:** "OTA nirtthanda. Already vannu poya guest-ine adutha thavana direct aakkaan nokkaam. Maasam ekadesham 10 night maariyaale ithu muthalaakoo, athukondu aadyam ningalude kanakku nokkaam." (Keep the booking sites. It needs about 10 nights a month to pay, so let us check your numbers first.)
 
 ## Sources
 - https://www.kayak.com/Thiruvananthapuram-Hotels-Pattom-Royal-Hotel.509842.ksp : 45 rooms, address, phone, rating, prices, review themes, nearby hotels

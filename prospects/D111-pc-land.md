@@ -1,36 +1,27 @@
 # PC Land
 
 - **Stop:** D111 (segment D), **left** side of the road
-- **Category:** Computer / electronics
+- **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
+- **Ecosystem model:** Enquiry-to-Sale & Service Loop
 - **Where:** Chempaka Nagar Main Road
 - **Phone:** 094470 26868
-- **Website:** https://pcland.co.in
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** hypothesis
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=PC%20Land%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4989159,76.9539004)
+- [Full dossier](../businesses/D111-pc-land/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=PC%20Land%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.4989159,76.9539004)
+
+## Ask first
+> Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Computers, peripherals or electronics sales and service
 
-## How this business grows
-AMC renewals, service follow-up, quote follow-up
+## Audit note
+None recorded. Still confirm the name on the signboard and that the owner is in.
 
-## Likely blockers
-Website did not load when checked; AMC and quotes probably tracked by hand
-
-## The fix
-Quote follow-up and AMC renewal bot with stock and billing link
-
-## Offer
-AMC + Quote Follow-up System, 12 months at **Rs 40,000**
-
-## Expected outcome (estimate)
-Assumption: if 3 more quotes a month close at Rs 2,500: ~Rs 90,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Kodutha quotation-ukal marannu pokaathe system thanne follow-up cheyyum. AMC renewal onnum miss aakilla.
-
-## Evidence
-Route km 6.25 after Vellayambalam. 64 m from route line. OSM gives phone, website and Mon-Sat hours; pcland.co.in did not load when checked 24 Dec 2026, a possible opening to pitch a new site.
+## Starting offer
+Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/11637374356

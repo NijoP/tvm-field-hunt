@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | low; only one 2020 map entry found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Royal%20Gloriann%20Beauty%20Spa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522374,76.959022) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** "How do new customers find you now, and which weekdays or hours have the fewest appointments?"  
+Manglish (say it in your own words): "Puthiya customers engane aanu ningale kandu pidikkunnathu? Ethu divasam, ethu samayam aanu appointment ettavum kuravu?"
+
+**Storefront:** A simple page with services, prices and open slots, connected to a claimed or newly created Google Business Profile. Staff update free slots, staff timings and holidays from a phone. No website or phone number was found, so this would make the salon findable.
+
+**Agent loop:**
+- **Monitor:** shows which services are booked, which weekday slots stay empty, and how many people come from the Google listing.
+- **Growth & Ads:** suggests which quiet slot or service to promote in Kowdiar, Kuravankonam and Pattom, once the listing works. The salon pays for any ads directly.
+- **Creative & Content:** a short script introducing the salon and one service, filmed by the owner on a phone.
+- **Conversion & Retention:** reminds a client the day before, follows up a bridal enquiry, and invites consenting clients to rebook after the number of weeks the salon sets.
+
+**Key risk:** Stale data: only a 2020 map entry. Confirm it still trades. Services, prices, hours, phone and owner were not found, so every figure below is a general assumption. If another salon is at the address, do not use this file as fact. Christmas opening is not confirmed.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month), only after confirming the salon is open. Why: being found and bookable is the first need, and the dossier's estimate repays it in about 7 months.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 **Very little is public.** The only record found is a map pin added in April 2020, tagged as a beauty shop. It has not been edited since.
@@ -62,52 +84,79 @@ Main costs are likely staff, rent, products and power. In salons, margin usually
 Do not mention no-shows as a fact. Ask first.
 
 ## 5. The fix: an autonomous AI system
-**Salon Diary Assistant** (sold as: Salon Fill Annual: WhatsApp booking + reminders + rebooking + review requests)
+**Salon Diary Loop**
 
-1. A client messages, or taps the button on the salon's Google listing.
-2. The system asks for the service, day and preferred staff member.
-3. It offers free slots from the salon's diary and confirms one.
-4. It sends a reminder the day before, with a simple way to change the time.
-5. If someone cancels, it offers the slot to clients on a waiting list.
-6. After the set number of weeks, it invites the client to rebook.
+**Storefront (the visible layer):** a claimed or new Google listing and one booking page showing services, prices and the free slots in the salon's diary.
+
+**The loop behind it**
+1. **Conversion & Retention:** a client messages or taps the button on the Google listing, gives the service, day and preferred staff member, and gets a confirmed slot.
+2. **Monitor:** a weekly report shows bookings by service, empty slots, and calls and messages from Google.
+3. **Growth & Ads:** empty slots become one weekly suggestion on what to offer.
+4. **Creative & Content:** the suggestion becomes a short script. Bookings that follow return to the Monitor Agent.
+
+**On at Foundation:** storefront, Google Business Profile, booking capture and Monitor Agent. Staff call regulars who are due. Automatic reminders, rebooking and bridal follow-up start at Growth Loop; edited videos start at Creative Loop. Review requests go to every client, with no filtering.
 
 **Stays with staff:** skin or hair advice, patch tests, bridal pricing, complaints and payment.
 
-**Needs:** service list with prices and duration, staff timings, holidays, a WhatsApp number and client consent.
+**Needs:** proof that the salon is trading, service list with prices and duration, staff timings, holidays, a WhatsApp number and client consent.
 
-**First 7 days:** claim or create the Google listing, and start WhatsApp booking for the main services. **By 30 days:** reminders, rebooking messages, bridal enquiry follow-up and review requests.
+**First 7 days:** Google listing claimed or submitted, and WhatsApp booking for the main services. Google's verification time is outside our control. **By 30 days:** full service list, bridal enquiry capture and weekly reports.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time (estimate) |
-| One-off cash outlay (assumed) | SIM and counter QR card ₹1,000. Total ₹1,000 |
-| WhatsApp replies, monthly | 800; first 1,000 free, rest x ₹0.115 = ₹0 |
-| WhatsApp utility, monthly | 400 x ₹0.115 = ₹46 |
-| WhatsApp marketing, monthly | 200 x ₹0.8631 = ₹173 |
-| AI model, monthly | 800 x ₹0.167 = ₹134 |
-| Hosting, monthly | $6 = ₹557 |
-| Monthly total with 18% for tax | ₹1,073 |
-| 12-month running total | ₹12,874; with one-off outlay ₹13,874 |
-| Price to the client | ₹35,000 for 12 months |
-| Cash margin over 12 months | ₹21,126, before founder's time and income tax |
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
 
-Volumes are assumptions. AI cost uses 2,500 tokens in and 250 out per reply at ₹92.82 to the dollar, with 80% of replies on Claude Haiku 5.5 ($0.10/$0.50 per million tokens) and 20% on Sonnet 5.6 ($2/$10). Test Malayalam quality before relying on that split. If every reply needed the larger model, the year would cost ₹19,868, still below the price. Sell only after confirming the salon is open. Consider a smaller Google-listing job first. Open the WhatsApp account in INR; Meta stops delivery for eligible Indian customers on non-INR accounts from 1 January 2027.
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 35-45 hours |
+| One-off cash | SIM and counter QR card (assumed) | ₹1,000 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,000 | **₹7,950** |
+
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate was 800 replies, 400 utility and 200 marketing messages a month. Utility messages may pass the 300 cap, and Foundation includes no paid marketing.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026.
 
 ## 7. How it helps and grows the business
 The first gain is being found. The second is filling slots that would stay empty.
 
-- **Conservative figure:** 8 extra or recovered appointments a month x ₹700 x 12 = ₹67,200 in sales. At an assumed 60% contribution, that is ₹40,320.
-- **Payback:** about 10-11 months against ₹35,000. Break-even is about 84 appointments a year, or 7 a month.
+- **Conservative estimate:** 8 extra or recovered appointments a month x ₹700 x 12 = ₹67,200 in sales. At an assumed 60% contribution, that is ₹40,320 a year, or ₹3,360 a month.
+- **Payback (estimate):** ₹25,000 / ₹3,360 = about 7.4 months. Break-even is about 60 appointments a year, or 5 a month.
+- **Condition:** none of these inputs comes from this salon, and recovering regulars at Foundation depends on staff calling them. If the owner's real numbers are lower, start with the ₹10,000 Day-7 Pilot.
+- **Growth Loop at ₹45,000** would take about 13.4 months on the same assumptions, so do not offer it yet.
 
-**Measure in month 1:** calls and messages from Google, bookings made, no-shows, and clients who rebooked. Record one week of current bookings first.
+**Measure in month 1:** calls and messages from Google, bookings made, no-shows, and empty slots. Record one week of current bookings first.
 
 ## 8. How to pitch it
-> Chechi, ivide aduthu salon thirayunnavarkku Google-il ningale kaanaan pattunnilla. Aadyam athu shariyaakkaam, pinne booking-um reminder-um WhatsApp thanne nokkum. Ozhivulla slot-ukal nirakkaan athu sahaayikkum.
+**1. Ask first:** "How do new customers find you now, and which weekdays or hours have the fewest appointments?"
 
-**Ask first:** "Puthiya customers engane aanu ningale kandu pidikkunnathu?" (How do new customers find you now?)
+**2. Storefront:** "Your services and free slots go on one page linked to Google, so a new customer nearby can find you and book."
 
-**Likely objection:** "My regular customers already have my number." **Answer:** "Good, they are the base. This reminds them to come back, and helps new people find you." Check Google Maps on your phone before saying the salon cannot be found.
+**3. Not just a website:** "The page is only the visible part. Behind it, agents show which slots stay empty and where customers come from, suggest what to promote and film, and help bring regulars back as you switch them on."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot with the listing and basic booking.
+
+**Manglish version (say it in your own words):**
+> "Puthiya customers engane aanu ningale kandu pidikkunnathu? Ethu divasam, ethu samayam aanu appointment ettavum kuravu?"
+>
+> "Services-um ozhivulla slot-um oru page-il, Google-umaayi connect cheyyum, aduthullavarkku kandu book cheyyaam. Ithu verum website alla; ethu slot ozhinju kidakkunnu, customers evide ninnu varunnu ennu system aazhcha thorum parayum. Athu vechu aduthathu enthu cheyyanam ennu theerumaanikkaam."
+
+**Likely objection:** "My regular customers already have my number." **Answer:** "Good, they are the base. This shows when they are due to come back, and helps new people find you."
+
+Check the signboard, and check Google Maps on your phone before saying the salon cannot be found. Do not mention no-shows as a fact.
 
 ## Sources
 - https://www.openstreetmap.org/node/7466614287 : name, location, category and April 2020 date; nearby salons came from surrounding map data

@@ -14,6 +14,28 @@
 | Priority | 4/5 in the batch; suggest 3/5, because it is a chain with booking already online |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Therefore%20I%27m%20%28Skin%2C%20Hair%20%26%20Body%20Clinic%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522609,76.950412) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+**Walk-in question:** "Is this decided here or at the Kochi office? And of the patients who start a multi-session course, how many complete it?"  
+Manglish (say it in your own words): "Kochi office aano ivide thanne aano ithu theerumaanikkunnathu? Course thudangunnavaril ethra per complete cheyyunnu?"
+
+**Storefront:** Online booking with clinic, date, time and payment already works, and the product shop is live on a second site. Nothing should be rebuilt. We would connect to those systems, and branch staff would only mark sessions complete or missed.
+
+**Agent loop:**
+- **Monitor:** lists open and overdue course sessions, unanswered callback requests and quiet consultation hours for this branch.
+- **Growth & Ads:** suggests which quiet consultation slots or which of the clinic's own products to feature. It uses no patient data for audiences, and the company pays for ads directly.
+- **Creative & Content:** scripts for clinic-approved general information, such as how booking works or what is in the product range. No medical claims, and no patient or before/after images without written consent.
+- **Conversion & Retention:** proposes the next session at the doctor's chosen interval, sends a refill prompt for products, and passes missed sessions to staff. Consenting patients only.
+
+**Key risk:** Kerala chain run from Kochi; online booking already exists. The branch cannot sign, and head office may already have a CRM. The company revenue figure is unverified. The website lists Friday hours, but Christmas opening is not confirmed. Patient data needs consent and head-office approval.
+
+**Starting offer:** Get the decision-maker's contact only on the day; then Scale, by appointment, quoted from ₹1,20,000 with caps agreed in writing. Why: head office in Kochi decides, and a multi-clinic job with booking-system integration is Scale work, so the assigned Growth Loop is not offered at the branch.
+
+**Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 **This is a chain branch, not a single clinic.** Therefore I'm began in 2015 in Thrissur as "Hair Fair", took its present name in 2021 and opened a corporate office in Kochi. The About page says seven clinics in five cities; the locations page lists six, including this one.
@@ -48,48 +70,74 @@ Main costs: doctors, therapists, devices, consumables, rent, advertising. Margin
 - Branch staff send reminders by hand.
 
 ## 5. The fix: an autonomous AI system
-**Course Completion and Refill Assistant** (an addition to the existing booking system)
-1. When a session is marked complete, the next one is proposed at the doctor's chosen interval.
-2. The patient confirms or changes the slot on WhatsApp.
-3. A missed session triggers two polite messages, then a call task for staff.
-4. A callback request gets an instant reply, basic answers and a slot offer.
-5. Product customers receive a refill prompt near the expected finish date.
-6. The branch manager sees unfinished courses every Monday.
+**Course Completion and Refill Loop** (an addition to the existing booking system)
 
-**Staff keep:** diagnosis, treatment choice, side effects, photographs, prices. **Needs:** head-office approval, export or API access to the booking system and shop, course intervals, patient consent.
+**Storefront (the visible layer):** the clinic's own booking site and product shop, kept as they are and connected to the loop with head-office approval.
 
-**7 days:** instant callback reply plus reminders from a branch spreadsheet. **30 days:** booking-system link, refill flow, weekly report.
+**The loop behind it**
+1. **Conversion & Retention:** when a session is marked complete, the next is proposed at the doctor's chosen interval and the patient confirms or changes it on WhatsApp. A missed session triggers two polite messages, then a call task for staff. Callback requests get an instant reply and a slot offer.
+2. **Monitor:** the branch manager sees unfinished courses, reply times and quiet slots every Monday.
+3. **Growth & Ads:** quiet slots and product demand become suggestions for the head-office marketing team, with no patient data used.
+4. **Creative & Content:** suggestions become general, clinic-approved scripts. Enquiry results return to the Monitor Agent.
+
+**Staff keep:** diagnosis, treatment choice, side effects, photographs, prices, and approval of all public content.
+
+**Needs:** head-office approval, export or API access to the booking system and shop, course intervals, patient consent.
+
+**First 7 days (only after head office approves):** instant callback reply for this branch, as the Pilot slice. **By 30 days:** consented session reminders from a branch spreadsheet and a weekly report. The booking-system link and other clinics follow on dates written into the Scale quote.
 
 ## 6. Cost of building it
-Assumed monthly volume: 2,500 AI replies (WhatsApp "service" messages), 1,500 utility and 1,000 marketing messages. Check it after week 1.
+**Recommended: Scale, quoted from ₹1,20,000 for 12 months, by appointment.** Caps are agreed in writing and usage is billed at cost. No caps exist yet, so the table uses the monthly volume assumed in the original research: 2,500 AI replies, 1,500 utility and 1,000 marketing messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 45-60 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300 (allowances) = ₹800 |
-| WhatsApp messages | 1,500 service after 1,000 free and 1,500 utility at ₹0.115; 1,000 marketing at ₹0.8631 = ₹1,208/month |
-| AI replies | 2,500 x ₹0.039 = ₹98/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹1,926 + 18% tax + 15% contingency = ₹2,614 |
-| 12-month running total | ₹31,368 |
-| Price to the client | ₹75,000 for 12 months (Skin Clinic Annual: booking + course reminders + product refill flow) |
-| **Cash margin over 12 months** | ₹75,000 - ₹31,368 - ₹800 = **₹42,832**, before founder time and income tax |
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 45-60 hours |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300 (allowances) | ₹800 |
+| AI replies, monthly | 2,500 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹250 |
+| WhatsApp service replies, monthly | 2,500 sent, first 1,000 free, then 1,500 x ₹0.115 | ₹173 |
+| WhatsApp utility, monthly | 1,500 x ₹0.115 | ₹172.50 |
+| WhatsApp marketing, monthly | 1,000 x ₹0.8631 | ₹863.10 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹2,457.10 | ₹442.28 |
+| **Monthly running cost** | ₹2,457.10 + ₹442.28 | **₹2,899** |
+| **12-month running cost** | ₹2,899.38 x 12 | **₹34,793** |
+| Price to the client | Scale, starting quote | ₹1,20,000 |
+| **12-month cash margin, usage billed at cost** | ₹1,20,000 - server ₹14,146 - one-off ₹800 | **₹1,05,054** |
+| Margin if usage were absorbed instead | ₹1,20,000 - ₹34,793 - ₹800 | ₹84,407 |
 
-The listed price covers the running cost, but leaves only about ₹816 per founder hour in year one. If the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the 12-month running total becomes ₹61,749 and the margin ₹12,451. Direct connection to Meta is assumed; a reseller platform adds its own fee.
+Margins are before the founder's time, integration work and income tax. Integration effort is not known until the systems are seen, so quote after the appointment. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+**If a Day-7 Pilot is approved first:** ₹10,000, with 300 AI replies and no paid messages, credited in full if they continue within 14 days and non-refundable after delivery.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Direct connection to Meta is assumed; a reseller platform adds its own fee.
 
 ## 7. How it helps and grows the business
-Filling booked courses is cheaper than advertising for new patients.
+Filling sessions already recommended by the doctor may cost less than advertising for new patients.
 
-**Conservative figure:** 5 recovered sessions/month x ₹2,000 (assumed price) = ₹10,000/month or ₹1,20,000/year in revenue. At an assumed 60% contribution, ₹6,000/month. **Payback on ₹75,000: about 12.5 months, just outside the term.** About 6 recovered sessions a month are needed to break even within the year. If the actual session price is higher, payback shortens.
+- **Conservative estimate:** 5 recovered sessions a month x ₹2,000 (assumed price) = ₹1,20,000 a year in revenue. At an assumed 60% contribution, ₹6,000 a month, or ₹72,000 a year.
+- **Payback (estimate):** ₹1,20,000 / ₹6,000 = about 20 months for this one branch. **This does not pay back within 12 months.** Usage billed at cost would lengthen it further.
+- **Break-even inside a year:** about 8 to 9 recovered sessions a month, before usage. The gain at other clinics is not estimated here.
+- **What to offer instead:** the ₹10,000 Day-7 Pilot at this branch, approved by Kochi. On the same assumptions, 9 recovered sessions would cover it.
 
-**Month 1 proof:** open courses; overdue sessions; sessions recovered; callback reply time; refill orders.
+**Measure in the Pilot:** callback requests, reply time, and slots offered and booked. Count overdue sessions at the start as the baseline.
 
 ## 8. How to pitch it
-> "Online booking ningalkku already nannaayi undu, athu maattenda. Course pakuthiyil nirthunna patients-ne thirichu konduvaraan aanu njangal varunnathu. Maasam aaru session recover aayaal oru varshathil cost thirichu kittum."
+**1. Ask first:** "Is this decided here or at the Kochi office? And of the patients who start a multi-session course, how many complete it?"
 
-**Ask first:** "Kochi office aano ivide thanne aano ithu theerumaanikkunnathu?" Then ask about course completion.
+**2. Storefront:** "Your online booking already works well and stays exactly as it is; we connect to it."
 
-**Likely objection:** "Head office-inu CRM undu." **Answer:** "Nallathu. Ee branch-il maathram oru maasam overdue patients-inte list vechu test cheyyaam, result Kochi-kku ayakkaam."
+**3. Not just a website:** "So this is not another website. Behind your booking, agents show which courses are unfinished and which slots are quiet, suggest what to promote, and help staff bring consenting patients back at the interval the doctor sets."
+
+**4. Close:** Do not close here. Ask for the name, number and email of the person in Kochi who decides, then offer a Scale appointment, with a ₹10,000 one-branch Day-7 Pilot if they want proof first.
+
+**Manglish version (say it in your own words):**
+> "Kochi office aano ivide thanne aano ithu theerumaanikkunnathu? Course thudangunnavaril ethra per complete cheyyunnu?"
+>
+> "Online booking ningalkku already nannaayi undu, athu maattenda. Course pakuthiyil nirthunna patients-ne, avarude sammathathode, doctor paranja samayathu ormippikkunna system aanu ithu. Kochi-yil ithu theerumaanikkunna aalude contact tharaamo?"
+
+**Likely objection:** "Head office-inu CRM undu." **Answer:** "Nallathu, athu maattenda. Kochi approve cheythaal ee branch-il maathram oru cheriya Pilot cheyyaam, result avarkku ayakkaam."
 
 Treat this visit as a way to get the Kochi contact, not a same-day close.
 

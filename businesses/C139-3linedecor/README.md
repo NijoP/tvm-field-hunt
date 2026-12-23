@@ -1,19 +1,43 @@
 # 3Linedecor
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | C139, right side of the road |
-| Category | interior |
+| Industry | Home, Furniture & Interiors |
+| Ecosystem model | Quote-to-Site-Visit Loop |
+| Type | interior |
 | Where | Vellayambalam-Sasthamangalam Road |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | likely |
+| Decision-maker | Likely Owner On-Site |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 3/5 |
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=3Linedecor%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511544,76.964113) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra enquiry varunnund, athil ethra order aakunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A catalogue and quote-request page with past work; staff add finished jobs and current offers.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against quotes against orders, and where prospects go silent.
+- **Growth & Ads:** Recommends which product line or project type to advertise and the neighbourhoods to target.
+- **Creative & Content:** Scripts before-and-after and showroom walkthrough videos from the jobs that drew enquiries.
+- **Conversion & Retention:** Captures every enquiry, books site visits, follows up on open quotes, and asks for referrals after delivery.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+- Stale data risk: this rests on a map entry that may be years old. Confirm the signboard.
+
+**Starting offer:** Growth Loop at ₹45,000 for 12 months, or the ₹10,000 Day-7 Pilot if the owner will not commit today. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Home, Furniture & Interiors](../../playbook/industries/home-furniture-interiors.md)
 
 ## 1. The business
 Decor/interior business (from name)
@@ -21,34 +45,18 @@ Decor/interior business (from name)
 ## 2. Its market
 Area: Kuravankonam, Kowdiar, Vellayambalam and Sasthamangalam: the city's higher-income residential belt, with boutiques, salons, clinics and cafes serving households that spend more per visit.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 quotes followed up irregularly; portfolio not searchable; enquiries lost between site visits
 
 Growth levers: high-value projects, showroom visits, referrals
 
-## 5. The fix: Lead capture and follow-up agent
-Lead capture with requirement form, quote follow-up sequence and portfolio website
-
-What it needs from the owner: current enquiry sources, price list or tariff, the person who closes sales.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 40-50 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹50,000 for 12 months (Project Lead Annual: portfolio site + WhatsApp lead form + quote follow-up) |
-
-## 7. How it helps and grows the business (estimate)
-if 3 extra projects per year, at an assumed margin at Rs 25,000 each: ~Rs 75,000/year
-
-## Opening line
-> Cheytha work ellam nalla oru portfolio aakki, enquiry nere WhatsApp-il varuthaam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 way/958204014

@@ -14,6 +14,31 @@
 | Priority | 4/5 |
 | Confidence | mostly verified from its own site and booking sites; owner not found |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chirag%20Inn%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4962898,76.9480062) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "When a guest asks for a room after 10 at night, who replies with a price? And how many of last month's room-nights came through booking sites?"
+- Manglish: "Raathri pathu mani kazhinju room chodichaal rate aaraanu parayunnathu? Kazhinja maasathe room-night-il ethra booking site vazhi vannu?"
+
+**Storefront:** The hotel's existing website stays; its booking form, which shows no price today, becomes a live booking page with room types, photos and that day's price. The front desk updates rates and the rooms set aside for direct sale from one sheet, and hall enquiries go to the manager.
+
+**Agent loop:**
+- **Monitor:** tracks late-night enquiries, room types that stay empty, direct against booking-site nights, and why enquiries did not convert.
+- **Growth & Ads:** suggests which dates and rooms to promote, such as weak nights outside Assembly sittings or wedding dates for the hall, with a budget rule.
+- **Creative & Content:** scripts short videos of the Secretariat-side location, a ready room and the hall, filmed by staff.
+- **Conversion & Retention:** answers and follows up enquiries, sends the advance link, and offers a returning guest a direct rate.
+
+Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** Already has a live website. Pitch the agent loop, not a site. The website is live, so never say it is missing. Guests report weak air-conditioning, cleanliness problems and no service after 10 pm; more bookings will not fix that. The owner was not found and the general manager is the likely contact. Room counts and phone numbers differ between sites.
+
+**Starting offer:** **Growth Loop, ₹45,000** for 12 months, prepaid; monthly caps 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Why: on the dossier's estimate of four extra direct room-nights a month, ₹45,000 is repaid in about 6.3 months.
+
+**Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 A business hotel on MG Road, Statue, opposite the Secretariat's south gate. **It does have its own website**, contrary to earlier notes.
@@ -59,55 +84,76 @@ No public figures or filing found.
 - Repeat official visitors still book through a commission site.
 
 ## 5. The fix: an autonomous AI system
-**Name: Night Desk**
+**Name: Night Desk.** The storefront is the visible layer; four agents work behind it.
 
-1. A guest messages or taps "Book on WhatsApp" at any hour. The assistant gives room types, photos and that day's price from a sheet the front desk controls.
-2. It takes dates, guests and ID name, and asks the desk to confirm the room. If the desk set aside rooms for direct sale, it confirms those itself.
-3. It sends a UPI advance link, then the confirmation and a map pin.
-4. During the stay, "AC not working" becomes a ticket to the duty manager, with a reminder if nobody closes it.
-5. At checkout it thanks the guest, sends the same Google link to everyone, and offers a direct rate for the next visit.
-6. Hall enquiries get a date check, a quote request to the manager and two follow-ups.
+1. **Storefront:** a guest opens the booking page or messages at any hour, and sees room types, photos and that day's price from the front desk's sheet.
+2. **Booking:** the assistant takes dates, guests and ID name and asks the desk to confirm; rooms set aside for direct sale it confirms itself. Then a UPI advance link, confirmation and map pin.
+3. **Conversion & Retention:** follows up enquiries, gives hall enquiries a date check and two follow-ups, turns "AC not working" into a ticket for the duty manager, sends every guest the same Google link at checkout, and offers a direct rate next time.
+4. **Monitor:** weekly report of late enquiries, direct room-nights, empty room types and open tickets.
+5. **Growth & Ads:** suggests which dates or hall slots to promote.
+6. **Creative & Content (from Creative Loop):** edits and plans the room, hall and location videos. Results feed the Monitor.
 
 **Stays with staff:** prices, room allocation, ID checks, refunds, repairs.
-**Needs:** daily rate and availability, photos, website access, UPI details. No channel-manager link in this price.
-**First 7 days:** WhatsApp enquiry replies and corrected Contact page.
-**By day 30:** new booking page, advance link, room tickets, checkout message.
+**Needs:** daily rate and availability, photos, website access, UPI details. No channel-manager link at this price; that is Scale.
+**First 7 days:** enquiry replies with that day's rates, and a corrected Contact page.
+**By day 30:** live booking page, advance link, room tickets, checkout message, first weekly report with promotion advice.
 
 ## 6. Cost of building it
-The hotel already owns its domain, so none is budgeted.
+**Recommended: Growth Loop, ₹45,000** for 12 months, prepaid, GST invoice.
 
-Volume assumed per month: 1,500 bot replies (service messages), 200 utility templates, 150 marketing templates.
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,500 - 1,000 free) x ₹0.115 + 200 x ₹0.115 + 150 x ₹0.8631] + 18% GST assumed = ₹248 |
-| AI model, monthly | 1,500 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹76 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,231** |
-| **12-month total, including one-off** | **₹16,467** |
-| Price to the client | **₹45,000** for 12 months |
-| **Cash margin over 12 months** | **₹28,533** before your time and taxes |
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,520 a month and the margin becomes ₹11,199. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| Phone line, monthly | allowance, tax included | ₹200 |
+| **Monthly running cost** | | **₹2,124** |
+| One-off cash | SIM ₹500, QR cards ₹700, travel ₹500 (allowances) | ₹1,700 |
+| **12-month cash cost** | ₹2,123.91 x 12 + ₹1,700 | **₹27,187** |
+| **12-month cash margin** | ₹45,000 - ₹27,187 | **₹17,813**, before your time and tax |
+
+- **Build effort:** 35-45 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹29,130.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹66,552 a year, a loss of ₹21,552. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 1,500 replies, 200 utility and 150 marketing messages a month, inside the caps.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Open the WhatsApp account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 **Mechanism:** late enquiries answered at once, and returning guests booking direct.
 
-**Conservative 12-month figure:** 4 extra direct room-nights a month x ₹2,200 = ₹1,05,600 sales a year. After an assumed ₹400 a night for cleaning, linen and power, that leaves **₹86,400**.
+**Conservative 12-month estimate:** 4 extra direct room-nights a month x ₹2,200 = ₹1,05,600 sales a year. After an assumed ₹400 a night for cleaning, linen and power, that leaves **₹86,400**, or ₹7,200 a month.
 
-**Payback:** ₹45,000 / ₹7,200 a month = about **6.3 months**. Break-even is about 25 room-nights in the year. Repair problems will limit reviews, so do not promise a rating.
+**Payback at Growth Loop, estimate:** ₹45,000 / ₹7,200 = about **6.3 months**. Break-even is 25 room-nights in the year. A guest moved from a booking site saves only the commission, so ask how many would be new nights. Repair problems will limit reviews, so do not promise a rating.
 
 **Prove it in month 1:** enquiries after 22:00, reply time, direct room-nights, advances collected, tickets closed.
 
 ## 8. How to pitch it
-> "Sir, Secretariat-inte munnil ithrayum nalla location undallo. Raathri vilikkunna guest-inu udane rate-um photo-yum WhatsApp-il kittiyaal avar app-il pokilla, commission ningalkku thanne. Maasam naalu room-night mathi, cost aaru maasathil thirichu kittum."
+1. **Ask first:** "When a guest asks for a room after 10 at night, who replies with a price? And how many of last month's room-nights came through booking sites?" Then listen.
+2. **Storefront:** "Your website stays, and its booking form starts showing real rooms and today's rate."
+3. **Not just a website:** "That is only the front: behind it one agent watches empty rooms and lost enquiries, and another replies at night and follows up guests and hall enquiries. Others suggest which dates to advertise and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 for 12 months, prepaid, with monthly message caps in writing. You pay Meta directly for any ads. Unsure? A ₹10,000 Day-7 Pilot comes first and is credited in full if you continue within 14 days."
 
-**Ask first:** "Raathri pathu mani kazhinju varunna enquiry aaraanu nokkunnathu?"
+**Say plainly what is included:** Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Booking.com-il ninnu guests varunnundallo." **Answer:** "Athu nirthenda. Randaamathu varunna guest-ine direct aakkaam, aa commission aanu laabham."
+**Manglish version** (say it in your own words):
+
+> "Raathri pathu mani kazhinju room chodichaal rate aaraanu parayunnathu? Kazhinja maasathe room-night-il ethra booking site vazhi vannu?"
+>
+> "Ningalude website angane thanne; booking form-il innathe rate-um room-um kaanum. Ithu website maathram alla: ethu room ozhinju, ethu enquiry poyi ennu oru agent nokkum, raathri varunna enquiry-kku vere oru agent marupadi kodukkum. Ethu date promote cheyyanam ennum paranju tharum."
+>
+> "Growth Loop oru varshathekku ₹45,000, munkoor. Ad-inte paisa ningal nerittu Meta-kku kodukkum. Samshayam undenkil aadyam ₹10,000-nte Day-7 Pilot nokkaam."
+
+**Likely objection:** "Booking.com-il ninnu guests varunnundallo."
+**Answer:** "Athu nirthenda. Randaamathu varunna guest-ine direct aakkaan nokkaam, appol aa commission kurayum."
 
 Mention the website filler text privately and politely; it is an easy first fix. The general manager is the likely decision-maker.
 

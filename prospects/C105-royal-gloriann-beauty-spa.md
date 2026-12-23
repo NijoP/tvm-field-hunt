@@ -1,36 +1,27 @@
 # Royal Gloriann Beauty Spa
 
 - **Stop:** C105 (segment C), **right** side of the road
-- **Category:** salon
+- **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
+- **Ecosystem model:** Slot-Fill & Rebooking Loop
 - **Where:** Pattom-Kowdiar Road, approaching Kowdiar Junction
 - **Phone:** not found
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Royal%20Gloriann%20Beauty%20Spa%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.522374,76.959022)
+- [Full dossier](../businesses/C105-royal-gloriann-beauty-spa/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Royal%20Gloriann%20Beauty%20Spa%2C%20Thiruvananthapuram) | [Exact pin](https://www.google.com/maps/search/?api=1&query=8.522374,76.959022)
+
+## Ask first
+> Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Beauty spa
 
-## How this business grows
-rebooking every 4-6 weeks, bridal packages, off-peak slots
+## Audit note
+Stale data: only a 2020 map entry. Confirm it still trades.
 
-## Likely blockers
-phone bookings, no-shows, no rebooking reminder
-
-## The fix
-WhatsApp booking with stylist choice, reminders, rebooking nudges and bridal lead follow-up
-
-## Offer
-Salon Fill Annual: WhatsApp booking + reminders + rebooking + review requests at **Rs 35,000**
-
-## Expected outcome (estimate)
-if 8 recovered appointments/month at Rs 700 each: ~Rs 67,200/year in revenue, not profit
-
-## Opening line
-> Booking, reminder, bridal enquiry follow-up ellam WhatsApp nokkum. Staff-inu client-ne shraddhikkam.
-
-## Evidence
-no web presence found in search, so a Google/website setup is an easy opener; ~9 m from route line, 2.11 km after Pattom Jn; older OSM entry, confirm it is still trading
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: node/7466614287

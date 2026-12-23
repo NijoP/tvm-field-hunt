@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram) |
+| Industry | Hotels, Stays & Travel |
+| Ecosystem model | Direct Booking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "How many of your rooms are sold through OYO, and when the same hospital family comes back, do they call you or book on the app again?"
+  Manglish: "Ethra room aanu OYO vazhi pokunnathu? Hospital-il veendum varunna family ningale nerittu vilikkumo, atho app-il thanne book cheyyumo?" (say it in your own words)
+- **Storefront:** A one-page direct booking site with live room availability and a WhatsApp enquiry button, under one confirmed name; no own website or direct number was found online. It goes live only if the OYO agreement allows direct booking. Staff update the room-count sheet and the approved rates.
+- **Agent loop:**
+  - **Monitor:** tracks enquiries by hour, nights booked direct, extensions, and dates that stay empty.
+  - **Growth & Ads:** suggests which empty nights to promote and to whom, such as families attending scans or exam candidates.
+  - **Creative & Content** (Creative Loop upgrade): short videos from the lodge's own footage, such as the AC room or the way from the hospital gate.
+  - **Conversion & Retention:** follows up unanswered enquiries, sends the advance link, offers a stay extension before check-out and keeps in touch with guests who agreed.
+- **Key risk:** Listed under three OYO names. Confirm the name and who controls pricing. The OYO agreement may restrict direct selling; if it does, the payback below does not apply. Christmas Day opening is likely but not confirmed.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month), only after the owner confirms that direct booking is allowed. Why: the gain comes from follow-ups and extensions, and the dossier's estimate pays it back in about 6.7 months. If direct booking is not allowed, do not sell this tier.
+- **Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)
 
 ## 1. The business
 A budget lodge near Medical College, sold as an OYO property. The OYO page calls it "OYO Flagship 41694 Hotel Safa Inn"; travel sites also use "OYO 10259 Hotel Safa Inn" and "Hotel O Safa Inn". Expect the signboard to differ from the listing.
@@ -54,53 +71,71 @@ No public figures or company registration were found.
 - The OYO agreement may restrict direct selling or pricing. **Settle this before selling anything.**
 
 ## 5. The fix: an autonomous AI system
-**Name: Safa Direct Desk**
+**Direct booking page plus the agent loop.** Growth Loop covers steps 1, 2, 3 and 5.
 
-1. A relative scans a QR code at the desk, or finds the page on Google, and messages at any hour.
-2. The assistant asks dates, guests and AC preference, and quotes the approved rate.
-3. It checks the room sheet and holds a room for a set time.
-4. It sends an advance-payment link and directions from the hospital gate.
-5. It offers a stay extension before check-out and saves the contact for repeat visits.
+1. **Storefront:** a relative scans a QR code at the desk, or finds the page on Google, and messages at any hour. The assistant asks dates, guests and AC preference, checks the room sheet, quotes the approved rate and holds a room for a set time.
+2. **Monitor:** a weekly report on enquiries, direct nights, extensions, empty dates and late-night messages.
+3. **Growth & Ads:** weekly suggestions for empty nights, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short videos of the room and directions, from the lodge's own footage.
+5. **Conversion & Retention:** enquiry follow-up, advance-payment link, extension offer before check-out, and repeat-guest messages with consent. Results go back to the Monitor.
 
 **Stays with staff:** ID checks, final allotment, refunds, any discount.
 
 **Needs:** permission under the OYO contract, a live room-count sheet, rates, a WhatsApp number, a payment account.
 
-**7 days:** Google profile, one-page site, enquiry bot. **30 days:** room holds, advance link, extension and repeat-guest messages.
+**7 days:** one-page site with room availability and the enquiry assistant. **30 days:** Google Business Profile, room holds, advance link, extension and repeat-guest messages, first weekly reports.
 
 ## 6. Cost of building it
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 founder hours (estimate, not cash) |
-| One-off: SIM, QR cards, travel | ₹1,000 (assumed) |
-| One-off: .in domain ₹899 + GST | ₹1,061 |
-| Monthly: 1,800 WhatsApp service replies (1,000 free, then ₹0.115) | ₹92 |
-| Monthly: 200 utility messages x ₹0.115 | ₹23 |
-| Monthly: 50 marketing messages x ₹0.8631 | ₹43 |
-| Monthly: Claude Haiku 5.5, 1,800 replies (3,000 in + 800 out tokens each) | ₹117 |
-| Monthly: Server, $6 | ₹557 |
-| Monthly: 18% GST (assumed on all) | ₹150 |
-| **Monthly running total** | **₹982** |
-| **12-month cash cost (one-off + running)** | **₹13,842** |
-| Price to the client | ₹45,000 for 12 months (Direct Booking Pack: 24x7 WhatsApp booking assistant, website, Google profile, 1 year) |
-| **Cash margin over 12 months** | **₹31,158** before own time and tax |
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-Volumes are assumed; $1 = ₹92.82. The price covers the running cost. Payment-gateway fees and ad spend are extra, paid by the client.
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 35-45 hours |
+| One-off cash | SIM, QR cards, travel ₹1,000 (assumed); .in domain ₹1,061 | ₹2,061 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹2,061, before founder's time, travel and income tax | **₹19,852** |
+
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹31,169.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹19,513. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **Payment-gateway fees** are paid by the client.
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain comes from repeat and longer hospital stays booked directly.
 
-- **Conservative case:** 10 extra direct room-nights a month x ₹900 = ₹1,08,000 a year in revenue. At an assumed 75% contribution that is ₹81,000.
-- **Payback:** about 7 months. **Break-even:** about 6 to 7 nights a month.
+- **ESTIMATE:** 10 extra direct room-nights a month x ₹900 = ₹1,08,000 a year in revenue. At an assumed 75% contribution that is ₹81,000 a year, or ₹6,750 a month.
+- **Payback (estimate):** ₹45,000 / ₹6,750 = about **6.7 months**. **Break-even:** about 6 nights a month.
 - This counts only *extra* nights. Moving existing OYO guests to direct booking is not counted, because the contract may forbid it.
-- **Month 1 proof:** direct enquiries, nights booked, extensions, advances received.
+- If the contract forbids direct booking altogether, there is no payback case for this tier.
+
+**Measure in month 1:** direct enquiries, nights booked, extensions, advances received.
 
 ## 8. How to pitch it
-> "Medical College-il varunna bystanders-inu pala divasam room vendi varum. Avar direct WhatsApp cheythaal raathri aayaalum reply kittum, stay extend cheyyaanum eluppam. Maasam 7 room-night koodiyaal ithinte chelavu muthalaakum."
+**Ask first:** "How many of your rooms are sold through OYO, and when the same hospital family comes back, do they call you or book on the app again?"
+"Ethra room aanu OYO vazhi pokunnathu? Hospital-il veendum varunna family ningale nerittu vilikkumo, atho app-il thanne book cheyyumo?"
 
-**Ask first:** "OYO agreement-il direct booking edukkaan anuvaadam undo?" If the answer is no, stop and offer only the Google profile and guest-service part.
+**Then settle this:** "OYO agreement-il direct booking edukkaan anuvaadam undo?" If the answer is no, stop. At most offer the ₹10,000 Pilot for a guest-service desk, without direct booking.
 
-**Likely objection:** "OYO ellaam nokkunnundu." **Answer:** "Athu thudaratte. Ithu OYO-kku pakaram alla; ningale nerittu vilikkunnavare nashtappedaathirikkaan aanu."
+**Storefront:** "A direct booking page that shows which rooms are free and answers at night."
+
+**Not just a website:** "The page is only the front. Behind it, agents watch which nights stay empty, suggest what to promote, follow up enquiries and offer guests an extension before check-out."
+
+**Close:** "Growth Loop is ₹45,000 for the year. In 7 days you see the page answering room enquiries."
+
+**Manglish** (say it in your own words):
+> "Medical College-il varunna bystanders raathri message ayachaalum reply kittum, room undo ennu appo thanne ariyaam. Ithu verum website alla; ethu divasam room ozhivu ennu system nokkum, enquiry follow-up cheyyum, stay extend cheyyaan chodikkum. Oru varshathekku ₹45,000, 7 divasathil kaanikkaam."
+
+**Likely objection:** "OYO ellaam nokkunnundu." **Answer:** "Athu thudaratte. Ithu OYO-kku pakaram alla; ningale nerittu vilikkunnavarkku reply kodukkaan aanu."
 
 Do not promise to bypass OYO.
 

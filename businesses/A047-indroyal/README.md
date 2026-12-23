@@ -1,19 +1,43 @@
 # Indroyal
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A047, left side of the road |
-| Category | furniture |
+| Industry | Home, Furniture & Interiors |
+| Ecosystem model | Quote-to-Site-Visit Loop |
+| Type | furniture |
 | Where | Royal Plaza, opposite LIC, Pattom |
 | Phone | 0471-2444607 |
 | Website | https://www.indroyal.com/ |
-| Open 25 Dec | likely |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 | Priority | 2/5 |
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Indroyal%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5233862,76.9401199) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra enquiry varunnund, athil ethra order aakunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** A catalogue and quote-request page with past work; staff add finished jobs and current offers.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks enquiries against quotes against orders, and where prospects go silent.
+- **Growth & Ads:** Recommends which product line or project type to advertise and the neighbourhoods to target.
+- **Creative & Content:** Scripts before-and-after and showroom walkthrough videos from the jobs that drew enquiries.
+- **Conversion & Retention:** Captures every enquiry, books site visits, follows up on open quotes, and asks for referrals after delivery.
+
+**Key risk:**
+- Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it
+- Has a website on record (https://www.indroyal.com/): pitch the agent loop, not a site.
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Home, Furniture & Interiors](../../playbook/industries/home-furniture-interiors.md)
 
 ## 1. The business
 Showroom for high-value goods
@@ -21,34 +45,18 @@ Showroom for high-value goods
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Company office; already has website, quote form and WhatsApp
 
 Growth levers: Quote follow-up; service reminders
 
-## 5. The fix: WhatsApp booking and reminder agent
-Lead capture at counter with automatic WhatsApp quote and follow-up sequence
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹45,000 for 12 months (Showroom Lead Follow-up: QR lead capture + WhatsApp quotes + reminders, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 1 extra sale a month at Rs 15,000: Rs 1,80,000 sales/year, ~Rs 36,000 gross at an assumed 20% margin
-
-## Opening line
-> Vila chodichu pokunna customers-ne system thanne follow-up cheyyum. Maasam oru sale koodiyaal thanne package muthalaakum.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/3898452806; https://www.indroyal.com/

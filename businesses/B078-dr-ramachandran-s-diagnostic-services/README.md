@@ -14,6 +14,23 @@
 | Priority | 4/5 |
 | Confidence | mostly verified from its own website; review data not re-verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Ramachandran%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+- **Walk-in question:** "Of the patients who did an HbA1c here three months ago, how many came back to you for the next one?"
+  Manglish: "Moonnu maasam munpu HbA1c cheytha patients-il ethra per adutha test-inu ivide thanne vannu?" (say it in your own words)
+- **Storefront:** The centre has a website with package prices but no booking step on that page. Add a booking page with free slots for packages, scans and home collection, linked from drramachandranonline.com. Staff update slots, prices, fasting instructions and holiday hours.
+- **Agent loop:**
+  - **Monitor:** tracks which packages are booked, enquiries after the 16:00 closing time, and idle scan slots. Counts only, no patient details.
+  - **Growth & Ads:** suggests what to promote, such as the ₹3,500 complete body check-up or the ₹2,000 new-joiner medical in recruitment season.
+  - **Creative & Content** (Creative Loop upgrade): short videos on fasting or what a package includes, approved by the doctors. No patients shown and no medical claims.
+  - **Conversion & Retention:** evening-before reminders, report-ready notices, and recall at the interval the doctor sets, only for patients who agreed.
+- **Key risk:** Opening on Friday 25 December is not confirmed; the holiday is not stated on the site. Who owns the centre is not known. Rivals nearby run longer hours. Four women's packages show no price.
+- **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: recall is the main gain and needs the Conversion & Retention Agent, and the dossier's estimate pays it back in about 5.6 months.
+- **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 An independent diagnostic centre that claims 45 years of experience and ISO 9001:2015 certification. Its site says it is recognised by ISRO, VSSC, TTP and CGHS. Named doctors: Dr. M Ramachandran, Dr. Veena Choodamani and Dr. Mahadevan R.
@@ -58,53 +75,69 @@ No public figures or filing found.
 - Staff spend time on "is my report ready?" and fasting questions.
 
 ## 5. The fix: an autonomous AI system
-**Name: Recall Desk**
+**Booking page plus the agent loop**, beside the existing website. Growth Loop covers steps 1, 2, 3 and 5.
 
-1. A patient messages at any hour. The assistant gives listed prices, fasting instructions approved by the centre, and free slots.
-2. It books the visit or home collection and sends a reminder the evening before.
-3. When staff mark a report ready, it sends a notice with the existing report link, never the values in chat.
-4. For patients who agreed, it schedules the next visit on the interval the doctor sets: for example three months for HbA1c, one year for a check-up.
-5. On that date it offers a slot, books the reply, and follows up once only.
-6. Anything about symptoms or results goes to staff.
+1. **Storefront:** a patient opens the page or messages at any hour, sees listed prices, centre-approved fasting instructions and free slots, and books a visit or home collection.
+2. **Monitor:** a weekly report on packages booked, after-hours enquiries, idle slots and recalls that led to a booking.
+3. **Growth & Ads:** weekly suggestions on which package or quiet slot to promote, with ad setup guidance.
+4. **Creative & Content (Creative Loop upgrade):** short package and preparation videos, approved by the doctors.
+5. **Conversion & Retention:** a reminder the evening before; a notice with the existing report link when staff mark a report ready, never the values in chat; and, for patients who agreed, a recall on the interval the doctor sets, for example three months for HbA1c or one year for a check-up. It follows up once only. Results go back to the Monitor.
 
-**Stays with staff:** all medical advice, results, abnormal-value calls, prices, recall intervals.
+**Stays with staff:** all medical advice, results, abnormal-value calls, prices, recall intervals. Anything about symptoms or results goes to staff.
 **Needs:** price list, slot rules, a consented patient list with last test and date, a named approver. Health data needs written consent, limited access and a deletion rule.
-**First 7 days:** price, fasting and booking replies.
-**By day 30:** reminders, report-ready notices, recall for one group (diabetes).
+**First 7 days:** price, fasting and booking replies with live slots for packages.
+**By day 30:** reminders, report-ready notices, recall for one group (diabetes), first weekly reports.
 
 ## 6. Cost of building it
-Volume assumed per month: 1,200 bot replies (service messages), 400 utility templates, 300 marketing templates.
+Recommended tier: **Growth Loop, ₹45,000**. Rates recorded 24 Dec 2026; recheck before quoting. The price is treated as before GST.
 
-| Item | Amount |
-|---|---|
-| Build effort | 35-45 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,200 - 1,000 free) x ₹0.115 + 400 x ₹0.115 + 300 x ₹0.8631] + 18% GST assumed = ₹387 |
-| AI model, monthly | 1,200 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹61 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,355** |
-| **12-month total, including one-off** | **₹17,955** |
-| Price to the client | **₹50,000** for 12 months |
-| **Cash margin over 12 months** | **₹32,045** before your time and taxes |
+| Item | Working | Amount |
+|---|---|---|
+| Tier | Growth Loop, 12 months prepaid, GST invoice | ₹45,000 |
+| Monthly caps | 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages | |
+| Build effort | founder's own time, estimate carried over from the first costing | 35-45 hours |
+| One-off cash | SIM ₹500; QR counter cards ₹700; local travel ₹500 (allowances) | ₹1,700 |
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, upper rate) | ₹200.00 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, 1,000 x ₹0.115 | ₹115.00 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | full ₹999, as if not shared | ₹999.00 |
+| GST on monthly items | ₹1,630.43 x 18% | ₹293.48 |
+| **Monthly running cost** | at the caps, estimate | **₹1,924** |
+| 12-month running cost | ₹1,923.91 x 12 | ₹23,087 |
+| **12-month cash margin** | ₹45,000 - ₹23,087 - ₹1,700, before founder's time, travel and income tax | **₹20,213** |
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,216 a month and the margin becomes ₹18,178. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+- **Shared server:** splitting one server across five clients saves about ₹11,317 a year, taking the margin to about ₹31,530.
+- **Malayalam test first:** if every capped reply needed the mid-tier model at ₹1.49, the margin would be -₹19,152. Keep the cheap model as default and sign only after it passes on the client's own messages.
+- **Above any cap:** the client chooses in the agreement to pause until next month or pay overage at cost plus 15%.
+- **Fit with the caps:** the first costing assumed 1,200 replies, 400 utility and 300 marketing messages a month, all inside this tier.
+- **WhatsApp billing:** open the account in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
+- **Payment gateway:** the client pays the fee (Razorpay: 2% plus GST on the fee).
+- **Ad spend and broadcasts:** ad spend is paid by the client directly to Meta or Google from the client's own ad account; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
-**Mechanism:** patients already served return on time, and evening enquiries become bookings.
+**Mechanism:** patients already served are reminded on time, and evening enquiries can become bookings.
 
-**Conservative 12-month figure:** 10 extra ₹2,000 packages a month = ₹2,40,000 sales a year. At an assumed 40% contribution after reagents and fees that is **₹96,000**.
+**ESTIMATE, 12 months:** 10 extra ₹2,000 packages a month = ₹2,40,000 sales a year. At an assumed 40% contribution after reagents and fees that is **₹96,000**, or ₹8,000 a month.
 
-**Payback:** ₹50,000 / ₹8,000 a month = about **6.3 months**. Break-even is 5.2 packages a month.
+**Payback (estimate):** ₹45,000 / ₹8,000 = about **5.6 months**. Break-even is about 4.7 packages a month.
 
-**Prove it in month 1:** after-hours enquiries, bookings from them, recall messages sent, and the share that booked. Repeat visits need a full quarter to show.
+**Measure in month 1:** after-hours enquiries, bookings from them, recall messages sent, and the share that booked. Repeat visits need a full quarter to show.
 
 ## 8. How to pitch it
-> "Doctor, kazhinja varsham check-up cheytha patients-ine ee varsham aarenkilum vilikkunnundo? Njangalude system avarude date nokki WhatsApp-il ormippikkum, slot book cheyyum. Maasam aaru package kooduthal vannaal thanne cost cover aakum."
+**Ask first:** "Of the patients who did an HbA1c here three months ago, how many came back to you for the next one?"
+"Moonnu maasam munpu HbA1c cheytha patients-il ethra per adutha test-inu ivide thanne vannu?"
 
-**Ask first:** "HbA1c cheyyunna patients moonnu maasam kazhinju thirichu varunnathu track cheyyunnundo?"
+**Storefront:** "We add a booking page to your website, with live slots for packages, scans and home collection."
 
-**Likely objection:** "Patient data purathu pokumo?" **Answer:** "Result onnum chat-il varilla. Consent thanna patients-inte peru, number, date maathram. Access doctor theerumaanikkum."
+**Not just a website:** "You already have a website; the booking page is only the visible part. Behind it, agents track which packages and slots move, suggest what to promote, and remind patients who agreed when the next test is due."
+
+**Close:** "Growth Loop is ₹45,000 for the year. In 7 days you see package bookings coming in with a slot."
+
+**Manglish** (say it in your own words):
+> "Doctor, website-il package undu, pakshe avide ninnu slot book cheyyaan pattunnilla. Athu cherkkaam. Ithu verum website alla; ethu package pokunnu, ethu slot ozhivu ennu system nokkum, sammatham thanna patients-ine adutha test-inu ormippikkum. Oru varshathekku ₹45,000, 7 divasathil booking kaanikkaam."
+
+**Likely objection:** "Patient data purathu pokumo?" **Answer:** "Result onnum chat-il varilla. Consent thanna patients-inte peru, number, test, date maathram. Access doctor theerumaanikkum."
 
 Visit mid-afternoon; mornings are fasting-sample time.
 

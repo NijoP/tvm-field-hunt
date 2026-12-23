@@ -1,4 +1,42 @@
-# What the deep research changed
+# Findings and status
+
+Updated 24 December 2026 after the move to industry ecosystem packages. The checklist shows what is now fixed in the repository and what can only be settled in person. The original research findings follow unchanged below it.
+
+## Status checklist
+
+### Resolved in the repository
+
+- [x] **Loss-making flat offers removed.** C085 Southloom, D114 Logtech, D097 Banana Leaf, A049 Chellam and Chinnus no longer carry the old prices. Every dossier now recommends a capped tier, the ₹10,000 Day-7 Pilot, or contact-only.
+- [x] **No unlimited or flat-rate broadcasts.** Every tier has monthly caps on AI replies and WhatsApp messages. D015's daily menu goes on a free WhatsApp Channel.
+- [x] **Ad spend separated.** The client pays the ad platform directly; it is in the packages, every blueprint and the agreement.
+- [x] **Margins checked at the caps.** No tier loses money at its cap on the cheapest AI model: about ₹4,100 (Foundation), ₹14,000 (Growth) and ₹33,500 (Creative) over 12 months after GST and before your time, with a full server charged to each client.
+- [x] **Review gating removed.** D090, D043, A006, A074, C081 and D089 no longer route only happy customers to Google. Every customer gets the same link.
+- [x] **Wrong claims removed from dossiers.** A016 booking links, D086 rating, D100 review quote, D015 queues, D043 Lenskart, and "no website" for B077, D031, D058, D096 and B024.
+- [x] **Chain and corporate stops flagged.** A016, B018, B049, C024, C046, D005 and D114 are marked contact-only in the data, map, cards and cheat sheet.
+- [x] **Closure risks flagged.** D033 Hotel Pankaj and A033 Aashirwaad Dental are marked High; 42 more are marked High because that type of business usually shuts on Christmas Day.
+- [x] **A006 renamed** to Al Laila (formerly Al Hassan) in the data.
+- [x] **Stale map entries flagged** with an audit note on D002, D018, D039, D045, D057, D071, D085, D101, D116 and C105.
+- [x] **Payback rechecked.** 22 of the 72 researched stops are now Pilot-first because the tier would not pay the client back within 12 months on cautious assumptions.
+
+### Still needs checking in person or by phone on 25 December
+
+- [ ] **Open or closed.** Nobody was phoned. Christmas Day opening is unconfirmed for all 450.
+- [ ] **Owner on site.** Unconfirmed everywhere.
+- [ ] **D033 Hotel Pankaj:** trading at all?
+- [ ] **A033 Aashirwaad Dental:** open on a Friday?
+- [ ] **Signboards:** A006 (Al Laila), B018 (Mandi Manzil?), B024 (Feminas), B017 (Power Gym or Zero Fitness), B057 (which OYO name), D076 (which Aryaas), D087, D105 and the Ajwa address.
+- [ ] **Still trading:** D002, D018, D039, D045, D057, D071, D085, D101, D116, C105.
+- [ ] **Malayalam on the cheapest AI model.** Not tested. If it fails and a mid-tier model is needed for every reply, all three annual tiers lose money at their caps. Test on a real client's messages before signing anything beyond a Pilot.
+- [ ] **WhatsApp rates.** Recorded on 24 December 2026; recheck Meta's rate card before quoting a 12-month price.
+- [ ] **GST.** Fees are written as inclusive of GST. If the company is not GST-registered, remove the GST wording from the agreement and invoices.
+- [ ] **Reminders at Foundation.** Foundation has no retention agent, so payback at salons, clinics and pharmacies on that tier depends on staff working the weekly list. Say so, or sell Growth.
+- [ ] **Manglish lines.** Machine-written throughout. Say them in your own words.
+- [ ] **Rules quoted from memory** in three blueprints (ICAI advertising, Meta's live-animal policy, RERA) were not looked up.
+- [ ] **B077 Devi Scans** is the head office of a group with about 40 locations; treat it as a larger sale.
+
+---
+
+# What the deep research changed (original findings)
 
 Read this before riding. It lists where the individual research on the 72 best prospects contradicted or weakened the first-pass route data. Details and sources are in each business folder.
 

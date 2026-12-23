@@ -14,6 +14,29 @@
 | Priority | 4/5 |
 | Confidence | mostly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ambrosia%20%28Bakery%20Junction%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.500032,76.9538199) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:** How does a cake order taken by phone reach the central kitchen, how many come in a day across the outlets, and which cakes are left unsold?
+
+*Manglish (say it in your own words):* "Phone-il edukkunna cake order kitchen-il engane aanu ethunnathu? Ella outlet-um cherthu oru divasam ethra cake order, ethu cake aanu baakki varunnathu?"
+
+**Storefront:** Keep the web shop and add a cake-order desk for Bakery Junction: date, weight, flavour, message on the cake, photo and pickup. It makes one ticket for the kitchen and the outlet. Staff update the price list, daily limit, cut-off time and finished cakes.
+
+**Agent loop:**
+- **Monitor:** tracks cakes by flavour and day, orders that were started but not paid, mistakes per 100 orders, and complaints.
+- **Growth & Ads (Growth Loop and above):** suggests what to promote, for example plum and rum-and-raisin cake before Christmas or a slow flavour midweek, with a budget rule.
+- **Creative & Content (Creative Loop only):** plans short videos such as a Chocolate Truffle cake being finished, filmed in the kitchen.
+- **Conversion & Retention (Growth Loop and above):** follows up unfinished cake orders and, with consent, messages three weeks before the same birthday next year.
+
+**Key risk:** This is a peak week: ask only for a short January appointment and leave. The website already sells online. It has several outlets and a central kitchen, so Foundation covers Bakery Junction only; all outlets together is a Scale quote. The owners' names come from a search extract, so confirm them.
+
+**Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). Why: one outlet is the safe first step, and at Bakery Junction about 76 extra cakes in a year would cover the price.
+
+**Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 "Ambrosia - The Classic Bakehouse" is a long-running city bakery that grew into a cafe and restaurant. ThreeBestRated says it dates from 1996. Everything is made in one central kitchen.
@@ -59,59 +82,71 @@ A partnership's accounts are not normally published; no public figures found.
 - Owners learn of a bad cake from a public review.
 
 ## 5. The fix: an autonomous AI system
-**Name: Cake Desk**
+**Cake Desk: the web shop as storefront, with the four-agent loop behind it**
 
-1. A customer messages one number for all outlets. The assistant asks for date, weight, flavour, message on the cake, photo and pickup outlet.
-2. It checks the kitchen's cut-off and daily limit, gives the price and reads the order back.
-3. It sends a payment link for the advance and creates one ticket for kitchen and outlet.
-4. It reminds the customer the day before and says when the cake is ready.
-5. The next day it asks if all was well. "Spoiled", "late" or a photo of a problem alerts the owner and quality team within minutes, with order and batch.
-6. With consent, it messages three weeks before the same birthday next year.
+1. **Storefront:** the web shop stays. A customer messages the Bakery Junction cake desk, which asks for date, weight, flavour, message on the cake, photo and pickup time.
+2. It checks the kitchen's cut-off and daily limit, gives the price and reads the order back. It sends a payment link for the advance and creates one ticket for kitchen and outlet.
+3. It says when the cake is ready. If a customer reports "spoiled" or "late", or sends a photo of a problem, the owner and quality team are alerted with order and batch.
+4. **Monitor Agent:** a weekly report of cakes by flavour, unpaid orders, mistakes and complaints.
+5. **Added with Growth Loop:** a reminder the day before, a check the next day, birthday messages with consent, and weekly promotion advice. **Added with Creative Loop:** four short videos a month from kitchen footage.
+6. **All outlets on one number:** a separate Scale quote.
 
 **Stays with staff:** baking, design approval, refunds, every food-safety decision.
+
 **Needs:** one price list, cut-offs per outlet, kitchen contact, UPI or gateway account.
+
 **First 7 days:** cake orders for Bakery Junction only.
-**By day 30:** all outlets, complaint alerts, birthday list, weekly owner report. Start after the Christmas and New Year rush.
+
+**By 30 days:** kitchen tickets, complaint alerts and the weekly owner report, still for Bakery Junction. Start after the Christmas and New Year rush.
 
 ## 6. Cost of building it
-Volume assumed per month: 4,000 bot replies (service messages), 800 utility templates, 1,000 marketing templates.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month.
 
-| Item | Amount |
-|---|---|
-| Build effort | 45-60 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(4,000 - 1,000 free) x ₹0.115 + 800 x ₹0.115 + 1,000 x ₹0.8631] + 18% GST assumed = ₹1,534 |
-| AI model, monthly | 4,000 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹203 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹2,644** |
-| **12-month total, including one-off** | **₹33,424** |
-| Price to the client | **₹75,000** for 12 months |
-| **Cash margin over 12 months** | **₹41,576** before your time and taxes |
+| Item | Working, at the monthly cap | Amount |
+|---|---|---|
+| Build effort | founder's own time, earlier estimate, not costed in cash | 45-60 hours |
+| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500 (allowances, not quotes) | ₹1,700 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest hosted model) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999 |
+| GST at 18% on the monthly items | ₹1,134 x 18% | ₹204 |
+| **Monthly running cost at the caps** | | **₹1,338** |
+| **12-month running total** | ₹1,338 x 12, before rounding | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,700, before the founder's time and tax | **₹7,250** |
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹4,055 a month and the margin becomes -₹4,646, so **this price would no longer cover running cost**; cap replies, use caching or charge more. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+Rates recorded 24 Dec 2026; recheck before quoting. Sharing the server across five clients lifts the margin to about ₹18,566. If every reply needed a mid-tier model at about ₹1.49, the year would cost about ₹35,733, **above the price**. So test Malayalam on the client's own messages before signing; the larger model is only paid overage or Scale.
 
-**Suggested structure:** ₹40,000 for the first six months at two outlets, and ₹35,000 to extend, so the owner sees proof before paying in full.
+**Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap go through a free WhatsApp Channel or are billed at cost plus 15%.** Above any other cap, the client chooses in the agreement: pause until next month, or pay cost plus 15%. Payment-gateway fees are the client's own cost. The price is treated as excluding any GST Tusk must charge. Bill WhatsApp in INR; Meta's deadline for eligible Indian accounts is 31 December 2026.
 
 ## 7. How it helps and grows the business
-**Mechanism:** fewer order mistakes, birthdays that repeat, and problems reaching the owner first.
+**Mechanism:** fewer order mistakes, problems reaching the owner first and, with Growth Loop, birthdays that repeat.
 
-**The original plan's assumption falls short.** 4 extra cakes a week x ₹950 x 52 = ₹1,97,600 sales. At an assumed 35% contribution that is ₹69,160, below the ₹75,000 price.
+**The dossier's cautious case covers all outlets:** 4 extra cakes a week x ₹950 x 52 = ₹1,97,600 in sales. At an assumed 35% contribution that is ₹69,160 a year.
 
-**Target 12-month figure:** 6 extra cakes a week across all outlets = ₹2,96,400 sales and **₹1,03,740** contribution. Order count and margin are assumptions; ₹950 is the lowest cake price seen on its site.
+**Bakery Junction only:** if it gets half of those, 2 cakes a week (assumption), the contribution is ₹34,580 a year, or about ₹2,882 a month.
 
-**Payback:** ₹75,000 / ₹8,645 a month = about **8.7 months**. Break-even is 4.3 cakes a week.
+**Payback (estimate):** ₹25,000 / ₹2,882 = about **8.7 months**. Break-even is 76 extra cakes a year, about 1.5 a week. ₹950 is the lowest cake price seen on its site; order count and margin are assumptions. Birthday repeats only show after a year unless old order records can be loaded with consent.
 
 **Prove it in month 1:** WhatsApp cake orders, mistakes per 100 orders, time from complaint to owner. Birthday repeats only show after a year unless old order records can be loaded with consent.
 
 ## 8. How to pitch it
-> "Ambrosia cake oru paadu veettile birthday-kku sthiram aanu. Aa birthday-kal system orthu vechu aduttha varsham munkootti message ayachaal order thaane varum. Oru cake-inu prashnam vannaal review varunnathinu munpu ningalude phone-il ethum."
+1. **Ask first:** "How does a cake order taken by phone reach the central kitchen, how many come in a day across the outlets, and which cakes are left unsold?"
+2. **Storefront:** "Your web shop stays; we add a WhatsApp cake desk for this outlet that turns design, message and date into one kitchen ticket."
+3. **Not just a website:** "This is not another website: the Monitor Agent behind it shows which cakes sell, which orders were not finished and where mistakes happen. Later agents can remember birthdays, advise what to promote and plan the videos."
+4. **Close:** Ask only for a 15-minute appointment in January. The offer to discuss then is Foundation Storefront for Bakery Junction, ₹25,000 for 12 months.
 
-**Ask first:** "Phone-il edukkunna cake order kitchen-il engane aanu ethunnathu?"
+**Manglish version (say it in your own words).** Start with: "Phone-il edukkunna cake order kitchen-il engane aanu ethunnathu? Ella outlet-um cherthu oru divasam ethra cake order, ethu cake aanu baakki varunnathu?" Then:
 
-**Likely objection:** "Website-il online order undallo." **Answer:** "Undu, athu nilanilkkatte. Pakshe cake-inte design-um message-um aalukal WhatsApp-il aanu parayunnathu. Athu ticket aayi kitchen-il ethikkaam."
+> "Cake-inte design-um message-um date-um WhatsApp-il eduthu oru ticket aayi kitchen-il ethikkaam. Ithu verum website alla: ethu cake pokunnu, evide thettu varunnu ennu aazhcha thorum kaanikkum. Pinneedu birthday follow-up, ads, Reels agents cherkkaam. Ippol thirakkaanallo, January-il oru 15 minute tharaamo?"
 
-This is a peak week. Ask only for a 15-minute appointment in January and leave. Do not bring up the fungus review.
+**Likely objection:** "Website-il online order undallo. (We already take orders on the website.)"
+
+**Answer:** "Yes, keep it. But people explain a cake's design and message on WhatsApp. We bring that to the kitchen as a ticket."
+
+Do not bring up the fungus review.
 
 ## Sources
 - https://theambrosia.com - products, prices, outlet count, central kitchen, web shop

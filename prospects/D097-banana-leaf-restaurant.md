@@ -1,36 +1,27 @@
 # Banana Leaf Restaurant
 
 - **Stop:** D097 (segment D), **unknown** side of the road
-- **Category:** Restaurant
+- **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
+- **Ecosystem model:** Menu-to-Table Loop
 - **Where:** TC 81/2433, Aristo Junction, Thycaud
 - **Phone:** +91 79092 33400
-- **Website:** none found
-- **Open on 25 Dec:** likely | **Owner on site:** likely
+- **Decision-maker:** Likely Owner On-Site
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** partly verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/D097-banana-leaf-restaurant/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram)
+
+## Ask first
+> Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Dine-in and takeaway meals
 
-## How this business grows
-Bulk and party orders, repeat visits, more good Google reviews, fewer missed calls at peak time
+## Audit note
+Margin: the old Rs 30,000 flat offer cost about Rs 32,300 a year to run. Sell with caps.
 
-## Likely blockers
-Low 3.4 rating on District with only 9 ratings, so little online proof for station visitors
-
-## The fix
-WhatsApp menu and pre-order bot with UPI, party/bulk order capture, automatic review request by QR at the counter
-
-## Offer
-Review Lift + WhatsApp Ordering, 12 months at **Rs 30,000**
-
-## Expected outcome (estimate)
-Assumption: if 2 more bulk/party orders a month at Rs 3,000 are captured: ~Rs 72,000/year in extra sales (hypothesis; owner's real numbers needed)
-
-## Opening line
-> Lunch rush-il miss aakunna call-ukal ini order aayi maarum. Party order-um repeat customers-um WhatsApp vazhi thanne varum.
-
-## Evidence
-Route km 5.11 after Vellayambalam. No map pin: position on route estimated from the address; ask locally. District page: 3.4 from 9 ratings, page updated 6 months ago.
+## Starting offer
+Foundation Storefront at **₹25,000** for 12 months. Caps: 1,000 AI replies, 300 utility messages, no paid marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://www.district.in/dining/trivandrum/banana-leaf-restaurant-thycaud

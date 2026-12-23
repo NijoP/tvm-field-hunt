@@ -1,19 +1,42 @@
 # Meditrina Hospital
 
-> **Research depth: baseline.** This profile is built from a map entry and reasoning about this type of business. It was not individually researched. Confirm every point in the shop before quoting it.
+> **Research depth: baseline.** Built from a map entry and reasoning about this type of business. Not individually researched. Confirm every point in the shop before saying it.
 
 | | |
 |---|---|
 | Stop | A011, left side of the road |
-| Category | hospital |
+| Industry | Clinics, Dental & Diagnostics |
+| Ecosystem model | Patient Recall Loop |
+| Type | hospital |
 | Where | Tc2/2362/1, Pattom; about 1.1 km from PMG Junction |
 | Phone | not found |
 | Website | none found |
-| Open 25 Dec | unknown |
-| Owner on site | unlikely |
+| Decision-maker | Chain or Corporate Blocker |
+| Christmas / Friday risk | Medium: opening not confirmed |
 | Priority | 1/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Meditrina%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5155146,76.9442242) |
+
+## Ecosystem fit
+
+**Walk-in question:** Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+This is the category question. Adapt it to what you see on the shelves or the board before you ask.
+
+**Storefront:** An appointment page with doctors, tests, timings and report-ready status; reception updates slots.
+
+**Agent loop (example for this type of business):**
+- **Monitor:** Tracks missed follow-ups, no-shows, unanswered calls and which services are asked about most.
+- **Growth & Ads:** Recommends which service or health package to make visible locally, within advertising rules for healthcare.
+- **Creative & Content:** Drafts doctor-approved educational videos and posts; no patient data and no medical claims.
+- **Conversion & Retention:** Books, reminds and recalls patients who have consented, and passes anything clinical to staff.
+
+**Key risk:**
+- Christmas/Friday: Medium: opening not confirmed
+
+**Starting offer:** Do not pitch for a close. Get the decision-maker's name and number; a chain or group needs the Scale tier (from ₹120,000), by appointment. Ad spend is always paid by the client directly.
+
+**Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)
 
 ## 1. The business
 Outpatient clinic / hospital
@@ -21,34 +44,18 @@ Outpatient clinic / hospital
 ## 2. Its market
 Area: PMG, Plamoodu, Pattom and Kesavadasapuram: a main arterial road with government offices, coaching centres, apartments and steady commuter traffic.
 
-Who buys from this specific business, and who it competes with, was not researched. Ask the owner: "Ningalude customers kooduthalum evide ninnaanu varunnath?"
+Who buys from this specific business, and who it competes with, was not researched.
 
 ## 3. Finances
-Not researched. No public figures were found or looked for. Do not quote a revenue number. Get the three numbers that matter from the owner: customers per day, average bill, and how many enquiries go unanswered.
+Not researched. Do not quote a revenue number. Get the owner's own figures with the walk-in question and the two follow-ups in the blueprint.
 
-## 4. Current bottlenecks (hypothesis)
+## 4. Likely bottlenecks (hypothesis)
 Hospital group; procurement process
 
 Growth levers: Appointment fill; follow-up visits
 
-## 5. The fix: WhatsApp booking and reminder agent
-WhatsApp/voice assistant for appointments and follow-up reminders
-
-What it needs from the owner: the business's WhatsApp number, service list with durations and prices, working hours.
-
-## 6. Cost of building it
-| | |
-|---|---|
-| Build effort | 35-45 hours of your own time |
-| Cash outlay to build | Low: mostly your time. Budget for a domain or hosting if a site is included. |
-| Running cost | WhatsApp Business messaging fees, hosting and AI usage. Price these at current rates before you quote a 12-month term. |
-| Price to the client | ₹60,000 for 12 months (Clinic Front-Desk Assistant: WhatsApp + missed-call capture, 1 year) |
-
-## 7. How it helps and grows the business (estimate)
-If 5 lost consultations a month at Rs 400 each are recovered: ~Rs 24,000/year direct; weak payback unless follow-on treatment is counted
-
-## Opening line
-> Doctor, front desk busy aakumbol miss aakunna appointments WhatsApp-il automatic aayi confirm cheyyaam.
+## 5. Cost and payback
+See the blueprint for running cost at the caps and the payback arithmetic for this industry. Replace its assumptions with the owner's numbers.
 
 ## Sources
 node/6966379111; https://esi.in/health/hospitals/kerala/thiruvananthapuram/meditrina-hospital

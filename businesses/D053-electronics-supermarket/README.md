@@ -14,6 +14,31 @@
 | Priority | 4/5 in the batch; suggest 2/5 until the product range is known |
 | Confidence | name and location verified in several sources; everything else is thin |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Electronics%20supermarket%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4914365,76.9474508) |
+| Industry | Mobile, Electronics & Computers |
+| Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+**Walk-in question:**
+- English: "What sells most here, and when a college or office asks for a quotation, who chases it after it is sent?"
+- Manglish: "Ivide kooduthal vilkkunnathu enthaanu? College allengil office quotation koduthaal pinne athu aaraanu follow-up cheyyunnathu?"
+
+**Storefront:** A searchable stock page where a customer types a part name or sends a photo and sees price and availability, with a quotation request for institutions. Staff update stock and prices, even from a photographed register.
+
+**Agent loop:**
+- **Monitor:** lists items asked for but not stocked, stock that does not move, and quotations with no answer.
+- **Growth & Ads:** suggests which confirmed product line to promote and to whom, such as students in project season if the shop sells components.
+- **Creative & Content:** scripts short videos on an item people keep asking about, filmed at the counter.
+- **Conversion & Retention:** follows up each quotation on days 3 and 7 until the buyer says yes or no.
+
+The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
+
+**Key risk:** The product range is unknown: components, home electronics or computers. Look at the shelves before pitching. Nothing shows that it sells service contracts, so do not mention AMC. The phone number is from a directory. A similarly named shop is mentioned at Overbridge.
+
+**Starting offer:** **₹10,000 Day-7 Pilot** (300 AI replies, no paid messages; credited in full if they continue within 14 days). The assigned tier, Growth Loop at ₹45,000 (2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages a month), is the next step, not the opener. Why: the dossier's cautious estimate of ₹1,125 a month takes about 40 months to repay ₹45,000.
+
+**Blueprint:** [Mobile, Electronics & Computers](../../playbook/industries/mobile-electronics-computers.md)
 
 ## 1. The business
 Listed as **Electronics Super Market**. A directory classes it as an electronics shop, opening at 10:00 on working days. Vendor data in a document on the IIST website also lists it at "Opp. Govt. Ayurveda College, M.G. Road", which suggests it has been registered as an institutional supplier.
@@ -48,50 +73,83 @@ Likely costs: stock, rent on MG Road, salaries. Margin may leak through dead sto
 - AMC renewals may not apply at all; nothing found shows that the shop sells service contracts.
 
 ## 5. The fix: an autonomous AI system
-**Stock Enquiry and Quotation Assistant** (replaces the AMC idea unless the owner confirms AMC work)
-1. A customer sends a part name or photo on WhatsApp.
-2. The assistant matches it to the shop's list and replies with price and availability, or asks staff.
-3. For an institution, it collects quantity, GST details and delivery place and drafts a quotation.
-4. The owner approves; the quotation goes out.
-5. Follow-ups go on days 3 and 7 until the buyer says yes or no.
-6. Items asked for but not stocked are listed weekly as a buying guide.
+**Name: Stock Enquiry & Quotation Loop.** The storefront is the visible layer; four agents work behind it.
 
-**Staff keep:** prices, discounts, credit, technical advice. **Needs:** a stock or price list (even a photographed register), a quotation format, a WhatsApp number.
+1. **Storefront:** a customer sends a part name or photo. The assistant matches it to the shop's list and gives price and availability, or asks staff.
+2. **Quotation desk:** for an institution it collects quantity, GST details and delivery place and drafts a quotation. The owner approves and it goes out.
+3. **Conversion & Retention:** follows up on days 3 and 7 until the buyer says yes or no.
+4. **Monitor:** a weekly list of items asked for but not stocked, slow stock and open quotations.
+5. **Growth & Ads:** suggests which line to promote from that list.
+6. **Creative & Content:** turns it into a counter video script. Results feed the Monitor.
 
-**7 days:** enquiry replies for the 100 commonest items. **30 days:** quotation drafts, follow-up, weekly missed-item list.
+**Stays with staff:** prices, discounts, credit, technical advice.
+**Needs:** a stock or price list (even a photographed register), a quotation format, a WhatsApp number.
+**First 7 days (the Pilot slice):** stock enquiry page and replies for the commonest items you can price, aiming for 100 if a list exists.
+**By day 30 (only if they continue):** quotation drafts, follow-up, weekly missed-item list.
 
 ## 6. Cost of building it
-Assumed monthly volume: 1,500 AI replies (WhatsApp "service" messages), 400 utility and 0 marketing messages. Check it after week 1.
+**Recommended: Day-7 Pilot, ₹10,000.** One working slice in 7 days. Credited in full against any tier if they continue within 14 days; not refundable after delivery. Cap: 300 AI replies, no paid messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 40-50 hours of the founder's own time (not costed) |
-| One-off cash outlay | test SIM and recharge ₹500; test messages ₹300 (allowances) = ₹800 |
-| WhatsApp messages | 500 service after 1,000 free and 400 utility at ₹0.115; 0 marketing at ₹0.8631 = ₹104/month |
-| AI replies | 1,500 x ₹0.039 = ₹59/month (Claude Haiku 5.5, $0.10/$0.50 per million tokens; 3,000 in + 250 out each; ₹92.42 per dollar) |
-| Server and phone line | OVHcloud VPS-1 from ₹420 + line ₹200 (allowance) = ₹620/month |
-| Monthly running cost | ₹782 + 18% tax + 15% contingency = ₹1,062 |
-| 12-month running total | ₹12,741 |
-| Price to the client | ₹40,000 for 12 months (AMC + Quote Follow-up System, 12 months) |
-| **Cash margin over 12 months** | ₹40,000 - ₹12,741 - ₹800 = **₹26,459**, before founder time and income tax |
+Pilot cash cost, estimate: (300 replies x ₹0.10 + ₹999 server) + 18% GST + ₹200 phone line + ₹800 one-off = ₹2,214. Cash left: **₹7,786** before your time and tax.
 
-The listed price covers the running cost, but leaves only about ₹588 per founder hour in year one. If the cheaper model handles Malayalam poorly and every reply needs Claude Sonnet 5.6 (₹0.79 each), the 12-month running total becomes ₹30,970 and the margin ₹8,230. Direct connection to Meta is assumed; a reseller platform adds its own fee. **A lower price is still advised:** the benefit in section 7 does not support ₹40,000. A ₹15,000 starter with enquiry replies only, capped at 500 a month, would cost about ₹10,416 a year to run.
+**If they continue: Growth Loop, ₹45,000** for 12 months, prepaid (₹35,000 to pay after the Pilot credit).
+
+Monthly caps: 2,000 AI replies, 500 WhatsApp utility messages, 300 paid marketing messages. Above a cap the client chooses in the agreement: pause until next month, or pay the overage at cost plus 15%.
+
+Estimated running cost **at the full caps** (rates recorded 24 Dec 2026, recheck before quoting):
+
+| Item | Working | Amount |
+|---|---|---|
+| AI replies, monthly | 2,000 x ₹0.10 (cheapest hosted model, top of the ₹0.07-0.10 range) | ₹200 |
+| WhatsApp service replies, monthly | 2,000 sent, first 1,000 free, then ₹0.115 | ₹115 |
+| WhatsApp utility, monthly | 500 x ₹0.115 | ₹57.50 |
+| WhatsApp marketing, monthly | 300 x ₹0.8631 | ₹258.93 |
+| Server, monthly | small server, full price, not shared | ₹999 |
+| GST at 18% | ₹1,630.43 x 18% | ₹293.48 |
+| Phone line, monthly | allowance, tax included | ₹200 |
+| **Monthly running cost** | | **₹2,124** |
+| One-off cash | test SIM and recharge ₹500, test messages ₹300 (allowances) | ₹800 |
+| **12-month cash cost** | ₹2,123.91 x 12 + ₹800 | **₹26,287** |
+| **12-month cash margin** | ₹45,000 - ₹26,287 | **₹18,713**, before your time and tax |
+
+- **Build effort:** 40-50 hours of your own time in the earlier, narrower plan; not costed here.
+- **Server shared across five clients** (₹999 / 5): the margin becomes ₹30,030.
+- **Malayalam test before signing:** if every reply needs the mid-tier model (₹1.49), the full caps cost ₹65,652 a year, a loss of ₹20,652. Do not sign on that model at this price.
+- **Volume check:** the earlier plan assumed 1,500 replies and 400 utility messages a month, inside the caps.
+- The margin assumes any GST you must charge is added on top of the price. Payment-gateway fees are the client's cost.
+- Ad spend is never in this fee: the client pays Meta or Google directly from their own ad account. Broadcasts beyond the cap go on a free WhatsApp Channel or Status, or are billed at cost plus 15%.
 
 ## 7. How it helps and grows the business
 The gain would be fewer lost enquiries and quotations that get an answer.
 
-**Conservative figure:** 3 more quotations/month x ₹2,500 = ₹7,500 sales, or ₹90,000/year. At an assumed 15% margin, ₹1,125/month. **Payback on ₹40,000: about 36 months, which is not a fair sale.** At ₹15,000 it is about 13 months. The full package makes sense only if the shop wins institutional orders of roughly ₹22,500 or more a month in extra sales at that margin.
+**Conservative estimate:** 3 more quotations a month x ₹2,500 = ₹7,500 sales, or ₹90,000 a year. At an assumed 15% margin, ₹1,125 a month.
 
-**Month 1 proof:** enquiries logged; share answered within 10 minutes; quotations sent and won; most-requested missing items.
+**Payback at Growth Loop, estimate:** ₹45,000 / ₹1,125 = about **40 months. It does not pay back within 12 months**, so start with the ₹10,000 Pilot. Break-even in the year needs about ₹25,000 a month in extra sales at that margin, or 10 more quotations of ₹2,500.
+
+**Foundation comparison:** ₹25,000 would take about 22 months, so it does not pay back within the year either. A yearly tier makes sense only if the shop wins regular institutional orders.
+
+**Month 1 proof:** enquiries logged, share answered within 10 minutes, quotations sent and won, most-requested missing items.
 
 ## 8. How to pitch it
-> "Chetta, 'ee saadhanam undo?' ennu WhatsApp-il chodichaal udane price-um stock-um parayaan oru system undaakkaam. College, office quotation koduthaal marannu pokaathe follow-up cheyyum. Aadyam cheruthaayi oru maasam nokkaam."
+1. **Ask first:** "What sells most here, and when a college or office asks for a quotation, who chases it after it is sent?" Then listen.
+2. **Storefront:** "A customer types a part name or sends a photo and sees your price and stock."
+3. **Not just a website:** "The page is only the front: behind it one agent lists what people ask for and you do not have, and another chases your quotations. Others suggest what to advertise and script the videos, and each result goes back in."
+4. **Close:** "Growth Loop is ₹45,000 a year, but do not start there. Take the ₹10,000 Day-7 Pilot: in 7 days I show you stock enquiries answered from your own price list. Continue within 14 days and the full ₹10,000 is credited. Once delivered it is not refunded."
 
-**Ask first:** "Ivide kooduthal vilkkunnathu enthaanu, college/office quotation varaarundo?" If the answer is no quotations, thank them and leave a card.
+**Say plainly what is included:** The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
-**Likely objection:** "Ivide ellaam nerittu varunna customers aanu." **Answer:** "Sheri. Appo chodichittu kittaathe poya items-inte list maathram oru aazhcha eduthu nokkaam."
+**Manglish version** (say it in your own words):
 
-Do not mention AMC unless they do.
+> "Ivide kooduthal vilkkunnathu enthaanu? College allengil office quotation koduthaal pinne athu aaraanu follow-up cheyyunnathu?"
+>
+> "'Ee saadhanam undo' ennu chodichaal price-um stock-um online kaanum. Ithu website maathram alla: chodichittu illaathe poya items oru agent list cheyyum, quotation vere oru agent follow-up cheyyum. Enthu promote cheyyanam ennum paranju tharum."
+>
+> "Aadyam ₹10,000-nte Day-7 Pilot mathi: ezhu divasathil ningalude price list-il ninnu stock enquiry-kku marupadi pokunnathu kaanikkaam. Pathinaalu divasathinullil thudarnnaal aa paisa muzhuvan kurakkum; deliver cheythaal refund illa."
+
+**Likely objection:** "Ivide ellaam nerittu varunna customers aanu."
+**Answer:** "Sheri. Appo chodichittu kittaathe poya items-inte list-il ninnu thudangaam."
+
+If they do no quotations and get few stock enquiries, thank them and leave a card. Do not mention AMC unless they do.
 
 ## Sources
 - https://thiruvananthapuram.idbf.in/276663/electronics-super-market : name, address, phone, 10:00 opening (search extract; page refused automated access)

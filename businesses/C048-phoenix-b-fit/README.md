@@ -14,6 +14,28 @@
 | Priority | 4/5 |
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Phoenix%20B%20Fit%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522756,76.950405) |
+| Industry | Salons, Spas & Fitness |
+| Ecosystem model | Slot-Fill & Rebooking Loop |
+| Decision-maker | Independent |
+| Christmas/Friday risk | Medium: opening not confirmed |
+
+## Ecosystem fit
+**Walk-in question:** "Of the people who message for a free trial in a month, how many join, and which class times run half empty?"  
+Manglish (say it in your own words): "Oru maasam ethra per free trial-inu message ayakkum, athil ethra per join cheyyum? Ethu class samayam aanu pakuthi ozhinju kidakkunnath?"
+
+**Storefront:** The current website is good and stays. We add a live class-and-trial page that its "Free Trial" menu opens, showing real slots for CrossFit, Zumba, MMA, boxing and taekwondo. Staff update the timetable, capacity and trainer changes.
+
+**Agent loop:**
+- **Monitor:** tracks trials asked for, booked, attended and joined by class, and which class hours run light.
+- **Growth & Ads:** suggests which class to promote around the January joining period, such as a light boxing or taekwondo batch, paid from the gym's own ad account.
+- **Creative & Content:** scripts and hooks for short trainer-led clips on the matted combat area, filmed by the gym with members' permission.
+- **Conversion & Retention:** follows up after a trial at most twice, reminds members before expiry, and checks in when someone has been absent for 10 days.
+
+**Key risk:** No audit note. It already has a good website and a WhatsApp enquiry menu, so a website pitch will fail. Fees are not published and one reviewer found packages confusing. Owner presence is unknown. Listed hours include Fridays, but Christmas opening is not confirmed.
+
+**Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages a month). Why: trial booking is the clearest gap, and the dossier's estimate repays it in about 5 months.
+
+**Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
 
 ## 1. The business
 A premium gym of about 5,000 sq ft on the 3rd floor of Unispace. Its site lists strength, cardio, personal training, CrossFit, Zumba, functional training, MMA, boxing and taekwondo, with matted combat areas and nutrition planning. It claims more than 2,000 members transformed; that is the gym's own figure.
@@ -56,50 +78,78 @@ One question that replaces the estimate: "How many active members do you have to
 - Absent members are noticed only at renewal.
 
 ## 5. The fix: an autonomous AI system
-**Trial-to-Member Agent** on the gym's existing WhatsApp flow.
+**Trial-to-Member Loop**
 
-1. A person taps "Book Free Trial". The agent asks their goal, suggests a class and offers real slots.
-2. It confirms, reminds them, and tells the trainer who is coming.
-3. After the trial it explains the package that fits and follows up twice at most.
-4. It reads the member list and sends renewal reminders 7 days before, on the day and 5 days after.
-5. Members absent for 10 days get a friendly check-in; a second silence alerts the trainer.
+**Storefront (the visible layer):** a live class-and-trial booking page connected to the timetable, opened from the gym's existing website and WhatsApp menu.
+
+**The loop behind it**
+1. **Conversion & Retention:** a person taps "Book Free Trial", gives a goal, and is offered a class with a real slot. The trainer is told who is coming.
+2. **Monitor:** it counts asked, booked, attended and joined by class, and shows light class hours in one weekly report. From the member list it shows who is close to expiry.
+3. **Growth & Ads:** light classes become one weekly suggestion on what to promote.
+4. **Creative & Content:** the suggestion becomes a trainer clip script. Trials that follow return to the Monitor Agent.
+
+**On at Foundation:** storefront, trial capture and Monitor Agent. Staff do the follow-up calls from the weekly list. Automatic trial follow-up, renewal reminders and absentee check-ins start at Growth Loop; edited videos start at Creative Loop.
 
 **Stays with staff:** discounts, injuries and health questions, personal-training plans, refunds.
+
 **Needs:** class timetable and capacity, fee chart, member list with expiry dates and consent, attendance data, access to the WhatsApp number.
-**7 days:** trial booking by class, with reminders.
-**30 days:** trial follow-up, renewals, absentee alerts, monthly report by class.
+
+**First 7 days:** trial booking by class, with confirmation. **By 30 days:** full timetable live, weekly report by class, and a list of trials that did not join for staff to call.
 
 ## 6. Cost of building it
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages.
+
 | Item | Working | Amount |
 |---|---|---|
-| Build effort | founder's own time, estimate; plus about 2 hours a month of support | 40-50 hours |
-| One-off cash | no domain needed; printing and test costs ₹1,500 (assumption) | ₹1,500 |
-| Hosting, monthly | small VPS at the ₹999 renewal rate + 18% GST | ₹1,179 |
-| AI replies, monthly | 800 replies x (3,000 input + 200 output tokens) on Claude Sonnet 5.6 = $0.008 each, at ₹100 per dollar + 18% tax | ₹755 |
-| WhatsApp, monthly | 800 service (inside the 1,000 free), 800 utility at ₹0.115, 500 marketing at ₹0.8631, + 18% GST | ₹618 |
-| Monthly running total | | ₹2,552 |
-| 12-month running total | running only | ₹30,622 |
-| Total cash cost, 12 months | running + one-off | ₹32,122 |
-| Price to the client | Gym Growth Annual: trial booking + renewal engine + absentee alerts | ₹50,000 |
-| **Cash margin over 12 months** | before the founder's time, travel and income tax | **₹17,878** |
+| Build effort | founder's own time; estimate made for the earlier scope, recheck | 40-50 hours |
+| One-off cash | printing and test costs (assumption); no domain needed | ₹1,500 |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of the ₹0.07-0.10 range) | ₹100 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | none included | ₹0 |
+| Server, monthly | full ₹999, as if no other client shared it | ₹999 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Monthly running cost** | ₹1,133.50 + ₹204.03 | **₹1,338** |
+| **12-month running cost** | ₹1,337.53 x 12 | **₹16,050** |
+| Price to the client | Foundation Storefront, 12 months | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,500 | **₹7,450** |
 
-The price covers the running cost. Volumes are planning assumptions, not the client's data. Sharing one server across five clients would cut the 12-month cash cost to about ₹20,805. The ₹100 per dollar rate is a buffer over the last close found (₹95.89, 18 September 2026). One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
+The margin is an estimate at the full caps, before the founder's time and income tax. Sharing the server across five clients would cut the 12-month running cost to about ₹4,734. If every reply needed the mid-tier model at ₹1.49, it would rise to about ₹35,733, more than the price. So test Malayalam on the cheapest model before signing; a larger model is Scale or paid overage only. Rates recorded 24 Dec 2026; recheck before quoting. The margin treats the price as excluding any GST charged to the client.
+
+The earlier estimate assumed 800 utility and 500 marketing messages a month, above Foundation's caps. Renewal and absentee messages at that volume need Growth Loop or paid overage.
+
+Above any cap the client chooses in the agreement: pause until next month, or pay overage at cost plus 15%.
+
+Ad spend is paid by the client directly to Meta or Google from the client's own ad account. Broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Open the WhatsApp account in INR; Meta's deadline for eligible Indian customers is 31 December 2026. One WhatsApp reseller quotes higher rates (₹1.09 marketing, ₹0.145 utility), so check the rate card when you sign up.
 
 ## 7. How it helps and grows the business
 **Mechanism:** more of the people who already ask about a trial turn up and join.
 
-**Conservative 12-month figure (assumptions):** 6 extra annual members in the year at ₹12,000 = **₹72,000 in revenue**. The fee is a rival's reported price, used because Phoenix's is not public. At an assumed 90% contribution, about ₹64,800.
-
-**Payback:** about 9 months against ₹50,000. Break-even is about 5 extra annual members.
+- **Conservative estimate:** 6 extra annual members in the year at ₹12,000 = ₹72,000 in revenue. The fee is a rival's reported price, used because Phoenix's is not public. At an assumed 90% contribution, about ₹64,800 a year, or ₹5,400 a month.
+- **Payback (estimate):** ₹25,000 / ₹5,400 = about 4.6 months. Break-even is 3 extra annual members.
+- **Condition:** at Foundation, staff must call the trials that did not join. With automatic follow-up on Growth Loop, payback is ₹45,000 / ₹5,400 = about 8.3 months.
 
 **Measure in month 1:** enquiries, trials booked, trials attended, joined, and reply time.
 
 ## 8. How to pitch it
-"Ningalude class variety-um rating-um super aanu. Pakshe free trial chodichu message ayakkunna ellarum class-il ethunnundo? Njangalude system slot book cheythu, reminder ayachu, join cheyyunnathu vare follow-up cheyyum."
+**1. Ask first:** "Of the people who message for a free trial in a month, how many join, and which class times run half empty?"
 
-**Ask first:** "Oru maasam ethra per free trial-inu message ayakkum, athil ethra per join cheyyum?"
+**2. Storefront:** "Your website stays; its free-trial button opens a live timetable where people pick a real class slot."
+
+**3. Not just a website:** "The booking page is only the front. Behind it, agents show which classes run light and which trials never joined, suggest what to promote and film, and follow up members as you switch them on."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months, or the ₹10,000 Day-7 Pilot with trial booking for your classes.
+
+**Manglish version (say it in your own words):**
+> "Oru maasam ethra per free trial-inu message ayakkum, athil ethra per join cheyyum? Ethu class samayam aanu pakuthi ozhinju kidakkunnath?"
+>
+> "Ningalude website nallathaanu, athu maattenda; free trial button-il ninnu class slot book cheyyaam. Ithu verum booking page alla; ethu class ozhivaanu, aaru trial kazhinju join cheythilla ennu aazhcha thorum system parayum. Athu vechu enthu promote cheyyanam ennum theerumaanikkaam."
 
 **Likely objection:** "We already reply on WhatsApp." **Answer:** "Yes, and that is why this fits. Let us look at last week's chats and count who asked for a trial and never came."
+
+Do not pitch a new website; the current one is good.
 
 ## Sources
 - https://phoenixbfit.com/ : classes, size, address, phones, member claim, social links

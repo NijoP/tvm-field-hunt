@@ -14,6 +14,27 @@
 | Priority | 4/5 |
 | Confidence | partly verified (rating, phone, address and reviews checked; hours, prices and owner not found) |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Jyothi%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5236874,76.9403373) |
+| Industry | Restaurants, Cafes & Bakeries |
+| Ecosystem model | Menu-to-Table Loop |
+| Decision-maker | Likely Owner On-Site |
+| Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
+
+## Ecosystem fit
+- **Walk-in question:** "In the breakfast dosa rush, how many people leave because they cannot park, and would they stop if the rava masala dosa was already packed?"
+  - Manglish (say it in your own words): "Raavile dosa thirakkil parking kittaathe ethra per thirichu pokunnund? Rava masala dosa parcel ready aanenkil avar nirthumo?"
+- **Storefront:** Today's menu with parcel ordering and a pickup time, on one page and one WhatsApp number. Staff update what is available, for example when the evening chilli porotta starts, plus cut-off times and the order limit. Google shows one spelling of the name.
+- **Agent loop:**
+  - **Monitor** (included in Foundation): counts orders by item and hour, such as rava onion dosa, podi masala dosa and poori, and shows the idle afternoon hours and enquiries that did not become orders.
+  - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests what to push in the quiet afternoon, or whether to test a small ad for office parcels. The owner approves, and pays Meta or Google directly.
+  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video from the dosa counter, for example podi masala dosa on the tawa, with a hook, a script and a posting day.
+  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up offices that asked about bulk orders and messages regulars who agreed to offers, then reports who came back.
+- **Key risk:**
+  - Hours, prices and the owner were not found. Confirm all three.
+  - A Swiggy page exists under "Ariya Jyoti", but whether it takes orders is unconfirmed. Ask; do not claim they are not on Swiggy.
+  - Reviews mention uneven food and the wash area. The system does not fix either.
+  - Office closures may cut weekday trade (hypothesis), and 25 Dec opening is not confirmed.
+- **Starting offer:** **Foundation Storefront, ₹25,000 for 12 months** (1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages a month). The reason: on the dossier's cautious assumptions it pays back in about 6.9 months, and ready parcels address the observed parking problem.
+- **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
 
 ## 1. The business
 A pure vegetarian South Indian restaurant that people mainly mention for breakfast: rava onion and rava masala dosa, podi masala dosa and poori. Chilli porotta is an evening item. A July 2026 reviewer says it has been there for over two decades.
@@ -55,53 +76,76 @@ No public figures or company filing found.
 - Unhappy guests post on Google before telling the manager.
 
 ## 5. The fix: an autonomous AI system
-**Name: Jyothi Order Desk**
+**Jyothi Order Desk**: a working storefront with a four-agent loop behind it.**
 
+**The storefront:**
 1. A customer scans the counter QR or messages the restaurant's WhatsApp number.
-2. The assistant replies in Malayalam or English, shows today's menu, and takes items, quantity and pickup time.
+2. The storefront replies in Malayalam or English, shows today's menu, and takes items, quantity and pickup time.
 3. It checks the cut-off times and capacity limit the owner set, totals the bill, and sends a UPI link for larger orders.
-4. The kitchen gets one clean ticket; the customer gets a "ready" message, so they stop for a minute instead of hunting for parking.
-5. After pickup it asks for a rating. A poor one goes to the owner's phone at once. Every customer gets the same Google review link.
-6. Monthly, it messages customers who opted in and asks known offices about bulk orders.
+4. The kitchen gets one clean ticket. The customer gets a "ready" message and stops for a minute instead of hunting for parking.
+5. After pickup every customer gets the same feedback question and the same Google review link.
+
+**The loop behind it:**
+- **Monitor Agent (from day one):** reads the orders and enquiries that pass through the storefront and sends the owner a weekly report. Counter sales show up only if staff enter them.
+- **Growth & Ads and Conversion & Retention Agents (Growth Loop):** turn that report into one suggested promotion a week and consented follow-ups.
+- **Creative & Content Loop (Creative Loop):** turns it into four short videos a month, edited from footage the client shoots.
+- Results go back to the Monitor Agent, so next week's suggestion starts from what happened.
 
 **Stays with staff:** cooking, prices, refunds, any order above the limit.
 **Needs:** menu with prices, cut-off times, a WhatsApp number, Google profile access, UPI details.
-**First 7 days:** menu and parcel ordering live on one number, with QR cards.
-**By day 30:** payment links, bulk-order flow, rating alerts, one spelling of the name across Google.
+
+**7 days:** menu and parcel ordering live on one number, with QR cards.
+**30 days:** payment links, bulk-order enquiry flow, one spelling of the name across Google, and the weekly owner report running.
 
 ## 6. Cost of building it
-Volume assumed per month: 1,500 bot replies (service messages), 200 utility templates, 400 marketing templates.
+**Recommended: Foundation Storefront, ₹25,000 for 12 months, prepaid.** Monthly caps: 1,000 AI replies, 300 WhatsApp utility messages and 0 paid marketing messages.
 
-| Item | Amount |
-|---|---|
-| Build effort | 30-40 hours of the founder's own time |
-| One-off cash | WhatsApp number/SIM ₹500; QR counter cards ₹700; local travel ₹500. Total **₹1,700** (allowances, not quotes) |
-| WhatsApp, monthly | [(1,500 - 1,000 free) x ₹0.115 + 200 x ₹0.115 + 400 x ₹0.8631] + 18% GST assumed = ₹502 |
-| AI model, monthly | 1,500 replies x (4,000 input + 300 output tokens) on Claude Haiku 5.5 at $0.10/$0.50 per million tokens, ₹92.15/$ = ₹76 |
-| Server, monthly | ₹599 + 18% GST assumed = ₹707 (rate needs 24 months, ₹14,376, paid upfront; can be shared across clients) |
-| Phone number, monthly | ₹200 allowance |
-| **Running cost, monthly** | **₹1,485** |
-| **12-month total, including one-off** | **₹19,523** |
-| Price to the client | **₹30,000** for 12 months |
-| **Cash margin over 12 months** | **₹10,477** before your time and taxes |
+| Item | Working | Amount |
+|---|---|---|
+| Build effort | founder's own time, not costed in cash | 30-40 hours |
+| AI replies, monthly | 1,000 x ₹0.10 (cheapest model, top of its ₹0.07-0.10 range) | ₹100.00 |
+| WhatsApp service replies, monthly | 1,000 sent, first 1,000 free | ₹0.00 |
+| WhatsApp utility, monthly | 300 x ₹0.115 | ₹34.50 |
+| WhatsApp marketing, monthly | 0 in this tier | ₹0.00 |
+| Server, monthly | full ₹999, as if no other client shares it | ₹999.00 |
+| GST, monthly | 18% x ₹1,133.50 | ₹204.03 |
+| **Running cost at the caps, monthly** | ₹1,133.50 + GST | **₹1,337.53** |
+| 12-month running cost | ₹1,337.53 x 12 | ₹16,050 |
+| One-off cash | WhatsApp number/SIM ₹500, QR counter cards ₹700, local travel ₹500 (allowances) | ₹1,700 |
+| Price to the client | Foundation Storefront, 12 months, prepaid | ₹25,000 |
+| **12-month cash margin** | ₹25,000 - ₹16,050 - ₹1,700 | **₹7,250** |
 
-The price covers the running cost. Test Malayalam quality first: if replies need Claude Sonnet 5.6 ($2/$10, no prompt caching), AI cost rises to ₹1,520 a month and the margin becomes -₹6,856, so **this price would no longer cover running cost**; cap replies, use caching or charge more. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+The margin is before the founder's time and income tax. With the server shared across five clients, the running cost falls to about ₹4,734 a year and the margin rises to about ₹18,566. If Malayalam needs the mid-tier model (about ₹1.49 a reply), the running cost at the caps is about ₹35,733 a year, **more than the price**. Test Malayalam on the cheapest model with the client's own messages before signing.
+
+The dossier assumed 1,500 bot replies a month, 500 above this cap. That excess would be billed at about ₹146 a month (500 x (₹0.10 + ₹0.115), + 18% GST, + 15%), or paused. Its 400 marketing messages are not in this tier. The client pays payment-gateway fees (Razorpay: 2% plus GST on the fee).
+
+Ad spend is paid by the client directly to Meta or Google; broadcasts beyond the cap use a free WhatsApp Channel or are billed at cost plus 15%.
+
+Rates recorded 24 Dec 2026, recheck before quoting. The price is treated as excluding any GST the founder must charge.
 
 ## 7. How it helps and grows the business
 **Mechanism:** parcels remove the parking problem, and bulk orders use kitchen time between rushes.
 
-**Conservative 12-month figure:** 6 extra bulk or party orders a month x ₹2,000 x 12 = ₹1,44,000 sales. At an assumed 30% contribution that is **₹43,200**. Order count, value and margin are all assumptions.
+**Conservative 12-month figure:** 6 extra bulk or party orders a month x ₹2,000 x 12 = ₹1,44,000 sales. At an assumed 30% contribution that is **₹43,200**, or ₹3,600 a month. Order count, value and margin are all assumptions.
 
-**Payback:** ₹30,000 / ₹3,600 a month = about **8.3 months**. Break-even needs 4.2 such orders a month, so do not promise more than recovery in year one.
+**Payback (estimate):** ₹25,000 / ₹3,600 = about **6.9 months**. Break-even inside the year needs about 3.5, so 4, such orders a month. Do not promise more than recovery in year one.
 
-**Prove it in month 1:** count WhatsApp orders, their value, how many came from new numbers, and complaints that reached the owner first.
+**Prove it in month 1:** count WhatsApp orders, their value, how many came from new numbers, and complaints that reached the owner.
 
 ## 8. How to pitch it
-> "Chetta, parking kittathe thirichu pokunna customers-inu parcel ready aakki vechaal aa kachavadam ningalkku thanne kittum. WhatsApp-il order varum, kitchen-il ticket varum, phone edukkaan aalu venda. Oru maasam anchu party order kooduthal kittiyaal package cost thirichu kittum."
+**1. Ask first:** "In the breakfast dosa rush, how many people leave because they cannot park, and would they stop if the rava masala dosa was already packed?"
+> "Raavile dosa thirakkil parking kittaathe ethra per thirichu pokunnund? Rava masala dosa parcel ready aanenkil avar nirthumo?"
 
-**Ask first:** "Raavile thirakkil phone order edukkaan pattaathe pokaarundo?"
+**2. The storefront:** "Today's menu on WhatsApp, with the parcel packed before the customer stops the car."
 
-**Likely objection:** "Swiggy undallo." **Answer:** "Swiggy puthiya customer-ine tharum. Ithu ningalude sthiram customer-inu, commission illaathe. Randum koode pokatte."
+**3. Not just a website:** "This is not just a website: the Monitor Agent behind it tells you every week which dosa sells, which hour is dead, and which enquiries did not order. When you are ready, the other agents use that to suggest promotions, plan the Reels and follow up offices and regulars."
+
+**4. Close:** Foundation Storefront, ₹25,000 for 12 months.
+
+**Manglish version (say it in your own words):**
+> "Chetta, WhatsApp-il order varum, parcel ready aakki vechaal customer-inu parking nokkenda. Ithu verum website alla; ethu item pokunnu, ethu samayam ozhivaanu ennu aazhcha thorum report kittum. Pinne venamenkil promotion, Reels, office follow-up okke koode cherkkaam."
+
+**Likely objection:** "Swiggy undallo." **Answer:** "Swiggy puthiya customer-ine tharum. Ithu ningalude sthiram customer-inu, commission illaathe. Randum koode pokatte." (Swiggy brings new customers. This is for your regulars, without commission. Run both.)
 
 Do not open with the rating; the owner knows it.
 

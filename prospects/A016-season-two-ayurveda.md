@@ -1,36 +1,27 @@
 # Season Two Ayurveda
 
 - **Stop:** A016 (segment A), **unknown** side of the road
-- **Category:** ayurveda
+- **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
+- **Ecosystem model:** Patient Recall Loop
 - **Where:** 1st Floor, Koluthara Towers, near Marappalam, Pattom
 - **Phone:** +91 82811 10357
-- **Website:** https://ayurveda.seasontwo.com/
-- **Open on 25 Dec:** likely | **Owner on site:** unknown
+- **Decision-maker:** Chain or Corporate Blocker
+- **Christmas / Friday risk:** Low: this type of business is usually open, but nobody confirmed it
 - **Priority:** 4/5 | **Confidence:** verified
-- [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram)
+- [Full dossier](../businesses/A016-season-two-ayurveda/README.md) | [Google Maps](https://www.google.com/maps/search/?api=1&query=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram)
+
+## Ask first
+> Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
+
+The dossier has a question written for this business. Use that one if you have read it.
 
 ## What they do
 Ayurveda wellness centre
 
-## How this business grows
-Package bookings; repeat therapy
+## Audit note
+Part of the Season Two senior-living group (A.S. Carehomes Pvt Ltd). Its site already has Book Now links; do not say it has no booking.
 
-## Likely blockers
-Site has Book Now links but no WhatsApp link on the home page
-
-## The fix
-WhatsApp enquiry-to-booking assistant with package follow-up
-
-## Offer
-Wellness Bookings: WhatsApp assistant + package follow-up, 1 year at **Rs 45,000**
-
-## Expected outcome (estimate)
-If 4 extra sessions a month at an assumed Rs 1,500 each: ~Rs 72,000/year
-
-## Opening line
-> Package enquiry cheythavare WhatsApp thanne follow-up cheythu booking aakkum. Maasam 4 session koodiyaal varsham ₹72,000.
-
-## Evidence
-No coordinates; position in sequence estimated from the landmark. Address and phone confirmed on own site. Search summary: 4.9 from 80 reviews, open 7 days. Exact building and frontage on the main road not confirmed. Blockers, owner presence, holiday opening and outcome are inferred.
+## Starting offer
+Scale at **₹120,000** for 12 months. Caps: quoted from this floor; usage billed at cost; by appointment only. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.
 
 Sources: https://ayurveda.seasontwo.com/; https://yappe.in/kerala/thiruvananthapuram/season-two-ayurveda/587472
