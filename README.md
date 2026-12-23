@@ -6,7 +6,9 @@ A door-to-door sales route for Tusk Innovation Global Pvt Ltd, starting and endi
 
 - **Map:** https://nijop.github.io/tvm-field-hunt/map/ (filter by priority, segment and "likely open")
 - **Route sheet:** [ROUTE.md](ROUTE.md) (every stop in riding order, with a Google Maps link per segment and per business)
-- **Prospect cards:** [prospects/](prospects/README.md) (one page for each of the 72 best prospects)
+- **Read first:** [FINDINGS.md](FINDINGS.md) (what the deep research corrected: closures, wrong claims, prices that lose money)
+- **Business folders:** [businesses/](businesses/README.md) (one folder per business; the 72 best prospects have deep profiles covering business, market, finances, bottlenecks, the AI system, build cost, payback and pitch)
+- **Prospect cards:** [prospects/](prospects/README.md) (short first-pass cards; where they disagree with a business folder, the folder is right)
 - **Pitch:** [playbook/pitch.md](playbook/pitch.md), [objections](playbook/objections.md), [packages](playbook/packages.md), [agreements](playbook/agreement-template.md)
 
 ## The loop (about 21 km)
@@ -64,7 +66,9 @@ Target: three closed deals. Ten minutes per walk-in; if the owner is not in, tak
 ```
 ROUTE.md              riding-order stop list with Google Maps links
 map/index.html        interactive map (GitHub Pages)
-prospects/            one card per priority 4-5 business
+businesses/           one folder per business (72 deep profiles, 378 baseline)
+FINDINGS.md           corrections from the deep research
+prospects/            short first-pass cards for priority 4-5 businesses
 playbook/             pitch, objections, packages, agreement templates
 data/                 all_businesses.csv, top_prospects.csv, per-segment CSVs, stats.json
 notes/                research notes and data gaps per segment
