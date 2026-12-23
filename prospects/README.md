@@ -1,0 +1,76 @@
+# Prospect cards (priority 4 and 5)
+
+One card per business, in riding order. Everything under *Blockers* and *Expected outcome* is an estimate unless the card says verified. Check it against what you see in the shop before you say it.
+
+- [A006 Al Hassan / Al Laila Multi Cuisine Restaurant](A006-al-hassan-al-laila-multi-cuisine-restaurant.md): restaurant, left side, priority 4
+- [A016 Season Two Ayurveda](A016-season-two-ayurveda.md): ayurveda, unknown side, priority 4
+- [A021 Pattom Royal Hotel](A021-pattom-royal-hotel.md): hotel, right side, priority 4
+- [A025 MASTROFONE PATTOM](A025-mastrofone-pattom.md): mobile, left side, priority 4
+- [A033 Aashirwaad Dental Center](A033-aashirwaad-dental-center.md): dental, right side, priority 4
+- [A048 Ariya Jyothi Vegetarian Restaurant](A048-ariya-jyothi-vegetarian-restaurant.md): restaurant, right side, priority 4
+- [A049 Chellam Umbrella Mart](A049-chellam-umbrella-mart.md): umbrella / mattress retail, left side, priority 4
+- [A057 Square One Homemade Treats](A057-square-one-homemade-treats.md): bakery, left side, priority 4
+- [A068 Cofi Club](A068-cofi-club.md): cafe, left side, priority 5
+- [A073 Meduza Hair Salon](A073-meduza-hair-salon.md): salon, right side, priority 5
+- [A074 Sri Ananthapuri Vegetarian Restaurant](A074-sri-ananthapuri-vegetarian-restaurant.md): restaurant, right side, priority 4
+- [A076 Hotel Chinnus](A076-hotel-chinnus.md): restaurant, right side, priority 4
+- [B017 Power Gym](B017-power-gym.md): gym, unknown side, priority 4
+- [B018 Gastopia](B018-gastopia.md): bakery & cafe, left side, priority 4
+- [B024 Femina's He & She Beauty Saloon and Spa](B024-femina-s-he-she-beauty-saloon-and-spa.md): salon, left side, priority 4
+- [B045 Dr. Gopinath's Diagnostic Services](B045-dr-gopinath-s-diagnostic-services.md): diagnostic centre, unknown side, priority 4
+- [B049 Azad Restaurant (Medical College)](B049-azad-restaurant-medical-college.md): restaurant, right side, priority 4
+- [B057 Hotel Safa Inn (OYO)](B057-hotel-safa-inn-oyo.md): lodging, unknown side, priority 4
+- [B066 Guardian Health Care](B066-guardian-health-care.md): home nursing & equipment rental, unknown side, priority 5
+- [B073 Travancore Scans Pvt Ltd](B073-travancore-scans-pvt-ltd.md): scan centre & lab, left side, priority 4
+- [B077 Devi Scans Pvt Ltd (Kumarapuram)](B077-devi-scans-pvt-ltd-kumarapuram.md): scan centre & lab, right side, priority 4
+- [B078 Dr. Ramachandran's Diagnostic Services](B078-dr-ramachandran-s-diagnostic-services.md): diagnostic centre, unknown side, priority 4
+- [B085 Vidhara Rooms](B085-vidhara-rooms.md): lodging, right side, priority 5
+- [C004 Atelier by Ambrosia](C004-atelier-by-ambrosia.md): restaurant, right side, priority 4
+- [C024 Bark'ode Pet Hypermarket & Grooming Studio](C024-bark-ode-pet-hypermarket-grooming-studio.md): pet, left side, priority 5
+- [C037 Pets club](C037-pets-club.md): pet, right side, priority 4
+- [C039 Paisley Designer Boutique](C039-paisley-designer-boutique.md): boutique, right side, priority 4
+- [C046 Therefore I'm (Skin, Hair & Body Clinic)](C046-therefore-i-m-skin-hair-body-clinic.md): clinic, left side, priority 4
+- [C048 Phoenix B Fit](C048-phoenix-b-fit.md): gym, left side, priority 4
+- [C081 Estheva Salon and Spa](C081-estheva-salon-and-spa.md): salon, right side, priority 5
+- [C085 Southloom (Kuravankonam main showroom)](C085-southloom-kuravankonam-main-showroom.md): boutique, left side, priority 4
+- [C105 Royal Gloriann Beauty Spa](C105-royal-gloriann-beauty-spa.md): salon, right side, priority 4
+- [C113 Natesh Bakers & Restaurant, Kowdiar](C113-natesh-bakers-restaurant-kowdiar.md): bakery, right side, priority 4
+- [C122 Avenue Kowdiar (Saras homestay)](C122-avenue-kowdiar-saras-homestay.md): homestay, right side, priority 4
+- [C147 Q-Fit Fitness Centre](C147-q-fit-fitness-centre.md): gym, left side, priority 4
+- [C148 Dr. Kashi's Super Speciality Dental Centre](C148-dr-kashi-s-super-speciality-dental-centre.md): dental clinic, right side, priority 4
+- [C150 Vedhika Fashion Studio](C150-vedhika-fashion-studio.md): boutique, right side, priority 5
+- [D002 Nilambur Teak Wood Furniture](D002-nilambur-teak-wood-furniture.md): Furniture, left side, priority 4
+- [D005 Sevana Medicines](D005-sevana-medicines.md): Pharmacy, right side, priority 4
+- [D006 Hotel Aruna](D006-hotel-aruna.md): Restaurant, right side, priority 4
+- [D007 Quilon Mobiles](D007-quilon-mobiles.md): Mobile / phone repair, unknown side, priority 5
+- [D015 Salkkaram Idavazhi](D015-salkkaram-idavazhi.md): Restaurant, right side, priority 4
+- [D018 statue medical stores](D018-statue-medical-stores.md): Pharmacy, left side, priority 4
+- [D023 iRepairLab](D023-irepairlab.md): Mobile / phone repair, right side, priority 4
+- [D024 Mobile N More](D024-mobile-n-more.md): Mobile / phone repair, right side, priority 4
+- [D031 Chirag Inn](D031-chirag-inn.md): Hotel / lodge, right side, priority 4
+- [D033 Hotel Pankaj](D033-hotel-pankaj.md): Hotel / lodge, right side, priority 5
+- [D039 Pulimoodu Textiles](D039-pulimoodu-textiles.md): Textile / clothing, unknown side, priority 4
+- [D040 Ray World](D040-ray-world.md): Textile / clothing, unknown side, priority 4
+- [D043 Selection Opticals](D043-selection-opticals.md): Optician, right side, priority 4
+- [D045 City Saloon](D045-city-saloon.md): Salon / barber, right side, priority 4
+- [D053 Electronics supermarket](D053-electronics-supermarket.md): Computer / electronics, left side, priority 4
+- [D057 Delta Bakers And Fresh Juice](D057-delta-bakers-and-fresh-juice.md): Bakery / cafe, right side, priority 4
+- [D058 Prabhus Books](D058-prabhus-books.md): Bookshop, right side, priority 4
+- [D071 Phone Fix](D071-phone-fix.md): Mobile / phone repair, left side, priority 4
+- [D076 Hotel Aryaas / Aryaas Park](D076-hotel-aryaas-aryaas-park.md): Restaurant, left side, priority 4
+- [D085 SR Cashews](D085-sr-cashews.md): Grocery / food retail, right side, priority 4
+- [D086 Ariya Nivaas (Ariya Nivas)](D086-ariya-nivaas-ariya-nivas.md): Restaurant, right side, priority 5
+- [D087 Aristo Travels](D087-aristo-travels.md): Travel agency, right side, priority 4
+- [D089 Sharma's Punjabi Dhaba](D089-sharma-s-punjabi-dhaba.md): Restaurant, left side, priority 4
+- [D090 Shahi Durbar Family Restaurant](D090-shahi-durbar-family-restaurant.md): Restaurant, right side, priority 4
+- [D096 Safire Residency](D096-safire-residency.md): Hotel / lodge, unknown side, priority 4
+- [D097 Banana Leaf Restaurant](D097-banana-leaf-restaurant.md): Restaurant, unknown side, priority 4
+- [D100 Goodland Residency](D100-goodland-residency.md): Hotel / lodge, right side, priority 4
+- [D101 Rajaram Tourist Home](D101-rajaram-tourist-home.md): Hotel / lodge, right side, priority 4
+- [D104 Sanchi Bags](D104-sanchi-bags.md): Bags / corporate gifting, left side, priority 5
+- [D105 FutureTech](D105-futuretech.md): Computer / electronics, left side, priority 4
+- [D108 Ajwa Restaurant (Panavila)](D108-ajwa-restaurant-panavila.md): Restaurant, unknown side, priority 4
+- [D111 PC Land](D111-pc-land.md): Computer / electronics, left side, priority 4
+- [D112 Ambrosia (Bakery Junction)](D112-ambrosia-bakery-junction.md): Bakery / cafe, left side, priority 4
+- [D114 Logtech](D114-logtech.md): Computer / electronics, right side, priority 4
+- [D116 Simi CD world](D116-simi-cd-world.md): Mobile / phone repair, right side, priority 4

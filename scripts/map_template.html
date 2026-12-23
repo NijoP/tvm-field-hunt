@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field route map: Thiruvananthapuram</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  html, body { margin: 0; height: 100%; font: 14px/1.4 system-ui, sans-serif; }
+  #map { position: absolute; inset: 48px 0 0 0; }
+  #bar { height: 48px; display: flex; gap: 8px; align-items: center; padding: 0 10px; background: #14213d; color: #fff; overflow-x: auto; white-space: nowrap; }
+  #bar label { display: flex; align-items: center; gap: 4px; }
+  #bar select { font-size: 14px; padding: 4px; }
+  #count { margin-left: auto; opacity: .8; }
+  .pop h3 { margin: 0 0 4px; font-size: 15px; }
+  .pop p { margin: 4px 0; }
+  .pop .k { color: #555; font-weight: 600; }
+  .pop a { display: inline-block; margin-top: 6px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="bar">
+  <label>Priority <select id="fp"><option value="1">All</option><option value="3">3+</option><option value="4" selected>4+</option><option value="5">5 only</option></select></label>
+  <label>Segment <select id="fs"><option value="">All</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+  <label><input type="checkbox" id="fo"> Likely open 25 Dec</label>
+  <span id="count"></span>
+</div>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DATA = /*DATA*/[];
+const COLORS = {5: "#d62828", 4: "#f77f00", 3: "#fcbf49", 2: "#8d99ae", 1: "#c0c5ce"};
+const map = L.map("map").setView([8.518, 76.945], 14);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, attribution: "&copy; OpenStreetMap contributors"}).addTo(map);
+const layer = L.layerGroup().addTo(map);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function draw() {
+  layer.clearLayers();
+  const minP = +document.getElementById("fp").value, seg = document.getElementById("fs").value, open = document.getElementById("fo").checked;
+  let n = 0;
+  for (const d of DATA) {
+    if (d.p < minP || (seg && d.segment !== seg) || (open && d.open_dec25 !== "likely")) continue;
+    n++;
+    const price = d.price_inr ? " at Rs " + Number(d.price_inr).toLocaleString("en-IN") : "";
+    L.circleMarker([d.lat, d.lon], {radius: 5 + d.p, color: "#222", weight: 1, fillColor: COLORS[d.p] || "#999", fillOpacity: .9})
+      .bindPopup(`<div class="pop"><h3>${esc(d.stop_id)} ${esc(d.name)}</h3>
+        <p>${esc(d.category)} | ${esc(d.side)} side | priority ${d.p} | open 25 Dec: ${esc(d.open_dec25)}</p>
+        <p><span class="k">Blocker:</span> ${esc(d.likely_blockers)}</p>
+        <p><span class="k">Fix:</span> ${esc(d.ai_fix)}</p>
+        <p><span class="k">Offer:</span> ${esc(d.offer)}${price}</p>
+        <p><span class="k">Outcome (estimate):</span> ${esc(d.expected_outcome)}</p>
+        <p><span class="k">Say:</span> <em>${esc(d.pitch_line_manglish)}</em></p>
+        <p>Confidence: ${esc(d.confidence)}</p>
+        <a href="${esc(d.google_maps)}" target="_blank" rel="noopener">Open in Google Maps</a></div>`, {maxWidth: 300})
+      .addTo(layer);
+  }
+  document.getElementById("count").textContent = n + " shown";
+}
+for (const id of ["fp", "fs", "fo"]) document.getElementById(id).addEventListener("change", draw);
+draw();
+</script>
+</body>
+</html>
