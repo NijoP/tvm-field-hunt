@@ -9,7 +9,7 @@
 | A003 | [Unni's Cafeteria](A003-unni-s-cafeteria/README.md) | cafe | 2 | baseline |
 | A004 | [Electro Electronics](A004-electro-electronics/README.md) | electronics repair | 3 | baseline |
 | A005 | [Sony World](A005-sony-world/README.md) | electronics showroom | 2 | baseline |
-| A006 | [Al Hassan / Al Laila Multi Cuisine Restaurant](A006-al-hassan-al-laila-multi-cuisine-restaurant/README.md) | restaurant | 4 | baseline |
+| A006 | [Al Hassan / Al Laila Multi Cuisine Restaurant](A006-al-hassan-al-laila-multi-cuisine-restaurant/README.md) | restaurant | 4 | deep |
 | A007 | [Raveendra Furniture](A007-raveendra-furniture/README.md) | furniture | 3 | baseline |
 | A008 | [Raymond](A008-raymond/README.md) | menswear (branded outlet) | 1 | baseline |
 | A009 | [QRS (Quilon Radio Service)](A009-qrs-quilon-radio-service/README.md) | home appliances | 3 | baseline |
@@ -19,16 +19,16 @@
 | A013 | [Prakashan's](A013-prakashan-s/README.md) | greengrocer | 2 | baseline |
 | A014 | [Woodland](A014-woodland/README.md) | shoes (branded outlet) | 1 | baseline |
 | A015 | [Tiger Gym Pattom](A015-tiger-gym-pattom/README.md) | gym | 3 | baseline |
-| A016 | [Season Two Ayurveda](A016-season-two-ayurveda/README.md) | ayurveda | 4 | baseline |
+| A016 | [Season Two Ayurveda](A016-season-two-ayurveda/README.md) | ayurveda | 4 | deep |
 | A017 | [Mom N' Baby](A017-mom-n-baby/README.md) | baby products | 3 | baseline |
 | A018 | [Josco Jewellers](A018-josco-jewellers/README.md) | jewellery (branded outlet) | 1 | baseline |
 | A019 | [Oxygen Digital](A019-oxygen-digital/README.md) | digital / mobile retail | 1 | baseline |
 | A020 | [MOCHI](A020-mochi/README.md) | shoes (branded outlet) | 1 | baseline |
-| A021 | [Pattom Royal Hotel](A021-pattom-royal-hotel/README.md) | hotel | 4 | baseline |
+| A021 | [Pattom Royal Hotel](A021-pattom-royal-hotel/README.md) | hotel | 4 | deep |
 | A022 | [Marvel Sports And Music](A022-marvel-sports-and-music/README.md) | sports and music shop | 3 | baseline |
 | A023 | [TrueSelf Aesthetic Makeovers](A023-trueself-aesthetic-makeovers/README.md) | aesthetic clinic | 3 | baseline |
 | A024 | [Bemax Academy](A024-bemax-academy/README.md) | coaching | 1 | baseline |
-| A025 | [MASTROFONE PATTOM](A025-mastrofone-pattom/README.md) | mobile | 4 | baseline |
+| A025 | [MASTROFONE PATTOM](A025-mastrofone-pattom/README.md) | mobile | 4 | deep |
 | A026 | [Ramraj Cotton](A026-ramraj-cotton/README.md) | clothing (branded outlet) | 1 | baseline |
 | A027 | [Pattom Cafe](A027-pattom-cafe/README.md) | cafe | 2 | baseline |
 | A028 | [Ideal Bakers](A028-ideal-bakers/README.md) | bakery | 3 | baseline |
@@ -36,7 +36,7 @@
 | A030 | [SUT Hospital](A030-sut-hospital/README.md) | hospital | 1 | baseline |
 | A031 | [Koshys Electricals and Koshys Paints](A031-koshys-electricals-and-koshys-paints/README.md) | electricals and paints | 3 | baseline |
 | A032 | [Yamaha showroom](A032-yamaha-showroom/README.md) | two-wheeler dealer | 3 | baseline |
-| A033 | [Aashirwaad Dental Center](A033-aashirwaad-dental-center/README.md) | dental | 4 | baseline |
+| A033 | [Aashirwaad Dental Center](A033-aashirwaad-dental-center/README.md) | dental | 4 | deep |
 | A034 | [Aruvi Tourist Home](A034-aruvi-tourist-home/README.md) | hotel | 3 | baseline |
 | A035 | [Baskin-Robbins](A035-baskin-robbins/README.md) | ice cream (franchise) | 1 | baseline |
 | A036 | [Team Fresh](A036-team-fresh/README.md) | bakery | 3 | baseline |
@@ -51,7 +51,7 @@
 | A045 | [Ambiance](A045-ambiance/README.md) | clothing | 3 | baseline |
 | A046 | [Nilgiri's](A046-nilgiri-s/README.md) | supermarket (branded outlet) | 1 | baseline |
 | A047 | [Indroyal](A047-indroyal/README.md) | furniture | 2 | baseline |
-| A048 | [Ariya Jyothi Vegetarian Restaurant](A048-ariya-jyothi-vegetarian-restaurant/README.md) | restaurant | 4 | baseline |
+| A048 | [Ariya Jyothi Vegetarian Restaurant](A048-ariya-jyothi-vegetarian-restaurant/README.md) | restaurant | 4 | deep |
 | A049 | [Chellam Umbrella Mart](A049-chellam-umbrella-mart/README.md) | umbrella / mattress retail | 4 | baseline |
 | A050 | [Mobile shop (name not recorded)](A050-mobile-shop-name-not-recorded/README.md) | mobile | 2 | baseline |
 | A051 | [Garam masala](A051-garam-masala/README.md) | restaurant | 2 | baseline |
@@ -60,7 +60,7 @@
 | A054 | [Gloria Systems](A054-gloria-systems/README.md) | computer sales/service | 2 | baseline |
 | A055 | [Burger lounge](A055-burger-lounge/README.md) | cafe | 2 | baseline |
 | A056 | [Square one beauty parlour](A056-square-one-beauty-parlour/README.md) | beauty parlour | 3 | baseline |
-| A057 | [Square One Homemade Treats](A057-square-one-homemade-treats/README.md) | bakery | 4 | baseline |
+| A057 | [Square One Homemade Treats](A057-square-one-homemade-treats/README.md) | bakery | 4 | deep |
 | A058 | [Hotel Swagath](A058-hotel-swagath/README.md) | restaurant | 3 | baseline |
 | A059 | [Chand Academy](A059-chand-academy/README.md) | coaching | 1 | baseline |
 | A060 | [Chicking](A060-chicking/README.md) | fast food (franchise) | 1 | baseline |
@@ -71,15 +71,15 @@
 | A065 | [Titan Eye+](A065-titan-eye/README.md) | optician (branded outlet) | 1 | baseline |
 | A066 | [Kashuvandi, SR Cashews](A066-kashuvandi-sr-cashews/README.md) | cashew / dry fruit shop | 3 | baseline |
 | A067 | [Jockey](A067-jockey/README.md) | clothing (branded outlet) | 1 | baseline |
-| A068 | [Cofi Club](A068-cofi-club/README.md) | cafe | 5 | baseline |
+| A068 | [Cofi Club](A068-cofi-club/README.md) | cafe | 5 | deep |
 | A069 | [MRA Bakery (Pattom)](A069-mra-bakery-pattom/README.md) | bakery | 2 | baseline |
 | A070 | [FONE 4 Mobiles](A070-fone-4-mobiles/README.md) | mobile | 3 | baseline |
 | A071 | [Medical store (name not recorded)](A071-medical-store-name-not-recorded/README.md) | pharmacy / medical supplies | 2 | baseline |
 | A072 | [PAN card office](A072-pan-card-office/README.md) | document service | 1 | baseline |
-| A073 | [Meduza Hair Salon](A073-meduza-hair-salon/README.md) | salon | 5 | baseline |
-| A074 | [Sri Ananthapuri Vegetarian Restaurant](A074-sri-ananthapuri-vegetarian-restaurant/README.md) | restaurant | 4 | baseline |
+| A073 | [Meduza Hair Salon](A073-meduza-hair-salon/README.md) | salon | 5 | deep |
+| A074 | [Sri Ananthapuri Vegetarian Restaurant](A074-sri-ananthapuri-vegetarian-restaurant/README.md) | restaurant | 4 | deep |
 | A075 | [Excel lending library](A075-excel-lending-library/README.md) | lending library | 2 | baseline |
-| A076 | [Hotel Chinnus](A076-hotel-chinnus/README.md) | restaurant | 4 | baseline |
+| A076 | [Hotel Chinnus](A076-hotel-chinnus/README.md) | restaurant | 4 | deep |
 | B004 | [Samsung store (operated by DP Tech)](B004-samsung-store-operated-by-dp-tech/README.md) | mobile store | 2 | baseline |
 | B005 | [Chaithanya Eye Hospital](B005-chaithanya-eye-hospital/README.md) | hospital | 2 | baseline |
 | B006 | [Mentor IELTS](B006-mentor-ielts/README.md) | coaching centre | 2 | baseline |
@@ -93,8 +93,8 @@
 | B014 | [Baskin-Robbins (Ulloor)](B014-baskin-robbins-ulloor/README.md) | eatery | 1 | baseline |
 | B015 | [Credence Hospital](B015-credence-hospital/README.md) | hospital | 2 | baseline |
 | B016 | [Ahalia Foundation Eye Hospital, Ulloor](B016-ahalia-foundation-eye-hospital-ulloor/README.md) | hospital | 1 | baseline |
-| B017 | [Power Gym](B017-power-gym/README.md) | gym | 4 | baseline |
-| B018 | [Gastopia](B018-gastopia/README.md) | bakery & cafe | 4 | baseline |
+| B017 | [Power Gym](B017-power-gym/README.md) | gym | 4 | deep |
+| B018 | [Gastopia](B018-gastopia/README.md) | bakery & cafe | 4 | deep |
 | B019 | [Xiaomi store](B019-xiaomi-store/README.md) | mobile store | 1 | baseline |
 | B020 | [Mayura Park](B020-mayura-park/README.md) | restaurant | 2 | baseline |
 | B021 | [Dr V.V. Radhakrishnan Clinic](B021-dr-v-v-radhakrishnan-clinic/README.md) | clinic | 2 | baseline |
@@ -121,11 +121,11 @@
 | B042 | [Suraji Medicals](B042-suraji-medicals/README.md) | pharmacy | 3 | baseline |
 | B043 | [Nex Gen Menswear](B043-nex-gen-menswear/README.md) | retail | 3 | baseline |
 | B044 | [Souhridham Tourist Home](B044-souhridham-tourist-home/README.md) | lodging | 3 | baseline |
-| B045 | [Dr. Gopinath's Diagnostic Services](B045-dr-gopinath-s-diagnostic-services/README.md) | diagnostic centre | 4 | baseline |
+| B045 | [Dr. Gopinath's Diagnostic Services](B045-dr-gopinath-s-diagnostic-services/README.md) | diagnostic centre | 4 | deep |
 | B046 | [Kunnil Margin Free Market](B046-kunnil-margin-free-market/README.md) | grocery | 3 | baseline |
 | B047 | [Kalpaka Tourist Home](B047-kalpaka-tourist-home/README.md) | lodging | 3 | baseline |
 | B048 | [OYO 2079 near Medical College](B048-oyo-2079-near-medical-college/README.md) | lodging | 3 | baseline |
-| B049 | [Azad Restaurant (Medical College)](B049-azad-restaurant-medical-college/README.md) | restaurant | 4 | baseline |
+| B049 | [Azad Restaurant (Medical College)](B049-azad-restaurant-medical-college/README.md) | restaurant | 4 | deep |
 | B050 | [Professional Book House](B050-professional-book-house/README.md) | retail | 2 | baseline |
 | B051 | [DDNMRC (nuclear medicine & PET-CT)](B051-ddnmrc-nuclear-medicine-pet-ct/README.md) | scan centre | 3 | baseline |
 | B052 | [Sun Surgical & Pharmaceuticals](B052-sun-surgical-pharmaceuticals/README.md) | surgical supplies | 3 | baseline |
@@ -133,7 +133,7 @@
 | B054 | [Advanced Clinical & Research Lab](B054-advanced-clinical-research-lab/README.md) | laboratory | 3 | baseline |
 | B055 | [Malabar Restaurant](B055-malabar-restaurant/README.md) | restaurant | 2 | baseline |
 | B056 | [Mayoora Medicals](B056-mayoora-medicals/README.md) | pharmacy | 3 | baseline |
-| B057 | [Hotel Safa Inn (OYO)](B057-hotel-safa-inn-oyo/README.md) | lodging | 4 | baseline |
+| B057 | [Hotel Safa Inn (OYO)](B057-hotel-safa-inn-oyo/README.md) | lodging | 4 | deep |
 | B058 | [Sri Gavuri Nivas](B058-sri-gavuri-nivas/README.md) | restaurant | 3 | baseline |
 | B059 | [Manna Restaurant](B059-manna-restaurant/README.md) | restaurant | 2 | baseline |
 | B060 | [Bhaskara Medicals](B060-bhaskara-medicals/README.md) | pharmacy | 3 | baseline |
@@ -142,19 +142,19 @@
 | B063 | [Newton Computer Centre](B063-newton-computer-centre/README.md) | retail | 2 | baseline |
 | B064 | [Essar Bakery](B064-essar-bakery/README.md) | bakery | 3 | baseline |
 | B065 | [Aaryas Vegetarian Hotel](B065-aaryas-vegetarian-hotel/README.md) | restaurant | 2 | baseline |
-| B066 | [Guardian Health Care](B066-guardian-health-care/README.md) | home nursing & equipment rental | 5 | baseline |
+| B066 | [Guardian Health Care](B066-guardian-health-care/README.md) | home nursing & equipment rental | 5 | deep |
 | B067 | [Juice Empire](B067-juice-empire/README.md) | eatery | 1 | baseline |
 | B068 | [Margin Free Market (Medical College)](B068-margin-free-market-medical-college/README.md) | grocery | 2 | baseline |
 | B069 | [Pantry](B069-pantry/README.md) | restaurant | 2 | baseline |
 | B070 | [Ananda Surgicals](B070-ananda-surgicals/README.md) | surgical supplies | 2 | baseline |
 | B071 | [Ruby Arena](B071-ruby-arena/README.md) | restaurant | 2 | baseline |
 | B072 | [Thamarassery Churam](B072-thamarassery-churam/README.md) | restaurant | 3 | baseline |
-| B073 | [Travancore Scans Pvt Ltd](B073-travancore-scans-pvt-ltd/README.md) | scan centre & lab | 4 | baseline |
+| B073 | [Travancore Scans Pvt Ltd](B073-travancore-scans-pvt-ltd/README.md) | scan centre & lab | 4 | deep |
 | B074 | [Jayaram Bakery](B074-jayaram-bakery/README.md) | bakery | 3 | baseline |
 | B075 | [Kailas Dental Aesthetic & Implant Centre](B075-kailas-dental-aesthetic-implant-centre/README.md) | dental clinic | 3 | baseline |
 | B076 | [Dr. Vikraman (clinic)](B076-dr-vikraman-clinic/README.md) | clinic | 2 | baseline |
-| B077 | [Devi Scans Pvt Ltd (Kumarapuram)](B077-devi-scans-pvt-ltd-kumarapuram/README.md) | scan centre & lab | 4 | baseline |
-| B078 | [Dr. Ramachandran's Diagnostic Services](B078-dr-ramachandran-s-diagnostic-services/README.md) | diagnostic centre | 4 | baseline |
+| B077 | [Devi Scans Pvt Ltd (Kumarapuram)](B077-devi-scans-pvt-ltd-kumarapuram/README.md) | scan centre & lab | 4 | deep |
+| B078 | [Dr. Ramachandran's Diagnostic Services](B078-dr-ramachandran-s-diagnostic-services/README.md) | diagnostic centre | 4 | deep |
 | B079 | [Dr Lal PathLabs collection centre (Kumarapuram Road)](B079-dr-lal-pathlabs-collection-centre-kumarapuram-road/README.md) | lab franchise | 2 | baseline |
 | B080 | [Treebo Trend Adrak](B080-treebo-trend-adrak/README.md) | lodging | 2 | baseline |
 | B081 | [Akshaya e-Centre (Kumarapuram)](B081-akshaya-e-centre-kumarapuram/README.md) | e-service centre | 2 | baseline |
@@ -175,7 +175,7 @@
 | B096 | [AJ Hall](B096-aj-hall/README.md) | event hall | 3 | baseline |
 | C002 | [Centre for Traditional Arts](C002-centre-for-traditional-arts/README.md) | training | 2 | baseline |
 | C003 | [Robust Garden Restaurant](C003-robust-garden-restaurant/README.md) | restaurant | 3 | baseline |
-| C004 | [Atelier by Ambrosia](C004-atelier-by-ambrosia/README.md) | restaurant | 4 | baseline |
+| C004 | [Atelier by Ambrosia](C004-atelier-by-ambrosia/README.md) | restaurant | 4 | deep |
 | C005 | [hp world](C005-hp-world/README.md) | tech | 2 | baseline |
 | C006 | [Star Computers](C006-star-computers/README.md) | tech | 3 | baseline |
 | C007 | [Tulips Beauty Parlour](C007-tulips-beauty-parlour/README.md) | salon | 3 | baseline |
@@ -194,7 +194,7 @@
 | C021 | [St Joseph's Fish And Poultry](C021-st-joseph-s-fish-and-poultry/README.md) | fresh | 2 | baseline |
 | C022 | [Aachis Restaurant](C022-aachis-restaurant/README.md) | restaurant | 3 | baseline |
 | C023 | [Kerala Chicken And Nadan Restaurant](C023-kerala-chicken-and-nadan-restaurant/README.md) | restaurant | 3 | baseline |
-| C024 | [Bark'ode Pet Hypermarket & Grooming Studio](C024-bark-ode-pet-hypermarket-grooming-studio/README.md) | pet | 5 | baseline |
+| C024 | [Bark'ode Pet Hypermarket & Grooming Studio](C024-bark-ode-pet-hypermarket-grooming-studio/README.md) | pet | 5 | deep |
 | C025 | [Thakazhi peedika](C025-thakazhi-peedika/README.md) | restaurant | 3 | baseline |
 | C026 | [Paranoia Systems International Pvt. Ltd. (PSI Pvt. Ltd.)](C026-paranoia-systems-international-pvt-ltd-psi-pvt-ltd/README.md) | office | 1 | baseline |
 | C027 | [Golden Fork Fast Food And Take Away](C027-golden-fork-fast-food-and-take-away/README.md) | restaurant | 3 | baseline |
@@ -207,18 +207,18 @@
 | C034 | [Kadalas](C034-kadalas/README.md) | cafe | 3 | baseline |
 | C035 | [Golden thread](C035-golden-thread/README.md) | boutique | 3 | baseline |
 | C036 | [Little Feet](C036-little-feet/README.md) | training | 1 | baseline |
-| C037 | [Pets club](C037-pets-club/README.md) | pet | 4 | baseline |
+| C037 | [Pets club](C037-pets-club/README.md) | pet | 4 | deep |
 | C038 | [Chai khana](C038-chai-khana/README.md) | smallfood | 2 | baseline |
-| C039 | [Paisley Designer Boutique](C039-paisley-designer-boutique/README.md) | boutique | 4 | baseline |
+| C039 | [Paisley Designer Boutique](C039-paisley-designer-boutique/README.md) | boutique | 4 | deep |
 | C040 | [Geojit Private Wealth](C040-geojit-private-wealth/README.md) | office | 1 | baseline |
 | C041 | [Toddlers English Clinic](C041-toddlers-english-clinic/README.md) | training | 1 | baseline |
 | C042 | [Sylcon](C042-sylcon/README.md) | retail | 2 | baseline |
 | C043 | [Nikunjam Constructions Pvt Ltd](C043-nikunjam-constructions-pvt-ltd/README.md) | builder | 3 | baseline |
 | C044 | [Fortune IAS Academy](C044-fortune-ias-academy/README.md) | training | 2 | baseline |
 | C045 | [Peni](C045-peni/README.md) | cafe | 2 | baseline |
-| C046 | [Therefore I'm (Skin, Hair & Body Clinic)](C046-therefore-i-m-skin-hair-body-clinic/README.md) | clinic | 4 | baseline |
+| C046 | [Therefore I'm (Skin, Hair & Body Clinic)](C046-therefore-i-m-skin-hair-body-clinic/README.md) | clinic | 4 | deep |
 | C047 | [WelloKidz](C047-wellokidz/README.md) | retail | 3 | baseline |
-| C048 | [Phoenix B Fit](C048-phoenix-b-fit/README.md) | gym | 4 | baseline |
+| C048 | [Phoenix B Fit](C048-phoenix-b-fit/README.md) | gym | 4 | deep |
 | C049 | [Old's Cool Bistro](C049-old-s-cool-bistro/README.md) | cafe | 3 | baseline |
 | C050 | [fruit bae](C050-fruit-bae/README.md) | cafe | 3 | baseline |
 | C051 | [Thiruvonam Grocery Store](C051-thiruvonam-grocery-store/README.md) | retail | 3 | baseline |
@@ -251,7 +251,7 @@
 | C078 | [Vellarikkapattanam](C078-vellarikkapattanam/README.md) | retail | 3 | baseline |
 | C079 | [Surya Medicals](C079-surya-medicals/README.md) | pharmacy | 3 | baseline |
 | C080 | [Vasantha Bhavan](C080-vasantha-bhavan/README.md) | restaurant | 2 | baseline |
-| C081 | [Estheva Salon and Spa](C081-estheva-salon-and-spa/README.md) | salon | 5 | baseline |
+| C081 | [Estheva Salon and Spa](C081-estheva-salon-and-spa/README.md) | salon | 5 | deep |
 | C082 | [Arabian palace](C082-arabian-palace/README.md) | restaurant | 3 | baseline |
 | C083 | [Hybrid Combat fitness](C083-hybrid-combat-fitness/README.md) | gym | 3 | baseline |
 | C084 | [Zammil Rahumaniya Biriyani](C084-zammil-rahumaniya-biriyani/README.md) | restaurant | 3 | baseline |
@@ -275,7 +275,7 @@
 | C102 | [Fab Cafe](C102-fab-cafe/README.md) | cafe | 3 | baseline |
 | C103 | [Bittu Abraham & Associates, Chartered Accountants](C103-bittu-abraham-associates-chartered-accountants/README.md) | office | 2 | baseline |
 | C104 | [Sun Homes (Sun Projects India Pvt Ltd)](C104-sun-homes-sun-projects-india-pvt-ltd/README.md) | builder | 3 | baseline |
-| C105 | [Royal Gloriann Beauty Spa](C105-royal-gloriann-beauty-spa/README.md) | salon | 4 | baseline |
+| C105 | [Royal Gloriann Beauty Spa](C105-royal-gloriann-beauty-spa/README.md) | salon | 4 | deep |
 | C106 | [Supreme Gourmet](C106-supreme-gourmet/README.md) | bakery | 2 | baseline |
 | C107 | [Hercules Maruti - Maruti Suzuki](C107-hercules-maruti-maruti-suzuki/README.md) | auto (dealership) | 1 | baseline |
 | C108 | [Sahib Store](C108-sahib-store/README.md) | retail | 2 | baseline |
@@ -283,7 +283,7 @@
 | C110 | [Sale Genuine Leather Products](C110-sale-genuine-leather-products/README.md) | retail | 3 | baseline |
 | C111 | [Denz Motors (Yamaha)](C111-denz-motors-yamaha/README.md) | auto (dealership) | 2 | baseline |
 | C112 | [Sindoor Palace](C112-sindoor-palace/README.md) | restaurant | 3 | baseline |
-| C113 | [Natesh Bakers & Restaurant, Kowdiar](C113-natesh-bakers-restaurant-kowdiar/README.md) | bakery | 4 | baseline |
+| C113 | [Natesh Bakers & Restaurant, Kowdiar](C113-natesh-bakers-restaurant-kowdiar/README.md) | bakery | 4 | deep |
 | C114 | [United Tyres](C114-united-tyres/README.md) | auto | 3 | baseline |
 | C115 | [Global Dental Solutions](C115-global-dental-solutions/README.md) | dental clinic | 3 | baseline |
 | C116 | [Paul's Creamery](C116-paul-s-creamery/README.md) | cafe | 3 | baseline |
@@ -292,7 +292,7 @@
 | C119 | [Rings by Annie](C119-rings-by-annie/README.md) | restaurant | 3 | baseline |
 | C120 | [Cream 'n' Kulfi](C120-cream-n-kulfi/README.md) | cafe | 3 | baseline |
 | C121 | [Barzaan Restaurant](C121-barzaan-restaurant/README.md) | restaurant | 3 | baseline |
-| C122 | [Avenue Kowdiar (Saras homestay)](C122-avenue-kowdiar-saras-homestay/README.md) | homestay | 4 | baseline |
+| C122 | [Avenue Kowdiar (Saras homestay)](C122-avenue-kowdiar-saras-homestay/README.md) | homestay | 4 | deep |
 | C123 | [Exide battery dealer](C123-exide-battery-dealer/README.md) | auto | 2 | baseline |
 | C124 | [Vijayan's Thattukada](C124-vijayan-s-thattukada/README.md) | restaurant | 2 | baseline |
 | C125 | [Pittappillil Agencies Digi Park](C125-pittappillil-agencies-digi-park/README.md) | tech | 1 | baseline |
@@ -316,10 +316,10 @@
 | C144 | [Oasis Ice Cream Parlour](C144-oasis-ice-cream-parlour/README.md) | cafe | 3 | baseline |
 | C145 | [Alibaba and 41 dishes](C145-alibaba-and-41-dishes/README.md) | restaurant | 3 | baseline |
 | C146 | [Chicking](C146-chicking/README.md) | restaurant (franchise) | 2 | baseline |
-| C147 | [Q-Fit Fitness Centre](C147-q-fit-fitness-centre/README.md) | gym | 4 | baseline |
-| C148 | [Dr. Kashi's Super Speciality Dental Centre](C148-dr-kashi-s-super-speciality-dental-centre/README.md) | dental clinic | 4 | baseline |
+| C147 | [Q-Fit Fitness Centre](C147-q-fit-fitness-centre/README.md) | gym | 4 | deep |
+| C148 | [Dr. Kashi's Super Speciality Dental Centre](C148-dr-kashi-s-super-speciality-dental-centre/README.md) | dental clinic | 4 | deep |
 | C149 | [CDNS Technology (Apple reseller)](C149-cdns-technology-apple-reseller/README.md) | tech | 2 | baseline |
-| C150 | [Vedhika Fashion Studio](C150-vedhika-fashion-studio/README.md) | boutique | 5 | baseline |
+| C150 | [Vedhika Fashion Studio](C150-vedhika-fashion-studio/README.md) | boutique | 5 | deep |
 | C151 | [Uptown Burgery](C151-uptown-burgery/README.md) | cafe | 3 | baseline |
 | C152 | [Green Trends Sasthamangalam](C152-green-trends-sasthamangalam/README.md) | salon (franchise) | 2 | baseline |
 | C153 | [Aham Designer Boutique](C153-aham-designer-boutique/README.md) | boutique | 3 | baseline |
@@ -338,12 +338,12 @@
 | C166 | [Bismillah Meat Shop](C166-bismillah-meat-shop/README.md) | fresh | 2 | baseline |
 | C167 | [Style Check, Sasthamangalam](C167-style-check-sasthamangalam/README.md) | boutique | 3 | baseline |
 | D001 | [Pooppens Currys](D001-pooppens-currys/README.md) | Restaurant | 3 | baseline |
-| D002 | [Nilambur Teak Wood Furniture](D002-nilambur-teak-wood-furniture/README.md) | Furniture | 4 | baseline |
+| D002 | [Nilambur Teak Wood Furniture](D002-nilambur-teak-wood-furniture/README.md) | Furniture | 4 | deep |
 | D003 | [Taj Hotel (restaurant, Palayam)](D003-taj-hotel-restaurant-palayam/README.md) | Restaurant | 3 | baseline |
 | D004 | [Haji Ali Fresh Fruit Juices](D004-haji-ali-fresh-fruit-juices/README.md) | Small eatery / juice / tea | 2 | baseline |
 | D005 | [Sevana Medicines](D005-sevana-medicines/README.md) | Pharmacy | 4 | baseline |
-| D006 | [Hotel Aruna](D006-hotel-aruna/README.md) | Restaurant | 4 | baseline |
-| D007 | [Quilon Mobiles](D007-quilon-mobiles/README.md) | Mobile / phone repair | 5 | baseline |
+| D006 | [Hotel Aruna](D006-hotel-aruna/README.md) | Restaurant | 4 | deep |
+| D007 | [Quilon Mobiles](D007-quilon-mobiles/README.md) | Mobile / phone repair | 5 | deep |
 | D008 | [Fortune Tours (Trivandrum office)](D008-fortune-tours-trivandrum-office/README.md) | Travel agency | 2 | baseline |
 | D009 | [My Yathra (Trivandrum)](D009-my-yathra-trivandrum/README.md) | Travel agency | 2 | baseline |
 | D010 | [Smart Communications (Motorola service centre)](D010-smart-communications-motorola-service-centre/README.md) | Mobile / phone repair | 3 | baseline |
@@ -351,23 +351,23 @@
 | D012 | [S & V Meat Shop](D012-s-v-meat-shop/README.md) | Grocery / food retail | 3 | baseline |
 | D013 | [Idukki Spices](D013-idukki-spices/README.md) | Grocery / food retail | 3 | baseline |
 | D014 | [Slice of Spice](D014-slice-of-spice/README.md) | Restaurant | 3 | baseline |
-| D015 | [Salkkaram Idavazhi](D015-salkkaram-idavazhi/README.md) | Restaurant | 4 | baseline |
+| D015 | [Salkkaram Idavazhi](D015-salkkaram-idavazhi/README.md) | Restaurant | 4 | deep |
 | D016 | [Marikar Honda](D016-marikar-honda/README.md) | Vehicle dealer | 2 | baseline |
 | D017 | [jewel hut](D017-jewel-hut/README.md) | Jewellery | 3 | baseline |
-| D018 | [statue medical stores](D018-statue-medical-stores/README.md) | Pharmacy | 4 | baseline |
+| D018 | [statue medical stores](D018-statue-medical-stores/README.md) | Pharmacy | 4 | deep |
 | D019 | [Kerala house Restaurant](D019-kerala-house-restaurant/README.md) | Restaurant | 3 | baseline |
 | D020 | [DC Books](D020-dc-books/README.md) | Bookshop | 1 | baseline |
 | D021 | [Marikar Motors](D021-marikar-motors/README.md) | Vehicle dealer | 2 | baseline |
 | D022 | [Eduworld International](D022-eduworld-international/README.md) | Study abroad | 2 | baseline |
-| D023 | [iRepairLab](D023-irepairlab/README.md) | Mobile / phone repair | 4 | baseline |
-| D024 | [Mobile N More](D024-mobile-n-more/README.md) | Mobile / phone repair | 4 | baseline |
+| D023 | [iRepairLab](D023-irepairlab/README.md) | Mobile / phone repair | 4 | deep |
+| D024 | [Mobile N More](D024-mobile-n-more/README.md) | Mobile / phone repair | 4 | deep |
 | D025 | [Seshan's Academy](D025-seshan-s-academy/README.md) | Coaching / training | 1 | baseline |
 | D026 | [Sreedhar Ayurvedic](D026-sreedhar-ayurvedic/README.md) | Clinic / diagnostics | 3 | baseline |
 | D027 | [Sastha](D027-sastha/README.md) | Stationery / supplies | 3 | baseline |
 | D028 | [Sree Arul Jyoth](D028-sree-arul-jyoth/README.md) | Restaurant | 3 | baseline |
 | D029 | [Annamayam](D029-annamayam/README.md) | Restaurant | 3 | baseline |
 | D030 | [Swagath](D030-swagath/README.md) | Restaurant | 3 | baseline |
-| D031 | [Chirag Inn](D031-chirag-inn/README.md) | Hotel / lodge | 4 | baseline |
+| D031 | [Chirag Inn](D031-chirag-inn/README.md) | Hotel / lodge | 4 | deep |
 | D032 | [The Residency Tower](D032-the-residency-tower/README.md) | Hotel / lodge | 1 | baseline |
 | D033 | [Hotel Pankaj](D033-hotel-pankaj/README.md) | Hotel / lodge | 5 | baseline |
 | D034 | [Academic Book house](D034-academic-book-house/README.md) | Bookshop | 3 | baseline |
@@ -375,13 +375,13 @@
 | D036 | [Santha Paint House](D036-santha-paint-house/README.md) | Paint retail | 3 | baseline |
 | D037 | [Lens & Frames Opticians](D037-lens-frames-opticians/README.md) | Optician | 3 | baseline |
 | D038 | [SPS Office Equipments](D038-sps-office-equipments/README.md) | Stationery / supplies | 3 | baseline |
-| D039 | [Pulimoodu Textiles](D039-pulimoodu-textiles/README.md) | Textile / clothing | 4 | baseline |
-| D040 | [Ray World](D040-ray-world/README.md) | Textile / clothing | 4 | baseline |
+| D039 | [Pulimoodu Textiles](D039-pulimoodu-textiles/README.md) | Textile / clothing | 4 | deep |
+| D040 | [Ray World](D040-ray-world/README.md) | Textile / clothing | 4 | deep |
 | D041 | [ASS Mani & Company](D041-ass-mani-company/README.md) | Jewellery | 3 | baseline |
 | D042 | [Bhaskar Books](D042-bhaskar-books/README.md) | Bookshop | 3 | baseline |
-| D043 | [Selection Opticals](D043-selection-opticals/README.md) | Optician | 4 | baseline |
+| D043 | [Selection Opticals](D043-selection-opticals/README.md) | Optician | 4 | deep |
 | D044 | [Regal Jewellers](D044-regal-jewellers/README.md) | Jewellery | 1 | baseline |
-| D045 | [City Saloon](D045-city-saloon/README.md) | Salon / barber | 4 | baseline |
+| D045 | [City Saloon](D045-city-saloon/README.md) | Salon / barber | 4 | deep |
 | D046 | [Sanker's Coffee & Tea](D046-sanker-s-coffee-tea/README.md) | Small eatery / juice / tea | 2 | baseline |
 | D047 | [Raymond (franchise shop)](D047-raymond-franchise-shop/README.md) | Textile / clothing | 2 | baseline |
 | D048 | [Nilgiri's](D048-nilgiri-s/README.md) | Grocery / food retail | 2 | baseline |
@@ -389,12 +389,12 @@
 | D050 | [Track Academy](D050-track-academy/README.md) | Coaching / training | 1 | baseline |
 | D051 | [Sunny Jacob Jewellery](D051-sunny-jacob-jewellery/README.md) | Jewellery | 2 | baseline |
 | D052 | [Kukies Holiday Inn](D052-kukies-holiday-inn/README.md) | Hotel / lodge | 3 | baseline |
-| D053 | [Electronics supermarket](D053-electronics-supermarket/README.md) | Computer / electronics | 4 | baseline |
+| D053 | [Electronics supermarket](D053-electronics-supermarket/README.md) | Computer / electronics | 4 | deep |
 | D054 | [Hotel Krishna](D054-hotel-krishna/README.md) | Restaurant | 3 | baseline |
 | D055 | [Premier Office Equipment Co](D055-premier-office-equipment-co/README.md) | Stationery / supplies | 3 | baseline |
 | D056 | [desi cuppa](D056-desi-cuppa/README.md) | Small eatery / juice / tea | 3 | baseline |
-| D057 | [Delta Bakers And Fresh Juice](D057-delta-bakers-and-fresh-juice/README.md) | Bakery / cafe | 4 | baseline |
-| D058 | [Prabhus Books](D058-prabhus-books/README.md) | Bookshop | 4 | baseline |
+| D057 | [Delta Bakers And Fresh Juice](D057-delta-bakers-and-fresh-juice/README.md) | Bakery / cafe | 4 | deep |
+| D058 | [Prabhus Books](D058-prabhus-books/README.md) | Bookshop | 4 | deep |
 | D059 | [Bhima Jewellery](D059-bhima-jewellery/README.md) | Jewellery | 2 | baseline |
 | D060 | [Delight Enterprises](D060-delight-enterprises/README.md) | Textile / clothing | 3 | baseline |
 | D061 | [Jayalakshmi Silks](D061-jayalakshmi-silks/README.md) | Textile / clothing | 1 | baseline |
@@ -412,7 +412,7 @@
 | D073 | [Mammamia](D073-mammamia/README.md) | Restaurant | 3 | baseline |
 | D074 | [Sreekumar Theatre](D074-sreekumar-theatre/README.md) | Bar / entertainment | 1 | baseline |
 | D075 | [Sree Vishakh Theatre](D075-sree-vishakh-theatre/README.md) | Bar / entertainment | 1 | baseline |
-| D076 | [Hotel Aryaas / Aryaas Park](D076-hotel-aryaas-aryaas-park/README.md) | Restaurant | 4 | baseline |
+| D076 | [Hotel Aryaas / Aryaas Park](D076-hotel-aryaas-aryaas-park/README.md) | Restaurant | 4 | deep |
 | D077 | [Kodiyil Tourist Home](D077-kodiyil-tourist-home/README.md) | Hotel / lodge | 3 | baseline |
 | D078 | [Central Cafe Restaurant](D078-central-cafe-restaurant/README.md) | Small eatery / juice / tea | 2 | baseline |
 | D079 | [Railrolls (KSRTC edition)](D079-railrolls-ksrtc-edition/README.md) | Small eatery / juice / tea | 2 | baseline |
@@ -421,36 +421,36 @@
 | D082 | [Awesome Men's and ladies corner](D082-awesome-men-s-and-ladies-corner/README.md) | Textile / clothing | 2 | baseline |
 | D083 | [Central Saloon Barbershop](D083-central-saloon-barbershop/README.md) | Salon / barber | 3 | baseline |
 | D084 | [Malabar Podi Chaya](D084-malabar-podi-chaya/README.md) | Small eatery / juice / tea | 2 | baseline |
-| D085 | [SR Cashews](D085-sr-cashews/README.md) | Grocery / food retail | 4 | baseline |
-| D086 | [Ariya Nivaas (Ariya Nivas)](D086-ariya-nivaas-ariya-nivas/README.md) | Restaurant | 5 | baseline |
-| D087 | [Aristo Travels](D087-aristo-travels/README.md) | Travel agency | 4 | baseline |
+| D085 | [SR Cashews](D085-sr-cashews/README.md) | Grocery / food retail | 4 | deep |
+| D086 | [Ariya Nivaas (Ariya Nivas)](D086-ariya-nivaas-ariya-nivas/README.md) | Restaurant | 5 | deep |
+| D087 | [Aristo Travels](D087-aristo-travels/README.md) | Travel agency | 4 | deep |
 | D088 | [Aristo (hotel)](D088-aristo-hotel/README.md) | Hotel / lodge | 3 | baseline |
-| D089 | [Sharma's Punjabi Dhaba](D089-sharma-s-punjabi-dhaba/README.md) | Restaurant | 4 | baseline |
-| D090 | [Shahi Durbar Family Restaurant](D090-shahi-durbar-family-restaurant/README.md) | Restaurant | 4 | baseline |
+| D089 | [Sharma's Punjabi Dhaba](D089-sharma-s-punjabi-dhaba/README.md) | Restaurant | 4 | deep |
+| D090 | [Shahi Durbar Family Restaurant](D090-shahi-durbar-family-restaurant/README.md) | Restaurant | 4 | deep |
 | D091 | [PK Residency](D091-pk-residency/README.md) | Hotel / lodge | 3 | baseline |
 | D092 | [Malabar Kitchen](D092-malabar-kitchen/README.md) | Restaurant | 3 | baseline |
 | D093 | [Punjabi Dhaba](D093-punjabi-dhaba/README.md) | Restaurant | 3 | baseline |
 | D094 | [Sree Lekshmi Narayana Bhavan](D094-sree-lekshmi-narayana-bhavan/README.md) | Restaurant | 3 | baseline |
 | D095 | [Agastya](D095-agastya/README.md) | Restaurant | 3 | baseline |
-| D096 | [Safire Residency](D096-safire-residency/README.md) | Hotel / lodge | 4 | baseline |
+| D096 | [Safire Residency](D096-safire-residency/README.md) | Hotel / lodge | 4 | deep |
 | D097 | [Banana Leaf Restaurant](D097-banana-leaf-restaurant/README.md) | Restaurant | 4 | baseline |
 | D098 | [Hotel Teekay Palace (listed as Collection O)](D098-hotel-teekay-palace-listed-as-collection-o/README.md) | Hotel / lodge | 3 | baseline |
 | D099 | [Hotel Horizon](D099-hotel-horizon/README.md) | Hotel / lodge | 2 | baseline |
-| D100 | [Goodland Residency](D100-goodland-residency/README.md) | Hotel / lodge | 4 | baseline |
-| D101 | [Rajaram Tourist Home](D101-rajaram-tourist-home/README.md) | Hotel / lodge | 4 | baseline |
+| D100 | [Goodland Residency](D100-goodland-residency/README.md) | Hotel / lodge | 4 | deep |
+| D101 | [Rajaram Tourist Home](D101-rajaram-tourist-home/README.md) | Hotel / lodge | 4 | deep |
 | D102 | [The Central Residency](D102-the-central-residency/README.md) | Hotel / lodge | 2 | baseline |
 | D103 | [Hycinth by Sparsa](D103-hycinth-by-sparsa/README.md) | Hotel / lodge | 1 | baseline |
-| D104 | [Sanchi Bags](D104-sanchi-bags/README.md) | Bags / corporate gifting | 5 | baseline |
-| D105 | [FutureTech](D105-futuretech/README.md) | Computer / electronics | 4 | baseline |
+| D104 | [Sanchi Bags](D104-sanchi-bags/README.md) | Bags / corporate gifting | 5 | deep |
+| D105 | [FutureTech](D105-futuretech/README.md) | Computer / electronics | 4 | deep |
 | D106 | [SP Grand Days](D106-sp-grand-days/README.md) | Hotel / lodge | 2 | baseline |
 | D107 | [Karim's IAS](D107-karim-s-ias/README.md) | Coaching / training | 1 | baseline |
-| D108 | [Ajwa Restaurant (Panavila)](D108-ajwa-restaurant-panavila/README.md) | Restaurant | 4 | baseline |
+| D108 | [Ajwa Restaurant (Panavila)](D108-ajwa-restaurant-panavila/README.md) | Restaurant | 4 | deep |
 | D109 | [Enlite IAS](D109-enlite-ias/README.md) | Coaching / training | 2 | baseline |
 | D110 | [Health Care Diagnostic Centre](D110-health-care-diagnostic-centre/README.md) | Clinic / diagnostics | 3 | baseline |
-| D111 | [PC Land](D111-pc-land/README.md) | Computer / electronics | 4 | baseline |
-| D112 | [Ambrosia (Bakery Junction)](D112-ambrosia-bakery-junction/README.md) | Bakery / cafe | 4 | baseline |
+| D111 | [PC Land](D111-pc-land/README.md) | Computer / electronics | 4 | deep |
+| D112 | [Ambrosia (Bakery Junction)](D112-ambrosia-bakery-junction/README.md) | Bakery / cafe | 4 | deep |
 | D113 | [Pankanam](D113-pankanam/README.md) | Restaurant | 3 | baseline |
 | D114 | [Logtech](D114-logtech/README.md) | Computer / electronics | 4 | baseline |
 | D115 | [Mukkadans Beer and Wine](D115-mukkadans-beer-and-wine/README.md) | Bar / entertainment | 1 | baseline |
-| D116 | [Simi CD world](D116-simi-cd-world/README.md) | Mobile / phone repair | 4 | baseline |
+| D116 | [Simi CD world](D116-simi-cd-world/README.md) | Mobile / phone repair | 4 | deep |
 | D117 | [G-TEC Computer Education (Palayam)](D117-g-tec-computer-education-palayam/README.md) | Coaching / training | 2 | baseline |
