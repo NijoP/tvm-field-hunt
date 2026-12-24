@@ -6,7 +6,7 @@
   "functions": { "api/*.js": { "maxDuration": 60 } },
   "cleanUrls": false,
   "rewrites": [
-    { "source": "/((?!api/|decks/|data/|assets/).*)", "destination": "/index.html" }
+    { "source": "/((?!api/|decks/|brochure/|data/|assets/).*)", "destination": "/index.html" }
   ],
   "headers": [
     { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },

@@ -6,7 +6,7 @@ import { LogVisitProvider } from './LogVisit'
 import { SyncBadge } from './SyncBadge'
 import { Boundary, Sheet } from './ui'
 
-type Item = { to: string; label: string; icon: IconName }
+type Item = { to: string; label: string; icon: IconName; file?: boolean }
 const MAIN: Item[] = [
   { to: '/hunt', label: 'Hunt', icon: 'hunt' },
   { to: '/', label: 'Overview', icon: 'overview' },
@@ -19,6 +19,8 @@ const REST: Item[] = [
   { to: '/industries', label: 'Industries', icon: 'industry' },
   { to: '/present', label: 'Pitch decks', icon: 'deck' },
   { to: '/playbook', label: 'Playbook', icon: 'book' },
+  // A standalone page outside the app, so it is a plain link.
+  { to: '/brochure/index.html', label: 'My brochure', icon: 'person', file: true },
 ]
 
 function ThemeButton() {
@@ -35,6 +37,14 @@ function ThemeButton() {
 }
 
 function SideLink({ item, onClick }: { item: Item; onClick?: () => void }) {
+  if (item.file) {
+    return (
+      <a href={item.to} target="_blank" rel="noopener" onClick={onClick}
+        className="flex min-h-11 items-center gap-3 rounded-lg px-3 font-semibold hover:bg-tint">
+        <Icon name={item.icon} />{item.label}
+      </a>
+    )
+  }
   return (
     <NavLink to={item.to} end={item.to === '/'} onClick={onClick}
       className="flex min-h-11 items-center gap-3 rounded-lg px-3 font-semibold hover:bg-tint aria-[current=page]:bg-accent aria-[current=page]:text-on-accent">
@@ -49,7 +59,7 @@ export function Layout() {
   const navigate = useNavigate()
   const { pathname } = useLocation()
   const [more, setMore] = useState(false)
-  const inRest = REST.some((i) => pathname.startsWith(i.to))
+  const inRest = REST.some((i) => !i.file && pathname.startsWith(i.to))
 
   useEffect(() => setMore(false), [pathname])
   useEffect(() => {

@@ -71,6 +71,11 @@ if (existsSync(deckRoot)) {
     filter: (src) => !/^(content|template)([\\/]|$)/.test(relative(deckRoot, src)),
   })
 }
+// The founder brochure: one self-contained page.
+rmSync(join(pub, 'brochure'), { recursive: true, force: true })
+if (existsSync(join(repo, 'brochure', 'index.html'))) {
+  cpSync(join(repo, 'brochure', 'index.html'), join(pub, 'brochure', 'index.html'))
+}
 const deckBuilt = (slug) => {
   const file = join(pub, 'decks', slug, 'index.html')
   return existsSync(file) && statSync(file).size > 0

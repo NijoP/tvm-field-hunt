@@ -62,7 +62,7 @@ self.addEventListener('fetch', (event) => {
 
   if (url.pathname.startsWith('/data/')) {
     event.respondWith(networkFirst(event, DATA_CACHE, url.pathname, (r) => !isHtml(r)))
-  } else if (url.pathname.startsWith('/decks/')) {
+  } else if (url.pathname.startsWith('/decks/') || url.pathname.startsWith('/brochure/')) {
     // "/decks/x/" and "/decks/x/index.html?prep=1" are the same file.
     const key = url.pathname.endsWith('/') ? url.pathname + 'index.html' : url.pathname
     event.respondWith(networkFirst(event, DATA_CACHE, key, () => true))
