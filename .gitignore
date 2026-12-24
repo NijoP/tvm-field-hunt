@@ -11,3 +11,4 @@ dashboard/public/decks/
 # secrets and local test data
 .env*
 dashboard/.local/
+.vercel
