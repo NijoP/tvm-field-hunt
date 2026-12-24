@@ -1,3 +1,13 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# dashboard: dependencies and generated output
+dashboard/node_modules/
+dashboard/dist/
+dashboard/public/data/
+dashboard/public/decks/
+
+# secrets and local test data
+.env*
+dashboard/.local/
