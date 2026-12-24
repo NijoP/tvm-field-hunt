@@ -28,7 +28,7 @@ async function save(accepted) {
 
 module.exports = async function huntLog(req, res) {
   if (!isConfigured()) {
-    return send(res, 503, { error: 'Sign-in is not set up on the server: DASHBOARD_PIN and SESSION_SECRET are required.' })
+    return send(res, 503, { error: 'Sign-in is not set up on the server: SESSION_SECRET is required when DASHBOARD_PIN is set.' })
   }
   if (!hasSession(req)) return send(res, 401, { error: 'Sign in with the PIN first.' })
   try {

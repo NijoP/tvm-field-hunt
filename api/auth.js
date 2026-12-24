@@ -1,13 +1,14 @@
 'use strict'
 
 const { send, readJson } = require('./_lib/http')
-const { isConfigured, safeEqual, sessionCookie, clearedCookie, hasSession } = require('./_lib/session')
+const { isOpen, isConfigured, safeEqual, sessionCookie, clearedCookie, hasSession } = require('./_lib/session')
 
 const FAILURE_DELAY_MS = 400
 
 module.exports = async function auth(req, res) {
+  if (isOpen()) return send(res, 200, { authenticated: true, open: true })
   if (!isConfigured()) {
-    return send(res, 503, { error: 'Sign-in is not set up on the server: DASHBOARD_PIN and SESSION_SECRET are required.' })
+    return send(res, 503, { error: 'Sign-in is not set up on the server: SESSION_SECRET is required when DASHBOARD_PIN is set.' })
   }
   if (req.method === 'GET') return send(res, 200, { authenticated: hasSession(req) })
   if (req.method === 'DELETE') {

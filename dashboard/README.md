@@ -26,7 +26,7 @@ The Vercel project root is the repository root. `vercel.json` builds this folder
 
 | Variable | Needed | What it is |
 |---|---|---|
-| `DASHBOARD_PIN` | yes | The PIN for the hunt log. Use at least 8 digits: wrong guesses are slowed down, not locked out. Changing it signs every device out. |
+| `DASHBOARD_PIN` | no | The PIN for the hunt log. Leave it unset to open the log with no sign-in (only do this locally: on a public URL anyone could then read and change your notes). Use at least 8 digits: wrong guesses are slowed down, not locked out. Changing it signs every device out. |
 | `SESSION_SECRET` | yes | A long random string that signs the session cookie, for example from `openssl rand -hex 32`. |
 | `GITHUB_TOKEN` | yes | A fine-grained token for the log repository only, with Contents: read and write. |
 | `GITHUB_REPO` | yes | `NijoP/tvm-field-hunt-log` |

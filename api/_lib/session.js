@@ -5,7 +5,10 @@ const { createHash, createHmac, timingSafeEqual } = require('node:crypto')
 const COOKIE = 'tvm_session'
 const MAX_AGE = 30 * 24 * 60 * 60
 
-const isConfigured = () => Boolean(process.env.DASHBOARD_PIN && process.env.SESSION_SECRET)
+/** With no DASHBOARD_PIN set the hunt log is open: no sign-in. Only safe where strangers cannot reach the server. */
+const isOpen = () => !process.env.DASHBOARD_PIN
+
+const isConfigured = () => isOpen() || Boolean(process.env.SESSION_SECRET)
 
 /** Hash both sides first, so neither the length nor the content of the secret affects the timing. */
 function safeEqual(a, b) {
@@ -28,6 +31,7 @@ function sessionCookie() {
 }
 
 function hasSession(req) {
+  if (isOpen()) return true
   if (!isConfigured()) return false
   const pair = String(req.headers.cookie || '')
     .split(';')
@@ -38,4 +42,4 @@ function hasSession(req) {
   return safeEqual(match[2], sign(match[1])) && Number(match[1]) > Date.now() / 1000
 }
 
-module.exports = { isConfigured, safeEqual, sessionCookie, clearedCookie: () => cookie('', 0), hasSession }
+module.exports = { isOpen, isConfigured, safeEqual, sessionCookie, clearedCookie: () => cookie('', 0), hasSession }
