@@ -2,7 +2,8 @@
 
 - **Stop:** A049 (segment A), **left** side of the road
 - **Industry:** Home, Furniture & Interiors ([blueprint](../playbook/industries/home-furniture-interiors.md))
-- **Ecosystem model:** Quote-to-Site-Visit Loop
+- **Universal link:** Turning every enquiry into a quote, a site visit and an order
+- **AI Factory product:** Quote-to-Order AI Factory ([pitch deck](../decks/home-furniture-interiors/index.html) | [prep mode](../decks/home-furniture-interiors/index.html?prep=1))
 - **Where:** Ground Floor, near Pattom Girls High School
 - **Phone:** not found
 - **Decision-maker:** Likely Owner On-Site

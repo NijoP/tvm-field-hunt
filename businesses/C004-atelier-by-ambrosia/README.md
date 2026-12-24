@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Atelier%20by%20Ambrosia%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519919,76.944152) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Atelier it means turning a birthday, family or office group enquiry into a confirmed table, bringing that guest back, and filling the quiet weekday slots.
+
+**Revenue leak:** Observed: some guest contact happens on EazyDiner, whose sample ₹1,000 bill shows a ₹100 restaurant offer. Hypothesis: birthday and group enquiries that arrive by phone during service are lost, and there is no usable guest list to invite people back from.
+
 **Walk-in question:** "Of the birthday and office group enquiries you get in a month, how many turn into a confirmed table, and which days still have empty tables?"  
 Manglish (say it in your own words): "Oru maasam varunna birthday, office group enquiry-il ethra confirm aakum? Ethu divasam aanu table ozhinju kidakkunnath?"
 
 **Storefront:** A mobile menu and table page for Atelier where a guest picks date, time, group size and occasion, or a set party package. Staff update table limits, today's unavailable dishes and package details. The parent Ambrosia site and its cake shop stay as they are.
 
-**Agent loop:**
-- **Monitor:** counts table and party enquiries by day and hour, which were confirmed, and which dishes and packages get asked for but not booked.
+**Factory loop:**
+- **Storefront layer:** a mobile menu and table page for Atelier where a guest picks date, time, group size and occasion, or a set party package, while staff keep table limits and dishes current.
+- **Monitor & Diagnosis:** counts table and party enquiries by day and hour, which were confirmed, and which dishes and packages get asked for but not booked.
 - **Growth & Ads:** suggests which quiet weekday slot or party package to promote to families and offices around Pattom, Kuravankonam and Kowdiar, with a small test budget the restaurant pays itself.
-- **Creative & Content:** a short script and shot list for one European dish with Kerala ingredients, or a birthday table set-up, filmed by staff.
-- **Conversion & Retention:** follows up an unconfirmed birthday enquiry, reminds confirmed groups, and invites consenting guests back near the same date next year.
+- **Creative & Content Loop: Reels:** a short script and shot list for one European dish with Kerala ingredients, or a birthday table set-up, filmed by staff.
+- **Creative & Content Loop: retention:** follows up an unconfirmed birthday enquiry, reminds confirmed groups, and invites consenting guests back near the same date next year.
 
 **Key risk:** No audit note. Ambrosia is a multi-outlet brand with a central kitchen, so the person on the floor may need the owner's approval. EazyDiner already takes some bookings. Reviews mention long waits and forgotten orders, which software will not fix. Christmas Day service may be too busy to talk; opening is not confirmed.
 

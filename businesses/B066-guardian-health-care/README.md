@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Guardian%20Health%20Care%2C%20Thiruvananthapuram) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Staying with each family after the first call, so the next care shift, home physiotherapy visit, sample collection or rental renewal they need also comes to Guardian, with reminders only where they agreed.
+- **Revenue leak:** The only page found sits on a shared directory, with nine services, four phone numbers, no prices and no enquiry form noted. Hypothesis: night enquiries wait until morning and go to whoever replies first, and some rentals run past their due date unpaid.
 - **Walk-in question:** "How many wheelchairs, beds and oxygen concentrators are out on rent today, and how many are past their due date?"
   Manglish: "Innu ethra wheelchair, bed, oxygen concentrator rental-il undu? Athil due date kazhinjathu ethra?" (say it in your own words)
 - **Storefront:** Guardian's own page, since the only one found sits on a shared directory. It shows care services and rental items with availability, and takes enquiries at any hour. Staff update approved price ranges, items in stock and carer availability.
-- **Agent loop:**
-  - **Monitor:** tracks enquiries by hour, which services are asked for, idle equipment, overdue rentals and unfilled shifts. No health details in reports.
+- **Factory loop:**
+  - **Storefront layer:** Guardian's own page showing care services and rental items with availability, and taking enquiries at any hour.
+  - **Monitor & Diagnosis:** tracks enquiries by hour, which services are asked for, idle equipment, overdue rentals and unfilled shifts. No health details in reports.
   - **Growth & Ads:** suggests what to promote, such as idle wheelchairs and beds, elderly care or the patient taxi, and in which areas.
-  - **Creative & Content** (Creative Loop upgrade): short videos from the agency's own footage, such as how a bed rental works. No patients shown and no medical claims.
-  - **Conversion & Retention:** follows up care enquiries, reminds families 3 days before a rental is due, and asks every family for a review, with consent.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos from the agency's own footage, such as how a bed rental works. No patients shown and no medical claims.
+  - **Creative & Content Loop: retention:** follows up care enquiries, reminds families 3 days before a rental is due, and asks every family for a review, with consent.
 - **Key risk:** No prices, reviews, licences or registered name were found, so ask rather than assume. Payback depends on the agency's real margin: at 10% instead of 20% it does not pay back on one placement a month. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: enquiry follow-up and rental reminders are the main need, and the dossier's estimate pays it back in about 8.7 months.
 - **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)

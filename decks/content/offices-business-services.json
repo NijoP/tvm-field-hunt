@@ -1,0 +1,188 @@
+{
+  "slug": "offices-business-services",
+  "label": "Offices & Business Services",
+  "factory_name": "Deal Desk AI Factory",
+  "tagline": "No enquiry, renewal date or waiting client forgotten.",
+  "universal_link": {
+    "heading": "Every business enquiry should end in a signed client",
+    "reality": [
+      "People message \"what documents are needed?\" on WhatsApp, often after six, and try the next office if nobody replies.",
+      "They come through a friend's reference or Google Maps, then call to check working hours and charges.",
+      "Counter customers call again and again asking \"ready aayo?\", and staff stop work to answer."
+    ],
+    "seasons": [
+      "March year-end",
+      "Tax filing deadlines",
+      "June admissions",
+      "New Year renewals"
+    ],
+    "leak": "Enquiries sit in different phones with no owner and no next step. The client signs with whoever called back first, and renewals slip past quietly."
+  },
+  "why_websites_fail": {
+    "heading": "A website says you exist, then stops",
+    "points": [
+      "It cannot tell you which people are still waiting for a call.",
+      "It does not send the document list when someone messages at night.",
+      "It never warns you that a contract or seat renewal is coming up."
+    ],
+    "pivot": "The page is just the reception counter. Behind it, every enquiry sits on one desk, gets the document list at once, and has its next step chased until it is a yes or no."
+  },
+  "factory": {
+    "inputs": [
+      "Service list",
+      "Pending enquiries",
+      "Renewal dates"
+    ],
+    "storefront": "Services, documents needed and Request a call. Coworking adds seats and tours; counters add job status.",
+    "monitor": "Tracks reply time, overdue leads, job backlog, empty seats and renewal dates.",
+    "ads": "Suggests which empty desks or seasonal service to push. Ads stay off for accountants.",
+    "creative": "Follow-ups and renewal reminders; desk-tour and document-checklist Reels, no client papers visible.",
+    "outputs": [
+      "Faster replies",
+      "Signed clients",
+      "Renewals on time"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: one row of empty desks goes through the loop",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example: a coworking space has six empty weekday desks. Enquiries come in, but few people book a tour."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "Most enquiries arrive after six and get a reply the next afternoon. By then they have visited another place."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "Instant replies now offer a tour slot. Then a small local ad for weekday desks; spend more only if tours rise."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Two follow-ups after each tour, and a renewal prompt 30 days ahead. Creative Loop adds a desk-tour Reel. Results return to Monitor."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How one enquiry becomes a paying client",
+    "steps": [
+      {
+        "label": "Services and enquiries",
+        "detail": "You give the service list, documents needed and pending enquiries."
+      },
+      {
+        "label": "One lead desk",
+        "detail": "Every enquiry gets a person, a next step and a due date."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "Agents show overdue leads and which service brings enquiries but few clients."
+      },
+      {
+        "label": "Promotion where allowed",
+        "detail": "You approve any ad. For accountants, ads stay off."
+      },
+      {
+        "label": "Fees and renewals",
+        "detail": "Won, lost and renewed clients decide who gets called first."
+      }
+    ],
+    "note": "Where ads are allowed, you pay Meta or Google directly from your own ad account. It is never part of our fee."
+  },
+  "funnel": {
+    "heading": "From a late-night message to a yearly client",
+    "stages": [
+      {
+        "label": "Find you",
+        "detail": "Google Maps, a reference or a link shared on WhatsApp."
+      },
+      {
+        "label": "Enquire",
+        "detail": "The document list goes out at once; a call or tour is booked."
+      },
+      {
+        "label": "Sign",
+        "detail": "Your own person gives the advice, the fee and the agreement."
+      },
+      {
+        "label": "Renew",
+        "detail": "Due-date reminders, and a prompt to you 30 days before renewal."
+      },
+      {
+        "label": "Learn",
+        "detail": "Each won, lost or renewed client goes back to the Monitor."
+      }
+    ],
+    "compounding": "By month six the desk holds your renewal dates and lost reasons in one place. You know which service brings real clients, and whom to call first each morning."
+  },
+  "before_after": {
+    "before": [
+      "Enquiries scattered across staff phones",
+      "Messages after six wait until tomorrow",
+      "\"Ready aayo?\" calls through the day",
+      "Renewal dates kept in a diary"
+    ],
+    "after": [
+      "One lead desk with overdue names in red",
+      "Document list sent at once, call booked",
+      "Job number shows received, waiting or ready",
+      "Prompt to you 30 days before renewal"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Follow-ups and renewal reminders win clients here, and they start at this tier. E-service, document and print counters can start with Foundation Storefront.",
+    "cap_rule": "Deadline-week reminders and free form-filling chats break the caps. Rule: two reminders per client per deadline; document lists and appointments only, no advice."
+  },
+  "payback": {
+    "heading": "Eight extra clients a year cover the fee",
+    "assumptions": [
+      {
+        "label": "Yearly fee per client",
+        "value": "₹12,000"
+      },
+      {
+        "label": "Margin",
+        "value": "50%"
+      },
+      {
+        "label": "Profit per client",
+        "value": "₹6,000"
+      },
+      {
+        "label": "Growth Loop per month",
+        "value": "₹3,750"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "8 extra professional-firm clients a year"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "Coworking: 4 extra seats a year at ₹14,400 profit each"
+      },
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "18 extra ₹200 counter jobs a month at 60% margin"
+      }
+    ],
+    "note": "This is an estimate, not a promise. Put in your own yearly fee and margin, and work it out again."
+  },
+  "day7": {
+    "deliverable": "A live enquiry page and lead desk on your phone, with your real pending enquiries loaded and the overdue ones in red.",
+    "needs": [
+      "Service list with documents required for each",
+      "Pending enquiries: name, phone and need",
+      "WhatsApp number and one responsible person"
+    ],
+    "day30": "Automatic follow-ups and renewal reminders, more services, and a seat calendar for coworking.",
+    "next_step": "Start Growth Loop, or show your partners a Day-7 Pilot at ₹10,000 first.",
+    "manglish": "Website alla sir, oru enquiry-yum marakkaatha oru front desk aanu."
+  }
+}

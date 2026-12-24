@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Goodland%20Residency%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.490431,76.9540647) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Goodland Residency this means filling its 32 Deluxe, Premium and Luxury rooms each night through its own website, WhatsApp and phone, once it is clear who controls bookings.
+
+**Revenue leak:** Direct enquiries that cannot be booked on the spot: the website form only sends a request, and no live availability or instant payment was seen. Hypothesis: late-night enquiries wait until someone is free, and repeat guests use travel sites because direct booking is slower.
+
 **Walk-in question:** Does Treebo control your bookings now, what share is direct, and what happens to an enquiry that comes at 1 am?
 
 *Manglish (say it in your own words):* "Ippol Treebo vazhi aano booking control cheyyunnathu, direct booking ethra shathamaanam undu? Raathri oru manikku varunna enquiry-kku aaraanu marupadi kodukkunnathu?"
 
 **Storefront:** Keep the existing website and connect its request form and WhatsApp button to one booking desk that replies at once. It quotes Deluxe, Premium and Luxury rooms from a sheet and holds a room until staff confirm. The front desk updates availability and rate rules daily.
 
-**Agent loop:**
-- **Monitor:** tracks enquiries by hour, reply time, held rooms that lapse, and which of the 32 rooms by type stay empty.
+**Factory loop:**
+- **Storefront layer:** the existing website stays, with its request form and WhatsApp button connected to one booking desk that replies at once.
+- **Monitor & Diagnosis:** tracks enquiries by hour, reply time, held rooms that lapse, and which of the 32 rooms by type stay empty.
 - **Growth & Ads:** suggests which nights and room types to promote, for example Premium rooms in Sabarimala season or wedding dates, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as the walk from the station or a look inside each room type.
-- **Conversion & Retention:** follows up unpaid holds and quiet enquiries, sends arrival messages and, with consent, invites past guests to book direct.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as the walk from the station or a look inside each room type.
+- **Creative & Content Loop: retention:** follows up unpaid holds and quiet enquiries, sends arrival messages and, with consent, invites past guests to book direct.
 
 **Key risk:** Treebo status is unclear: travel sites still use the Treebo name, so ask who controls bookings and rates before offering anything. An earlier guest complaint in the notes was not found and must not be quoted. It already has a website and WhatsApp button. Linking to a hotel booking system or channel manager is a custom integration (Scale).
 
@@ -85,7 +93,7 @@ Main costs are likely staff, power, laundry, rent or loan payments, and travel-s
 An earlier note about a guest complaint was not found in the seven Trip.com reviews checked, so it has been removed.
 
 ## 5. The fix: an autonomous AI system
-**Direct Booking Night Desk: the existing site as storefront, with the four-agent loop behind it**
+**Direct Booking Night Desk: the existing site as storefront, with the AI Factory loop behind it**
 
 1. **Storefront:** a guest messages, or submits the website form. The system replies at once, day or night, and asks for dates, guests and room type.
 2. It checks a room sheet updated by the front desk, quotes the approved rate, sends payment details and holds the room for a fixed time.

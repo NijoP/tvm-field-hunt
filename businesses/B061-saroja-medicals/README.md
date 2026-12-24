@@ -7,6 +7,9 @@
 | Stop | B061, left side of the road |
 | Industry | Pharmacy & Medical Supplies |
 | Ecosystem model | Refill & Reorder Loop |
+| Universal link | Keeping every regular's monthly refill in this shop |
+| AI Factory product | Refill AI Factory |
+| Pitch deck | [open deck](../../decks/pharmacy-medical-supplies/index.html) / [prep mode](../../decks/pharmacy-medical-supplies/index.html?prep=1) |
 | Type | pharmacy |
 | Where | ~110 m after Medical College Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Saroja%20Medicals%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5219317,76.9297168) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Keeping every regular's monthly refill in this shop. That is what the Refill AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Refills depend on patient memory; phone/WhatsApp orders handled by hand; expiry checks manual (assumed from category)
 
 **Walk-in question:** Maasam thorum marunnu vaangunna regular customers ethra per und?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A refill-request and product page for non-prescription items; the pharmacist checks every prescription.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks refill cycles, items asked for but out of stock, and regulars who have stopped coming.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A refill-request and product page for non-prescription items; the pharmacist checks every prescription.
+- **Monitor & Diagnosis:** Tracks refill cycles, items asked for but out of stock, and regulars who have stopped coming.
 - **Growth & Ads:** Recommends which non-prescription lines and services (home delivery, equipment rental) to promote nearby.
-- **Creative & Content:** Scripts short practical videos on services and availability; never advertises prescription medicines.
-- **Conversion & Retention:** Sends consented refill reminders, takes repeat requests, and confirms pickup or delivery.
+- **Creative & Content Loop: Reels:** Scripts short practical videos on services and availability; never advertises prescription medicines.
+- **Creative & Content Loop: retention:** Sends consented refill reminders, takes repeat requests, and confirms pickup or delivery.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

@@ -2,7 +2,8 @@
 
 - **Stop:** B073 (segment B), **left** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** Oommens Building, Pazhaya Road, Medical College P.O
 - **Phone:** 0471 244 1070
 - **Decision-maker:** Independent

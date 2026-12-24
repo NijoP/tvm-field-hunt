@@ -2,7 +2,8 @@
 
 - **Stop:** D085 (segment D), **right** side of the road
 - **Industry:** Grocery, Fresh & Specialty Food ([blueprint](../playbook/industries/grocery-fresh-specialty-food.md))
-- **Ecosystem model:** Daily Basket & Standing-Order Loop
+- **Universal link:** Selling today's stock today, and locking in the weekly basket
+- **AI Factory product:** Daily Basket AI Factory ([pitch deck](../decks/grocery-fresh-specialty-food/index.html) | [prep mode](../decks/grocery-fresh-specialty-food/index.html?prep=1))
 - **Where:** Manorama Road, Aristo Junction, Thiruvananthapuram
 - **Phone:** not found
 - **Decision-maker:** Likely Owner On-Site

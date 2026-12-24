@@ -2,7 +2,8 @@
 
 - **Stop:** C046 (segment C), **left** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** Ground Floor, Unispace, Kuravankonam-Maruthoor Rd
 - **Phone:** +91 90722 42222
 - **Decision-maker:** Chain or Corporate Blocker

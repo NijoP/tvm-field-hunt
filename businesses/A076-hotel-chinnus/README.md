@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Chinnus%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5302121,76.9390737) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning walk-in and Swiggy customers into people who order meals and party food again from the restaurant directly, and filling the slower hours between breakfast and closing.
+- **Revenue leak:** Directories publish the guest-house number for the restaurant, and the group site has no ordering route for it, so direct orders can go astray. Hypothesis: party orders are also missed at rush hour.
 - **Walk-in question:** "In a month, how many party orders come to you directly and how many meals go through Swiggy, and who writes down the party order when the hall is full?"
   - Manglish (say it in your own words): "Oru maasam neritt ethra party order varum, Swiggy vazhi ethra pokum? Thirakkulla samayam party order aaraanu ezhuthi edukkunnath?"
 - **Storefront:** A party and parcel ordering page with WhatsApp, on the restaurant's own number, 0471 2540018. Staff update the party menu, minimum notice and what is available today. The Google profile and directories stop pointing people to the guest house number.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): counts orders by item and hour across breakfast, meals and party packs, and shows which party quotes were not confirmed.
+- **Factory loop:**
+  - **Storefront layer:** a party and parcel ordering page with WhatsApp, on the restaurant's own number, 0471 2540018.
+  - **Monitor & Diagnosis** (included in Foundation): counts orders by item and hour across breakfast, meals and party packs, and shows which party quotes were not confirmed.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which party pack or meal to promote before Onam, Christmas or wedding dates, and whether to test a small ad. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, for example porotta and beef stew being served, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages past party customers who agreed to offers, then reports who reordered.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video, for example porotta and beef stew being served, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages past party customers who agreed to offers, then reports who reordered.
 - **Key risk:**
   - Part of a group: Kesavadasapuram, Ulloor, a guest house and the Venjarammoodu convention centre. Ask whether the owner or a manager decides for the whole group.
   - Directories list the guest house number, 0471 2540019. The restaurant is 0471 2540018.
@@ -68,7 +74,7 @@ Main costs: ingredients, staff, gas, rent or upkeep, app commission. Margin leak
 - Repeat customers are not recorded.
 
 ## 5. The fix: an autonomous AI system
-**Chinnus Party Order Desk**: a working storefront with a four-agent loop behind it.**
+**Chinnus Party Order Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer messages or scans the QR card on the bill.

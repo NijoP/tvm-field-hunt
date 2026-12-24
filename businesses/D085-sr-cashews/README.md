@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=SR%20Cashews%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.488552,76.9536759) |
 | Industry | Grocery, Fresh & Specialty Food |
 | Ecosystem model | Daily Basket & Standing-Order Loop |
+| Universal link | Selling today's stock today, and locking in the weekly basket |
+| AI Factory product | Daily Basket AI Factory |
+| Pitch deck | [open deck](../../decks/grocery-fresh-specialty-food/index.html) / [prep mode](../../decks/grocery-fresh-specialty-food/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For SR Cashews this means selling each cashew grade and pack size while it is fresh, and turning gift-pack and office buyers into repeat orders.
+
+**Revenue leak:** Buyers who never find the shop: no phone, website or listing was found under this name, so a traveller searching for cashews near the station would not see it in the sources checked. Hypothesis: those who do buy have no way to reorder once they leave the city.
+
 **Walk-in question:** Do you sell gift packs or office orders now, at roughly what value, and which cashew grade or pack size sits longest on the shelf?
 
 *Manglish (say it in your own words):* "Gift pack-um office order-um ippo undo, average ethra roopa? Ethu grade, ethu pack size aanu ettavum kooduthal divasam shelf-il irikkunnathu?"
 
 **Storefront:** A one-page price list and gift-pack order form, opened from a QR code at the shop, showing today's grades, pack sizes and prices. A traveller orders for pickup before a train; an office sends an enquiry. The owner edits one sheet: price, stock and pack sizes.
 
-**Agent loop:**
-- **Monitor:** tracks which grades and pack sizes are asked for, ordered or ignored, so slow packs are spotted before they go stale.
+**Factory loop:**
+- **Storefront layer:** a one-page price list and gift-pack order form, opened from a QR code at the shop, showing today's grades, pack sizes and prices.
+- **Monitor & Diagnosis:** tracks which grades and pack sizes are asked for, ordered or ignored, so slow packs are spotted before they go stale.
 - **Growth & Ads (Growth Loop and above):** suggests which gift pack to push before Christmas-New Year, Onam or the wedding season, and to whom, with the owner approving any spend.
-- **Creative & Content (Creative Loop only):** plans short videos such as "how to choose a cashew grade" or packing a gift box, shot by the owner on a phone.
-- **Conversion & Retention (Growth Loop and above):** follows up office quotes and, before Onam and Christmas, asks past buyers who opted in whether they want to reorder.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as "how to choose a cashew grade" or packing a gift box, shot by the owner on a phone.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up office quotes and, before Onam and Christmas, asks past buyers who opted in whether they want to reorder.
 
 **Key risk:** Stale data: the only record is a July 2026 map entry, so confirm the shop is trading and what it sells. Payback is weak because cashew margins are assumed to be thin. If there are no gift or office orders today, there is little to build on.
 
@@ -76,7 +84,7 @@ Main costs: cashew stock, which dominates, then rent and packing. Retail margin 
 - Festival demand is guessed rather than pre-ordered.
 
 ## 5. The fix: an autonomous AI system
-**SR Gift Pack Desk: a storefront with the four-agent loop behind it**
+**SR Gift Pack Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a traveller or office scans a QR at the shop or on a pack and sees today's grades, pack sizes and prices from a sheet the owner edits.
 2. It takes a pickup order timed to a train. Courier orders with address and PIN code come later, if the owner wants them.

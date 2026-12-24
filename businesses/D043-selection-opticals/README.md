@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Selection%20Opticals%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4945543,76.9474134) |
 | Industry | Jewellery, Footwear, Opticians & Accessories |
 | Ecosystem model | Catalogue-to-Occasion Loop |
+| Universal link | Matching the right piece to the right occasion before the customer goes elsewhere |
+| AI Factory product | Occasion AI Factory |
+| Pitch deck | [open deck](../../decks/jewellery-footwear-opticians-accessories/index.html) / [prep mode](../../decks/jewellery-footwear-opticians-accessories/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** The right frame should reach the customer when they need it, such as at school reopening, when spectacles break or when a new pair is due, before they go to another optician.
+
+**Revenue leak:** Observed: no website or phone number was found, and the shop has a handful of reviews against 1,561 for Titan Eye+ on the same road. Hypothesis: prescription records sit in paper books and are never used for recall, so old customers go to a chain next time.
+
 **Walk-in question:**
 - English: "Do you keep old bills and prescriptions, and for how many years? Which frames do people ask for that you do not have?"
 - Manglish: "Pazhaya bill book-um prescription-um sookshichittundo, ethra varshathe? Aalukal chodikkunna, pakshe stock-il illaatha frame ethaanu?"
 
 **Storefront:** An online frame catalogue showing what is in stock, with a button to ask about a frame or request a visit time, and a private page to check whether spectacles are ready. Staff update frames, orders and ready status; prescriptions are never shown publicly.
 
-**Agent loop:**
-- **Monitor:** tracks frames that do not move, frames asked for but not stocked, and spectacles ready but not collected.
+**Factory loop:**
+- **Storefront layer:** an online frame catalogue showing what is in stock, with a button to ask about a frame or request a visit time and a private page to check whether spectacles are ready, all updated by staff.
+- **Monitor & Diagnosis:** tracks frames that do not move, frames asked for but not stocked, and spectacles ready but not collected.
 - **Growth & Ads:** suggests what to promote, such as frames before school reopening in June, or a slow frame line to nearby office staff. No health data is used for audiences.
-- **Creative & Content:** scripts short videos on frame styles and choosing a fit, filmed in the shop. No medical claims.
-- **Conversion & Retention:** sends the "ready" message, one reminder after three days, and an eye-test invitation after eleven to twelve months, only to customers who agreed.
+- **Creative & Content Loop: Reels:** scripts short videos on frame styles and choosing a fit, filmed in the shop. No medical claims.
+- **Creative & Content Loop: retention:** sends the "ready" message, one reminder after three days, and an eye-test invitation after eleven to twelve months, only to customers who agreed.
 
 Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -81,7 +89,7 @@ No public figures or company registration were found.
 - There is no reminder for yearly eye tests.
 
 ## 5. The fix: an autonomous AI system
-**Name: Selection Recall Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Selection Recall Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** customers browse frames in stock and ask about one. Staff photograph the bill or prescription; the system reads name, number, power and date, and staff confirm it.
 2. **Ready desk:** when the lens arrives, one tap tells the customer the spectacles are ready.

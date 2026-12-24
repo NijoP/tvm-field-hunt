@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nilambur%20Teak%20Wood%20Furniture%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5080846,76.9542166) |
 | Industry | Home, Furniture & Interiors |
 | Ecosystem model | Quote-to-Site-Visit Loop |
+| Universal link | Turning every enquiry into a quote, a site visit and an order |
+| AI Factory product | Quote-to-Order AI Factory |
+| Pitch deck | [open deck](../../decks/home-furniture-interiors/index.html) / [prep mode](../../decks/home-furniture-interiors/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Every person who asks the price of a teak piece should get a written quote, a follow-up and, if they agree, an order with a delivery date.
+
+**Revenue leak:** Observed: the shop could not be found online beyond a map name, so a buyer searching for teak furniture nearby meets competitors first. Hypothesis: visitors who ask a price and leave to compare are never followed up.
+
 **Walk-in question:**
 - English: "When someone asks the price of a teak piece and leaves to compare shops, who contacts them again, and when?"
 - Manglish: "Teak piece-inte vila chodichittu vere kada nokkaan pokunnavare pinne aaru, eppozhaa vilikkunnathu?"
 
 **Storefront:** An online teak catalogue where each piece shows photos, wood, size and price band, with a button to ask for a quote or a custom size. Staff mark a piece sold, add new pieces, and update the stage of each custom order.
 
-**Agent loop:**
-- **Monitor:** counts which pieces get price requests, which display pieces nobody asks about, and which quotes went quiet.
+**Factory loop:**
+- **Storefront layer:** an online teak catalogue with photos, wood, size, price band and a quote button, where staff mark pieces sold, add new ones and update each custom order.
+- **Monitor & Diagnosis:** counts which pieces get price requests, which display pieces nobody asks about, and which quotes went quiet.
 - **Growth & Ads:** suggests which display piece or custom-size service to promote before Onam and the wedding months, to whom, and with what budget.
-- **Creative & Content:** scripts short videos from the workshop: cutting, polishing, and a finished piece leaving for delivery, filmed by the shop.
-- **Conversion & Retention:** follows up a quote on days 2, 7 and 15, then stops, and tells the customer when a custom piece reaches cutting, polishing and dispatch.
+- **Creative & Content Loop: Reels:** scripts short videos from the workshop: cutting, polishing, and a finished piece leaving for delivery, filmed by the shop.
+- **Creative & Content Loop: retention:** follows up a quote on days 2, 7 and 15, then stops, and tells the customer when a custom piece reaches cutting, polishing and dispatch.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -80,7 +88,7 @@ No public figures or filing found.
 - Customers phone repeatedly to ask when a custom piece will be ready.
 
 ## 5. The fix: an autonomous AI system
-**Name: Teak Quote Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Teak Quote Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a visitor scans the QR on a piece or opens the catalogue, and sees photos, wood, size and price band.
 2. **Enquiry:** the assistant asks what is needed, the size, budget and date, and accepts a room photo. The owner gives one final price, by voice note if easier, and it becomes a written quote.

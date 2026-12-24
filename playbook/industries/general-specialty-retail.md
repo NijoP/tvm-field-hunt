@@ -1,4 +1,8 @@
 # Pet, Kids & Specialty Retail: Shelf-to-Screen Loop
+**Universal link:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time  
+**AI Factory product:** Smart Shelf AI Factory  
+**Pitch deck:** [open](../../decks/general-specialty-retail/index.html) ([prep mode](../../decks/general-specialty-retail/index.html?prep=1))
+
 15 in the dataset: baby, kids and toys (3), pet shops (2), aquariums (2), sports/music (1), cycles (1), flowers (1), photo studio (1), general shops with unclear stock (2), cinemas (2). **Skip on the walk:** cinemas, franchise stores and multi-branch pet stores. Check what the unclear shops sell first.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Updating:** photograph a shelf; items are drafted and the owner confirms price by tap or voice. "Sold out" is one tap.
 - **If nobody updates:** after 7 days an item says "ask if available". Flowers reset daily.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 Foundation runs Monitor plus enquiry capture. The others switch on with the tier shown, so do not promise them at ₹25,000.
 
 **Monitor** (all tiers)

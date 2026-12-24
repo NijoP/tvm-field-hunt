@@ -3,7 +3,7 @@ Run from the repo root:  python scripts/build.py
 """
 import csv, json, pathlib, re, sys, urllib.parse as up
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from taxonomy import INDUSTRIES, TIERS
+from taxonomy import INDUSTRIES, TIERS, FACTORY
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -118,7 +118,8 @@ for r in top:
 
 - **Stop:** {r['stop_id']} (segment {r['segment']}), **{r['side']}** side of the road
 - **Industry:** {r['industry_category']} ([blueprint](../playbook/industries/{r['industry_slug']}.md))
-- **Ecosystem model:** {r['ecosystem_model']}
+- **Universal link:** {r['universal_link']}
+- **AI Factory product:** {r['ai_factory_product']} ([pitch deck](../{r['deck_path']}) | [prep mode](../{r['deck_path']}?prep=1))
 - **Where:** {r['landmark_or_address'] or 'see pin'}
 - **Phone:** {r['phone'] or 'not found'}
 - **Decision-maker:** {r['decision_maker_flag']}
@@ -163,14 +164,14 @@ for seg, title in SEGMENTS:
     out.append(f"{len(srows)} businesses, {sum(r['_prio'] >= 4 for r in srows)} at priority 4 or 5.\n")
     if len(pts) >= 2:
         out.append(f"[Open this segment in Google Maps (two-wheeler)]({gmaps_dir(pts)})\n")
-    out.append("| Stop | Business | Industry | Side | Prio | Open 25 Dec | Flags | Start with | Map |")
-    out.append("|---|---|---|---|---|---|---|---|---|")
+    out.append("| Stop | Business | Industry | Side | Prio | Open 25 Dec | Flags | Start with | Deck | Map |")
+    out.append("|---|---|---|---|---|---|---|---|---|---|")
     for r in srows:
         if r["_prio"] < 3:
             continue
         name = f"**[{r['name']}](businesses/{r['folder']}/README.md)**" if r["_prio"] >= 4 else r["name"]
         side = {"left": "L", "right": "R"}.get(r["side"], "?")
-        out.append(f"| {r['stop_id']} | {name} | {r['industry_category']} | {side} | {r['_prio']} | {r['open_dec25']} | {r['_flags']} | {r['_tier']} | [map]({r['google_maps']}) |")
+        out.append(f"| {r['stop_id']} | {name} | {r['industry_category']} | {side} | {r['_prio']} | {r['open_dec25']} | {r['_flags']} | {r['_tier']} | [deck]({r['deck_path']}) | [map]({r['google_maps']}) |")
     out.append("")
     low = sum(r["_prio"] < 3 for r in srows)
     out.append(f"{low} lower-priority businesses on this stretch are in `data/segment_{seg}.csv` and on the map.\n")
@@ -179,7 +180,8 @@ for seg, title in SEGMENTS:
 # ---------- map ----------
 pts = [{k: r[k] for k in ("stop_id", "name", "side", "open_dec25", "segment", "confidence", "google_maps",
                            "industry_category", "ecosystem_model", "entry_question", "decision_maker_flag",
-                           "christmas_friday_risk", "audit_note", "folder")}
+                           "christmas_friday_risk", "audit_note", "folder",
+                           "universal_link", "ai_factory_product", "category_slug")}
        | {"lat": num(r["lat"]), "lon": num(r["lon"]), "p": r["_prio"], "tier": r["_tier"]}
        for r in rows if r["lat"] and r["lon"]]
 tpl = (ROOT / "scripts" / "map_template.html").read_text(encoding="utf-8")
@@ -193,15 +195,17 @@ stats = {"total": len(rows), "mapped": len(pts), "priority_4_5": len(top),
          "by_industry": dict(collections.Counter(r["industry_category"] for r in rows).most_common()),
          "by_decision_maker_flag": dict(collections.Counter(r["decision_maker_flag"] for r in rows)),
          "christmas_friday_high_risk": sum(r["christmas_friday_risk"].startswith("High") for r in rows),
-         "with_audit_note": sum(bool(r["audit_note"]) for r in rows)}
+         "with_audit_note": sum(bool(r["audit_note"]) for r in rows),
+         "industries": len(INDUSTRIES),
+         "decks_built": sum((ROOT / "decks" / sl / "index.html").exists() for sl in INDUSTRIES)}
 (DATA / "stats.json").write_text(json.dumps(stats, indent=2, ensure_ascii=False), encoding="utf-8")
 
 # ---------- industry table for the README ----------
-lines = ["| Industry | Businesses | Priority 4-5 | Ecosystem model | Lead tier |", "|---|---|---|---|---|"]
+lines = ["| Industry | Businesses | P4-5 | Universal link | AI Factory product | Deck | Brief |", "|---|---|---|---|---|---|---|"]
 for sl, (label, model, q, tier) in INDUSTRIES.items():
     n = sum(r["industry_slug"] == sl for r in rows)
     t = sum(r["industry_slug"] == sl and r["_prio"] >= 4 for r in rows)
-    lines.append(f"| [{label}](playbook/industries/{sl}.md) | {n} | {t} | {model} | {tier} |")
+    lines.append(f"| {label} | {n} | {t} | {FACTORY[sl][0]} | {FACTORY[sl][1]} | [deck](https://nijop.github.io/tvm-field-hunt/decks/{sl}/) | [brief](playbook/industries/{sl}.md) |")
 table = "\n".join(lines)
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 a, b = "<!-- industries:start -->", "<!-- industries:end -->"
@@ -212,11 +216,12 @@ if a in readme and b in readme:
 # ---------- FRIDAY_CHEATSHEET.md ----------
 c = ["# Friday cheat sheet: 25 December 2026\n",
      "Skim before each door. Nobody was phoned: opening and owner presence are unconfirmed everywhere.\n",
-     "**Flow:** ask the question, listen, storefront in one sentence, the four agents, their numbers, close on the tier or the ₹10,000 Day-7 Pilot. "
+     "**Flow:** ask the question, name their universal link back to them, open the deck (slides 2, 4, 5, 11, 12), their numbers, close on the tier or the ₹10,000 Day-7 Pilot. "
+     "[All decks](https://nijop.github.io/tvm-field-hunt/decks/) | "
      "[Pitch](playbook/pitch.md) | [Objections](playbook/objections.md) | [Packages](playbook/packages.md)\n",
      "## Opener by industry\n"]
 for sl, (label, model, q, tier) in INDUSTRIES.items():
-    c.append(f"- **[{label}](playbook/industries/{sl}.md):** {q}")
+    c.append(f"- **{label}** ([deck](https://nijop.github.io/tvm-field-hunt/decks/{sl}/) | [brief](playbook/industries/{sl}.md)): {q}")
 c.append("\n## Call first or skip\n")
 for r in top:
     if r["christmas_friday_risk"].startswith("High") or r["decision_maker_flag"].startswith("Chain"):
@@ -227,6 +232,6 @@ for seg, title in SEGMENTS:
     for r in sorted((r for r in top if r["segment"] == seg), key=lambda r: (-r["_prio"], r["_seq"])):
         side = {"left": "L", "right": "R"}.get(r["side"], "?")
         flag = f" **[{r['_flags']}]**" if r["_flags"] else ""
-        c.append(f"- **{r['stop_id']}** P{r['_prio']} {side} [{r['name']}](businesses/{r['folder']}/README.md): {r['ecosystem_model']}, {r['_tier']}{flag}")
+        c.append(f"- **{r['stop_id']}** P{r['_prio']} {side} [{r['name']}](businesses/{r['folder']}/README.md): {r['ai_factory_product']} ([deck](https://nijop.github.io/tvm-field-hunt/decks/{r['category_slug']}/)), {r['_tier']}{flag}")
 (ROOT / "FRIDAY_CHEATSHEET.md").write_text("\n".join(c) + "\n", encoding="utf-8")
 print(json.dumps(stats, ensure_ascii=False))

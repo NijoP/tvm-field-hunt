@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Femina%27s%20He%20%26%20She%20Beauty%20Saloon%20and%20Spa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529543499999999,76.9299732) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Keeping the chairs full on weekdays by bringing facial, hair and spa clients back when they are due, and turning bridal makeup enquiries into bookings.
+- **Revenue leak:** The site's services, offers and contact pages returned a server error in our check on 24 December 2026; retry before mentioning it. Hypothesis: nobody reminds clients when the next facial or hair colour is due, so weekday chairs stay empty.
 - **Walk-in question:** "After a facial or hair colour, how many clients come back on time, and which weekday hours are the chairs empty?"
   Manglish: "Facial-o hair colour-o cheytha client-il ethra per samayathu thirichu varunnundu? Weekday-il ethu samayam aanu chair ozhinju kidakkunnathu?" (say it in your own words)
 - **Storefront:** The studio already has feminas.in, a "Book Now" page and WhatsApp, so do not pitch a new site. Add a live slot-booking page linked from them, with services, prices and free chairs. Staff update service prices, durations, staff timings and blocked slots.
-- **Agent loop:**
-  - **Monitor:** tracks which services fill, which weekday hours stay empty, and enquiries that never became bookings.
+- **Factory loop:**
+  - **Storefront layer:** a live slot-booking page linked from the studio's existing website and WhatsApp, with services, prices and free chairs.
+  - **Monitor & Diagnosis:** tracks which services fill, which weekday hours stay empty, and enquiries that never became bookings.
   - **Growth & Ads** (from Growth Loop): suggests a weekday facial or spa slot to promote, or bridal makeup before the wedding season.
-  - **Creative & Content** (from Creative Loop): scripts and edits short videos from the studio's own footage, such as mehendi or bridal makeup, with the client's permission.
-  - **Conversion & Retention** (from Growth Loop): reminds clients when the next facial is due and follows up bridal enquiries.
+  - **Creative & Content Loop: Reels** (from Creative Loop): scripts and edits short videos from the studio's own footage, such as mehendi or bridal makeup, with the client's permission.
+  - **Creative & Content Loop: retention** (from Growth Loop): reminds clients when the next facial is due and follows up bridal enquiries.
 - **Key risk:** It appears to trade as Feminas Family Makeover Studio and already has a website and WhatsApp. Do not say it is invisible online. Some of its pages returned a server error on 24 Dec 2026; retry before mentioning it. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 utility messages, 0 paid marketing messages a month). Why: it pays back in about 8.7 months on the dossier's estimate, while Growth Loop at ₹45,000 would take about 15.6 months.
 - **Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
@@ -78,7 +84,7 @@ Main costs are likely staff, rent, products and electricity. Margin probably lea
 - WhatsApp enquiries wait while staff are with clients.
 
 ## 5. The fix: an autonomous AI system
-**Live slot booking plus the four-agent loop**, added to the website and WhatsApp the studio already has. Foundation covers the storefront and the Monitor Agent; the other three are upgrades.
+**Live slot booking plus the AI Factory loop**, added to the website and WhatsApp the studio already has. Foundation covers the storefront and the Monitor Agent; the other three are upgrades.
 
 1. **Storefront (Foundation):** a client opens the link or scans the counter QR code, sees the approved price list and free slots, and books one. WhatsApp enquiries get an answer while staff are with clients.
 2. **Monitor (Foundation):** a weekly owner report on filled and empty chair hours, services booked, no-shows, and clients due for a return visit. Staff message or call the due list.

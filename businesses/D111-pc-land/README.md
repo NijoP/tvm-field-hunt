@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=PC%20Land%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4989159,76.9539004) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For PC Land, where public descriptions mention repair only, this means turning every fault or price enquiry into an approved repair job, and bringing office customers back for service.
+
+**Revenue leak:** Hypothesis: repair quotes are given by phone and not followed up, so diagnosis time goes unpaid and machines sit uncollected. What was observed is that the website on its own map entry does not open, so enquiries there are lost.
+
 **Walk-in question:** How many machines came in last week, how many of those customers approved the repair quote, and do you do AMCs for offices?
 
 *Manglish (say it in your own words):* "Kazhinja aazhcha ethra machine vannu, athil ethra customer repair quote-inu okay paranju? Offices-inu AMC cheyyunnundo?"
 
 **Storefront:** A simple repair page to replace the listed website that does not open: the customer sends model, fault or a photo and books a drop-off. Staff enter the diagnosis and price, and update the job stage; the customer sees quote and status on WhatsApp.
 
-**Agent loop:**
-- **Monitor:** tracks quotes sent, approved and unanswered, common faults, and machines left uncollected.
+**Factory loop:**
+- **Storefront layer:** a simple repair page to replace the listed website that does not open, where the customer sends model, fault or a photo and books a drop-off.
+- **Monitor & Diagnosis:** tracks quotes sent, approved and unanswered, common faults, and machines left uncollected.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example laptop repair to students at college opening or office service around March and April, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a common laptop fault explained at the bench.
-- **Conversion & Retention (Growth Loop and above):** reminds a customer about an unanswered quote after 2 days and again after a week, then stops, and sends office customers a service reminder every 6 months.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a common laptop fault explained at the bench.
+- **Creative & Content Loop: retention (Growth Loop and above):** reminds a customer about an unanswered quote after 2 days and again after a week, then stops, and sends office customers a service reminder every 6 months.
 
 **Key risk:** AMC contracts and product sales are not confirmed; public descriptions mention repair only. The listed website does not open. Door number and hours differ between listings, and the shop is mapped upstairs.
 
@@ -82,7 +90,7 @@ One question that replaces the estimate: "How many machines came in last week, a
 - Customers ring to ask whether the machine is ready.
 
 ## 5. The fix: an autonomous AI system
-**Quote and Service Agent: a storefront with the four-agent loop behind it**
+**Quote and Service Agent: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a simple website with a WhatsApp button. A customer sends the model and fault, or a photo; the agent asks the missing questions and books a drop-off or visit.
 2. Staff enter the diagnosis and price. The agent sends the quote and asks for a yes or no, then sends status updates and a "ready to collect" message.

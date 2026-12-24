@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aristo%20Travels%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4887852,76.9539767) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Aristo Travels is listed for trips, not rooms, so here the link means filling taxis, tours and bus seats through direct enquiries to its own counter and WhatsApp.
+
+**Revenue leak:** Enquiries it cannot catch: no phone number or website was found by searching the name, while rivals at the same junction are on redBus or have a site, and a directory shows a 7 pm closing time. Hypothesis: taxi enquiries in the rush get a price but no call back.
+
 **Walk-in question:** How many taxi and tour enquiries come after closing time or in the evening rush, how many become trips, and what do you keep on one trip?
 
 *Manglish (say it in your own words):* "Vaikittu thirakkilum kada adachathinu sheshavum ethra taxi, tour enquiry varum? Athil ethra trip aakum, oru trip-il ethra kittum?"
 
 **Storefront:** A trip enquiry page on WhatsApp and a counter QR code: route, date, seats, and bus, taxi or tour. Taxi quotes come from the approved rate card; staff confirm every bus seat. Staff update the route and timing sheet, and the rate card.
 
-**Agent loop:**
-- **Monitor:** tracks enquiries by route and hour, quotes that did not become trips, and what is asked after 7 pm.
+**Factory loop:**
+- **Storefront layer:** a trip enquiry page on WhatsApp and a counter QR code, taking route, date, seats, and bus, taxi or tour.
+- **Monitor & Diagnosis:** tracks enquiries by route and hour, quotes that did not become trips, and what is asked after 7 pm.
 - **Growth & Ads (Growth Loop and above):** suggests which trip to promote, for example Kanyakumari day trips or group taxis before a long weekend, with an audience and a spending limit.
-- **Creative & Content (Creative Loop only):** plans short videos such as "where to board at Aristo Junction" or a Kanyakumari day-trip outline.
-- **Conversion & Retention (Growth Loop and above):** follows up an unanswered taxi quote once the next morning, sends departure reminders and offers the return trip.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as "where to board at Aristo Junction" or a Kanyakumari day-trip outline.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up an unanswered taxi quote once the next morning, sends departure reminders and offers the return trip.
 
 **Key risk:** The map entry was last edited in 2017 and a directory calls it "Aristo Tours & Travels", so read the signboard and confirm it still trades here. The real margin per taxi trip is unknown and decides everything. Bus tickets compete with redBus and similar apps, so lead with taxi and tours. This visit falls in a likely travel peak, so keep it short.
 
@@ -82,7 +90,7 @@ Tickets, fares and trips are assumptions. The 4% figure is one state operator's 
 - Taxi enquiries get a price but no follow-up.
 
 ## 5. The fix: an autonomous AI system
-**Aristo Trip Desk: a storefront with the four-agent loop behind it**
+**Aristo Trip Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a traveller messages or scans the QR code at the counter; the agent asks route, date, seats and whether it is a bus, taxi or tour.
 2. For a bus it shares timing, fare range and boarding point from the owner's sheet; staff confirm the actual seat.

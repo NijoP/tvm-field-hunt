@@ -1,0 +1,108 @@
+{
+  "slug": "restaurants-cafes-bakeries",
+  "label": "Restaurants, Cafes & Bakeries",
+  "factory_name": "Table & Kitchen AI Factory",
+  "tagline": "Fill the 4 pm tables. Bring the lunch crowd back.",
+  "universal_link": {
+    "heading": "Make one-time diners regulars, and fill the dead hours",
+    "reality": [
+      "Lunch is a rush, then tables sit empty from 4 to 6 pm while staff, gas and rent continue.",
+      "Party and cake orders come on WhatsApp in the middle of the rush, and the reply waits.",
+      "A new customer finds you on Reels, Maps or Swiggy, eats once, and you have no way to call them back."
+    ],
+    "seasons": ["Christmas cakes", "Onam sadya", "Vishu", "Wedding season", "Ramadan evenings"],
+    "leak": "Money leaks through empty evening tables, food left at closing, and party enquiries nobody answered in time."
+  },
+  "why_websites_fail": {
+    "heading": "A menu page cannot see an empty table",
+    "points": [
+      "It shows the same menu all day, even after the fish curry is finished.",
+      "It cannot take the date, head count and cake message while you are serving lunch.",
+      "It never tells you which dish is stuck or which hour is dead."
+    ],
+    "pivot": "No. A website shows your menu and sits there. This works on turning walk-ins and one-time orders into repeat diners, and filling the dead hours. The page is only the front."
+  },
+  "factory": {
+    "inputs": ["Menu and prices", "Sold-out switches", "Closing leftovers note"],
+    "storefront": "Live menu with sold-out items hidden, table requests, and one form for party, bulk and cake orders.",
+    "monitor": "Finds slow dishes, dead hours and enquiries that never became orders. Sends a weekly report.",
+    "ads": "Suggests one weekly push, like a 4 pm snack combo, and a small nearby ad.",
+    "creative": "Turns that dish into a kitchen Reel, and reminds opted-in customers of birthdays.",
+    "outputs": ["Fuller evening tables", "Party and cake orders", "Repeat diners"]
+  },
+  "loop_example": {
+    "heading": "Example: pazhampori and beef at 4 pm",
+    "steps": [
+      {"stage": "Monitor", "text": "Say pazhampori with beef roast hardly sells, and most tables are empty from 4 to 6 pm, though lunch is full."},
+      {"stage": "Diagnosis", "text": "The likely reason: it is low on the menu, and nearby office staff do not know it is ready at 4 pm."},
+      {"stage": "Ads & scale", "text": "The agent suggests a 4 pm combo and a small ad nearby. You approve. The budget rises only if orders come."},
+      {"stage": "Reels & retention", "text": "Staff film the frying, Tusk edits a 20-second Reel. Opted-in party and cake customers get occasion reminders. Orders go back to Monitor."}
+    ]
+  },
+  "business_model": {
+    "heading": "How one menu switch becomes a paid order",
+    "steps": [
+      {"label": "You update", "detail": "Staff tap items on or off, and note leftovers in 30 seconds at closing."},
+      {"label": "Customers order", "detail": "They see what is ready now and send party, cake or table requests."},
+      {"label": "Agents decide", "detail": "They show what to push, cut or cook less. You make the final call."},
+      {"label": "You promote", "detail": "Growth Loop suggests one small ad for the dead hour. You set the budget."},
+      {"label": "Profit returns", "detail": "Extra orders use the same kitchen, staff and rent. Results choose next week's push."}
+    ],
+    "note": "You pay Meta directly from your own ad account. Ad spend is never inside our fee, and you approve every offer."
+  },
+  "funnel": {
+    "heading": "From a hungry scroll to a regular table",
+    "stages": [
+      {"label": "Seen", "detail": "They find you on Google Maps, a Reel or the QR on the table."},
+      {"label": "Asks", "detail": "They open today's menu or ask on WhatsApp, in Malayalam or Manglish."},
+      {"label": "Orders", "detail": "Date, head count and cake message are noted. Staff confirm price and advance."},
+      {"label": "Returns", "detail": "On Growth Loop, opted-in customers get a birthday or yearly function reminder."},
+      {"label": "Teaches", "detail": "Every confirmed or lost order tells the Monitor what to push next."}
+    ],
+    "compounding": "By month 6 the system has seen your slow days, your festival rush and your party customers. Its suggestions come from your own kitchen, not guesses."
+  },
+  "before_after": {
+    "before": [
+      "Customer orders a dish that is already finished",
+      "Party enquiry lost in the lunch rush",
+      "Guessing what to cook less of tomorrow",
+      "Empty evening tables, no plan"
+    ],
+    "after": [
+      "Sold-out dishes disappear from the menu with one tap",
+      "Date, head count and message saved in one list",
+      "Weekly report shows slow dishes and leftovers",
+      "Dead hours named; ad suggestions come with Growth Loop"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Foundation Storefront",
+    "why": "Start with the live menu, order capture and weekly report. Move to Growth Loop when party or cake orders need follow-ups and ads.",
+    "cap_rule": "Daily menu broadcasts break the message cap. Rule: daily menus go on a free WhatsApp Channel; paid messages only for party, cake and occasion customers."
+  },
+  "payback": {
+    "heading": "Four extra party orders a month cover it",
+    "assumptions": [
+      {"label": "Party or bulk order", "value": "₹2,000, 30% margin = ₹600"},
+      {"label": "Custom cake", "value": "₹800, 40% margin = ₹320"},
+      {"label": "Parcel", "value": "₹350, 30% margin = ₹105"}
+    ],
+    "rows": [
+      {"tier": "Foundation Storefront", "fee": "₹25,000", "covers": "4 extra party orders, or 7 cakes, a month"},
+      {"tier": "Growth Loop", "fee": "₹45,000", "covers": "7 extra party orders, or 12 cakes, a month"},
+      {"tier": "Creative Loop", "fee": "₹75,000", "covers": "11 extra party orders, or 20 cakes, a month"}
+    ],
+    "note": "This is an estimate over 12 months. Put in your own bill and margin. Count only extra orders. Ad spend is on top."
+  },
+  "day7": {
+    "deliverable": "A live menu page with item switches, a table QR, and party and cake enquiries landing in one list.",
+    "needs": [
+      "Menu with prices and ten photos",
+      "WhatsApp number and Google profile access",
+      "One staff member for the item switches"
+    ],
+    "day30": "Report trends start to show. Growth adds follow-ups and birthday reminders; Creative adds the video calendar.",
+    "next_step": "Start Foundation Storefront at ₹25,000, or test it first with the Day-7 Pilot at ₹10,000.",
+    "manglish": "Menu-il enthu pokunnu, enthu kettikidakkunnu ennu nokki order konduvarunna oru system aanu ithu."
+  }
+}

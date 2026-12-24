@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Therefore%20I%27m%20%28Skin%2C%20Hair%20%26%20Body%20Clinic%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522609,76.950412) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For this branch it means bringing each consenting patient back for the next session of a multi-session course at the interval the doctor sets, and for product refills.
+
+**Revenue leak:** Hypothesis: patients who start a multi-session course drop out midway, and product buyers are not prompted when a refill is due. Observed: the callback form promises a reply only "within one working day", which is slow for someone comparing clinics.
+
 **Walk-in question:** "Is this decided here or at the Kochi office? And of the patients who start a multi-session course, how many complete it?"  
 Manglish (say it in your own words): "Kochi office aano ivide thanne aano ithu theerumaanikkunnathu? Course thudangunnavaril ethra per complete cheyyunnu?"
 
 **Storefront:** Online booking with clinic, date, time and payment already works, and the product shop is live on a second site. Nothing should be rebuilt. We would connect to those systems, and branch staff would only mark sessions complete or missed.
 
-**Agent loop:**
-- **Monitor:** lists open and overdue course sessions, unanswered callback requests and quiet consultation hours for this branch.
+**Factory loop:**
+- **Storefront layer:** online booking and the product shop already work and are not rebuilt; we would connect to those systems, and branch staff would only mark sessions complete or missed.
+- **Monitor & Diagnosis:** lists open and overdue course sessions, unanswered callback requests and quiet consultation hours for this branch.
 - **Growth & Ads:** suggests which quiet consultation slots or which of the clinic's own products to feature. It uses no patient data for audiences, and the company pays for ads directly.
-- **Creative & Content:** scripts for clinic-approved general information, such as how booking works or what is in the product range. No medical claims, and no patient or before/after images without written consent.
-- **Conversion & Retention:** proposes the next session at the doctor's chosen interval, sends a refill prompt for products, and passes missed sessions to staff. Consenting patients only.
+- **Creative & Content Loop: Reels:** scripts for clinic-approved general information, such as how booking works or what is in the product range. No medical claims, and no patient or before/after images without written consent.
+- **Creative & Content Loop: retention:** proposes the next session at the doctor's chosen interval, sends a refill prompt for products, and passes missed sessions to staff. Consenting patients only.
 
 **Key risk:** Kerala chain run from Kochi; online booking already exists. The branch cannot sign, and head office may already have a CRM. The company revenue figure is unverified. The website lists Friday hours, but Christmas opening is not confirmed. Patient data needs consent and head-office approval.
 

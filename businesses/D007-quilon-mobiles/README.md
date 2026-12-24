@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Quilon%20Mobiles%2C%20Thiruvananthapuram) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Every call about a cracked screen should become a clear glass-only quote for that model, and then a booked repair job.
+
+**Revenue leak:** Observed: no price list by model was found and the listed website does not load, so a caller has nothing to check the price against. Hypothesis: callers do not realise what a full screen costs, so ₹2,000 sounds high and the quote does not become a job.
+
 **Walk-in question:**
 - English: "When someone calls about a cracked screen, do they know you can replace only the glass for ₹1,500-2,000? How many of those callers actually bring the phone in?"
 - Manglish: "Screen potti ennu vilikkunnavarkku glass maathram maattaam ennu ariyaamo? Vila chodikkunnavaril ethra per phone kondu varum?"
 
 **Storefront:** A photo-quote page: the customer picks the model, uploads photos of the crack and the lit screen, and sees your glass-only price range. Staff keep the price list by model and update the job status.
 
-**Agent loop:**
-- **Monitor:** tracks which models are asked about, which quotes do not turn into jobs, and at what price people drop off.
+**Factory loop:**
+- **Storefront layer:** a photo-quote page where the customer picks the model, uploads photos of the crack and the lit screen and sees the glass-only price range, while staff keep the price list and job status up to date.
+- **Monitor & Diagnosis:** tracks which models are asked about, which quotes do not turn into jobs, and at what price people drop off.
 - **Growth & Ads:** suggests which phone models to promote glass-only repair for, to office workers and students around MG Road, and at what budget.
-- **Creative & Content:** scripts short videos of a cracked glass being replaced with the original display kept, filmed at the bench.
-- **Conversion & Retention:** follows up an unanswered quote, books a time, tells the customer when the phone is ready and sends a warranty note.
+- **Creative & Content Loop: Reels:** scripts short videos of a cracked glass being replaced with the original display kept, filmed at the bench.
+- **Creative & Content Loop: retention:** follows up an unanswered quote, books a time, tells the customer when the phone is ready and sends a warranty note.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -77,7 +85,7 @@ Main costs: glass and adhesive, skilled technician time, rent and failed jobs. T
 - People call repeatedly to ask whether the phone is ready.
 
 ## 5. The fix: an autonomous AI system
-**Name: Photo Quote Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Photo Quote Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends the model and photos of the crack and the lit screen.
 2. **Quote:** the assistant checks the photos are usable and looks for lines, spots or dead touch. If it looks like glass only, it gives the shop's range, the time needed and the brand's full-screen price for comparison, always "subject to inspection". If unsure, it passes the chat to the technician.

@@ -7,6 +7,9 @@
 | Stop | B025, right side of the road |
 | Industry | Auto & Two-Wheeler |
 | Ecosystem model | Service Reminder & Test-Ride Loop |
+| Universal link | Bringing every vehicle back for its next service, and every enquiry to a test ride |
+| AI Factory product | Service Bay AI Factory |
+| Pitch deck | [open deck](../../decks/auto-two-wheeler/index.html) / [prep mode](../../decks/auto-two-wheeler/index.html?prep=1) |
 | Type | two-wheeler dealer |
 | Where | 2/15, 1st floor, Ulloor |
 | Phone | 0471-2443070; 9656030600 |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hilton%20Yamaha%20/%20Hilton%20Autos%20%28Ulloor%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529975499999999,76.92962664999999) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Test-ride leads and service dues followed up by phone (assumed)
 
 **Walk-in question:** Ningalude pazhaya customers-il ethra per adutha service-inu thirichu varunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A service-booking and stock page with test-ride requests; staff update stock and service slots.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks service customers who did not return, test rides that did not convert, and enquiry sources.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A service-booking and stock page with test-ride requests; staff update stock and service slots.
+- **Monitor & Diagnosis:** Tracks service customers who did not return, test rides that did not convert, and enquiry sources.
 - **Growth & Ads:** Recommends which model, service offer or exchange deal to advertise and to whom.
-- **Creative & Content:** Scripts short walkaround and service-tip videos around the models and offers that need a push.
-- **Conversion & Retention:** Sends service and insurance-renewal reminders, books slots and test rides, and follows up on quotes.
+- **Creative & Content Loop: Reels:** Scripts short walkaround and service-tip videos around the models and offers that need a push.
+- **Creative & Content Loop: retention:** Sends service and insurance-renewal reminders, books slots and test rides, and follows up on quotes.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Ramachandran%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing each patient back for the next HbA1c, yearly check-up or scan they are due, at the interval the doctor sets and only with their consent.
+- **Revenue leak:** The centre closes at 16:00 with no Sunday hours while rivals run later, and its packages page has prices but no booking step. Hypothesis: after-hours enquiries wait until morning, and nobody calls last year's check-up customers.
 - **Walk-in question:** "Of the patients who did an HbA1c here three months ago, how many came back to you for the next one?"
   Manglish: "Moonnu maasam munpu HbA1c cheytha patients-il ethra per adutha test-inu ivide thanne vannu?" (say it in your own words)
 - **Storefront:** The centre has a website with package prices but no booking step on that page. Add a booking page with free slots for packages, scans and home collection, linked from drramachandranonline.com. Staff update slots, prices, fasting instructions and holiday hours.
-- **Agent loop:**
-  - **Monitor:** tracks which packages are booked, enquiries after the 16:00 closing time, and idle scan slots. Counts only, no patient details.
+- **Factory loop:**
+  - **Storefront layer:** a booking page with free slots for packages, scans and home collection, linked from drramachandranonline.com.
+  - **Monitor & Diagnosis:** tracks which packages are booked, enquiries after the 16:00 closing time, and idle scan slots. Counts only, no patient details.
   - **Growth & Ads:** suggests what to promote, such as the ₹3,500 complete body check-up or the ₹2,000 new-joiner medical in recruitment season.
-  - **Creative & Content** (Creative Loop upgrade): short videos on fasting or what a package includes, approved by the doctors. No patients shown and no medical claims.
-  - **Conversion & Retention:** evening-before reminders, report-ready notices, and recall at the interval the doctor sets, only for patients who agreed.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos on fasting or what a package includes, approved by the doctors. No patients shown and no medical claims.
+  - **Creative & Content Loop: retention:** evening-before reminders, report-ready notices, and recall at the interval the doctor sets, only for patients who agreed.
 - **Key risk:** Opening on Friday 25 December is not confirmed; the holiday is not stated on the site. Who owns the centre is not known. Rivals nearby run longer hours. Four women's packages show no price.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: recall is the main gain and needs the Conversion & Retention Agent, and the dossier's estimate pays it back in about 5.6 months.
 - **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)

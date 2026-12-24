@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Rajaram%20Tourist%20Home%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4911473,76.9540449) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Rajaram Tourist Home, if it still trades, this means filling the rooms that stay empty on a normal night through direct calls and WhatsApp enquiries.
+
+**Revenue leak:** Searchers who never find it: no website, phone number, review page or booking listing could be found, and an empty room cannot be sold later. Hypothesis: late-night callers also go elsewhere when nobody picks up.
+
 **Walk-in question:** How many rooms stay empty on a normal night, and who answers when someone calls at 2 am for a room?
 
 *Manglish (say it in your own words):* "Oru saadharana divasam ethra room ozhinju kidakkum? Raathri randu manikku room chodichu vilichaal aaraanu edukkunnathu?"
 
 **Storefront:** A simple room page with photos, tariff, AC or non-AC choice and a WhatsApp enquiry, linked to the Google profile. Reception confirms every room. Staff update one room sheet and the tariff.
 
-**Agent loop:**
-- **Monitor:** tracks enquiries by hour, nights when rooms stay empty, and enquiries that never became a booking.
+**Factory loop:**
+- **Storefront layer:** a simple room page with photos, tariff, AC or non-AC choice and a WhatsApp enquiry, linked to the Google profile.
+- **Monitor & Diagnosis:** tracks enquiries by hour, nights when rooms stay empty, and enquiries that never became a booking.
 - **Growth & Ads (Growth Loop and above):** suggests which nights to promote, for example exam dates or Attukal Pongala, with a small budget rule the owner approves.
-- **Creative & Content (Creative Loop only):** plans short videos such as a clean room, the tariff and the way from the station, shot on a phone.
-- **Conversion & Retention (Growth Loop and above):** follows up unanswered enquiries and, with consent, sends past guests a direct-rate offer.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a clean room, the tariff and the way from the station, shot on a phone.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up unanswered enquiries and, with consent, sends past guests a direct-rate offer.
 
 **Key risk:** Stale data: the only record is a 2019 map entry. Confirm it still trades under this name before anything else. Rooms, tariff, phone and owner are all unknown, so every payback figure here is a guess until the owner gives numbers.
 
@@ -73,7 +81,7 @@ Main costs: staff, laundry, power, water, repairs and rent or loan. An empty roo
 - Past guests have no saved number to rebook.
 
 ## 5. The fix: an autonomous AI system
-**Rajaram Night Desk: a storefront with the four-agent loop behind it**
+**Rajaram Night Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a traveller finds the Google profile or simple page and taps WhatsApp, at any hour. The agent asks dates, guests, AC or non-AC and arrival time, then sends tariff and photos.
 2. It checks the room sheet that reception updates. If the sheet is out of date, it asks reception before promising a room.

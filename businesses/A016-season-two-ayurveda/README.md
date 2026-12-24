@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing each wellness client back for the next therapy session, and turning post-natal and 7, 14 or 21-day package enquiries into booked stays, with reminders only where the client agreed.
+- **Revenue leak:** The home page advertises special post-natal rates, but that page has no details, and the package pages show no price and send people to a form. Hypothesis: those form enquiries get slow replies, and clients who finish one session are not invited back.
 - **Walk-in question:** "In a month, how many people ask about the post-natal or the 7, 14 and 21-day packages, and how many of them book?"
   - Manglish (say it in your own words): "Oru maasam post-natal package-um 7, 14, 21 divasathe package-um ethra per chodikkum, athil ethra per book cheyyum?"
 - **Storefront:** Keep the existing site and its Book Now links. Connect them, and a WhatsApp number, to the therapists' real free slots and the package list. Staff update slots, durations and package details, including the post-natal page that has none today.
-- **Agent loop:**
-  - **Monitor** (part of any group proposal): tracks which treatments and packages are asked about, such as abhyanga or the 14-day stay, where enquiries stop, and which therapist hours stay empty.
+- **Factory loop:**
+  - **Storefront layer:** the existing site and its Book Now links, connected with a WhatsApp number to the therapists' real free slots and the package list.
+  - **Monitor & Diagnosis** (part of any group proposal): tracks which treatments and packages are asked about, such as abhyanga or the 14-day stay, where enquiries stop, and which therapist hours stay empty.
   - **Growth & Ads** (part of any group proposal): suggests which service page or slot to promote and which audience to test, with no health claims and no patient data in ads. The group approves, and pays Meta or Google directly.
-  - **Creative & Content** (part of any group proposal): plans short videos of the rooms, the yoga session or how a stay works, with scripts and a posting calendar. No cures, no patient stories.
-  - **Conversion & Retention** (part of any group proposal): replies to package enquiries, and reminds clients of booked or unfinished sessions only if they consented, then reports who came back.
+  - **Creative & Content Loop: Reels** (part of any group proposal): plans short videos of the rooms, the yoga session or how a stay works, with scripts and a posting calendar. No cures, no patient stories.
+  - **Creative & Content Loop: retention** (part of any group proposal): replies to package enquiries, and reminds clients of booked or unfinished sessions only if they consented, then reports who came back.
 - **Key risk:**
   - Part of the Season Two senior-living group (A.S. Carehomes Pvt Ltd). The centre probably cannot sign; the group office is on the 6th floor of the same building.
   - Its site already has Book Now links. Do not say it has no website or no booking.
@@ -72,7 +78,7 @@ An Ayurveda wellness centre on the 1st floor of Koluthara Towers. The site lists
 - Clients who finish one session are not invited back systematically.
 
 ## 5. The fix: an autonomous AI system
-**Season Two Care Desk**: a working storefront with a four-agent loop behind it.**
+**Season Two Care Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A visitor uses the existing Book Now link, taps WhatsApp or scans a QR code.

@@ -16,11 +16,18 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Pankaj%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4958271,76.9479098) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | High: one listing marks it Temporarily Closed (undated, unconfirmed) |
 
-## Ecosystem fit
+## AI Factory fit
 > **WARNING: this hotel may be temporarily closed.** Wanderlog marks it "Temporarily Closed" (undated, unconfirmed). Phone +91 471 2464645 or 2464815 before riding there. Do not sign or collect payment until it is confirmed as trading.
+
+**Universal link here:** If the hotel is trading, its rooms and its function halls should be filled by guests who contact it directly, not only through travel sites.
+
+**Revenue leak:** Observed: the website address on the map listing leads to a page with no hotel content, and the "Temporarily Closed" label, if wrong, is itself turning guests away. Hypothesis: hall enquiries arrive by phone and are not logged or followed up, leaving empty hall days.
 
 **Walk-in question:**
 - English: "Is the hotel fully running now? When someone asks for the 150-seat hall and does not confirm, who follows up?"
@@ -28,11 +35,12 @@
 
 **Storefront:** A working page to replace the dead link: rooms with the approved tariff, and hall enquiries with date, guest count and menu type. The front desk updates tariff and availability, and the banquet manager updates the hall calendar.
 
-**Agent loop:**
-- **Monitor:** tracks empty hall dates, hall quotes that went quiet, direct room requests, and repeated linen or noise complaints.
+**Factory loop:**
+- **Storefront layer:** a working page to replace the dead link, with rooms at the approved tariff and hall enquiries by date, guest count and menu type, kept current by the front desk and the banquet manager.
+- **Monitor & Diagnosis:** tracks empty hall dates, hall quotes that went quiet, direct room requests, and repeated linen or noise complaints.
 - **Growth & Ads:** suggests which hall dates and room nights to promote, such as wedding-season functions for the 150 and 40 seat halls.
-- **Creative & Content:** scripts short videos of the rooftop view and the hall set for a small function, filmed by staff.
-- **Conversion & Retention:** follows up unanswered hall quotes on days 2 and 5 and alerts the duty manager to a complaint during the stay.
+- **Creative & Content Loop: Reels:** scripts short videos of the rooftop view and the hall set for a small function, filmed by staff.
+- **Creative & Content Loop: retention:** follows up unanswered hall quotes on days 2 and 5 and alerts the duty manager to a complaint during the stay.
 
 Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -88,7 +96,7 @@ Main costs are likely staff, power for central AC, maintenance, food and travel-
 - Room complaints reach the manager only after a bad review.
 
 ## 5. The fix: an autonomous AI system
-**Name: Pankaj Front Desk Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Pankaj Front Desk Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a guest or event planner uses the new page or WhatsApp. For rooms the assistant shares the approved tariff and availability and takes the request.
 2. **Hall desk:** it collects date, guest count, menu type and budget, then alerts the banquet manager.

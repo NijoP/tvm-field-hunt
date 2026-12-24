@@ -2,7 +2,8 @@
 
 - **Stop:** D096 (segment D), **unknown** side of the road
 - **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
-- **Ecosystem model:** Direct Booking Loop
+- **Universal link:** Filling every room-night, booked direct
+- **AI Factory product:** Direct Booking AI Factory ([pitch deck](../decks/hotels-stays-travel/index.html) | [prep mode](../decks/hotels-stays-travel/index.html?prep=1))
 - **Where:** 25/992 Aristo Junction, Thycaud
 - **Phone:** +91 471 232 5686
 - **Decision-maker:** Independent

@@ -2,7 +2,8 @@
 
 - **Stop:** C037 (segment C), **right** side of the road
 - **Industry:** Pet, Kids & Specialty Retail ([blueprint](../playbook/industries/general-specialty-retail.md))
-- **Ecosystem model:** Shelf-to-Screen Loop
+- **Universal link:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time
+- **AI Factory product:** Smart Shelf AI Factory ([pitch deck](../decks/general-specialty-retail/index.html) | [prep mode](../decks/general-specialty-retail/index.html?prep=1))
 - **Where:** Pattom-Kowdiar Road, between Marappalam and Kuravankonam
 - **Phone:** +91 95447 27007
 - **Decision-maker:** Likely Owner On-Site

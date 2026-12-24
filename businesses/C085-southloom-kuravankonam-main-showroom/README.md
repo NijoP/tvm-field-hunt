@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Southloom%20%28Kuravankonam%20main%20showroom%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523572,76.955371) |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Southloom it means moving Kerala sarees, set mundu and festival collections while demand is high, clearing the handloom lines that sit, and turning wedding, uniform and bulk quotes into orders.
+
+**Revenue leak:** Observed: defect photos and returns come to the same WhatsApp number used for sales. Hypothesis: wedding and uniform enquiries get buried among those messages, and bulk quotes are lost because they are not followed up on fixed dates.
+
 **Walk-in question:** "How many wedding, uniform or bulk quotes did you give last month, how many became orders, and which handloom stock is still sitting?"  
 Manglish (say it in your own words): "Kazhinja maasam ethra bulk quotation koduthu, athil ethra order aayi? Ethu handloom stock aanu ippozhum irikkunnath?"
 
 **Storefront:** The existing online store stays. We connect its live catalogue to WhatsApp and add a wedding, uniform and bulk enquiry page. Staff keep stock and prices current in the store as they do now, and one named person updates bulk quotes.
 
-**Agent loop:**
-- **Monitor:** tracks which sarees and set mundu move or sit, how many bulk quotes are open, and what customers ask for but do not buy.
+**Factory loop:**
+- **Storefront layer:** the existing online store stays, with its live catalogue connected to WhatsApp and a wedding, uniform and bulk enquiry page added.
+- **Monitor & Diagnosis:** tracks which sarees and set mundu move or sit, how many bulk quotes are open, and what customers ask for but do not buy.
 - **Growth & Ads:** suggests which slow handloom line or festival collection to promote before Onam, Vishu or the wedding months, with budget rules. Southloom pays Meta directly.
-- **Creative & Content:** a script and hook around live weaving at the showroom or a set mundu for a wedding party, with a posting plan.
-- **Conversion & Retention:** sorts retail, bulk, order-status and return messages, and follows up each quote on days 2, 5 and 10 until the customer answers.
+- **Creative & Content Loop: Reels:** a script and hook around live weaving at the showroom or a set mundu for a wedding party, with a posting plan.
+- **Creative & Content Loop: retention:** sorts retail, bulk, order-status and return messages, and follows up each quote on days 2, 5 and 10 until the customer answers.
 
 **Key risk:** Margin: the old Rs 75,000 flat offer cost about Rs 85,700 a year to run. Sell only with message caps and usage billed at cost. A strong website and WhatsApp number already exist. There are several outlets and the decision-maker is not known; sources disagree on the founder, so ask. Billing queues and parking are outside this offer. Hours conflict and Christmas opening is not confirmed.
 

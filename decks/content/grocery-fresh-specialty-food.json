@@ -1,0 +1,108 @@
+{
+  "slug": "grocery-fresh-specialty-food",
+  "label": "Grocery, Fresh & Specialty Food",
+  "factory_name": "Daily Basket AI Factory",
+  "tagline": "Know tonight what your regulars will take tomorrow.",
+  "universal_link": {
+    "heading": "Selling today's stock today, and locking in the weekly basket",
+    "reality": [
+      "Fish, meat and vegetables are bought early in the morning, on a guess of who will come that day.",
+      "Regular homes and hostels order by call, WhatsApp text and voice note, and it lands on scraps of paper.",
+      "Supermarket chains and delivery apps want the same weekly basket that your regular homes buy from you."
+    ],
+    "seasons": ["Onam", "Vishu", "Christmas", "Ramadan", "Wedding season"],
+    "leak": "Money leaks in what is left at closing, in orders missed on WhatsApp, and in regulars who quietly stop buying."
+  },
+  "why_websites_fail": {
+    "heading": "You do not need an online supermarket",
+    "points": [
+      "The big apps already do that, and you should not fight them there.",
+      "Yesterday's fish price on a website is worse than no price at all.",
+      "It cannot tell you what you keep buying too much of."
+    ],
+    "pivot": "No. The big apps already have online supermarkets. This puts your regulars' orders in one list and shows what you over-buy. On Growth Loop it also asks them every week for you."
+  },
+  "factory": {
+    "inputs": ["Today's items, prices", "WhatsApp orders", "Closing leftover taps"],
+    "storefront": "Today's items and prices, a basket, 'same as last time', and a pickup or delivery slot.",
+    "monitor": "Learns what is over-bought on which weekday, and what customers asked for but missed.",
+    "ads": "Suggests a weekly push, like a sambar kit, with ads only within delivery distance.",
+    "creative": "Films what is fresh this week. Asks regular homes, 'Same order this week?'",
+    "outputs": ["Less left over", "Weekly standing orders", "Bulk and gift orders"]
+  },
+  "loop_example": {
+    "heading": "Example: drumstick left over every Wednesday",
+    "steps": [
+      {"stage": "Monitor", "text": "Say drumstick and ash gourd are left over most Wednesday evenings, while on Saturday they finish before noon."},
+      {"stage": "Diagnosis", "text": "The likely reason: Wednesday's purchase copies Saturday's, and regular homes are never told that sambar vegetables are ready midweek."},
+      {"stage": "Ads & scale", "text": "The agent suggests buying less and pushing a Wednesday sambar kit nearby. You check the margin first. Budget rises only if orders come."},
+      {"stage": "Reels & retention", "text": "Staff film the morning arrival for a 15-second Reel. Kit buyers are asked, 'Same order this week?' Orders and leftovers go back to Monitor."}
+    ]
+  },
+  "business_model": {
+    "heading": "How tomorrow's purchase starts from known orders",
+    "steps": [
+      {"label": "You open the list", "detail": "Yesterday's list is ready. Change only prices that moved; switch off what did not come."},
+      {"label": "Homes order", "detail": "They tap a basket or 'same as last time'. Orders join one packing list."},
+      {"label": "Agents advise", "detail": "They show what to buy less and buy more. You decide every purchase."},
+      {"label": "You promote", "detail": "Growth Loop suggests a kit or gift box, advertised only where you deliver."},
+      {"label": "Profit stays", "detail": "Less is thrown away, and standing orders bring steadier weekly sales."}
+    ],
+    "note": "You pay Meta directly from your own ad account. Ad spend is never inside our fee. Margins are thin, so check them before any ad."
+  },
+  "funnel": {
+    "heading": "From one basket to a standing order",
+    "stages": [
+      {"label": "Seen", "detail": "Nearby homes find you on Google Maps, WhatsApp Status or a morning-arrival Reel."},
+      {"label": "Checks price", "detail": "They see today's rate and what has arrived, without calling the counter."},
+      {"label": "Orders", "detail": "Basket and slot are saved. Staff weigh, pack, deliver and handle credit."},
+      {"label": "Repeats", "detail": "Growth Loop asks weekly, and checks in once if two weeks are skipped."},
+      {"label": "Teaches", "detail": "Orders and leftovers guide what you buy tomorrow morning."}
+    ],
+    "compounding": "By month 6 the system has seen your weekdays, your festivals and your regular homes. More of the morning purchase can start from known orders, less from guessing."
+  },
+  "before_after": {
+    "before": [
+      "Orders on paper scraps, calls and voice notes",
+      "Same rate question answered all morning",
+      "Buying by guess, throwing away at night",
+      "A regular home stops buying and nobody notices"
+    ],
+    "after": [
+      "WhatsApp and page orders in one packing list",
+      "Today's prices on one page, edited in a minute",
+      "Weekly report says buy less, buy more",
+      "On Growth Loop, one check-in after two skipped weeks"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Foundation Storefront",
+    "why": "It fits shops that already have delivery, bulk or gift orders. Margins are thin, so most small shops should try the Pilot first.",
+    "cap_rule": "Daily price lists and three messages per order break the cap. Rule: prices on the free Channel, one confirmation per order, standing orders confirmed weekly."
+  },
+  "payback": {
+    "heading": "Two new hostel accounts can cover it",
+    "assumptions": [
+      {"label": "Grocery basket", "value": "₹600, 15% margin = ₹90"},
+      {"label": "Standing home", "value": "₹2,500 a month, 15% margin = ₹375"},
+      {"label": "Hostel or caterer", "value": "₹15,000 a month, 12% margin = ₹1,800"}
+    ],
+    "rows": [
+      {"tier": "Foundation Storefront", "fee": "₹25,000", "covers": "2 new hostel accounts, 6 standing homes, or 24 baskets a month"},
+      {"tier": "Growth Loop", "fee": "₹45,000", "covers": "3 new hostel accounts, 10 standing homes, or 42 baskets a month"},
+      {"tier": "Creative Loop", "fee": "₹75,000", "covers": "4 new hostel accounts, 17 standing homes, or 70 baskets a month"}
+    ],
+    "note": "This is an estimate. Accounts and homes must be new and buy all 12 months. Use your own margin. Ad spend is on top."
+  },
+  "day7": {
+    "deliverable": "Today's price list on a page you edit in a minute, and WhatsApp orders collected in one packing list.",
+    "needs": [
+      "40 regular items with units and prices",
+      "Delivery area, timings and WhatsApp number",
+      "Five regular customers willing to test"
+    ],
+    "day30": "The first useful waste pattern shows up. Growth Loop adds automated standing orders and check-ins.",
+    "next_step": "Start with the Day-7 Pilot at ₹10,000. If orders come, continue to Foundation Storefront at ₹25,000.",
+    "manglish": "Naale enthu pokum ennu innu thanne ariyaam; baakki varunnath kuraykkaam."
+  }
+}

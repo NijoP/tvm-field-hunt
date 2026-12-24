@@ -7,6 +7,9 @@
 | Stop | A022, left side of the road |
 | Industry | Pet, Kids & Specialty Retail |
 | Ecosystem model | Shelf-to-Screen Loop |
+| Universal link | Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time |
+| AI Factory product | Smart Shelf AI Factory |
+| Pitch deck | [open deck](../../decks/general-specialty-retail/index.html) / [prep mode](../../decks/general-specialty-retail/index.html?prep=1) |
 | Type | sports and music shop |
 | Where | about 1.4 km from PMG Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Marvel%20Sports%20And%20Music%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5180518,76.9426734) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time. That is what the Smart Shelf AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** No customer list; stock and billing probably manual
 
 **Walk-in question:** Ethu saadhanam aanu vegam theerunnath, ethu aanu maasangalaayi irikkunnath?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A product and service page with live availability; staff add an item with one photo.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks which items sell fast, which sit for months, and what customers ask for that is not stocked.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A product and service page with live availability; staff add an item with one photo.
+- **Monitor & Diagnosis:** Tracks which items sell fast, which sit for months, and what customers ask for that is not stocked.
 - **Growth & Ads:** Recommends what to stock up on, what to clear, and a small local audience to test an offer on.
-- **Creative & Content:** Scripts short product and how-to videos around the items drawing the most questions.
-- **Conversion & Retention:** Answers availability questions, takes orders and bookings, and reminds repeat buyers when it is time to reorder.
+- **Creative & Content Loop: Reels:** Scripts short product and how-to videos around the items drawing the most questions.
+- **Creative & Content Loop: retention:** Answers availability questions, takes orders and bookings, and reminds repeat buyers when it is time to reorder.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ray%20World%2C%20Thiruvananthapuram) |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** New sarees and kurtis should sell quickly, slow ones such as jute sarees should be cleared, and stitching orders should be ready on the promised date.
+
+**Revenue leak:** Observed: one reviewer complained about a delay and poor communication about it. Hypothesis: money is lost through cash tied up in unsold stock, rework after a poor fit, and finished garments waiting for collection.
+
 **Walk-in question:**
 - English: "How many stitching and alteration orders are open right now, and how many will miss their date? And which kurtis or sarees have been on the rack longest?"
 - Manglish: "Ippo ethra order stitching-il undu, athil ethra ennam date thettum? Ethu kurti allengil saree aanu kooduthal naal aayi rack-il irikkunnathu?"
 
 **Storefront:** An online rack of sarees and kurtis in stock, plus a page where a customer sees the fitting date and status of a stitching order. Staff add new pieces, mark them sold, and update each order.
 
-**Agent loop:**
-- **Monitor:** tracks sarees and kurtis that do not move, orders likely to miss their date, and garments waiting for collection.
+**Factory loop:**
+- **Storefront layer:** an online rack of sarees and kurtis in stock, plus a page showing the fitting date and status of each stitching order, where staff add new pieces, mark them sold and update orders.
+- **Monitor & Diagnosis:** tracks sarees and kurtis that do not move, orders likely to miss their date, and garments waiting for collection.
 - **Growth & Ads:** suggests what to promote, such as jute sarees that are standing still, or bridal stitching when the tailors have room.
-- **Creative & Content:** scripts short videos of embroidery work, a custom fitting and new printed kurtis, filmed in the shop.
-- **Conversion & Retention:** reminds about a fitting, tells the customer first if a date slips, and invites past customers back using saved measurements.
+- **Creative & Content Loop: Reels:** scripts short videos of embroidery work, a custom fitting and new printed kurtis, filmed in the shop.
+- **Creative & Content Loop: retention:** reminds about a fitting, tells the customer first if a date slips, and invites past customers back using saved measurements.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -79,7 +87,7 @@ Main costs: fabric stock, tailors and embroidery workers, rent on MG Road. Margi
 - Workload is not visible, so wedding-season dates are promised too tightly.
 
 ## 5. The fix: an autonomous AI system
-**Name: Ray World Stock & Order Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Ray World Stock & Order Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** customers browse pieces in stock and open their own order page. Staff enter an order once: customer, garment, measurements, design photo, fitting date and delivery date.
 2. **Order book:** the customer checks a summary. Each morning staff see work due in three days and orders likely to slip.

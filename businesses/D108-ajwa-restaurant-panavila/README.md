@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Ajwa this means turning a one-time biryani parcel into repeat and party orders, and selling the slower biryani types on quiet days.
+
+**Revenue leak:** Lunch and pickup: reviewers mention waiting in the midday rush, limited parking that hurts takeaway most, and an older case of about 15 minutes beyond the promised pickup time. Hypothesis: calls are also missed at lunch, party orders among them.
+
 **Walk-in question:** How many biryanis do you sell in a day, how many are parcels, and how often do you run out or have some left over?
 
 *Manglish (say it in your own words):* "Oru divasam ethra biriyani pokum, athil ethra parcel? Theernnu pokunnatho baakki varunnatho ethra divasam undaakum?"
 
 **Storefront:** A WhatsApp order page for chicken, mutton, beef and vegetable biryani with the correct map pin, a pickup time and a party-order form. Large orders wait for the manager's approval. Staff update prices and tap once when biryani is nearly finished.
 
-**Agent loop:**
-- **Monitor:** tracks biryani sold by type and hour, sold-out times, leftovers noted by staff, and party enquiries not confirmed.
+**Factory loop:**
+- **Storefront layer:** a WhatsApp order page for chicken, mutton, beef and vegetable biryani with the correct map pin, a pickup time and a party-order form.
+- **Monitor & Diagnosis:** tracks biryani sold by type and hour, sold-out times, leftovers noted by staff, and party enquiries not confirmed.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example party biryani for offices before Onam or Eid, or a slow type on a quiet day, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a dum biryani pot being opened, for the restaurant's existing Instagram page.
-- **Conversion & Retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a dum biryani pot being opened, for the restaurant's existing Instagram page.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
 
 **Key risk:** Two addresses are published; ring 95679 02777 first to confirm the door address, Christmas hours and who decides. Branches are reported across Kerala and the owner of this one was not found. The volume first assumed here (2,500 replies, 1,200 utility messages) is above the Foundation caps, so start with party orders only and hold the caps.
 
@@ -72,7 +80,7 @@ Main costs: meat, rice, cooks, rent, packing, app commission. Margin leaks throu
 - Calls are missed at lunch.
 
 ## 5. The fix: an autonomous AI system
-**Ajwa Biriyani Order Desk: a storefront with the four-agent loop behind it**
+**Ajwa Biriyani Order Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a customer messages or scans the QR on a parcel. The assistant takes item, quantity and pickup time, and shows the correct location.
 2. Orders above an agreed size go to the manager for approval and an advance. Regular orders get a UPI link and a timed pickup slot, so cars do not queue.

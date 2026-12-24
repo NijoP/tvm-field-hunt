@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a2022" media="(prefers-color-scheme: dark)">
+<title>{{factory_name}} | Tusk Innovation Global</title>
+<link rel="icon" href="data:,">
+<style>
+{{css}}
+</style>
+<script>
+(function(d){d.classList.add("js");if(/[?&]prep=1(&|$)/.test(location.search))d.classList.add("prep");
+try{var t=localStorage.getItem("tusk-theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t)}catch(e){}})(document.documentElement);
+</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="fill"></i></div>
+<main class="stage" id="stage">
+
+<section class="slide" data-n="1" aria-labelledby="h1"><div class="inner"><div class="title">
+  <svg class="emblem" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M57 26A85 85 0 0 1 184 88M174 76l10 13 11-13"/><path d="M178 133A85 85 0 0 1 60 175M75 172l-16 2 4 16"/><path d="M27 143A85 85 0 0 1 35 46M21 51l15-6 5 15"/>
+    <path class="shop" d="M66 92v42h68V92M58 92l9-26h66l9 26zM90 134v-22h20v22"/>
+  </svg>
+  <div class="words">
+    <p class="kicker">{{label}}</p>
+    <h1 id="h1">{{factory_name}}</h1>
+    <p class="lead">{{tagline}}</p>
+    <p class="small"><span class="tusk">Tusk Innovation Global Pvt Ltd</span><br><span class="muted">Thiruvananthapuram</span></p>
+  </div>
+</div></div>{{foot}}</section>
+
+<section class="slide" data-n="2" aria-labelledby="h2"><div class="inner">
+  <header><p class="kicker">What the business runs on</p><h2 id="h2">{{universal_heading}}</h2></header>
+  <ul class="cols c3 rules">{{reality}}</ul>
+  <div class="callout"><h3>Where the money leaks</h3><p>{{leak}}</p></div>
+  <div><h3>Your year</h3>
+    <div class="year" aria-hidden="true">{{year}}</div>
+    <ul class="seasons">{{seasons}}</ul>
+  </div>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="3" aria-labelledby="h3"><div class="inner">
+  <header><p class="kicker">Why a website is not enough</p><h2 id="h3">{{websites_heading}}</h2></header>
+  <ul class="cols c3 rules">{{points}}</ul>
+  <div class="callout"><h3>"Isn't this just another online shop?"</h3><p class="lead">{{pivot}}</p></div>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="4" aria-labelledby="h4"><div class="inner">
+  <header><h2 id="h4">Meet your AI Factory</h2></header>
+  <div class="factory">
+    <div class="io"><h3>You put in</h3><ul>{{inputs}}</ul></div>
+    {{arrow}}
+    <div><p class="behind">Your customers see</p><div class="box store"><h3>Storefront layer</h3><p>{{storefront}}</p></div></div>
+    {{arrow}}
+    <div><p class="behind">Three agents work behind it, in a loop</p>
+      <div class="loop looped"><div class="agents">
+        <div class="box a-mon"><h3>Monitor &amp; Diagnosis</h3><p>{{monitor}}</p></div>
+        {{arrow1}}
+        <div class="box a-ads"><h3>Growth &amp; Ads</h3><p>{{ads}}</p></div>
+        {{arrow2}}
+        <div class="box a-cre"><h3>Creative &amp; Content Loop</h3><p>{{creative}}</p></div>
+        {{arrow_back}}
+      </div><span class="rail" aria-hidden="true"></span></div>
+      <p class="sr">Results from the Creative and Content Loop go back to the Monitor.</p>
+    </div>
+    {{arrow}}
+    <div class="io out"><h3>You get</h3><ul>{{outputs}}</ul></div>
+  </div>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="5" aria-labelledby="h5"><div class="inner">
+  <header><p class="kicker">The loop in action</p><h2 id="h5">{{loop_heading}}</h2></header>
+  <div class="cycle looped"><ol class="flow">{{loop_steps}}</ol><span class="rail" aria-hidden="true"></span></div>
+  <p class="note">What step 4 brings in goes back to step 1, and the loop runs again. This is an example, not a real customer.</p>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="6" aria-labelledby="h6"><div class="inner">
+  <header><p class="kicker">The business model</p><h2 id="h6">{{model_heading}}</h2></header>
+  <ol class="flow end">{{model_steps}}</ol>
+  <p class="callout">{{model_note}}</p>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="7" aria-labelledby="h7"><div class="inner">
+  <header><p class="kicker">How sales grow and compound</p><h2 id="h7">{{funnel_heading}}</h2></header>
+  <div class="cols c2">
+    <div><div class="looped"><ol class="funnel">{{funnel_stages}}</ol><span class="rail" aria-hidden="true"></span></div>
+      <p class="sr">The last stage feeds back into the first.</p></div>
+    <figure class="curve">
+      <p>{{compounding}}</p>
+      <div>
+        <svg viewBox="0 0 320 130" role="img" aria-label="A curve that starts nearly flat and rises more steeply over time"><path class="axis" d="M4 4v122h312"/><path class="line" d="M8 118C110 114 220 92 308 14"/></svg>
+        <p class="ends"><span>Start</span><span>Over time</span></p>
+      </div>
+      <figcaption>Illustration, not a forecast.</figcaption>
+    </figure>
+  </div>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="8" aria-labelledby="h8"><div class="inner">
+  <header><h2 id="h8">Before and after</h2></header>
+  <table class="ba"><thead><tr><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody>{{before_after}}</tbody></table>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="9" data-internal aria-labelledby="h9"><div class="inner">
+  <header><p class="kicker">Internal: not for the shop owner</p><h2 id="h9">Leads on our TVM loop</h2><p>{{leads_summary}}</p></header>
+  <ul class="leads">{{leads}}</ul>
+  <p class="note">Opening on 25 December and owner presence are unconfirmed.</p>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="10" aria-labelledby="h10"><div class="inner">
+  <header><h2 id="h10">Packages</h2><p>{{pricing_why}}</p></header>
+  <table class="tiers" role="table">
+    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Package</th><th scope="col" role="columnheader">Price</th><th scope="col" role="columnheader">What is included</th><th scope="col" role="columnheader">Monthly caps</th></tr></thead>
+    <tbody role="rowgroup">{{tiers}}</tbody>
+  </table>
+  <p>{{cap_rule}}</p>
+  <div class="fixed"><p>Every tier has monthly caps, so nothing is open-ended.</p><p>Ad spend is paid by you directly to the platform, never through us.</p></div>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="11" aria-labelledby="h11"><div class="inner">
+  <header><p class="kicker">What it takes to pay for itself</p><h2 id="h11">{{payback_heading}}</h2></header>
+  <div class="cols c2">
+    <ul class="figures">{{payback_rows}}</ul>
+    <div><h3>What we assumed</h3><table class="assume"><tbody>{{assumptions}}</tbody></table></div>
+  </div>
+  <p class="note">{{payback_note}}</p>
+</div>{{foot}}</section>
+
+<section class="slide" data-n="12" aria-labelledby="h12"><div class="inner">
+  <header><h2 id="h12">What you see in seven days</h2></header>
+  <ol class="flow">
+    <li><div class="box"><h3>Day 1: what we need from you</h3><ul>{{needs}}</ul></div></li>
+    <li>{{arrow}}<div class="box store"><h3>Day 7: what you see working</h3><p>{{deliverable}}</p></div></li>
+    <li>{{arrow}}<div class="box"><h3>Day 30</h3><p>{{day30}}</p></div></li>
+  </ol>
+  <div class="close">
+    <p class="next-step">{{next_step}}</p>
+    <p class="lead" lang="ml-Latn">{{manglish}}</p>
+    <p class="muted">Three new clients a week is our limit.</p>
+  </div>
+</div>{{foot}}</section>
+
+<div class="more" id="more" aria-hidden="true">{{arrow}}</div>
+</main>
+<div class="badge">Prep mode</div>
+<div class="bar">
+  <p class="brand"><span>Tusk Innovation Global Pvt Ltd</span><b>{{factory_name}}</b></p>
+  <div class="tools">
+    <button class="btn" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <button class="btn" id="full" type="button" aria-label="Enter fullscreen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  </div>
+  <nav class="nav" aria-label="Slides">
+    <button class="btn prev" id="prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+    <span class="count" id="count" aria-hidden="true"></span>
+    <button class="btn next" id="next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+  </nav>
+</div>
+<div class="sr" id="live" aria-live="polite"></div>
+<script>
+{{js}}
+</script>
+</body>
+</html>

@@ -2,7 +2,8 @@
 
 - **Stop:** D039 (segment D), **unknown** side of the road
 - **Industry:** Clothing, Textiles & Boutiques ([blueprint](../playbook/industries/clothing-textiles-boutiques.md))
-- **Ecosystem model:** Live Stock-to-Reels Loop
+- **Universal link:** Selling garments intelligently: moving new arrivals fast and clearing dead stock
+- **AI Factory product:** Garment Flow AI Factory ([pitch deck](../decks/clothing-textiles-boutiques/index.html) | [prep mode](../decks/clothing-textiles-boutiques/index.html?prep=1))
 - **Where:** Near GPO, Pulimoodu Junction, MG Road
 - **Phone:** +91 96333 73900
 - **Decision-maker:** Independent

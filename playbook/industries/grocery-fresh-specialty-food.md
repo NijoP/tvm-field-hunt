@@ -1,4 +1,8 @@
 # Grocery, Fresh & Specialty Food: Daily Basket & Standing-Order Loop
+**Universal link:** Selling today's stock today, and locking in the weekly basket  
+**AI Factory product:** Daily Basket AI Factory  
+**Pitch deck:** [open](../../decks/grocery-fresh-specialty-food/index.html) ([prep mode](../../decks/grocery-fresh-specialty-food/index.html?prep=1))
+
 **In the dataset:** 24 listings: 10 fish, meat, fruit and vegetable shops, 9 groceries and supermarkets, 5 specialty shops (nuts, spices, organic). **Skip:** the 2 flagged as chain or corporate, and shops with no delivery, bulk or gift orders to build on.
 
 ## 1. Walk-in opening and discovery questions
@@ -16,7 +20,9 @@
 - **Owner updates:** yesterday's list opens each morning; change only prices that moved and switch off what did not arrive. A voice note can draft the changes; the owner taps to confirm.
 - **If nobody updates it:** by the set hour, prices are hidden and items show "price on confirmation". No old fish price is ever promised.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor (all tiers)**
 - Reads daily list, orders, items asked for but unavailable, and a closing tap for "left over".
 - Learns which items are over-bought on which weekday.

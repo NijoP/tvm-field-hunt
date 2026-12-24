@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=City%20Saloon%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4943498,76.9475929) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Quiet weekday chairs should be filled with haircuts, and regulars should come back on time; no membership was found, so talk only about chairs and slots.
+
+**Revenue leak:** Observed: no phone, hours or reviews could be found under the shop's name, so a visitor searching nearby is unlikely to choose it. Hypothesis: weekday chairs sit empty while some Saturday customers leave when they see a queue.
+
 **Walk-in question:**
 - English: "Which weekday mornings do the chairs sit empty, and on a full Saturday how many people look in and leave?"
 - Manglish: "Aazhchayil ethu divasam raavile aanu chair ozhinju kidakkunnathu? Saturday thirakkil ethra per nokkiyittu pokum?"
 
 **Storefront:** A simple booking page showing free chair times today and this week, with services, price and minutes. Staff block a chair or mark it free with one tap, and walk-ins carry on as they are.
 
-**Agent loop:**
-- **Monitor:** tracks empty chair hours by day, busy hours, and booked customers who did not come.
+**Factory loop:**
+- **Storefront layer:** a simple booking page showing free chair times today and this week with services, price and minutes, where staff block or free a chair with one tap and walk-ins carry on as they are.
+- **Monitor & Diagnosis:** tracks empty chair hours by day, busy hours, and booked customers who did not come.
 - **Growth & Ads:** suggests which quiet slot to promote, such as weekday mid-morning haircuts to nearby office staff.
-- **Creative & Content:** scripts short haircut or before-and-after videos, filmed with the customer's permission.
-- **Conversion & Retention:** with consent, reminds a regular about four weeks after a haircut, quiet slots first, and offers a cancelled slot to someone waiting.
+- **Creative & Content Loop: Reels:** scripts short haircut or before-and-after videos, filmed with the customer's permission.
+- **Creative & Content Loop: retention:** with consent, reminds a regular about four weeks after a haircut, quiet slots first, and offers a cancelled slot to someone waiting.
 
 The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -79,7 +87,7 @@ No public figures found. Public filings: not found. No registered company name c
 - No record of who the regulars are or when they last came.
 
 ## 5. The fix: an autonomous AI system
-**Name: Chair Filler Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Chair Filler Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer scans the QR at the mirror or opens the page, sees free times and taps a slot. The day's list updates.
 2. **Monitor:** the owner sees tomorrow's list each night, and a weekly report of empty hours and missed bookings.

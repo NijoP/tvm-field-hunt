@@ -2,7 +2,8 @@
 
 - **Stop:** D007 (segment D), **unknown** side of the road
 - **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
-- **Ecosystem model:** Enquiry-to-Sale & Service Loop
+- **Universal link:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job
+- **AI Factory product:** Fast Stock AI Factory ([pitch deck](../decks/mobile-electronics-computers/index.html) | [prep mode](../decks/mobile-electronics-computers/index.html?prep=1))
 - **Where:** Shop 111, Ground Floor, Annas Arcade, Spencer Junction, MG Road
 - **Phone:** +91 96882 82823
 - **Decision-maker:** Likely Owner On-Site

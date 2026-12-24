@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=iRepairLab%2C%20Thiruvananthapuram) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Here it is mainly the service half: every price enquiry for a screen, motherboard, camera or water-damage repair should become a job, and every finished phone should be collected.
+
+**Revenue leak:** Observed: no public price guide was found, so every quote needs a person, and one negative review describes a long wait for iPad parts and unanswered calls. Hypothesis: quotes are not followed up, so some never return.
+
 **Walk-in question:**
 - English: "When an iPad or iPhone is waiting for a part, how does the customer find out, and how many calls a day are just "is it ready?""
 - Manglish: "iPad allengil iPhone part-inu kaathirikkumbol customer athu engane ariyum? Oru divasam ethra call 'ready aayo' ennu chodichaanu varunnathu?"
 
 **Storefront:** A repair page where a customer checks an approved price range by model and fault, and sees the live status of their job. The technician taps checking, waiting for part, or ready.
 
-**Agent loop:**
-- **Monitor:** tracks jobs stuck waiting for parts, quotes that never came back, and phones ready but not collected.
+**Factory loop:**
+- **Storefront layer:** a repair page where a customer checks an approved price range by model and fault and sees the live status of their job, which the technician updates with a tap.
+- **Monitor & Diagnosis:** tracks jobs stuck waiting for parts, quotes that never came back, and phones ready but not collected.
 - **Growth & Ads:** suggests which repair to promote, such as water-damage work in the monsoon or screens around a new iPhone launch, and to whom.
-- **Creative & Content:** scripts short bench videos of chip-level, screen and camera repairs, filmed by the technician.
-- **Conversion & Retention:** follows up a quote once the next day and reminds about uncollected phones on days 2, 5 and 10.
+- **Creative & Content Loop: Reels:** scripts short bench videos of chip-level, screen and camera repairs, filmed by the technician.
+- **Creative & Content Loop: retention:** follows up a quote once the next day and reminds about uncollected phones on days 2, 5 and 10.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -72,7 +80,7 @@ Main costs: spare parts, technicians, rent, warranty rework. Margin leaks throug
 - Quotes are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Name: iRepairLab Job Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: iRepairLab Job Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer gets an approved price range for the model and fault, and an offer to come in. Reception enters the job and the customer gets a job number and status page.
 2. **Status:** the technician taps checking, waiting for part, or ready, with a revised date when a part is late.

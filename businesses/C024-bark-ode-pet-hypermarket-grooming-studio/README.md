@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bark%27ode%20Pet%20Hypermarket%20%26%20Grooming%20Studio%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52035,76.945881) |
 | Industry | Pet, Kids & Specialty Retail |
 | Ecosystem model | Shelf-to-Screen Loop |
+| Universal link | Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time |
+| AI Factory product | Smart Shelf AI Factory |
+| Pitch deck | [open deck](../../decks/general-specialty-retail/index.html) / [prep mode](../../decks/general-specialty-retail/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Bark'ode it means knowing which food and accessory lines sit at Pattom and Karyavattom, and bringing pet owners back on time for the next groom, boarding stay or food bag.
+
+**Revenue leak:** Observed: grooming, boarding and pick-up have no online booking, and the site sends people to a phone call. Hypothesis: money is lost through idle grooming slots and food refills that go to online sellers, because nobody reminds the customer when the next one is due.
+
 **Walk-in question:** "Who looks after grooming and boarding bookings for both outlets, and how many grooming customers come back within six weeks?"  
 Manglish (say it in your own words): "Randu outlet-inteyum grooming, boarding booking aaraanu nokkunnath? Grooming-inu vannavaril ethra per 6 aazhchakkullil thirichu varunnundu?"
 
 **Storefront:** A booking and shelf page added to the existing barkode.in, with grooming and boarding slots by outlet and the food and accessories in stock. Staff at Pattom and Karyavattom update slot capacity, prices and out-of-stock items. The site today sends people to a phone call.
 
-**Agent loop:**
-- **Monitor:** compares grooming and boarding slots filled at Pattom and Karyavattom, idle groomer hours, and food lines that sit on the shelf.
+**Factory loop:**
+- **Storefront layer:** a booking and shelf page added to the existing barkode.in, with grooming and boarding slots by outlet and the food and accessories in stock.
+- **Monitor & Diagnosis:** compares grooming and boarding slots filled at Pattom and Karyavattom, idle groomer hours, and food lines that sit on the shelf.
 - **Growth & Ads:** suggests which outlet's empty grooming hours or which slow accessory line to promote to pet owners nearby, with the company paying the ad account directly.
-- **Creative & Content:** scripts and a posting plan around grooming, the play area or a hosted pet birthday party, filmed with the pet owner's permission.
-- **Conversion & Retention:** keeps a pet profile, reminds consenting owners when the next groom or food bag is due, and offers cancelled slots to a waiting list.
+- **Creative & Content Loop: Reels:** scripts and a posting plan around grooming, the play area or a hosted pet birthday party, filmed with the pet owner's permission.
+- **Creative & Content Loop: retention:** keeps a pet profile, reminds consenting owners when the next groom or food bag is due, and offers cancelled slots to a waiting list.
 
 **Key risk:** Run by Pet Matters India Private Limited with three directors. Store staff cannot sign. It already has a website, and two outlets make this a multi-branch job. Prices, hours and Christmas opening were not found. On the dossier's estimate the Scale price does not pay back within 12 months. Do not raise the company's registered charge with anyone.
 

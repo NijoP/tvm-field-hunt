@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gastopia%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5294934,76.93061535) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** If Mandi Manzil is confirmed at this address, turning groups who share one full mandi into repeat diners and party-pack orders, and filling the slow hours.
+- **Revenue leak:** Wrong parcels: one reviewer waited over 35 minutes and was handed someone else's order, and another ordered a chest piece and received a leg piece. Each remade or refunded parcel costs margin.
 - **Walk-in question:** "On a busy evening, how many parcels go out from this branch, and how many come back because the portion or piece was wrong?"
   Manglish: "Thirakkulla vaikunneram ethra parcel pokum, athil portion-o piece-o maari poyathu ethra?" (say it in your own words)
 - **Storefront:** A priced menu and parcel page for the Ulloor branch, with a party-pack enquiry form; the chain's site now lists dishes without prices and shows no party-order route. Each order gets a number shared by the customer and the kitchen. Staff update prices, sold-out items and pickup times.
-- **Agent loop:**
-  - **Monitor:** tracks full, half and quarter mandi sales, wrong-parcel counts, waiting time and slow hours.
+- **Factory loop:**
+  - **Storefront layer:** a priced menu and parcel page for the Ulloor branch, with a party-pack enquiry form and a shared order number.
+  - **Monitor & Diagnosis:** tracks full, half and quarter mandi sales, wrong-parcel counts, waiting time and slow hours.
   - **Growth & Ads:** suggests what to push, such as party packs for groups or alfaham on a slow weekday.
-  - **Creative & Content:** scripts and edits short videos from branch footage, such as a full mandi being opened for four people.
-  - **Conversion & Retention:** follows up party-pack enquiries, collects the advance by the branch's UPI link and sends a pickup-day reminder.
+  - **Creative & Content Loop: Reels:** scripts and edits short videos from branch footage, such as a full mandi being opened for four people.
+  - **Creative & Content Loop: retention:** follows up party-pack enquiries, collects the advance by the branch's UPI link and sends a pickup-day reminder.
 - **Key risk:** The building is now mapped as Mandi Manzil, Ulloor, a chain branch. Check the signboard: Gastopia, the original target, appears to be gone. A branch manager probably cannot buy. Christmas Day opening is likely for this type of business but nobody confirmed it, and the listed opening time is about 12:30.
 - **Starting offer:** Get the decision-maker's contact only; Scale, by appointment (quoted from ₹1,20,000, caps agreed in writing). Why: head office of a chain decides, not this branch. If Gastopia is still trading and its owner is present, offer the ₹10,000 Day-7 Pilot, because there is no payback figure for that bakery.
 - **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
@@ -74,7 +80,7 @@ No public figures found for either name.
 - The branch manager cannot buy software; head office decides.
 
 ## 5. The fix: an autonomous AI system
-**Branch storefront plus the four-agent loop**, only if Mandi Manzil is confirmed and a decision-maker agrees. Start with one branch.
+**Branch storefront plus the AI Factory loop**, only if Mandi Manzil is confirmed and a decision-maker agrees. Start with one branch.
 
 1. **Storefront:** a customer picks dish, portion, piece preference and pickup time. The order is read back and gets a number; the kitchen sees the same number, and staff match it at handover.
 2. **Monitor:** a weekly report on what sells, waiting time, wrong parcels and slow hours. Complaints reach the manager with the order number.

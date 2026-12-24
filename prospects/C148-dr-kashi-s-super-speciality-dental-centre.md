@@ -2,7 +2,8 @@
 
 - **Stop:** C148 (segment C), **right** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** TC 896/1, opposite SFS Icon, Sasthamangalam
 - **Phone:** 0471 2724243 / +91 96452 29797
 - **Decision-maker:** Likely Owner On-Site

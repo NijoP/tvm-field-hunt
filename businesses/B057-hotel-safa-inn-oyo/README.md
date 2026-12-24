@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Filling every AC room each night with hospital families, scan visitors and exam candidates, booked directly with the lodge where the OYO agreement allows it.
+- **Revenue leak:** No own website or direct number is visible online, so bookings found online go through OYO or other travel sites; published secondary sources put platform commission at 20-30%, though this hotel's own terms are unknown. Hypothesis: returning hospital families book through OYO again because they have no direct contact.
 - **Walk-in question:** "How many of your rooms are sold through OYO, and when the same hospital family comes back, do they call you or book on the app again?"
   Manglish: "Ethra room aanu OYO vazhi pokunnathu? Hospital-il veendum varunna family ningale nerittu vilikkumo, atho app-il thanne book cheyyumo?" (say it in your own words)
 - **Storefront:** A one-page direct booking site with live room availability and a WhatsApp enquiry button, under one confirmed name; no own website or direct number was found online. It goes live only if the OYO agreement allows direct booking. Staff update the room-count sheet and the approved rates.
-- **Agent loop:**
-  - **Monitor:** tracks enquiries by hour, nights booked direct, extensions, and dates that stay empty.
+- **Factory loop:**
+  - **Storefront layer:** a one-page direct booking site with live room availability and a WhatsApp enquiry button, under one confirmed name, if the OYO agreement allows it.
+  - **Monitor & Diagnosis:** tracks enquiries by hour, nights booked direct, extensions, and dates that stay empty.
   - **Growth & Ads:** suggests which empty nights to promote and to whom, such as families attending scans or exam candidates.
-  - **Creative & Content** (Creative Loop upgrade): short videos from the lodge's own footage, such as the AC room or the way from the hospital gate.
-  - **Conversion & Retention:** follows up unanswered enquiries, sends the advance link, offers a stay extension before check-out and keeps in touch with guests who agreed.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos from the lodge's own footage, such as the AC room or the way from the hospital gate.
+  - **Creative & Content Loop: retention:** follows up unanswered enquiries, sends the advance link, offers a stay extension before check-out and keeps in touch with guests who agreed.
 - **Key risk:** Listed under three OYO names. Confirm the name and who controls pricing. The OYO agreement may restrict direct selling; if it does, the payback below does not apply. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month), only after the owner confirms that direct booking is allowed. Why: the gain comes from follow-ups and extensions, and the dossier's estimate pays it back in about 6.7 months. If direct booking is not allowed, do not sell this tier.
 - **Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)

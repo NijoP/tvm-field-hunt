@@ -1,4 +1,8 @@
 # Jewellery, Footwear, Opticians & Accessories: Catalogue-to-Occasion Loop
+**Universal link:** Matching the right piece to the right occasion before the customer goes elsewhere  
+**AI Factory product:** Occasion AI Factory  
+**Pitch deck:** [open](../../decks/jewellery-footwear-opticians-accessories/index.html) ([prep mode](../../decks/jewellery-footwear-opticians-accessories/index.html?prep=1))
+
 23 listings: 7 jewellers, 5 footwear shops, 5 opticians, 6 others (bags, leather, fancy goods, a gem lab). Skip national shoe and eyewear outlets and large jewellery chains; head office controls them. Best first: independent opticians, family jewellers and bag makers.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Staff update:** photograph the piece, pick category and size, tap sold or reserved. Jewellers enter the day's gold rate once.
 - **If nobody updates it:** a piece unconfirmed for 14 days shows "check availability"; an old gold rate disappears, never shown as today's.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads views, enquiries, sold taps and days on display.
 - Spots pieces seen but not bought: price, size gap or poor photo.

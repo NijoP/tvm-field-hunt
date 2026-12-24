@@ -2,7 +2,8 @@
 
 - **Stop:** C150 (segment C), **right** side of the road
 - **Industry:** Clothing, Textiles & Boutiques ([blueprint](../playbook/industries/clothing-textiles-boutiques.md))
-- **Ecosystem model:** Live Stock-to-Reels Loop
+- **Universal link:** Selling garments intelligently: moving new arrivals fast and clearing dead stock
+- **AI Factory product:** Garment Flow AI Factory ([pitch deck](../decks/clothing-textiles-boutiques/index.html) | [prep mode](../decks/clothing-textiles-boutiques/index.html?prep=1))
 - **Where:** SFS Icon, Vellayambalam-Sasthamangalam Rd, opposite Axis Bank
 - **Phone:** +91 98477 50010 / WhatsApp +91 471 4069940
 - **Decision-maker:** Likely Owner On-Site

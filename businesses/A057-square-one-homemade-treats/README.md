@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Square%20One%20Homemade%20Treats%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5253244,76.9391254) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning a one-time cake or snack buyer into a customer who orders again for the next birthday, Onam or Christmas, and filling the slower days between those peaks.
+- **Revenue leak:** On 24 December, in the busiest cake week, the site's Pre-book page showed "No Items available!" and the daily menu banner led to a "Page not found" Christmas cake address. Customers ready to order online could stop there.
 - **Walk-in question:** "For a birthday design cake, how many calls does it take before the order is final, and how many customers drop off in between?"
   - Manglish (say it in your own words): "Oru birthday design cake order final aakaan ethra thavana vilikkanam? Athinidayil ethra per vendennu vekkunnund?"
 - **Storefront:** Keep the shop's own website. Add a WhatsApp cake-order channel linked from it, taking date, size, flavour, cake message and pickup or delivery. Staff update the available cakes, lead times and daily limit, so nobody lands on an empty pre-book page.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): counts enquiries and orders by cake, from ₹45 pieces to design cakes from ₹2,350, and shows where people stop: price, date or design.
+- **Factory loop:**
+  - **Storefront layer:** the shop's own website plus a linked WhatsApp cake-order channel that takes date, size, flavour, cake message and pickup or delivery.
+  - **Monitor & Diagnosis** (included in Foundation): counts enquiries and orders by cake, from ₹45 pieces to design cakes from ₹2,350, and shows where people stop: price, date or design.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which cake to promote before which occasion, and whether to test a small ad. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video of one cake being finished, such as the Checkerboard Cake, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up unfinished design-cake enquiries and, with consent, messages before next year's birthday, then reports which customers reordered.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video of one cake being finished, such as the Checkerboard Cake, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up unfinished design-cake enquiries and, with consent, messages before next year's birthday, then reports which customers reordered.
 - **Key risk:**
   - It already has a website with an online shop and mobile-number login. Never say it has none; the offer is to connect and fill the gaps.
   - The empty pre-book page and broken Christmas link were seen on 24 December 2026. Check both on your phone before mentioning them.
@@ -80,7 +86,7 @@ Main costs are likely ingredients, kitchen wages, rent, power and packaging. Mar
 - Birthday customers are not reminded the next year.
 
 ## 5. The fix: an autonomous AI system
-**Cake Order Desk**: a working storefront with a four-agent loop behind it.**
+**Cake Order Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer messages the shop's WhatsApp, taps the link on the existing website, or scans a QR code at the counter.

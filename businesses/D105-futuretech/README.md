@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=FutureTech%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4959981,76.9551548) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For FutureTech this means selling graphics cards, routers, UPS units and Wacom tablets before they lose value, and turning each quotation into an order or a repair job.
+
+**Revenue leak:** Hypothesis: quotations go out by WhatsApp or paper and nobody follows them up. What was observed is that contact details conflict, with different numbers and two addresses in circulation, so some enquiries may not reach the shop.
+
 **Walk-in question:** Of the quotations you gave last month, how many became orders, and did anyone call the rest?
 
 *Manglish (say it in your own words):* "Kazhinja maasam kodutha quotation-il ethra ennam order aayi, baakki ullavare aarenkilum vilicho?"
 
 **Storefront:** A catalogue and enquiry page for what the shop sells, such as Wacom tablets, routers, UPS units and graphics cards, plus a quote and repair-status link on WhatsApp. Staff update stock, prices, open quotations and repair job stages.
 
-**Agent loop:**
-- **Monitor:** tracks open quotes, items asked for but not bought, slow stock losing value, and repair jobs that are stuck.
+**Factory loop:**
+- **Storefront layer:** a catalogue and enquiry page for what the shop sells, plus a quote and repair-status link on WhatsApp.
+- **Monitor & Diagnosis:** tracks open quotes, items asked for but not bought, slow stock losing value, and repair jobs that are stuck.
 - **Growth & Ads:** suggests what to promote, for example Wacom tablets to design students at admission time or UPS units to offices before 31 March, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a Wacom demo or "which UPS for your office", shot at the counter.
-- **Conversion & Retention:** follows up quotes after 2 days and before expiry, and reminds customers 30 and 7 days before an AMC or warranty ends.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a Wacom demo or "which UPS for your office", shot at the counter.
+- **Creative & Content Loop: retention:** follows up quotes after 2 days and before expiry, and reminds customers 30 and 7 days before an AMC or warranty ends.
 
 **Key risk:** Two addresses are published, at Panavila and Pulimoodu; confirm the location. The mobile number comes from map data only. AMC work and system sales are assumed, not confirmed. If the shop sells only accessories, this tier does not pay and you should offer the ₹10,000 Pilot instead.
 
@@ -80,7 +88,7 @@ No turnover figure found. IndiaMART shows GST number 32AFYPC0496H1ZA. The fourth
 - "Is my laptop ready?" calls interrupt the technicians.
 
 ## 5. The fix: an autonomous AI system
-**FutureTech Follow-up Desk: a storefront with the four-agent loop behind it**
+**FutureTech Follow-up Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a catalogue and enquiry page, with a WhatsApp link for quotes and repair status.
 2. Staff send a quotation, or forward its photo. The agent reads customer, items, amount and validity, and logs them.

@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Simi%20CD%20world%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.503706,76.9519975) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Simi CD World, if it still trades, this means clearing covers and accessories before the phone models they fit go out of date and, if it takes repairs, turning price enquiries into jobs.
+
+**Revenue leak:** Customers who never find it: no phone number, listing or review was found online, so new customers cannot easily discover or call the shop. Hypothesis: money is also tied up in unsold covers for old models.
+
 **Walk-in question:** What sells most here now, repairs or accessories, how many repairs come in a week, and which covers or items are not moving?
 
 *Manglish (say it in your own words):* "Ippol ivide kooduthal enthaanu nadakkunnathu, repair aano accessories aano? Oru aazhcha ethra repair varum, ethu saadhanam aanu pokaathe irikkunnathu?"
 
 **Storefront:** If the shop takes repairs: a digital job slip and status link on WhatsApp, with a price-range enquiry from the shop's own list. Staff enter phone model, fault and price at the counter and change the job stage. If it sells only accessories, there is no case for this yet.
 
-**Agent loop:**
-- **Monitor:** tracks jobs by fault and stage, quotes not approved, uncollected phones and price enquiries that did not turn into work.
+**Factory loop:**
+- **Storefront layer:** if the shop takes repairs, a digital job slip and status link on WhatsApp, with a price-range enquiry from the shop's own list.
+- **Monitor & Diagnosis:** tracks jobs by fault and stage, quotes not approved, uncollected phones and price enquiries that did not turn into work.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example a common repair at college opening or slow covers at a clearance price, with a small budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a repair at the counter, shot on the owner's phone.
-- **Conversion & Retention (Growth Loop and above):** asks the customer to approve a changed price, and sends a pickup reminder and another after a few days.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a repair at the counter, shot on the owner's phone.
+- **Creative & Content Loop: retention (Growth Loop and above):** asks the customer to approve a changed price, and sends a pickup reminder and another after a few days.
 
 **Key risk:** Stale data: the only record is a 2016 map entry. Confirm it still trades and what it sells before pitching. Repair work is not confirmed. If a different shop is there, start fresh with that owner.
 
@@ -83,7 +91,7 @@ Main costs are likely stock, rent and one or two wages. Margin usually leaks thr
 Ask what the shop does before mentioning any of these.
 
 ## 5. The fix: an autonomous AI system
-**Repair Status Desk: a storefront with the four-agent loop behind it**
+**Repair Status Desk: a storefront with the AI Factory loop behind it**
 
 This applies only if the shop takes repairs.
 

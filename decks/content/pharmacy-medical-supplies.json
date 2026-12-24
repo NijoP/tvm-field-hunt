@@ -1,0 +1,179 @@
+{
+  "slug": "pharmacy-medical-supplies",
+  "label": "Pharmacy & Medical Supplies",
+  "factory_name": "Refill AI Factory",
+  "tagline": "Keep every regular's monthly refill in your shop",
+  "universal_link": {
+    "heading": "My monthly customers should refill here, every month",
+    "reality": [
+      "Regulars send a prescription photo on WhatsApp and ask whether it is ready before they leave home.",
+      "Chain pharmacies and medicine apps are after the same monthly customer, often with a discount.",
+      "Some families in the Gulf arrange their parents' monthly medicines here over WhatsApp."
+    ],
+    "seasons": [
+      "Start of month",
+      "Monsoon",
+      "School reopening",
+      "Gulf-returnee holidays"
+    ],
+    "leak": "A regular quietly shifts to another shop, and you notice months later. Meanwhile, slow stock moves towards its expiry date."
+  },
+  "why_websites_fail": {
+    "heading": "An online medicine shop is the wrong answer",
+    "points": [
+      "Prescription medicines should not sit behind a buy button; the pharmacist must check first.",
+      "A product page cannot tell you which regular did not come this month.",
+      "Prescription photos get buried among family messages and supplier chats on one phone."
+    ],
+    "pivot": "I am not selling you an online medicine shop. Customers request a refill, your pharmacist checks it, and you see which regulars are due. The page is just the counter window."
+  },
+  "factory": {
+    "inputs": [
+      "Refill requests",
+      "Non-prescription stock",
+      "Billing export, if available"
+    ],
+    "storefront": "Refill-request page with prescription photo, checked by your pharmacist; supports, diapers and monitors shown as in stock.",
+    "monitor": "Lists refills due, regulars who stopped coming, and stock expiring in 90 days.",
+    "ads": "From Growth Loop: suggests one non-prescription item a week, such as walking aids, for nearby families.",
+    "creative": "From Growth Loop: consented refill reminders. Creative Loop adds pharmacist-approved educational videos.",
+    "outputs": [
+      "Refills kept",
+      "Less expired stock",
+      "Repeat clinic orders"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: one monthly refill, and one slow walker",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example shop: a consenting regular's monthly refill is five days from due. A folding walker has not sold for weeks."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "Last month's refill waited uncollected because nobody said it was ready. The walker sits inside, where customers never see it."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "On Growth Loop, the agent suggests a small local ad for the walker only. Budget rises only after new customers order twice."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Growth Loop asks, \"Shall we prepare your refill?\" The pharmacist checks it. Creative Loop adds a Reel on choosing walker height."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How a refill request becomes a steady customer",
+    "steps": [
+      {
+        "label": "Shop details",
+        "detail": "Hours, WhatsApp number, 20-30 non-prescription items, billing export if you have one."
+      },
+      {
+        "label": "Refill window",
+        "detail": "Customer sends a request and photo; the pharmacist accepts, calls or marks it ready."
+      },
+      {
+        "label": "Weekly list",
+        "detail": "Refills due, regulars who lapsed, stock near expiry. Your staff act on it."
+      },
+      {
+        "label": "Optional local ads",
+        "detail": "Growth Loop only, and only for non-prescription items like supports and monitors."
+      },
+      {
+        "label": "Kept refills",
+        "detail": "More regulars stay and less stock expires; every collection corrects the list."
+      }
+    ],
+    "note": "Foundation needs no ad spend. If you run ads later, you pay Meta or Google directly from your own account."
+  },
+  "funnel": {
+    "heading": "From counter QR code to next month's refill",
+    "stages": [
+      {
+        "label": "Seen nearby",
+        "detail": "Google Maps listing, counter QR code, and word from other regulars."
+      },
+      {
+        "label": "Refill request",
+        "detail": "Customer sends a prescription photo instead of waiting at the counter."
+      },
+      {
+        "label": "Checked and collected",
+        "detail": "Pharmacist checks and dispenses; one message says the refill is ready."
+      },
+      {
+        "label": "Next refill",
+        "detail": "Staff call from the due list; Growth Loop sends consented reminders."
+      },
+      {
+        "label": "List corrected",
+        "detail": "Collected, missed and refused refills update the due and reorder lists."
+      }
+    ],
+    "compounding": "Each month's collections make the due list more accurate. By month six you can see who is regular, who is drifting and which stock keeps coming back unsold."
+  },
+  "before_after": {
+    "before": [
+      "You notice a lost regular months later",
+      "Prescription photos lost in one busy WhatsApp",
+      "Customers call again and again: \"Is it ready?\"",
+      "Expiry found while cleaning the shelf"
+    ],
+    "after": [
+      "Weekly list shows who has not come",
+      "Every request in one queue for the pharmacist",
+      "One message tells them the refill is ready",
+      "90-day expiry list, if your billing exports dates"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Foundation Storefront",
+    "why": "Pharmacy margins are thin. Start with the refill window and weekly due list, worked by staff; add automatic reminders later.",
+    "cap_rule": "All-day \"do you have this medicine?\" chats break the cap. Those go to a fixed button, with one paid message per refill order."
+  },
+  "payback": {
+    "heading": "Kept refills and clinic orders must cover the fee",
+    "assumptions": [
+      {
+        "label": "Refill bill",
+        "value": "₹500 at 18% margin = ₹90"
+      },
+      {
+        "label": "Surgical supply order",
+        "value": "₹2,500 at 25% margin = ₹625"
+      },
+      {
+        "label": "Fee spread over",
+        "value": "12 months"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "24 extra or saved refills, or 4 surgical orders, a month"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "42 extra or saved refills, or 6 surgical orders, a month"
+      }
+    ],
+    "note": "This is an estimate. Use your own numbers. If you cannot see 24 refills or equal expiry savings, do not buy this."
+  },
+  "day7": {
+    "deliverable": "A live refill-request page and counter QR code. A test prescription reaches the pharmacist's phone and is marked ready.",
+    "needs": [
+      "Shop hours, WhatsApp number, 20-30 non-prescription items",
+      "The pharmacist for 30 minutes",
+      "A sample billing export, if available"
+    ],
+    "day30": "Due list from consenting regulars, expiry list and weekly report. Automatic reminders come only with Growth Loop.",
+    "next_step": "Start Foundation at ₹25,000, or a Day-7 Pilot at ₹10,000, credited if you continue within 14 days.",
+    "manglish": "Chetta, online kada alla, sthiram customers vere kadayil pokaathe nokkunna system aanu."
+  }
+}

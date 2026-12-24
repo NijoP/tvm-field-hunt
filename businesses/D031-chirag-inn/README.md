@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chirag%20Inn%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4962898,76.9480062) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Each of the hotel's rooms should be sold every night through its own website, phone or front desk where possible, rather than through a booking site.
+
+**Revenue leak:** Observed: the website's booking form gives no price. Hypothesis: late enquiries go unanswered and the guest books through an app; at the dossier's general 15-25% commission range, that is an estimated ₹330-₹550 on a ₹2,200 room (the hotel's actual rate is unknown).
+
 **Walk-in question:**
 - English: "When a guest asks for a room after 10 at night, who replies with a price? And how many of last month's room-nights came through booking sites?"
 - Manglish: "Raathri pathu mani kazhinju room chodichaal rate aaraanu parayunnathu? Kazhinja maasathe room-night-il ethra booking site vazhi vannu?"
 
 **Storefront:** The hotel's existing website stays; its booking form, which shows no price today, becomes a live booking page with room types, photos and that day's price. The front desk updates rates and the rooms set aside for direct sale from one sheet, and hall enquiries go to the manager.
 
-**Agent loop:**
-- **Monitor:** tracks late-night enquiries, room types that stay empty, direct against booking-site nights, and why enquiries did not convert.
+**Factory loop:**
+- **Storefront layer:** the hotel's existing website stays and its booking form becomes a live booking page with room types, photos and that day's price, with rates and direct-sale rooms updated by the front desk from one sheet and hall enquiries sent to the manager.
+- **Monitor & Diagnosis:** tracks late-night enquiries, room types that stay empty, direct against booking-site nights, and why enquiries did not convert.
 - **Growth & Ads:** suggests which dates and rooms to promote, such as weak nights outside Assembly sittings or wedding dates for the hall, with a budget rule.
-- **Creative & Content:** scripts short videos of the Secretariat-side location, a ready room and the hall, filmed by staff.
-- **Conversion & Retention:** answers and follows up enquiries, sends the advance link, and offers a returning guest a direct rate.
+- **Creative & Content Loop: Reels:** scripts short videos of the Secretariat-side location, a ready room and the hall, filmed by staff.
+- **Creative & Content Loop: retention:** answers and follows up enquiries, sends the advance link, and offers a returning guest a direct rate.
 
 Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -84,7 +92,7 @@ No public figures or filing found.
 - Repeat official visitors still book through a commission site.
 
 ## 5. The fix: an autonomous AI system
-**Name: Night Desk.** The storefront is the visible layer; four agents work behind it.
+**Name: Night Desk.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a guest opens the booking page or messages at any hour, and sees room types, photos and that day's price from the front desk's sheet.
 2. **Booking:** the assistant takes dates, guests and ID name and asks the desk to confirm; rooms set aside for direct sale it confirms itself. Then a UPI advance link, confirmation and map pin.

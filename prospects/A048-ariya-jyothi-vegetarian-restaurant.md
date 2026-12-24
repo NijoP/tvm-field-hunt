@@ -2,7 +2,8 @@
 
 - **Stop:** A048 (segment A), **right** side of the road
 - **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
-- **Ecosystem model:** Menu-to-Table Loop
+- **Universal link:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours
+- **AI Factory product:** Table & Kitchen AI Factory ([pitch deck](../decks/restaurants-cafes-bakeries/index.html) | [prep mode](../decks/restaurants-cafes-bakeries/index.html?prep=1))
 - **Where:** Pattom Square, Lekshmi Nagar, near LIC
 - **Phone:** +91 471 254 5645
 - **Decision-maker:** Likely Owner On-Site

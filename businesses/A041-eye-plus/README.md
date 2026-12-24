@@ -7,6 +7,9 @@
 | Stop | A041, left side of the road |
 | Industry | Jewellery, Footwear, Opticians & Accessories |
 | Ecosystem model | Catalogue-to-Occasion Loop |
+| Universal link | Matching the right piece to the right occasion before the customer goes elsewhere |
+| AI Factory product | Occasion AI Factory |
+| Pitch deck | [open deck](../../decks/jewellery-footwear-opticians-accessories/index.html) / [prep mode](../../decks/jewellery-footwear-opticians-accessories/index.html?prep=1) |
 | Type | optician |
 | Where | about 1.9 km from PMG Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Eye%20Plus%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5224479,76.9407963) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** No customer list; stock and billing probably manual
 
 **Walk-in question:** Ethu design/model aanu ettavum kooduthal aalukal chodikkunnath, pakshe stock-il illaathath?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A catalogue of current designs and models with availability; staff add a piece with a photo.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks the designs most viewed and asked about, the ones not in stock, and stock that has not moved.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A catalogue of current designs and models with availability; staff add a piece with a photo.
+- **Monitor & Diagnosis:** Tracks the designs most viewed and asked about, the ones not in stock, and stock that has not moved.
 - **Growth & Ads:** Recommends which pieces to feature for upcoming occasions and the audience for each.
-- **Creative & Content:** Scripts occasion-led videos (weddings, festivals, school reopening) around the pieces that draw interest.
-- **Conversion & Retention:** Answers availability and price questions, books a visit or try-on, and reminds past buyers before occasions.
+- **Creative & Content Loop: Reels:** Scripts occasion-led videos (weddings, festivals, school reopening) around the pieces that draw interest.
+- **Creative & Content Loop: retention:** Answers availability and price questions, books a visit or try-on, and reminds past buyers before occasions.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

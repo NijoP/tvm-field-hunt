@@ -7,6 +7,9 @@
 | Stop | A023, unknown side of the road |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Type | aesthetic clinic |
 | Where | Ground Floor, Kailas Plaza, near HP petrol pump, Pattom |
 | Phone | +91 90375 68368 |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=TrueSelf%20Aesthetic%20Makeovers%2C%20Thiruvananthapuram) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Front desk handles all enquiries by phone
 
 **Walk-in question:** Oru maasam ethra patients follow-up-inu thirichu varaathe pokunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** An appointment page with doctors, tests, timings and report-ready status; reception updates slots.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks missed follow-ups, no-shows, unanswered calls and which services are asked about most.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** An appointment page with doctors, tests, timings and report-ready status; reception updates slots.
+- **Monitor & Diagnosis:** Tracks missed follow-ups, no-shows, unanswered calls and which services are asked about most.
 - **Growth & Ads:** Recommends which service or health package to make visible locally, within advertising rules for healthcare.
-- **Creative & Content:** Drafts doctor-approved educational videos and posts; no patient data and no medical claims.
-- **Conversion & Retention:** Books, reminds and recalls patients who have consented, and passes anything clinical to staff.
+- **Creative & Content Loop: Reels:** Drafts doctor-approved educational videos and posts; no patient data and no medical claims.
+- **Creative & Content Loop: retention:** Books, reminds and recalls patients who have consented, and passes anything clinical to staff.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

@@ -7,6 +7,9 @@
 | Stop | A067, left side of the road |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Type | clothing (branded outlet) |
 | Where | about 2.5 km from PMG Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jockey%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5275475,76.9388905) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Brand head office may control systems and spend
 
 **Walk-in question:** Ippol shop-il ettavum kooduthal kettikidakkunna stock ethaanu?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A catalogue web app synced to real stock; staff add a garment with one photo and mark it sold.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks which garments move, which stall, at what price and size, and why (seen but not asked about, asked but not bought).
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A catalogue web app synced to real stock; staff add a garment with one photo and mark it sold.
+- **Monitor & Diagnosis:** Tracks which garments move, which stall, at what price and size, and why (seen but not asked about, asked but not bought).
 - **Growth & Ads:** Recommends which stalled stock to promote or bundle, the audience for it, and when to raise or stop the ad budget.
-- **Creative & Content:** Feeds the winning garments and hooks into Reels scripts and an Instagram posting calendar.
-- **Conversion & Retention:** Answers size and price questions, takes holds and orders, and tells past buyers when similar stock arrives.
+- **Creative & Content Loop: Reels:** Feeds the winning garments and hooks into Reels scripts and an Instagram posting calendar.
+- **Creative & Content Loop: retention:** Answers size and price questions, takes holds and orders, and tells past buyers when similar stock arrives.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

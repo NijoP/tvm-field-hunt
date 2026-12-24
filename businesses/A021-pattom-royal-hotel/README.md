@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pattom%20Royal%20Hotel%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5177832,76.9436289) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Filling the 45 rooms every night, with more of those nights booked directly with the hotel instead of through Booking.com, Agoda, ixigo and the other booking sites.
+- **Revenue leak:** No official website was found and every online route leads to a booking site, so the hotel pays commission on those nights. The dossier's estimate is roughly ₹12 lakh to ₹56 lakh a year, based on an assumed booking-site share and commission rate.
 - **Walk-in question:** "Of your 45 rooms, how many were filled last night through booking sites and how many direct, and which weekdays stay emptiest?"
   - Manglish (say it in your own words): "45 room-il innale ethra ennam booking site vazhi, ethra direct aayi poyi? Ettavum ozhinju kidakkunnath ethu divasangal aanu?"
 - **Storefront:** The hotel's own direct-booking page with WhatsApp, showing room types, approved rates and free rooms. The front desk updates availability and rates daily in a sheet, or it is read from the booking software if that is agreed later. The booking sites stay on for new guests.
-- **Agent loop:**
-  - **Monitor** (included in Growth Loop): compares direct nights with booking-site nights, shows empty weekdays by room type such as the Royal Standard, and lists enquiries that stopped at the rate.
+- **Factory loop:**
+  - **Storefront layer:** the hotel's own direct-booking page with WhatsApp, showing room types, approved rates and free rooms that the front desk updates daily.
+  - **Monitor & Diagnosis** (included in Growth Loop): compares direct nights with booking-site nights, shows empty weekdays by room type such as the Royal Standard, and lists enquiries that stopped at the rate.
   - **Growth & Ads** (included in Growth Loop): suggests which empty dates to promote to which guests, such as exam or office visitors, and sets rules for raising or stopping a budget. The hotel approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a room or location video with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
-  - **Conversion & Retention** (included in Growth Loop): follows up unanswered date enquiries, sends pre-arrival details, asks on the first evening whether all is fine, and offers past guests who agreed a direct rate next time.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a room or location video with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Creative & Content Loop: retention** (included in Growth Loop): follows up unanswered date enquiries, sends pre-arrival details, asks on the first evening whether all is fine, and offers past guests who agreed a direct rate next time.
 - **Key risk:**
   - Payback is tight: about 11.8 months at 10 shifted room-nights a month. Below 10 it does not pay back; use the ₹10,000 Day-7 Pilot.
   - The phone number appears on Kayak and Trip.com only; no hotel-owned page confirms it.
@@ -76,7 +82,7 @@ No public figures found. Public filings: not found. No registered company name c
 - Complaints reach reviews before they reach the manager.
 
 ## 5. The fix: an autonomous AI system
-**Direct Stay Desk**: a working storefront with a four-agent loop behind it.**
+**Direct Stay Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A guest messages on WhatsApp or taps "Book direct" on the new page.

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Jyothi%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5236874,76.9403373) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning the breakfast dosa crowd into regulars who also order parcels, and filling the idle afternoon tables before the evening chilli porotta.
+- **Revenue leak:** Several reviews say roadside, paid parking is hard to get. Hypothesis: people who cannot park go elsewhere, though a ready parcel would keep them.
 - **Walk-in question:** "In the breakfast dosa rush, how many people leave because they cannot park, and would they stop if the rava masala dosa was already packed?"
   - Manglish (say it in your own words): "Raavile dosa thirakkil parking kittaathe ethra per thirichu pokunnund? Rava masala dosa parcel ready aanenkil avar nirthumo?"
 - **Storefront:** Today's menu with parcel ordering and a pickup time, on one page and one WhatsApp number. Staff update what is available, for example when the evening chilli porotta starts, plus cut-off times and the order limit. Google shows one spelling of the name.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): counts orders by item and hour, such as rava onion dosa, podi masala dosa and poori, and shows the idle afternoon hours and enquiries that did not become orders.
+- **Factory loop:**
+  - **Storefront layer:** today's menu with parcel ordering and a pickup time, on one page and one WhatsApp number.
+  - **Monitor & Diagnosis** (included in Foundation): counts orders by item and hour, such as rava onion dosa, podi masala dosa and poori, and shows the idle afternoon hours and enquiries that did not become orders.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests what to push in the quiet afternoon, or whether to test a small ad for office parcels. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video from the dosa counter, for example podi masala dosa on the tawa, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up offices that asked about bulk orders and messages regulars who agreed to offers, then reports who came back.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video from the dosa counter, for example podi masala dosa on the tawa, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up offices that asked about bulk orders and messages regulars who agreed to offers, then reports who came back.
 - **Key risk:**
   - Hours, prices and the owner were not found. Confirm all three.
   - A Swiggy page exists under "Ariya Jyoti", but whether it takes orders is unconfirmed. Ask; do not claim they are not on Swiggy.
@@ -76,7 +82,7 @@ No public figures or company filing found.
 - Unhappy guests post on Google before telling the manager.
 
 ## 5. The fix: an autonomous AI system
-**Jyothi Order Desk**: a working storefront with a four-agent loop behind it.**
+**Jyothi Order Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer scans the counter QR or messages the restaurant's WhatsApp number.

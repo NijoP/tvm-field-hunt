@@ -1,0 +1,184 @@
+{
+  "slug": "clinics-dental-diagnostics",
+  "label": "Clinics, Dental & Diagnostics",
+  "factory_name": "Patient Recall AI Factory",
+  "tagline": "Bring every patient back for the visit they are due",
+  "universal_link": {
+    "heading": "Your next patient is often one you already treated",
+    "reality": [
+      "Patients check your Google Maps listing and timings, then call or WhatsApp to ask if the doctor is in today.",
+      "The six-month check-up is advised at the chair. After that, remembering it is left to the patient.",
+      "Reception handles tokens, phone calls and billing together, so recall calls wait for a free hour that rarely comes."
+    ],
+    "seasons": [
+      "School holidays",
+      "Gulf-returnee visits",
+      "Wedding season",
+      "After Onam"
+    ],
+    "leak": "Chairs and test slots sit empty while patients who are due for a visit are never reminded."
+  },
+  "why_websites_fail": {
+    "heading": "A clinic website cannot remember who is due",
+    "points": [
+      "It lists services and timings, but does not know which slots are empty tomorrow.",
+      "It cannot see that a patient missed the review visit you advised.",
+      "A patient asking about fasting on WhatsApp at night still waits until reception opens."
+    ],
+    "pivot": "A website waits for someone to visit it. This knows tomorrow's empty slots and which consenting patients are due. It reminds them, takes the booking and shows you who came."
+  },
+  "factory": {
+    "inputs": [
+      "Services and timings",
+      "Open slots",
+      "Consented recall dates"
+    ],
+    "storefront": "Booking page and QR code with services, doctor timings, open slots and preparation notes; reception confirms each request.",
+    "monitor": "Tracks bookings, no-shows, empty hours and overdue recalls; shows where patients drop out.",
+    "ads": "Picks one service to explain when slots are free; never uses patient lists.",
+    "creative": "Sends consented reminders and recalls; Creative Loop adds four doctor-approved educational videos a month.",
+    "outputs": [
+      "Kept appointments",
+      "Recall visits",
+      "Fuller slots"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: filling quiet Tuesday afternoons with dental cleaning",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example clinic: reception's taps show Tuesday afternoon slots staying empty, while many six-month cleaning recalls are past their date."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "Patients are not refusing. Nobody reminded them, and those asking on WhatsApp were never offered the Tuesday slots."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "The agent suggests a cleaning awareness ad for nearby adults. The doctor approves wording. Budget rises only if booked visits hold two weeks."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Consenting overdue patients get a recall offering Tuesday. On Creative Loop, a doctor-approved Reel explains what happens during a cleaning."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How a recall date becomes a kept visit",
+    "steps": [
+      {
+        "label": "Clinic details",
+        "detail": "Services, timings, slot lengths, and a recall date tapped after each visit."
+      },
+      {
+        "label": "Live booking page",
+        "detail": "Patients request a slot; reception confirms it. Nothing is confirmed by guesswork."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "The report shows empty hours and overdue recalls; the doctor picks one fix."
+      },
+      {
+        "label": "Small approved spend",
+        "detail": "A local ad on one service, only when slots are free."
+      },
+      {
+        "label": "Visits and margin",
+        "detail": "Kept visits bring fees; each result updates next week's plan."
+      }
+    ],
+    "note": "You pay Meta or Google directly from your own ad account. Ad spend is never part of our fee."
+  },
+  "funnel": {
+    "heading": "From first search to the next check-up",
+    "stages": [
+      {
+        "label": "Found nearby",
+        "detail": "Google Maps, a local ad or an educational Reel, in Malayalam or English."
+      },
+      {
+        "label": "Enquiry",
+        "detail": "Patient asks timing or preparation on WhatsApp; medical questions go to staff."
+      },
+      {
+        "label": "Kept visit",
+        "detail": "Slot confirmed, reminder sent the day before, arrival tapped at reception."
+      },
+      {
+        "label": "Recall",
+        "detail": "Consenting patients are reminded when their next visit is due."
+      },
+      {
+        "label": "Learning",
+        "detail": "Kept, missed and recalled visits change next week's slots and topic."
+      }
+    ],
+    "compounding": "Every visit can add one more consented recall date. By month six the clinic has a dated list to work from, not a register nobody has time to open."
+  },
+  "before_after": {
+    "before": [
+      "Recalls depend on the patient's memory",
+      "Reception finds out about no-shows after the slot is lost",
+      "Night-time WhatsApp questions wait until morning",
+      "Nobody knows which hours stay empty"
+    ],
+    "after": [
+      "Consenting patients are reminded when due",
+      "Day-before reminders; cancelled slots offered to the waiting list",
+      "Booking questions answered; medical ones passed to staff",
+      "Weekly report shows empty hours and drop-offs"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Recalls, day-before reminders and the waiting list start at this tier, and they are what bring patients back.",
+    "cap_rule": "Messaging every walk-in or the whole old list breaks the cap. Message booked patients only; recall up to 300 a month, most overdue first."
+  },
+  "payback": {
+    "heading": "A few extra visits a month cover the fee",
+    "assumptions": [
+      {
+        "label": "Clinic or dental visit",
+        "value": "₹1,000 at 70% margin = ₹700"
+      },
+      {
+        "label": "Lab or scan visit",
+        "value": "₹1,500 at 50% margin = ₹750"
+      },
+      {
+        "label": "Fee spread over",
+        "value": "12 months"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "3 extra clinic visits or 3 extra lab visits a month"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "6 extra clinic visits or 5 extra lab visits a month"
+      },
+      {
+        "tier": "Creative Loop",
+        "fee": "₹75,000",
+        "covers": "9 extra clinic visits or 9 extra lab visits a month"
+      }
+    ],
+    "note": "This is an estimate, not a promise. Put in your own visit fee and margin, and we will recalculate it here."
+  },
+  "day7": {
+    "deliverable": "A live booking page and QR code with your real services and timings, and requests arriving on the reception phone.",
+    "needs": [
+      "Services, timings and slot lengths",
+      "WhatsApp number and Google profile access",
+      "One receptionist for 30 minutes"
+    ],
+    "day30": "Reminders, consented recalls, waiting list and first full report, once WhatsApp verification is complete.",
+    "next_step": "Start Growth Loop at ₹45,000, or a Day-7 Pilot at ₹10,000, credited if you continue within 14 days.",
+    "manglish": "Doctor, website alla, checkup marannu poya patients-ne thirichu vilikkunna system aanu."
+  }
+}

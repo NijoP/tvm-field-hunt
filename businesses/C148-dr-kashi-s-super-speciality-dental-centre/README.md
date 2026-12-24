@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Kashi%27s%20Super%20Speciality%20Dental%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511446,76.967554) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Dr. Kashi's it means bringing consenting patients back for the recall the dentist sets, and for a decision on an implant or aligner plan already given.
+
+**Revenue leak:** Observed: the appointment form only opens a WhatsApp message for staff to confirm by hand, with no live slot shown. Hypothesis: the larger loss is implant and aligner plans that are not chased and six-month recalls that depend on staff memory.
+
 **Walk-in question:** "When an implant or aligner plan is given and the patient has not decided, is there a list today, and how many are on it?"  
 Manglish (say it in your own words): "Implant allengil aligner plan koduthittu decide cheyyaatha patients-inte list ippo undo? Athil ethra per undaakum?"
 
 **Storefront:** The existing website stays. Its appointment form, which now opens a WhatsApp message for staff to confirm by hand, is replaced with slot requests by specialist. Reception updates the doctor timetable and approves each request.
 
-**Agent loop:**
-- **Monitor:** tracks slot requests by specialty, reply time after 20:00, empty chair hours, open treatment plans and recalls due.
+**Factory loop:**
+- **Storefront layer:** the existing website stays, and its appointment form is replaced with slot requests by specialist that reception approves.
+- **Monitor & Diagnosis:** tracks slot requests by specialty, reply time after 20:00, empty chair hours, open treatment plans and recalls due.
 - **Growth & Ads:** suggests which specialty has free chair time and could be featured. It uses no patient data for audiences, and the clinic pays for ads directly.
-- **Creative & Content:** scripts for general, doctor-approved clips such as how the 3D scanner visit works. No medical claims, and no patient or before/after images without written consent.
-- **Conversion & Retention:** sends consenting patients a recall at the interval the dentist sets, and up to three approved messages about an open plan, then stops.
+- **Creative & Content Loop: Reels:** scripts for general, doctor-approved clips such as how the 3D scanner visit works. No medical claims, and no patient or before/after images without written consent.
+- **Creative & Content Loop: retention:** sends consenting patients a recall at the interval the dentist sets, and up to three approved messages about an open plan, then stops.
 
 **Key risk:** No audit note. A website, WhatsApp and strong stated reviews already exist, so do not pitch basic booking. Patient data needs consent and careful access. At 30-60 patients a day (an estimate) message volume can exceed the caps. The website lists daily hours but does not mention holidays, so Christmas opening is not confirmed.
 

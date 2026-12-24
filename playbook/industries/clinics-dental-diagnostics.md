@@ -1,4 +1,8 @@
 # Clinics, Dental & Diagnostics: Patient Recall Loop
+**Universal link:** Bringing every patient back for the follow-up, test or recall they are due  
+**AI Factory product:** Patient Recall AI Factory  
+**Pitch deck:** [open](../../decks/clinics-dental-diagnostics/index.html) ([prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1))
+
 36 listings: 10 labs and scan centres, 9 hospitals and eye hospitals, 5 dental, 4 general clinics, 3 skin/aesthetic, 3 care or therapy, 2 ayurveda. Skip as walk-in closes: hospitals, eye-hospital groups and lab franchises. Best first: owner-run dental, then skin clinics and independent labs.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Doctor sees:** a weekly report on the phone.
 - **If nobody updates it:** requests stay "waiting for confirmation" and reception is alerted. No slot is confirmed by guesswork, and no recall goes out without a date.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads bookings, no-shows, empty hours, recall dates and unanswered enquiries.
 - Finds where patients drop out: enquiry, booking or arrival.

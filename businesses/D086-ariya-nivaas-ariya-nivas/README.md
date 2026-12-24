@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ariya%20Nivaas%20%28Ariya%20Nivas%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4887673,76.9538387) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Ariya Nivaas this means bringing diners and train passengers back for meals and pre-ordered parcels, and bringing guests of its 32 rooms back through direct booking.
+
+**Revenue leak:** Direct room bookings: its own website still says "Website Coming Soon", with only a phone number and email. Hypothesis: regular guests therefore book through travel sites, and the hotel pays commission on people who already know it.
+
 **Walk-in question:** What share of your room bookings comes through online sites, and how many of those guests have stayed with you before?
 
 *Manglish (say it in your own words):* "Room booking-il ethra shathamaanam online site vazhi varunnu? Athil munpu thaamasichittulla guests ethra per undaakum?"
 
 **Storefront:** Finish the site that still says "Website Coming Soon": current menu, room types, a WhatsApp room enquiry and a train-parcel order form. Staff update the daily room count, tariff and menu; the desk confirms every room.
 
-**Agent loop:**
-- **Monitor:** tracks room enquiries against confirmed nights, parcels by departure time, and which dishes are asked for but not ordered.
+**Factory loop:**
+- **Storefront layer:** the unfinished site completed with the current menu, room types, a WhatsApp room enquiry and a train-parcel order form.
+- **Monitor & Diagnosis:** tracks room enquiries against confirmed nights, parcels by departure time, and which dishes are asked for but not ordered.
 - **Growth & Ads (Growth Loop and above):** suggests when to push direct rooms or parcels, for example before temple festivals and holidays, with an audience and a budget rule the owner approves.
-- **Creative & Content (Creative Loop only):** plans short videos such as a vada-and-tea train parcel being packed, or the walk from the station to the hotel.
-- **Conversion & Retention (Growth Loop and above):** follows up room enquiries that went quiet and invites past guests, with consent, to book direct next time.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a vada-and-tea train parcel being packed, or the walk from the station to the hotel.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up room enquiries that went quiet and invites past guests, with consent, to book direct next time.
 
 **Key risk:** An older rating in the first-pass notes was not confirmed, so do not quote a rating. The hotel already owns a domain, and someone may already be building the site; ask first. Travel sites still list room service, which a June 2026 guest said had stopped. No legal entity or owner name was found.
 
@@ -79,7 +87,7 @@ Question that replaces this: "Room booking-il ethra shathamaanam online site vaz
 - Train passengers would pre-order parcels for a fixed departure time.
 
 ## 5. The fix: an autonomous AI system
-**Ariya Direct Desk: a storefront with the four-agent loop behind it**
+**Ariya Direct Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a guest opens the finished site or messages on WhatsApp.
 2. For rooms, the assistant checks the room sheet, quotes the approved rate and, once set up, sends an advance link.

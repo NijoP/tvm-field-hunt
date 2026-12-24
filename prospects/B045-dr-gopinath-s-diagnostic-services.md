@@ -2,7 +2,8 @@
 
 - **Stop:** B045 (segment B), **unknown** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** Pallottil Building, Medical College-Ulloor Road, opp. Margin Free Market
 - **Phone:** 0471-2445940; 7909266601
 - **Decision-maker:** Independent

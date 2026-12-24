@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Royal%20Gloriann%20Beauty%20Spa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522374,76.959022) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** If the salon is confirmed to be trading, it means helping new clients in Kowdiar, Kuravankonam and Pattom find it, filling the quiet weekday slots, and bringing regulars back.
+
+**Revenue leak:** Observed: no phone, website, review page or social page was found in two searches by name, so a new customer searching online would have trouble finding or contacting it. Hypothesis: regular clients are also not prompted to return, and bridal enquiries are not followed up in an organised way.
+
 **Walk-in question:** "How do new customers find you now, and which weekdays or hours have the fewest appointments?"  
 Manglish (say it in your own words): "Puthiya customers engane aanu ningale kandu pidikkunnathu? Ethu divasam, ethu samayam aanu appointment ettavum kuravu?"
 
 **Storefront:** A simple page with services, prices and open slots, connected to a claimed or newly created Google Business Profile. Staff update free slots, staff timings and holidays from a phone. No website or phone number was found, so this would make the salon findable.
 
-**Agent loop:**
-- **Monitor:** shows which services are booked, which weekday slots stay empty, and how many people come from the Google listing.
+**Factory loop:**
+- **Storefront layer:** a simple page with services, prices and open slots, connected to a claimed or newly created Google Business Profile.
+- **Monitor & Diagnosis:** shows which services are booked, which weekday slots stay empty, and how many people come from the Google listing.
 - **Growth & Ads:** suggests which quiet slot or service to promote in Kowdiar, Kuravankonam and Pattom, once the listing works. The salon pays for any ads directly.
-- **Creative & Content:** a short script introducing the salon and one service, filmed by the owner on a phone.
-- **Conversion & Retention:** reminds a client the day before, follows up a bridal enquiry, and invites consenting clients to rebook after the number of weeks the salon sets.
+- **Creative & Content Loop: Reels:** a short script introducing the salon and one service, filmed by the owner on a phone.
+- **Creative & Content Loop: retention:** reminds a client the day before, follows up a bridal enquiry, and invites consenting clients to rebook after the number of weeks the salon sets.
 
 **Key risk:** Stale data: only a 2020 map entry. Confirm it still trades. Services, prices, hours, phone and owner were not found, so every figure below is a general assumption. If another salon is at the address, do not use this file as fact. Christmas opening is not confirmed.
 

@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Q-Fit%20Fitness%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511927,76.967317) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Q-Fit it means filling the weights, Pilates and boxing hours with trials that become members, and renewing each membership before it lapses.
+
+**Revenue leak:** Observed: no website or social page was found and no fees are shown, while Gold's Gym about 200 m away publishes its price, hours and contacts. Hypothesis: fee enquiries are not followed up, and members who quietly stop coming are not contacted before they lapse.
+
 **Walk-in question:** "How many memberships ended last month, how many renewed, and which hours are quiet for weights, Pilates or boxing?"  
 Manglish (say it in your own words): "Kazhinja maasam ethra perude membership theernnu, athil ethra per renew cheythu? Weights, Pilates, boxing, ithil ethu samayam aanu aalu kuravu?"
 
 **Storefront:** A first website with plans, hours and live trial slots for weights, Pilates and boxing, connected to the member sheet. Staff update slots, fees and expiry dates. No website or social page was found.
 
-**Agent loop:**
-- **Monitor:** tracks trials booked and joined, memberships close to expiry, lapses, and quiet hours by activity.
+**Factory loop:**
+- **Storefront layer:** a first website with plans, hours and live trial slots for weights, Pilates and boxing, connected to the member sheet.
+- **Monitor & Diagnosis:** tracks trials booked and joined, memberships close to expiry, lapses, and quiet hours by activity.
 - **Growth & Ads:** suggests whether to promote a Pilates, boxing or weights trial in January, with a small test budget the gym pays directly.
-- **Creative & Content:** scripts for trainer clips on Pilates or boxing, which set Q-Fit apart from a weights-only gym.
-- **Conversion & Retention:** follows up after a trial, reminds members 7 days before expiry, on the day and 3 days after, and checks in after 10 days' absence.
+- **Creative & Content Loop: Reels:** scripts for trainer clips on Pilates or boxing, which set Q-Fit apart from a weights-only gym.
+- **Creative & Content Loop: retention:** follows up after a trial, reminds members 7 days before expiry, on the day and 3 days after, and checks in after 10 days' absence.
 
 **Key risk:** No audit note. Two names are used at the same address, so check the signboard. The phone is directory-listed only and the rating came from a search summary. Gold's Gym is about 200 m away with published prices. Q-Fit's fees are unknown. Listings disagree on Sunday hours and Christmas opening is not confirmed; call first.
 

@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sharma%27s%20Punjabi%20Dhaba%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4891359,76.953762) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Sharma's this means turning a one-time North Indian vegetarian meal or a group takeaway into the next group order, and filling tables in the quiet hours.
+
+**Revenue leak:** Service slips: District reviews mention slow service and occasional order errors, which the dossier links to remade dishes and slow table turnover. Hypothesis: group orders are also lost, because they depend on whoever answers the phone.
+
 **Walk-in question:** How many group orders, like that order for 50, come in a month, who takes them, and how many enquiries never get confirmed?
 
 *Manglish (say it in your own words):* "50 perude order pole ulla group order maasam ethra varum? Aaraanu athu edukkunnathu, ethra enquiry confirm aakaathe pokunnu?"
 
 **Storefront:** A group-order page and a QR menu tied to the current dish list. An office or tour group gives headcount, time, menu and spice level, and the owner approves the quote. Staff update prices, group rates and dishes that are finished.
 
-**Agent loop:**
-- **Monitor:** tracks group enquiries against confirmed orders, dishes that are often ordered or ignored, and quiet hours for tables.
+**Factory loop:**
+- **Storefront layer:** a group-order page and a QR menu tied to the current dish list.
+- **Monitor & Diagnosis:** tracks group enquiries against confirmed orders, dishes that are often ordered or ignored, and quiet hours for tables.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example group vegetarian meals before a conference or holiday, with an audience and a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a 50-meal takeaway being packed, or how dal makhani is made.
-- **Conversion & Retention (Growth Loop and above):** follows up group quotes that were not confirmed and, with consent, contacts past group customers before their next event.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a 50-meal takeaway being packed, or how dal makhani is made.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up group quotes that were not confirmed and, with consent, contacts past group customers before their next event.
 
 **Key risk:** Similarly named Sharma and Punjabi Dhaba restaurants are close by or in the city; check the board. Public opening hours conflict. Extra table turnover alone barely reaches break-even in a year, so lead with group orders. A kitchen tablet is not included in the price.
 
@@ -72,7 +80,7 @@ Main costs: dairy, vegetables, cooks, rent, gas, app commission. Margin leaks th
 - Group orders depend on whoever answers the phone.
 
 ## 5. The fix: an autonomous AI system
-**Sharma's Group Order and Table Desk: a storefront with the four-agent loop behind it**
+**Sharma's Group Order and Table Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a tour group, office or family messages; the assistant collects headcount, time, menu and spice level.
 2. It quotes from the approved list; the owner confirms with one tap. The customer gets a UPI link and pickup details.

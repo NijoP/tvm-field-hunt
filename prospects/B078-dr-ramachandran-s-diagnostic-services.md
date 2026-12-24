@@ -2,7 +2,8 @@
 
 - **Stop:** B078 (segment B), **unknown** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** Opp. Medical College High School, Kumarapuram
 - **Phone:** 9847043944
 - **Decision-maker:** Independent

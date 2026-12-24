@@ -15,6 +15,7 @@
   .pop h3 { margin: 0 0 4px; font-size: 15px; }
   .pop p { margin: 4px 0; }
   .pop .k { color: #555; font-weight: 600; }
+  .pop a.btn { background: #14213d; color: #fff; padding: 6px 10px; border-radius: 4px; text-decoration: none; }
   .pop .w { background: #fff3cd; border-left: 3px solid #d62828; padding: 3px 6px; }
   .pop a { display: inline-block; margin-top: 6px; font-weight: 600; }
 </style>
@@ -58,9 +59,11 @@ function draw() {
         <p>${esc(d.industry_category)} | ${esc(d.side)} side | priority ${d.p}</p>
         ${warn}
         <p><span class="k">Ask:</span> <em>${esc(d.entry_question)}</em></p>
-        <p><span class="k">Model:</span> ${esc(d.ecosystem_model)}</p>
+        <p><span class="k">Sell:</span> ${esc(d.universal_link)}</p>
+        <p><span class="k">Product:</span> ${esc(d.ai_factory_product)}</p>
         <p><span class="k">Start with:</span> ${esc(d.tier)}</p>
         <p>${esc(d.decision_maker_flag)} | open 25 Dec: ${esc(d.open_dec25)} | ${esc(d.confidence)}</p>
+        <a class="btn" href="../decks/${esc(d.category_slug)}/index.html" target="_blank" rel="noopener">Open Pitch Deck</a><br>
         <a href="${esc(d.google_maps)}" target="_blank" rel="noopener">Google Maps</a> &nbsp;
         <a href="https://github.com/NijoP/tvm-field-hunt/blob/main/businesses/${esc(d.folder)}/README.md" target="_blank" rel="noopener">Dossier</a></div>`, {maxWidth: 300})
       .addTo(layer);

@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aruna%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5027099,76.9501371) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** The people who already come for poori masala and dosa should come back with parcel and bulk-breakfast orders, and those orders should help fill the mid-afternoon kitchen.
+
+**Revenue leak:** Observed: no own website or online menu was found, and reviewers say parking is difficult on working days, which can put off takeaway customers. Hypothesis: office and party orders come only from people who already know the place, while the kitchen sits idle in mid-afternoon.
+
 **Walk-in question:**
 - English: "When an office wants poori masala or dosa for thirty people tomorrow morning, how does that order reach you, and how many such orders come in a month?"
 - Manglish: "Naale raavile muppathu perkku poori masala allengil dosa venam ennu oru office-inu thonniyaal, aa order engane aanu ningalkku kittunnathu? Maasam ethra varum?"
 
 **Storefront:** An online menu with parcel and bulk-breakfast ordering, showing what the kitchen is serving now. Staff switch items on or off, set cut-off times and bulk limits, and accept each order.
 
-**Agent loop:**
-- **Monitor:** shows which items sell on parcel (poori masala, dosa, vada), which stall, and how idle the kitchen is in mid-afternoon.
+**Factory loop:**
+- **Storefront layer:** an online menu with parcel and bulk-breakfast ordering that shows what the kitchen is serving now, where staff switch items on or off, set cut-off times and bulk limits, and accept each order.
+- **Monitor & Diagnosis:** shows which items sell on parcel (poori masala, dosa, vada), which stall, and how idle the kitchen is in mid-afternoon.
 - **Growth & Ads:** suggests promoting bulk breakfast to nearby offices, or an afternoon dosa-and-coffee parcel, only in hours the kitchen has room.
-- **Creative & Content:** scripts short videos of poori and paper roast being made, filmed by staff, with a posting plan.
-- **Conversion & Retention:** messages an office that ordered before, with consent, ahead of its next event.
+- **Creative & Content Loop: Reels:** scripts short videos of poori and paper roast being made, filmed by staff, with a posting plan.
+- **Creative & Content Loop: retention:** messages an office that ordered before, with consent, ahead of its next event.
 
 At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -86,7 +94,7 @@ Main costs are likely provisions, gas, kitchen and service wages, and rent. Marg
 There is no evidence that business is weak. Recent reviews are warm.
 
 ## 5. The fix: an autonomous AI system
-**Name: Bulk & Takeaway Order Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Bulk & Takeaway Order Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer or office opens today's menu and picks items, quantity, time and spice preference. The system checks the kitchen's cut-off time and bulk limit.
 2. **Order handling:** it totals the bill and shows the restaurant's UPI details. Staff accept, a clear kitchen slip appears, and the customer is told when to collect, so they need not park for long.

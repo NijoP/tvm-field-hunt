@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mobile%20N%20More%2C%20Thiruvananthapuram) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Accessories should sell before they go out of date, and every phone call about a screen or battery price should become a repair job at the counter.
+
+**Revenue leak:** Hypothesis: people who ask a price on the phone do not leave a number, so nobody follows up and the job is lost. Observed: a city rival already offers WhatsApp quotes and a stated warranty, so that caller has somewhere else to go.
+
 **Walk-in question:**
 - English: "When someone phones for a screen or battery price and does not come in, do you have their number? What happens to that enquiry?"
 - Manglish: "Screen allengil battery vila phone-il chodichittu varaathavarude number kayyil undo? Aa enquiry pinne enthaakum?"
 
 **Storefront:** A shop page with the repair price ranges you approve, accessories in stock, and a live status for each repair job. Staff enter a job in under a minute and update stock and status.
 
-**Agent loop:**
-- **Monitor:** counts price enquiries against jobs won, slow-moving accessories, and phones left uncollected.
+**Factory loop:**
+- **Storefront layer:** a shop page with approved repair price ranges, accessories in stock and a live status for each repair job, where staff enter a job in under a minute and update stock and status.
+- **Monitor & Diagnosis:** counts price enquiries against jobs won, slow-moving accessories, and phones left uncollected.
 - **Growth & Ads:** suggests what to promote, such as battery or screen jobs or a slow accessory line, to Secretariat and office staff nearby.
-- **Creative & Content:** scripts short counter videos, such as a battery change or a new accessory, filmed by staff.
-- **Conversion & Retention:** follows up a lost quote once, gets approval when a price changes, and reminds about uncollected phones after 2 and 7 days.
+- **Creative & Content Loop: Reels:** scripts short counter videos, such as a battery change or a new accessory, filmed by staff.
+- **Creative & Content Loop: retention:** follows up a lost quote once, gets approval when a price changes, and reminds about uncollected phones after 2 and 7 days.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -81,7 +89,7 @@ One question that replaces the estimate: "How many repair jobs did you take yest
 - People who ask a price on the phone do not leave a number, so nobody follows up.
 
 ## 5. The fix: an autonomous AI system
-**Name: Repair Desk Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Repair Desk Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends the model and problem, gets the shop's own price range and is asked to come in.
 2. **Job tracking:** staff enter the job and the customer gets a job number and promised time. Status moves through checking, waiting for part and ready.

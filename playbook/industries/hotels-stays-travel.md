@@ -1,4 +1,8 @@
 # Hotels, Stays & Travel: Direct Booking Loop
+**Universal link:** Filling every room-night, booked direct  
+**AI Factory product:** Direct Booking AI Factory  
+**Pitch deck:** [open](../../decks/hotels-stays-travel/index.html) ([prep mode](../../decks/hotels-stays-travel/index.html?prep=1))
+
 **In the dataset:** 38 listings: 29 hotels, lodges and homestays, 5 travel agencies, 2 ladies' hostels, 1 event hall, 1 call-taxi. **Skip:** the 9 flagged as chain or corporate, and any property whose rates are controlled by a booking brand.
 
 ## 1. Walk-in opening and discovery questions
@@ -16,7 +20,9 @@
 - **Front desk updates:** one screen, plus and minus buttons for rooms free tonight. Two taps, morning and evening.
 - **If nobody updates it:** after 12 hours the page stops showing availability and says "we will confirm". The agent asks reception before promising a room.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor (all tiers)**
 - Reads room counts, enquiry dates, booking source and quoted tariff.
 - Spots empty weekdays, late-night enquiries and where guests drop off.

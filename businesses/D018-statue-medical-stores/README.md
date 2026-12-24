@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=statue%20medical%20stores%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4979619,76.9482885) |
 | Industry | Pharmacy & Medical Supplies |
 | Ecosystem model | Refill & Reorder Loop |
+| Universal link | Keeping every regular's monthly refill in this shop |
+| AI Factory product | Refill AI Factory |
+| Pitch deck | [open deck](../../decks/pharmacy-medical-supplies/index.html) / [prep mode](../../decks/pharmacy-medical-supplies/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** If the shop does sell monthly medicines (not confirmed; it may be a medical supply shop), each regular should collect every refill here.
+
+**Revenue leak:** Observed: the shop cannot be found online by name, so someone nearby searching for a pharmacy may be sent elsewhere. Hypothesis: refills depend on the customer remembering, and regulars drift to online pharmacies.
+
 **Walk-in question:**
 - English: "How many customers buy the same medicine from you every month, and how do you find stock that is close to expiry?"
 - Manglish: "Ellaa maasavum ore marunnu vaangunna sthiram customers ethra per und? Expiry aakaaraaya stock engane aanu kandupidikkunnathu?"
 
 **Storefront:** A refill-request page where a regular sends a prescription photo and sees when to collect. Staff approve or decline each request and upload the stock export with expiry dates.
 
-**Agent loop:**
-- **Monitor:** reports refill requests, busy hours, regulars who stopped, and stock expiring within 90 days, in totals with no patient names.
+**Factory loop:**
+- **Storefront layer:** a refill-request page where a regular sends a prescription photo and sees when to collect, while staff approve or decline each request and upload the stock export with expiry dates.
+- **Monitor & Diagnosis:** reports refill requests, busy hours, regulars who stopped, and stock expiring within 90 days, in totals with no patient names.
 - **Growth & Ads:** suggests promoting the pickup service, opening hours or non-prescription supplies the shop confirms it stocks. Prescription medicines are never advertised.
-- **Creative & Content:** scripts simple service videos, such as how to send a refill request. No medical claims, no patients.
-- **Conversion & Retention:** with consent only, asks a regular five days before the supply runs out whether to keep the refill ready.
+- **Creative & Content Loop: Reels:** scripts simple service videos, such as how to send a refill request. No medical claims, no patients.
+- **Creative & Content Loop: retention:** with consent only, asks a regular five days before the supply runs out whether to keep the refill ready.
 
 The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -78,7 +86,7 @@ No public figures found. Public filings: not found. No registered company name c
 - Prescription photos arrive on a personal WhatsApp and get buried.
 
 ## 5. The fix: an autonomous AI system
-**Name: Refill & Expiry Desk.** The storefront is the visible layer; four agents work behind it.
+**Name: Refill & Expiry Desk.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends a refill request or prescription photo through the page or WhatsApp.
 2. **Pharmacist queue:** the pharmacist gets a pick list and approves it, and the customer is told when it is ready.

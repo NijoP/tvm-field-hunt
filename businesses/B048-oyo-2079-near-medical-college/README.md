@@ -7,6 +7,9 @@
 | Stop | B048, right side of the road |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Type | lodging |
 | Where | ~380 m before Medical College Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=OYO%202079%20near%20Medical%20College%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5259882,76.9282539) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Late-night enquiries unanswered; dependence on OTA/walk-in; no direct booking page (assumed from category)
 
 **Walk-in question:** Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
+- **Monitor & Diagnosis:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
 - **Growth & Ads:** Recommends which empty dates to discount for direct bookers and which search terms or audiences to test.
-- **Creative & Content:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
-- **Conversion & Retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
+- **Creative & Content Loop: Reels:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
+- **Creative & Content Loop: retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

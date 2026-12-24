@@ -2,7 +2,8 @@
 
 - **Stop:** C048 (segment C), **left** side of the road
 - **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
-- **Ecosystem model:** Slot-Fill & Rebooking Loop
+- **Universal link:** Keeping every chair, slot and membership full
+- **AI Factory product:** Full Chair AI Factory ([pitch deck](../decks/salons-spas-fitness/index.html) | [prep mode](../decks/salons-spas-fitness/index.html?prep=1))
 - **Where:** 3rd Floor, Unispace, near KIMSHealth Medical Centre, Kuravankonam
 - **Phone:** +91 98098 38330 / +91 80897 76555
 - **Decision-maker:** Independent

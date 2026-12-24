@@ -2,7 +2,8 @@
 
 - **Stop:** D023 (segment D), **right** side of the road
 - **Industry:** Mobile, Electronics & Computers ([blueprint](../playbook/industries/mobile-electronics-computers.md))
-- **Ecosystem model:** Enquiry-to-Sale & Service Loop
+- **Universal link:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job
+- **AI Factory product:** Fast Stock AI Factory ([pitch deck](../decks/mobile-electronics-computers/index.html) | [prep mode](../decks/mobile-electronics-computers/index.html?prep=1))
 - **Where:** 1st Floor, Capital Towers, opposite Secretariat, Statue
 - **Phone:** +91 98099 06090
 - **Decision-maker:** Likely Owner On-Site

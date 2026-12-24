@@ -7,6 +7,9 @@
 | Stop | A070, right side of the road |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Type | mobile |
 | Where | about 2.6 km from PMG Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=FONE%204%20Mobiles%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5282135,76.9390879) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Repair status calls take staff time; no follow-up on enquiries
 
 **Walk-in question:** Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A live price and stock page with a repair-status tracker; staff update prices and job status.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A live price and stock page with a repair-status tracker; staff update prices and job status.
+- **Monitor & Diagnosis:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
 - **Growth & Ads:** Recommends which models or repair services to advertise and to whom, and when an ad is wasting money.
-- **Creative & Content:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
-- **Conversion & Retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
+- **Creative & Content Loop: Reels:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
+- **Creative & Content Loop: retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

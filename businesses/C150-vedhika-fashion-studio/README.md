@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vedhika%20Fashion%20Studio%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511512,76.968335) |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Vedhika it means selling new silk, bridal and Ajrakh pieces to the right buyer before the event date, and clearing the silks that have been sitting.
+
+**Revenue leak:** Observed: the site promises a reply within 24 hours, and a bride comparing shops may not wait that long. Hypothesis: high-value silk and bridal enquiries go cold, and slow silk stock is then cleared at a discount.
+
 **Walk-in question:** "Which silk or bridal sarees have been sitting longest, and of the WhatsApp enquiries you get in a day, how many become a sale?"  
 Manglish (say it in your own words): "Ethu silk, bridal saree aanu kooduthal naal irikkunnath? Oru divasam ethra WhatsApp enquiry varum, athil ethrayennam sale aakum?"
 
 **Storefront:** The existing vedhika.in store, with prices and checkout, stays. We connect its live stock to WhatsApp and add store-visit and video-call slots. Staff keep stock current as they do now and update the appointment calendar.
 
-**Agent loop:**
-- **Monitor:** tracks which Kanchipuram, Ajrakh and Vedhika Lite pieces move or sit, and which colours and budgets are asked for but not sold.
+**Factory loop:**
+- **Storefront layer:** the existing vedhika.in store stays, with its live stock connected to WhatsApp and store-visit and video-call slots added.
+- **Monitor & Diagnosis:** tracks which Kanchipuram, Ajrakh and Vedhika Lite pieces move or sit, and which colours and budgets are asked for but not sold.
 - **Growth & Ads:** suggests which slow silk line or price range to promote before the wedding season, with audience and budget rules. The boutique pays Meta directly.
-- **Creative & Content:** a script and hook for a one-of-a-kind Ajrakh piece or a bridal drape, with a posting plan.
-- **Conversion & Retention:** follows up a bridal enquiry after two days and once before the event date, and tells consenting past buyers about new stock in their range.
+- **Creative & Content Loop: Reels:** a script and hook for a one-of-a-kind Ajrakh piece or a bridal drape, with a posting plan.
+- **Creative & Content Loop: retention:** follows up a bridal enquiry after two days and once before the event date, and tells consenting past buyers about new stock in their range.
 
 **Key risk:** No audit note. A working online store already exists, so never pitch a website. Two partners may both need to agree. Growth Loop does not pay back within 12 months on the dossier's own estimate. Store hours differ between sources. The store page lists Fridays, but Christmas opening is not confirmed.
 

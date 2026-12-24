@@ -7,6 +7,9 @@
 | Stop | B050, left side of the road |
 | Industry | Coaching, Education & Books |
 | Ecosystem model | Admission Funnel Loop |
+| Universal link | Turning enquiries into admissions and filling every batch |
+| AI Factory product | Admissions AI Factory |
+| Pitch deck | [open deck](../../decks/coaching-education-books/index.html) / [prep mode](../../decks/coaching-education-books/index.html?prep=1) |
 | Type | retail |
 | Where | ~320 m before Medical College Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Professional%20Book%20House%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5256387,76.9289019) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Google visibility unknown (not checked); customer contacts probably not captured (assumed from category)
 
 **Walk-in question:** Oru batch-inu ethra enquiry varunnund, athil ethra per join cheyyunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A course and batch page with seats left, fees and a demo-class or enquiry form; staff update batches.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks enquiries against demo attendance against admissions, and where prospects drop off.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A course and batch page with seats left, fees and a demo-class or enquiry form; staff update batches.
+- **Monitor & Diagnosis:** Tracks enquiries against demo attendance against admissions, and where prospects drop off.
 - **Growth & Ads:** Recommends which batch to promote, to which age group or area, with no result or rank guarantees.
-- **Creative & Content:** Scripts short teaching clips and student-life videos; minors appear only with written parental consent.
-- **Conversion & Retention:** Answers fee and timing questions, books demo classes, follows up with parents, and reminds about renewals.
+- **Creative & Content Loop: Reels:** Scripts short teaching clips and student-life videos; minors appear only with written parental consent.
+- **Creative & Content Loop: retention:** Answers fee and timing questions, books demo classes, follows up with parents, and reminds about renewals.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

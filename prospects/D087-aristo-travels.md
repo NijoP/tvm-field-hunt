@@ -2,7 +2,8 @@
 
 - **Stop:** D087 (segment D), **right** side of the road
 - **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
-- **Ecosystem model:** Direct Booking Loop
+- **Universal link:** Filling every room-night, booked direct
+- **AI Factory product:** Direct Booking AI Factory ([pitch deck](../decks/hotels-stays-travel/index.html) | [prep mode](../decks/hotels-stays-travel/index.html?prep=1))
 - **Where:** Manorama Road, Aristo Junction, Thiruvananthapuram
 - **Phone:** not found
 - **Decision-maker:** Likely Owner On-Site

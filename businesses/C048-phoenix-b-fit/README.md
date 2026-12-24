@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Phoenix%20B%20Fit%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522756,76.950405) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Phoenix B Fit it means filling the CrossFit, Zumba, MMA, boxing and taekwondo classes, turning free trials into members, and keeping those members past renewal.
+
+**Revenue leak:** Observed: trial and membership enquiries go into a WhatsApp chat with no slot confirmation visible, and no fees are published, so every price question needs a person to answer it. Hypothesis: people who took a free trial but did not join are not followed up consistently, and classes run half empty.
+
 **Walk-in question:** "Of the people who message for a free trial in a month, how many join, and which class times run half empty?"  
 Manglish (say it in your own words): "Oru maasam ethra per free trial-inu message ayakkum, athil ethra per join cheyyum? Ethu class samayam aanu pakuthi ozhinju kidakkunnath?"
 
 **Storefront:** The current website is good and stays. We add a live class-and-trial page that its "Free Trial" menu opens, showing real slots for CrossFit, Zumba, MMA, boxing and taekwondo. Staff update the timetable, capacity and trainer changes.
 
-**Agent loop:**
-- **Monitor:** tracks trials asked for, booked, attended and joined by class, and which class hours run light.
+**Factory loop:**
+- **Storefront layer:** the current website stays, and its "Free Trial" menu opens a live class-and-trial page showing real slots for CrossFit, Zumba, MMA, boxing and taekwondo.
+- **Monitor & Diagnosis:** tracks trials asked for, booked, attended and joined by class, and which class hours run light.
 - **Growth & Ads:** suggests which class to promote around the January joining period, such as a light boxing or taekwondo batch, paid from the gym's own ad account.
-- **Creative & Content:** scripts and hooks for short trainer-led clips on the matted combat area, filmed by the gym with members' permission.
-- **Conversion & Retention:** follows up after a trial at most twice, reminds members before expiry, and checks in when someone has been absent for 10 days.
+- **Creative & Content Loop: Reels:** scripts and hooks for short trainer-led clips on the matted combat area, filmed by the gym with members' permission.
+- **Creative & Content Loop: retention:** follows up after a trial at most twice, reminds members before expiry, and checks in when someone has been absent for 10 days.
 
 **Key risk:** No audit note. It already has a good website and a WhatsApp enquiry menu, so a website pitch will fail. Fees are not published and one reviewer found packages confusing. Owner presence is unknown. Listed hours include Fridays, but Christmas opening is not confirmed.
 

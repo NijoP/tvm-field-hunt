@@ -2,7 +2,8 @@
 
 - **Stop:** D043 (segment D), **right** side of the road
 - **Industry:** Jewellery, Footwear, Opticians & Accessories ([blueprint](../playbook/industries/jewellery-footwear-opticians-accessories.md))
-- **Ecosystem model:** Catalogue-to-Occasion Loop
+- **Universal link:** Matching the right piece to the right occasion before the customer goes elsewhere
+- **AI Factory product:** Occasion AI Factory ([pitch deck](../decks/jewellery-footwear-opticians-accessories/index.html) | [prep mode](../decks/jewellery-footwear-opticians-accessories/index.html?prep=1))
 - **Where:** MG Road, Pulimoodu / GPO, Thiruvananthapuram
 - **Phone:** not found
 - **Decision-maker:** Likely Owner On-Site

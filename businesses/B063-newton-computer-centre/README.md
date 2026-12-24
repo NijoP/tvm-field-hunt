@@ -7,6 +7,9 @@
 | Stop | B063, left side of the road |
 | Industry | Offices & Business Services |
 | Ecosystem model | Lead Desk Loop |
+| Universal link | Converting business enquiries into signed clients |
+| AI Factory product | Deal Desk AI Factory |
+| Pitch deck | [open deck](../../decks/offices-business-services/index.html) / [prep mode](../../decks/offices-business-services/index.html?prep=1) |
 | Type | retail |
 | Where | ~130 m after Medical College Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Newton%20Computer%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5216999,76.930311) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Google visibility unknown (not checked); customer contacts probably not captured (assumed from category)
 
 **Walk-in question:** Puthiya clients ippol engane aanu ningale kandethunnath?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A services page with an enquiry and appointment form; staff update services and availability.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks where new clients come from, which enquiries go unanswered, and how long replies take.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A services page with an enquiry and appointment form; staff update services and availability.
+- **Monitor & Diagnosis:** Tracks where new clients come from, which enquiries go unanswered, and how long replies take.
 - **Growth & Ads:** Recommends which service to make visible and to which kind of client.
-- **Creative & Content:** Drafts short explainer posts and videos on the questions clients ask most.
-- **Conversion & Retention:** Captures every enquiry, books a call or visit, follows up, and reminds clients about renewals and deadlines.
+- **Creative & Content Loop: Reels:** Drafts short explainer posts and videos on the questions clients ask most.
+- **Creative & Content Loop: retention:** Captures every enquiry, books a call or visit, follows up, and reminds clients about renewals and deadlines.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

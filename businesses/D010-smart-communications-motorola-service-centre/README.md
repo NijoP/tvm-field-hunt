@@ -7,6 +7,9 @@
 | Stop | D010, unknown side of the road |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Type | Mobile / phone repair |
 | Where | Ground Floor, Annas Arcade, Spencer Junction, MG Road |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Smart%20Communications%20%28Motorola%20service%20centre%29%2C%20Thiruvananthapuram) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Low 3.2 rating from 179 reviews suggests customers unhappy with delay or updates
 
 **Walk-in question:** Oru divasam ethra per vila chodichittu vaangaathe pokunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A live price and stock page with a repair-status tracker; staff update prices and job status.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A live price and stock page with a repair-status tracker; staff update prices and job status.
+- **Monitor & Diagnosis:** Tracks price enquiries that did not convert, the models asked for most, and repair turnaround.
 - **Growth & Ads:** Recommends which models or repair services to advertise and to whom, and when an ad is wasting money.
-- **Creative & Content:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
-- **Conversion & Retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
+- **Creative & Content Loop: Reels:** Scripts quick unboxing, comparison and repair videos around what people are asking for.
+- **Creative & Content Loop: retention:** Sends quotes from a photo or model name, follows up on enquiries, and reminds about accessories, exchange and service.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

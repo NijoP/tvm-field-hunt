@@ -1,4 +1,8 @@
 # Clothing, Textiles & Boutiques: Live Stock-to-Reels Loop
+**Universal link:** Selling garments intelligently: moving new arrivals fast and clearing dead stock  
+**AI Factory product:** Garment Flow AI Factory  
+**Pitch deck:** [open](../../decks/clothing-textiles-boutiques/index.html) ([prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1))
+
 **In the dataset:** 24 listings: 8 boutiques, 11 local clothing, textile and tailoring shops, 5 branded outlets. **Skip:** the 6 flagged as chain or corporate, unless a franchise owner is present and free to spend.
 
 ## 1. Walk-in opening and discovery questions
@@ -16,7 +20,9 @@
 - **Staff update:** take a photo, tap category, price band and sizes. When sold, tap "sold". Start with 30-50 pieces.
 - **If nobody updates it:** a piece untouched for 14 days turns to "ask for availability", and staff get one list to clear. The agent never confirms a size without a live entry.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor (all tiers)**
 - Reads date added, views, size questions, holds and sold taps.
 - Flags pieces unsold after 45 days, separating "nobody saw it" from "many asked, nobody bought".

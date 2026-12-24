@@ -1,4 +1,8 @@
 # Home, Furniture & Interiors: Quote-to-Site-Visit Loop
+**Universal link:** Turning every enquiry into a quote, a site visit and an order  
+**AI Factory product:** Quote-to-Order AI Factory  
+**Pitch deck:** [open](../../decks/home-furniture-interiors/index.html) ([prep mode](../../decks/home-furniture-interiors/index.html?prep=1))
+
 22 in the dataset: furniture showrooms (5), curtains, upholstery and decor (4), paint, electrical, hardware and pipes (7), builders (4), mattress/umbrella retail (1), art gallery (1). **Skip on the walk:** builders and brand or chain showrooms. Take a name for an appointment.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Updating:** send a photo and a voice note with size and price; the entry is drafted and the owner taps yes. "Sold" is one tap.
 - **If nobody updates:** after 14 days an item shows "ask for availability" instead of "in stock".
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads enquiries, quotes, site visits, and days each display piece has stood.
 - Flags quotes with no reply and pieces asked about often but not bought.

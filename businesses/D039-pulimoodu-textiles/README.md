@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pulimoodu%20Textiles%2C%20Thiruvananthapuram) |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** New bridal and clothing stock should be seen by wedding families early, and pieces that are not moving should be shown again before they have to be discounted.
+
+**Revenue leak:** Observed: no website, catalogue or social page was found, so families cannot see the stock before visiting. Hypothesis: wedding families look once and buy elsewhere, and because enquiries are not recorded nobody follows up.
+
 **Walk-in question:**
 - English: "When a wedding family looks at bridal wear and leaves without buying, do you know the wedding date and what they liked? How many come back?"
 - Manglish: "Kalyana purchase-inu vannu nokkiyittu pokunna family-yude date-um ishtappettathum ezhuthi vaykkaarundo? Ethra per thirichu varum?"
 
 **Storefront:** An online catalogue of current bridal and clothing stock where a family can shortlist pieces and book a visit. Staff add photos of new arrivals and mark pieces sold.
 
-**Agent loop:**
-- **Monitor:** tracks which pieces are viewed, shortlisted and ignored, and how many wedding enquiries end without a visit.
+**Factory loop:**
+- **Storefront layer:** an online catalogue of current bridal and clothing stock where a family can shortlist pieces and book a visit, while staff add photos of new arrivals and mark pieces sold.
+- **Monitor & Diagnosis:** tracks which pieces are viewed, shortlisted and ignored, and how many wedding enquiries end without a visit.
 - **Growth & Ads:** suggests which stock to promote before Onam, Christmas, Vishu, Eid or the wedding months, and to whom.
-- **Creative & Content:** scripts short videos of new bridal stock and pieces that are not moving, filmed in the shop.
-- **Conversion & Retention:** follows up a wedding family once or twice before their date, with consent, then stops.
+- **Creative & Content Loop: Reels:** scripts short videos of new bridal stock and pieces that are not moving, filmed in the shop.
+- **Creative & Content Loop: retention:** follows up a wedding family once or twice before their date, with consent, then stops.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -86,7 +94,7 @@ Main costs are likely stock, rent, staff and power. Margin usually leaks through
 Software cannot fix how staff treat customers. If reviews on service are fair, training must come first.
 
 ## 5. The fix: an autonomous AI system
-**Name: Wedding Family Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Wedding Family Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer opens the catalogue from a counter QR or a message, shortlists pieces and picks a visit time.
 2. **Enquiry book:** name, occasion, date and what they want are recorded with consent. Staff approve every photo sent.

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cofi%20Club%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5275555,76.9388504) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning first-time coffee, burger and Chicken Escalope customers into repeat groups and birthday bookings, and filling the light weekday evenings.
+- **Revenue leak:** Empty weekday tables: one reviewer notes that weekday dinners are light, while rent and wages keep running. Hypothesis: birthday and group bookings that could fill them depend on someone answering the phone.
 - **Walk-in question:** "Which weekday evening has the most empty tables, and how many birthday or group bookings did you get last week?"
   - Manglish (say it in your own words): "Weekday-il ettavum kooduthal table ozhinju kidakkunnath ethu vaikunneram aanu? Kazhinja aazhcha ethra birthday, group booking kitti?"
 - **Storefront:** A booking page and WhatsApp number for tables, birthdays and groups, with the menu and a pre-order option. Staff update free tables, today's menu and correct opening hours. Game slots are added only if the tables exist.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): tracks bookings by day and hour, shows empty weekday slots, and counts which dishes groups pre-order, such as Chicken Escalope against pasta or steaks.
+- **Factory loop:**
+  - **Storefront layer:** a booking page and WhatsApp number for tables, birthdays and groups, with the menu and a pre-order option.
+  - **Monitor & Diagnosis** (included in Foundation): tracks bookings by day and hour, shows empty weekday slots, and counts which dishes groups pre-order, such as Chicken Escalope against pasta or steaks.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which weekday slot or birthday package to promote, and whether to test a small ad to nearby groups. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video for the cafe's Instagram, for example a Chicken Escalope being plated or a birthday table being set, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up group enquiries that did not confirm and, with consent, messages last year's birthday guests, then reports who booked.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video for the cafe's Instagram, for example a Chicken Escalope being plated or a birthday table being set, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up group enquiries that did not confirm and, with consent, messages last year's birthday guests, then reports who booked.
 - **Key risk:**
   - Billiards, snooker and foosball appear in map tags but not on review pages. Check before offering slot booking.
   - Listed hours conflict (12:00-22:30 and 11:00-22:00), and 25 Dec hours are not confirmed.
@@ -76,7 +82,7 @@ Main costs: rent, kitchen and service wages, imported-style ingredients, power f
 - Regulars are not contacted again.
 
 ## 5. The fix: an autonomous AI system
-**Cofi Club Host**: a working storefront with a four-agent loop behind it.**
+**Cofi Club Host**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer messages for a table, a birthday or, if tables exist, a game slot.

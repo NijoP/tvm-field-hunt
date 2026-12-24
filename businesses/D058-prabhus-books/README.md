@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Prabhus%20Books%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4908393,76.9468585) |
 | Industry | Coaching, Education & Books |
 | Ecosystem model | Admission Funnel Loop |
+| Universal link | Turning enquiries into admissions and filling every batch |
+| AI Factory product | Admissions AI Factory |
+| Pitch deck | [open deck](../../decks/coaching-education-books/index.html) / [prep mode](../../decks/coaching-education-books/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Prabhus sells books, not courses, so here the link means turning every title request and every school or library quote into a sale; do not talk about admissions or batches.
+
+**Revenue leak:** Observed: the https certificate expired in 2022, so browsers warn visitors about a shop that takes logins, which may put off online buyers. Hypothesis: requests for missing titles sit in a notebook, and school and library quotes are not followed up.
+
 **Walk-in question:**
 - English: "When someone asks for an ayurveda or exam title you do not have, where is that request written down, and how many turn into a sale?"
 - Manglish: "Ayurveda allengil exam book chodichittu illaathe varumbol aa request evideyaanu ezhuthi vaykkunnathu? Athil ethra ennam vilpana aakum?"
 
 **Storefront:** The existing online shop stays; no new site is needed. Its security certificate is repaired, and a title search and request desk is connected to the catalogue. Counter staff at both outlets confirm stock with a yes or no and mark requested books as arrived.
 
-**Agent loop:**
-- **Monitor:** tracks titles asked for but missing, slow shelves, and which outlet gets which request.
+**Factory loop:**
+- **Storefront layer:** the existing online shop stays, with its security certificate repaired and a title search and request desk connected to the catalogue, while counter staff at both outlets confirm stock and mark requested books as arrived.
+- **Monitor & Diagnosis:** tracks titles asked for but missing, slow shelves, and which outlet gets which request.
 - **Growth & Ads:** suggests what to promote and when, such as school books in June, exam titles after a notice, or devotional books before Ramayana month.
-- **Creative & Content:** scripts short videos on a specialist title or a Malayalam new arrival, filmed in the shop.
-- **Conversion & Retention:** messages the buyer when a requested book arrives, and follows up a school or library quote twice.
+- **Creative & Content Loop: Reels:** scripts short videos on a specialist title or a Malayalam new arrival, filmed in the shop.
+- **Creative & Content Loop: retention:** messages the buyer when a requested book arrives, and follows up a school or library quote twice.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -84,7 +92,7 @@ A partnership firm's accounts are not normally published; no public figures foun
 - School and library quotes are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Name: Book Finder Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Book Finder Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends a title, author, ISBN or cover photo. The assistant searches the shop's own catalogue in Malayalam or English and replies with price and outlet.
 2. **Stock check:** if stock is uncertain, the counter taps yes or no. If available, the book is held for a period the shop sets, or a payment link is sent.

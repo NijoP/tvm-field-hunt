@@ -1,0 +1,188 @@
+{
+  "slug": "coaching-education-books",
+  "label": "Coaching, Education & Books",
+  "factory_name": "Admissions AI Factory",
+  "tagline": "Every enquiry followed until it is a yes or a no.",
+  "universal_link": {
+    "heading": "Every enquiry answered, every batch filled",
+    "reality": [
+      "Parents and students ask fees, timing and batch dates on WhatsApp, often to several institutes on the same evening.",
+      "They see a class Reel, check your Google reviews, then want a demo before they pay.",
+      "Enquiries crowd in around exam results and the June reopening, just when your counsellor is busiest."
+    ],
+    "seasons": [
+      "June reopening",
+      "Exam results season",
+      "Summer holidays",
+      "New batch dates"
+    ],
+    "leak": "An enquiry gets one reply and no second call. The batch starts with empty seats while the rent and the faculty cost stay the same."
+  },
+  "why_websites_fail": {
+    "heading": "A course page cannot follow up a parent",
+    "points": [
+      "It lists courses but does not know how many seats are still empty.",
+      "It cannot see that a parent asked on Tuesday and heard nothing back.",
+      "It never tells you whether people dropped at the fee, the timing or the demo."
+    ],
+    "pivot": "The page is the front door. Behind it is the admission desk: it answers from your approved text, books the demo, reminds them the day before and shows where people drop out."
+  },
+  "factory": {
+    "inputs": [
+      "Batch dates and fees",
+      "Seat count",
+      "Approved answers"
+    ],
+    "storefront": "Admission page with courses, fees, batch dates, seats left and Book a demo class.",
+    "monitor": "Tracks enquiries, demo attendance and seats left; flags batches likely to start half empty.",
+    "ads": "Picks which batch to push, to adults or parents, never children. You approve the budget.",
+    "creative": "Faculty FAQ Reels and demo reminders. Children appear only with written parental consent.",
+    "outputs": [
+      "Attended demos",
+      "Confirmed admissions",
+      "Fuller batches"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: one weekend batch goes through the loop",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example: a weekend spoken English batch for working adults gets steady enquiries, but few people come for the demo."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "The demo is on a weekday afternoon, when they are at work. Most who missed it were never called again."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "Move the demo to Saturday, then test a small local ad. Spend more only if cost per attended demo holds; stop when full."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Missed demos get two follow-ups. On Creative Loop, faculty film \"Can I learn while working?\" Joined and lost reasons return to Monitor."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How one enquiry becomes an admission",
+    "steps": [
+      {
+        "label": "Batches and seats",
+        "detail": "You send batch dates, fees and seat count by voice note."
+      },
+      {
+        "label": "Admission page",
+        "detail": "Students and parents see seats left and book a demo class."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "Agents show where enquiries stop and which batch needs a push."
+      },
+      {
+        "label": "Small ad test",
+        "detail": "You approve it. Ads stop when the batch fills."
+      },
+      {
+        "label": "Fees and profit",
+        "detail": "Joined and lost reasons decide the next batch, timing and message."
+      }
+    ],
+    "note": "You pay Meta or Google directly from your own ad account. Ad spend is never part of our fee."
+  },
+  "funnel": {
+    "heading": "From a first message to a filled seat",
+    "stages": [
+      {
+        "label": "Discover",
+        "detail": "A faculty Reel, a Google Maps search or a friend's forward."
+      },
+      {
+        "label": "Enquire",
+        "detail": "Fee, timing and syllabus questions answered from your approved text."
+      },
+      {
+        "label": "Demo and join",
+        "detail": "Reminder the day before; the counsellor gives advice and closes admission."
+      },
+      {
+        "label": "Next level",
+        "detail": "Fee-due and next-level reminders to students and parents who agreed."
+      },
+      {
+        "label": "Learn",
+        "detail": "Each joined or lost reason goes back to the Monitor."
+      }
+    ],
+    "compounding": "By month six you know which timing, fee question and demo day lose people. Each new batch is planned from the last one's reasons, instead of starting blind."
+  },
+  "before_after": {
+    "before": [
+      "Enquiries spread over calls, WhatsApp and a notebook",
+      "Missed demos are never called again",
+      "Empty seats noticed on the first day",
+      "Same fee question typed again and again"
+    ],
+    "after": [
+      "One enquiry list on the counsellor's phone",
+      "Two follow-ups after every missed demo",
+      "Half-empty batches flagged before they start",
+      "Approved answers sent, counsellor handles the advice"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Seats fill through demo reminders and follow-up, which start at this tier. Bookshops, stationery shops and small preschools can start with Foundation Storefront.",
+    "cap_rule": "Results-day chats and messages to every old enquiry break the caps. Rule: admission questions only, and message only the open batch's opted-in leads."
+  },
+  "payback": {
+    "heading": "Six extra admissions a year cover the fee",
+    "assumptions": [
+      {
+        "label": "Course fee",
+        "value": "₹15,000"
+      },
+      {
+        "label": "Margin",
+        "value": "50%"
+      },
+      {
+        "label": "Profit per admission",
+        "value": "₹7,500"
+      },
+      {
+        "label": "Growth Loop per month",
+        "value": "₹3,750"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "6 extra admissions a year, or one every two months"
+      },
+      {
+        "tier": "Creative Loop",
+        "fee": "₹75,000",
+        "covers": "10 extra admissions a year"
+      },
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "21 extra ₹400 bookshop bills a month at 25% margin"
+      }
+    ],
+    "note": "This is an estimate, not a promise. Put in your own course fee and margin, and work it out again."
+  },
+  "day7": {
+    "deliverable": "One live admission page for your next batch with demo booking, and every enquiry in one list on the counsellor's phone.",
+    "needs": [
+      "Batch dates, fees and seat count",
+      "15 common questions with approved answers",
+      "WhatsApp number and one named counsellor"
+    ],
+    "day30": "Automatic demo reminders and follow-ups, your other courses, fee reminders and the first ad recommendation.",
+    "next_step": "Start Growth Loop, or prove it on one batch with a Day-7 Pilot at ₹10,000.",
+    "manglish": "Website alla sir, enquiry admission aakunnathu vare vidaathe follow-up cheyyunna system."
+  }
+}

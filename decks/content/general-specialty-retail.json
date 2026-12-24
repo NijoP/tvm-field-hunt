@@ -1,0 +1,183 @@
+{
+  "slug": "general-specialty-retail",
+  "label": "Pet, Kids & Specialty Retail",
+  "factory_name": "Smart Shelf AI Factory",
+  "tagline": "Know what sells, what sits, and who is due back.",
+  "universal_link": {
+    "heading": "Move the shelf and bring regulars back on time",
+    "reality": [
+      "Parents and pet owners send a photo on WhatsApp asking \"ithu undo?\" before they leave home.",
+      "They see a toy or tank set-up on Reels, then order online because they do not know you stock it.",
+      "Pet food, diapers and fish feed run out at home, and the refill goes to whoever is easiest."
+    ],
+    "seasons": [
+      "June reopening",
+      "Onam",
+      "Christmas",
+      "Summer holidays"
+    ],
+    "leak": "Money sits on the shelf in slow toys and accessories, while people ask for things you do not have and nobody writes it down."
+  },
+  "why_websites_fail": {
+    "heading": "An online shop makes you fight Amazon",
+    "points": [
+      "It needs a thousand products listed before it looks useful.",
+      "It goes out of date once the shelf changes and nobody updates it.",
+      "It never tells you what is stuck or what people asked for and missed."
+    ],
+    "pivot": "This starts with today's shelf and a photo. People nearby see it and reserve. Every week you learn what is stuck and what was asked for. Reminders and promotion come with the next plan."
+  },
+  "factory": {
+    "inputs": [
+      "Shelf photos",
+      "Prices",
+      "Customer questions"
+    ],
+    "storefront": "Today's shelf with photo, price, Reserve and Ask. Grooming or cycle-service slots can be added.",
+    "monitor": "Weekly report: top five, stuck five, and what people asked for but you lacked.",
+    "ads": "From Growth Loop: picks one stuck item or empty grooming day. You approve the budget.",
+    "creative": "Refill reminders from Growth Loop; unboxing and tank set-up Reels from Creative Loop.",
+    "outputs": [
+      "Items reserved",
+      "Slow stock moved",
+      "Repeat buyers"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: one aquarium starter tank goes through the loop",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example: a two-foot starter tank gets many views and questions, but no reservation in two months."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "People ask what else they need. The filter, light and gravel sit on another shelf, with no total price shown."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "Show it as one set with one price. From Growth Loop, test a small nearby ad; spend more only if reservations rise."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Growth Loop asks opted-in buyers \"same again?\" when feed runs low. Creative Loop adds a tank set-up Reel. Results return to Monitor."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How one shelf photo becomes profit",
+    "steps": [
+      {
+        "label": "Shelf photo",
+        "detail": "You photograph a shelf and confirm each price by tap or voice."
+      },
+      {
+        "label": "Today's shelf page",
+        "detail": "People nearby see what you have now and reserve it."
+      },
+      {
+        "label": "Weekly answer",
+        "detail": "You see what is stuck and what to reorder. You decide."
+      },
+      {
+        "label": "Small ad test",
+        "detail": "From Growth Loop, you approve one push; it stops when stock runs low."
+      },
+      {
+        "label": "Sales and profit",
+        "detail": "Reservations and missed requests decide what is shown first next week."
+      }
+    ],
+    "note": "When you run ads, you pay Meta or Google directly from your own ad account. It is never part of our fee."
+  },
+  "funnel": {
+    "heading": "From \"ithu undo?\" to a regular buyer",
+    "stages": [
+      {
+        "label": "Discover",
+        "detail": "Google Maps, the counter QR or a link in WhatsApp Status."
+      },
+      {
+        "label": "Ask or reserve",
+        "detail": "They see photo and price, then tap Reserve or Ask."
+      },
+      {
+        "label": "Pick up",
+        "detail": "The item is held for the time you set."
+      },
+      {
+        "label": "Same again",
+        "detail": "From Growth Loop, refill, grooming and service reminders to buyers who agreed."
+      },
+      {
+        "label": "Learn",
+        "detail": "Sales and missed requests go back to the Monitor."
+      }
+    ],
+    "compounding": "By month six you have seen a school reopening or a festival through your own shelf data. You reorder from what people asked for, not from what the salesman pushed."
+  },
+  "before_after": {
+    "before": [
+      "\"Ithu undo?\" answered one photo at a time",
+      "Slow stock noticed only at stock-taking",
+      "Missed requests forgotten by evening",
+      "Customers do not know today's stock"
+    ],
+    "after": [
+      "One link shows today's shelf with prices",
+      "Stuck five listed for you every week",
+      "Missed requests listed for your next order",
+      "People nearby see it and reserve"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Foundation Storefront",
+    "why": "Knowing your shelf comes first, and small bills need a small fee. Pet shops with grooming and cycle shops with servicing suit Growth Loop.",
+    "cap_rule": "New-stock blasts and long advice chats break the caps. Rule: new arrivals go on WhatsApp Channel or Status; refill messages start at Growth Loop."
+  },
+  "payback": {
+    "heading": "Nine extra sales a month cover the fee",
+    "assumptions": [
+      {
+        "label": "Average bill",
+        "value": "₹800"
+      },
+      {
+        "label": "Gross margin",
+        "value": "30%"
+      },
+      {
+        "label": "Profit per sale",
+        "value": "₹240"
+      },
+      {
+        "label": "Foundation per month",
+        "value": "₹2,083"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "9 extra sales a month"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "16 extra pet food or grooming bills a month"
+      }
+    ],
+    "note": "This is an estimate, not a promise. Use your own bill and margin. If nine sounds unlikely, try the Pilot first."
+  },
+  "day7": {
+    "deliverable": "A live page showing 25 of your real items with Reserve, a counter QR, and reservations arriving on your phone.",
+    "needs": [
+      "30 minutes to photograph your shelves",
+      "Prices for 25 items",
+      "WhatsApp number and Google profile access"
+    ],
+    "day30": "The full range, service slots, and a stuck-stock report based on a month of your own data.",
+    "next_step": "Start Foundation Storefront at ₹25,000, or test staff updating with a Day-7 Pilot at ₹10,000.",
+    "manglish": "Amazon-umaayi malsarikkaan alla, aduthullavare kadayil ethikkaan aanu."
+  }
+}

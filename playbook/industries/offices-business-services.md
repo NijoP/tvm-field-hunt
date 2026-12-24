@@ -1,4 +1,8 @@
 # Offices & Business Services: Lead Desk Loop
+**Universal link:** Converting business enquiries into signed clients  
+**AI Factory product:** Deal Desk AI Factory  
+**Pitch deck:** [open](../../decks/offices-business-services/index.html) ([prep mode](../../decks/offices-business-services/index.html?prep=1))
+
 9 in the dataset: e-service, document and print counters (4), coworking or office buildings (2), a chartered accountant (1), a wealth-advisory branch (1), an IT company (1). **Skip on the walk:** the advisory branch and corporate offices; the decision is made elsewhere.
 
 ## 1. Walk-in opening and discovery questions
@@ -20,7 +24,9 @@ Coworking version of question 2: *"Ippol ethra seat ozhinju kidakkunnu?"* (How m
 - **Updating:** tap "ready", or speak a note after a call. Seats change with one tap.
 - **If nobody updates:** a lead untouched for 24 working hours turns red and goes to the owner. Seat numbers older than 7 days become "ask for availability".
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads enquiry source, response time, job backlog, empty seats and renewal dates.
 - Finds which service brings enquiries but few clients, and the busiest counter hours.

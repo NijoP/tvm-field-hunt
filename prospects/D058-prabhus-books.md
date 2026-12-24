@@ -2,7 +2,8 @@
 
 - **Stop:** D058 (segment D), **right** side of the road
 - **Industry:** Coaching, Education & Books ([blueprint](../playbook/industries/coaching-education-books.md))
-- **Ecosystem model:** Admission Funnel Loop
+- **Universal link:** Turning enquiries into admissions and filling every batch
+- **AI Factory product:** Admissions AI Factory ([pitch deck](../decks/coaching-education-books/index.html) | [prep mode](../decks/coaching-education-books/index.html?prep=1))
 - **Where:** Prabhus Complex, near Ayurveda College Junction, MG Road
 - **Phone:** +91 471 247 9586
 - **Decision-maker:** Likely Owner On-Site

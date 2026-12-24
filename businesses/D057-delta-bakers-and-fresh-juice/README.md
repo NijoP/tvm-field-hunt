@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Delta%20Bakers%20And%20Fresh%20Juice%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4908822,76.9465553) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** People who walk in for a bake or a juice should come back, and, if the shop takes custom cakes (not confirmed), order the next birthday cake here too.
+
+**Revenue leak:** Observed: no phone number, hours or menu could be found online, so a customer searching for a cake shop nearby cannot call this one. Hypothesis: margin also leaks through unsold items at closing and fruit waste.
+
 **Walk-in question:**
 - English: "Do you take custom birthday cake orders here? How many in a week, and what is usually left at closing time?"
 - Manglish: "Ivide custom birthday cake order edukkaarundo? Oru aazhcha ethra varum, adaykkumbol enthaanu baaki varunnathu?"
 
 **Storefront:** A small menu page with today's bakes and juices, phone and hours, and a cake order form if the shop takes custom cakes. Staff mark items sold out and accept each cake order.
 
-**Agent loop:**
-- **Monitor:** tracks which bakes and juices sell or are left at closing, and how many cake requests become orders.
+**Factory loop:**
+- **Storefront layer:** a small menu page with today's bakes and juices, phone and hours, and a cake order form if the shop takes custom cakes, where staff mark items sold out and accept each cake order.
+- **Monitor & Diagnosis:** tracks which bakes and juices sell or are left at closing, and how many cake requests become orders.
 - **Growth & Ads:** suggests what to promote and when, such as an afternoon juice, or cakes before Christmas and New Year.
-- **Creative & Content:** scripts short videos of a cake being finished or a fresh juice being made, filmed by staff.
-- **Conversion & Retention:** with consent, sends a pickup reminder and one reminder before the same date next year.
+- **Creative & Content Loop: Reels:** scripts short videos of a cake being finished or a fresh juice being made, filmed by staff.
+- **Creative & Content Loop: retention:** with consent, sends a pickup reminder and one reminder before the same date next year.
 
 The Pilot shows one slice only. At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -82,7 +90,7 @@ One question that replaces the estimate: "How many bills do you make on a normal
 - Regular customers ask by phone whether items are available.
 
 ## 5. The fix: an autonomous AI system
-**Name: Counter & Cake Order Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Counter & Cake Order Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer scans the counter QR or opens the page and sees the menu, phone and hours.
 2. **Cake orders, only if the shop takes them:** the assistant asks size, flavour, message, date and pickup time, repeats the order back and shows the shop's UPI details. Staff confirm the money arrived, and the kitchen gets the day's list each morning.

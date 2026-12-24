@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Salkkaram%20Idavazhi%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4994763,76.9484683) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Office staff who come once for the banana-leaf meals should order again, by parcel as well as at the table, on days when they like the catch.
+
+**Revenue leak:** Observed: fish and its price change daily, so customers cannot know before arriving, and the day ends after about four and a half hours. Hypothesis: office groups who would pre-order parcels are missed, and fish left at closing is a real loss.
+
 **Walk-in question:**
 - English: "By 10:30 you know the day's fish. How do the office people find out before lunch, and how much fish is left when you close?"
 - Manglish: "Raavile pathara aakumbol innathe meen ethaanennu ningalkku ariyaam. Office-kaar athu engane ariyum? Adaykkumbol meen baaki varaarundo?"
 
 **Storefront:** A page showing today's meals, fish and prices, with parcel pre-orders and a pick-up time. The owner updates it with one voice note or photo each morning and sets how many of each item can be sold.
 
-**Agent loop:**
-- **Monitor:** reports parcels by item and time, which fish sells out, and what is left at closing.
+**Factory loop:**
+- **Storefront layer:** a page showing today's meals, fish and prices with parcel pre-orders and a pick-up time, updated by the owner with one voice note or photo each morning and a limit on how many of each item can be sold.
+- **Monitor & Diagnosis:** reports parcels by item and time, which fish sells out, and what is left at closing.
 - **Growth & Ads:** suggests what to promote and when, such as parcel meals to offices on a weekday, and only when the kitchen has room.
-- **Creative & Content:** scripts a short video of the day's fish and the banana-leaf meal, filmed by the shop for its Instagram.
-- **Conversion & Retention:** follows up office groups that pre-ordered before, if they agreed. The daily menu itself goes on a free WhatsApp Channel.
+- **Creative & Content Loop: Reels:** scripts a short video of the day's fish and the banana-leaf meal, filmed by the shop for its Instagram.
+- **Creative & Content Loop: retention:** follows up office groups that pre-ordered before, if they agreed. The daily menu itself goes on a free WhatsApp Channel.
 
 At Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -77,7 +85,7 @@ No public figures or company registration were found.
 - Fish left at closing is a real loss.
 
 ## 5. The fix: an autonomous AI system
-**Name: Innathe Meen Desk.** The storefront is the visible layer; four agents work behind it.
+**Name: Innathe Meen Desk.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** at 10 am the owner sends one voice note or photo with the day's fish and prices, and the page updates. The same text is prepared for the owner to post on a **free WhatsApp Channel** and Instagram.
 2. **Orders:** a customer picks items, a pick-up time and a name. An item closes when its set quantity is reached, and the kitchen gets one list by 11:45. The customer gets a token and a "ready" message.

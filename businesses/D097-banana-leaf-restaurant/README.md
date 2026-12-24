@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Banana Leaf this means turning a traveller's one-time biriyani or parcel into repeat and party orders, and selling more on slow days.
+
+**Revenue leak:** Hypothesis: parcel and party calls are missed in the lunch rush, and travellers leave when they think food will take too long. What was observed is thin proof for a new diner: only 9 dining ratings on Zomato after eight years.
+
 **Walk-in question:** In the lunch rush, how many calls for parcels or party orders go unanswered, and which dishes are left over on a slow day?
 
 *Manglish (say it in your own words):* "Uchakku thirakkil varunna parcel, party call ellaam edukkaan pattunnundo? Thirakku kuranja divasam ethu item aanu baakki varunnathu?"
 
 **Storefront:** A WhatsApp menu and pickup page showing today's biriyani, porotta, puttu and curries, with a party-order form. A train passenger orders and pays before arriving. Staff update prices and mark items sold out each day; the owner sets party prices.
 
-**Agent loop:**
-- **Monitor:** tracks which dishes sell and stall, pre-orders by hour, and party enquiries that did not confirm.
+**Factory loop:**
+- **Storefront layer:** a WhatsApp menu and pickup page showing today's biriyani, porotta, puttu and curries, with a party-order form.
+- **Monitor & Diagnosis:** tracks which dishes sell and stall, pre-orders by hour, and party enquiries that did not confirm.
 - **Growth & Ads (Growth Loop and above):** suggests what to push, for example a fusion biriyani special around Eid or a parcel combo on slow days, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as the "Bruce Lee" biriyani being plated or kappa with fish curry, filmed in the kitchen.
-- **Conversion & Retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as the "Bruce Lee" biriyani being plated or kappa with fish curry, filmed in the kitchen.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up party enquiries and, with consent, contacts past party customers before the next occasion.
 
 **Key risk:** Margin: the earlier flat offer cost more to run than it earned, about ₹32,260 a year, so sell only with the caps below. One listing gives a different door number at the same junction; confirm the shopfront. Public review proof is thin. Party orders alone would not repay the price in a year.
 
@@ -84,7 +92,7 @@ Main costs are likely ingredients, staff, rent, gas and delivery-app commission.
 - Travellers leave when they think food will take too long.
 
 ## 5. The fix: an autonomous AI system
-**Banana Leaf Order Assistant: a storefront with the four-agent loop behind it**
+**Banana Leaf Order Assistant: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a customer scans a QR code or messages on WhatsApp, sees today's menu and places a pickup order with a time.
 2. It sends a UPI link and passes the paid order to the kitchen phone.

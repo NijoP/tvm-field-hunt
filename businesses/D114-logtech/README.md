@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Logtech%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5030668,76.9530195) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Logtech this means selling laptops, components and phones before they lose value, and turning custom PC and office quotations into orders and repair enquiries into jobs.
+
+**Revenue leak:** Hypothesis: custom PC and office quotes are not followed up on fixed dates, so some are lost without a recorded reason. The dossier also expects margin to leak through price matching, slow stock and warranty work.
+
 **Walk-in question:** How many quotations for custom PCs and offices go out in a month, how many become orders, and who here is responsible for that number?
 
 *Manglish (say it in your own words):* "Oru maasam ethra custom PC, office quotation kodukkunnu, athil ethra order aakunnundu? Athinte chumathala ivide aarkkaanu?"
 
 **Storefront:** The company already has an online shop, so nothing replaces it. The working channel would be a quote and repair-status desk linked to its billing and job records. Staff keep entering quotes and job stages where they do now; the link itself is a custom integration.
 
-**Agent loop:**
-- **Monitor:** tracks open quotes, reasons they were lost, repair jobs stuck at a stage, and slow stock.
+**Factory loop:**
+- **Storefront layer:** the existing online shop stays, with a quote and repair-status desk linked to its billing and job records as a custom integration.
+- **Monitor & Diagnosis:** tracks open quotes, reasons they were lost, repair jobs stuck at a stage, and slow stock.
 - **Growth & Ads:** suggests what to promote, for example custom PCs at college admission or office laptops at the financial year-end, with budget rules the company sets.
-- **Creative & Content (if included in the Scale quote):** plans short videos such as a custom PC build, filmed by their own staff.
-- **Conversion & Retention:** follows up open quotes on days 1, 3 and 7 and sends repair updates at diagnostic, estimation, execution and validation.
+- **Creative & Content Loop: Reels (if included in the Scale quote):** plans short videos such as a custom PC build, filmed by their own staff.
+- **Creative & Content Loop: retention:** follows up open quotes on days 1, 3 and 7 and sends repair updates at diagnostic, estimation, execution and validation.
 
 **Key risk:** This is Logtech Infoway Pvt Ltd, with an aggregator revenue band of ₹50-100 crore, three listed directors and dozens of staff. It is not a walk-in sale. The earlier flat offer lost money on running costs. An IT company may prefer to build this itself. Holiday hours for 25 December are not stated.
 
@@ -81,7 +89,7 @@ Main costs are likely stock, staff, rent and delivery. Margin probably leaks thr
 - AMC renewal dates, if any, sit in a spreadsheet.
 
 ## 5. The fix: an autonomous AI system
-**Logtech Quote and Service Desk: the existing shop as storefront, with the four-agent loop behind it**
+**Logtech Quote and Service Desk: the existing shop as storefront, with the AI Factory loop behind it**
 
 1. **Storefront:** the current online shop stays. A quote or repair job is created by staff or on the website, and the customer gets it on WhatsApp with answers on specification, warranty and delivery from approved data.
 2. **Conversion & Retention Agent:** follows up open quotes on days 1, 3 and 7, then records why each was lost. For repairs, it sends an update at each of Logtech's four stages: diagnostic, estimation, execution, validation. It lists AMC renewals 45 days ahead, if Logtech offers them.

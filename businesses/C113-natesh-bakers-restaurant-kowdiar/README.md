@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Natesh%20Bakers%20%26%20Restaurant%2C%20Kowdiar%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519751,76.96065) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Natesh at Kowdiar it means turning a counter visit or one birthday cake into a repeat order each year, and using the restaurant's quiet hours.
+
+**Revenue leak:** Observed: a search finds no website, phone number or menu for the Kowdiar outlet, so a custom cake customer has no visible way to order without walking in. Hypothesis: money also goes on cakes remade after paper-order mistakes, unsold short-life stock, and last year's birthday customers who are not contacted.
+
 **Walk-in question:** "How many custom cake orders do you take in a month, at what average bill, and which bakery items are left over at closing?"  
 Manglish (say it in your own words): "Oru maasam ethra custom cake order edukkunnundu, average ethra roopa? Raathri adaykkumbol ethu item aanu baakki varunnath?"
 
 **Storefront:** A mobile menu and cake-order page for the Kowdiar outlet, opened from a counter QR or WhatsApp. Staff mark items sold out, set daily cake capacity and lead time, and keep the price list by weight. No website, menu or phone for this outlet was found online.
 
-**Agent loop:**
-- **Monitor:** tracks cake orders by flavour, weight and date, which bakery items sell out, and which are left at closing.
+**Factory loop:**
+- **Storefront layer:** a mobile menu and cake-order page for the Kowdiar outlet, opened from a counter QR or WhatsApp, with sold-out items and daily cake capacity kept current by staff.
+- **Monitor & Diagnosis:** tracks cake orders by flavour, weight and date, which bakery items sell out, and which are left at closing.
 - **Growth & Ads:** suggests which cake or snack box to promote to nearby households and offices before a festival, and which quiet hour suits the restaurant. The bakery pays for ads directly.
-- **Creative & Content:** a script for a short counter clip, such as a custom cake being finished, with a festival posting plan.
-- **Conversion & Retention:** confirms the cake design, spelling and pickup time, and messages consenting customers before the same date next year.
+- **Creative & Content Loop: Reels:** a script for a short counter clip, such as a custom cake being finished, with a festival posting plan.
+- **Creative & Content Loop: retention:** confirms the cake design, spelling and pickup time, and messages consenting customers before the same date next year.
 
 **Key risk:** No audit note. Almost nothing is published about this outlet, and shared ownership with Peroorkada is likely but not confirmed. Christmas is the peak, so nobody may have time to talk. The payback is thin. Payment-link fees fall on the bakery.
 

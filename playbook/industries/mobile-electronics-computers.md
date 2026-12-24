@@ -1,4 +1,8 @@
 # Mobile, Electronics & Computers: Enquiry-to-Sale & Service Loop
+**Universal link:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job  
+**AI Factory product:** Fast Stock AI Factory  
+**Pitch deck:** [open](../../decks/mobile-electronics-computers/index.html) ([prep mode](../../decks/mobile-electronics-computers/index.html?prep=1))
+
 28 listings: 14 mobile sales or repair, 8 computer shops, 3 electronics or appliance showrooms, 2 electronics repairers, 1 cooling business. Skip regional appliance chains and brand-controlled resellers as walk-in closes. Best first: owner-run repair and computer service shops.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Stock:** photograph a used or new device, enter price, tap sold.
 - **If nobody updates it:** the link shows the last status and its time, and the owner gets a list of jobs untouched for 24 hours. Stock not confirmed for 7 days changes to "ask for availability".
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads quotes, job stages, part delays and uncollected devices.
 - Finds why quotes fail: price, missing part or slow reply.

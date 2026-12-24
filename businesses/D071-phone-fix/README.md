@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Phone%20Fix%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4880593,76.9492068) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Every person who asks the price of a quick repair, such as a battery or screen if the shop does them, should become a job, and every repaired phone should be collected and paid for.
+
+**Revenue leak:** Observed: no website, phone number, hours or review page was found under this name, so travellers comparing shops online find the competitors first. Hypothesis: customers who ask a price and leave are not contacted again, and repaired phones sit uncollected.
+
 **Walk-in question:**
 - English: "When a traveller from the station needs a charger, battery or screen fixed quickly, how do they find you, and how many ask the price and walk on?"
 - Manglish: "Station-il ninnu varunna yaathrakkaar battery-yo screen-o pettennu shariyaakkaan ningale engane kandupidikkum? Vila chodichittu ethra per pokum?"
 
 **Storefront:** A quick-repair page with your price ranges, today's waiting time and live job status. Staff enter the model, fault and number at the counter and tap when the job is ready.
 
-**Agent loop:**
-- **Monitor:** tracks which quick jobs are asked about, quotes that walked away, and repaired phones not collected.
+**Factory loop:**
+- **Storefront layer:** a quick-repair page with the shop's price ranges, today's waiting time and live job status, where staff enter the model, fault and number and tap when the job is ready.
+- **Monitor & Diagnosis:** tracks which quick jobs are asked about, quotes that walked away, and repaired phones not collected.
 - **Growth & Ads:** suggests what to promote to people near the station, such as quick battery or screen jobs in travel periods, if the shop does them.
-- **Creative & Content:** scripts short videos of a quick repair from start to finish, filmed at the counter.
-- **Conversion & Retention:** answers "ready aayo?", reminds on days 1, 3 and 7 to collect, and follows up a price enquiry once if they agreed.
+- **Creative & Content Loop: Reels:** scripts short videos of a quick repair from start to finish, filmed at the counter.
+- **Creative & Content Loop: retention:** answers "ready aayo?", reminds on days 1, 3 and 7 to collect, and follows up a price enquiry once if they agreed.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -81,7 +89,7 @@ Main costs are likely spare parts, rent and technician pay. Margin probably leak
 - Repaired phones sit uncollected, tying up money.
 
 ## 5. The fix: an autonomous AI system
-**Name: Quick Repair Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Quick Repair Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sees price ranges from the shop's own list. Staff enter the phone model, fault and customer number in under a minute, and the customer gets a job number.
 2. **Status:** when the technician changes the status the page updates, and the assistant answers "ready aayo?" at any hour from the job record.

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Devi%20Scans%20Pvt%20Ltd%20%28Kumarapuram%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.518329,76.92826) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing referred patients back to Devi for the next scan or test they are due, with their consent, and starting with keeping each MRI slot at Kumarapuram used.
+- **Revenue leak:** MRI slots that slip: one patient with a 12 pm slot reports being scanned at 4:45 pm, and another was rescheduled after a machine fault. The machine is a fixed cost, so an empty slot is lost margin; that delays are not passed on to waiting patients is a hypothesis.
 - **Walk-in question:** "When the MRI runs late, who tells the waiting patients, and what happens to a slot that someone gives up?"
   Manglish: "MRI late aayaal kaathirikkunna patients-ine aaraanu ariyikkunnathu? Oraal slot venda ennu paranjaal aa slot-inu enthu pattum?" (say it in your own words)
 - **Storefront:** Devi already has deviscans.com with "Book Now" and a results portal, so do not offer a site. The visible layer here is a live slot board for one MRI machine at Kumarapuram, with a page where a patient sees or changes the time. The MRI desk updates slots, delays and faults.
-- **Agent loop:**
-  - **Monitor:** tracks delays, unused MRI slots, how long complaints stay open, and busy and quiet hours. Counts only, no patient details.
+- **Factory loop:**
+  - **Storefront layer:** a live slot board for one MRI machine at Kumarapuram, with a page where a patient sees or changes the time, beside the existing deviscans.com.
+  - **Monitor & Diagnosis:** tracks delays, unused MRI slots, how long complaints stay open, and busy and quiet hours. Counts only, no patient details.
   - **Growth & Ads:** suggests which quiet slots or services, such as DEXA or home collection, to promote.
-  - **Creative & Content** (Creative Loop upgrade): short videos on how to prepare or how a delay notice works, approved by the centre. No patients shown.
-  - **Conversion & Retention:** delay messages with accept, move or cancel, waiting-list offers, and the same feedback request to every patient.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos on how to prepare or how a delay notice works, approved by the centre. No patients shown.
+  - **Creative & Content Loop: retention:** delay messages with accept, move or cancel, waiting-list offers, and the same feedback request to every patient.
 - **Key risk:** Already has a website (deviscans.com). Pitch the agent loop, not a site. This is the head office of a chain listing about 40 locations, so the Managing Director may have to decide. The first costing assumed 3,000 replies and 4,000 utility messages a month, above this tier's caps. Listed hours conflict; call first about Christmas Day.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month), for one MRI machine at this centre. Why: delay messages and slot refilling need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 5.4 months, or 6 with overage. More branches or a link to their booking software is Scale, by appointment.
 - **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)

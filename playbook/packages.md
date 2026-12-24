@@ -1,15 +1,40 @@
-# Ecosystem packages
+# AI Factory packages
 
-We do not sell a website. We sell a working online channel with agents behind it.
+We do not sell a website. We sell an end-to-end AI Factory for one trade: one system that runs, markets and grows the business.
+It is built around the **universal link**, the one thing that business exists to sell. Each trade's link is in `industries/README.md`.
 All tiers: 12-month term, prepaid, GST invoice, bank transfer to the company account.
+
+## The factory: one layer and three agents
+
+1. **Operations / Storefront Layer.** A live web app or channel tied to their real stock, slots, menu, catalogue or enquiries.
+2. **Monitor & Diagnosis Agent.** Tracks what sells, what stalls, busy and dead hours, and where customers drop off.
+3. **Growth & Ads Agent.** Suggests what to promote, to whom, and when to raise or stop the budget. The owner approves and pays the ad platform directly.
+4. **Creative & Content Loop (Reels + Retention).** Two halves:
+   - **Retention:** WhatsApp follow-up, reminders and repeat customers.
+   - **Reels:** short videos, scripts and a posting calendar.
+
+It is a loop: what customers ask, book and buy goes back to the Monitor, and next week's push starts from that.
+
+### Which parts come with which tier
+
+| Part | Foundation Storefront | Growth Loop | Creative Loop | Scale |
+|---|---|---|---|---|
+| 1. Operations / Storefront Layer | Yes | Yes | Yes | As quoted |
+| 2. Monitor & Diagnosis Agent | Yes | Yes | Yes | As quoted |
+| 3. Growth & Ads Agent | No | Yes | Yes | As quoted |
+| 4a. Retention half | No | Yes | Yes | As quoted |
+| 4b. Reels half | No | No | Yes | As quoted |
+
+The Day-7 Pilot is one working slice of the factory, not a full part.
+Say which parts they get **before** they pay. Only Creative Loop has all four in full.
 
 ## The tiers
 
 | Tier | Price | Includes | Monthly caps |
 |---|---|---|---|
-| **Foundation Storefront** | ₹25,000 | Working storefront or web app tied to live operations, Google Business Profile, enquiry capture, Monitor Agent with a weekly owner report | 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages |
-| **Growth Loop** | ₹45,000 | Foundation + Conversion & Retention Agent (follow-ups, reminders, repeat customers) + Growth & Ads Agent (weekly recommendations and ad setup guidance) | 2,000 AI replies, 500 utility, 300 marketing |
-| **Creative Loop** | ₹75,000 | Growth Loop + Creative & Content Loop: 4 short videos a month, edited from footage the client shoots, with scripts, hooks and a posting calendar | 3,000 AI replies, 800 utility, 500 marketing |
+| **Foundation Storefront** | ₹25,000 | Working storefront or web app tied to live operations, Google Business Profile, enquiry capture, Monitor & Diagnosis Agent with a weekly owner report | 1,000 AI replies, 300 WhatsApp utility messages, 0 paid marketing messages |
+| **Growth Loop** | ₹45,000 | Foundation + Growth & Ads Agent (weekly recommendations and ad setup guidance) + the Retention half of the Creative & Content Loop (follow-ups, reminders, repeat customers) | 2,000 AI replies, 500 utility, 300 marketing |
+| **Creative Loop** | ₹75,000 | Growth Loop + the Reels half of the Creative & Content Loop: 4 short videos a month, edited from footage the client shoots, with scripts, hooks and a posting calendar | 3,000 AI replies, 800 utility, 500 marketing |
 | **Scale** | quoted, from ₹1,20,000 | Multi-branch, chains, custom integrations (billing, POS, PMS), hardware or vision. Usage billed at cost. By appointment, never a walk-in close | agreed in writing |
 | **Day-7 Pilot** | ₹10,000 | One working slice shown in 7 days. Credited in full against any tier if the client continues within 14 days. Non-refundable after delivery | 300 AI replies, no paid messages |
 

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vidhara%20Rooms%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5138549,76.9272235) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Filling every daily and monthly room with patients' families, medical visitors and short-stay workers, booked directly with the guest house.
+- **Revenue leak:** A guest who had booked on an app arrived at night in March 2024 and was told there was no room because no advance had been paid. App nights also carry commission, roughly ₹150 on a ₹1,000 room by industry guides, and no own website was found to take direct bookings.
 - **Walk-in question:** "Last month, how many guests came with an app booking when there was no room, and how many night calls from hospital families were missed?"
   Manglish: "Kazhinja maasam app-il book cheythu vannappol room illaathe poyathu ethra per? Raathri hospital-il ninnu vanna ethra call miss aayi?" (say it in your own words)
 - **Storefront:** A direct booking page with one shared room calendar, exact fares, photos, location and honest parking advice; no own website was found. It covers daily and monthly rooms. The desk marks walk-ins and app bookings on the calendar and updates the tariff.
-- **Agent loop:**
-  - **Monitor:** tracks empty nights, night enquiries, app against direct bookings, and guests turned away after booking.
+- **Factory loop:**
+  - **Storefront layer:** a direct booking page with one shared room calendar, exact fares, photos, location and honest parking advice, for daily and monthly rooms.
+  - **Monitor & Diagnosis:** tracks empty nights, night enquiries, app against direct bookings, and guests turned away after booking.
   - **Growth & Ads:** suggests which empty nights or monthly rooms to promote, and to whom, such as patients' families or short-stay workers.
-  - **Creative & Content** (Creative Loop upgrade): short videos from the guest house's own footage, such as an AC room, a balcony or the way from Kumarapuram Junction.
-  - **Conversion & Retention:** reconfirms app guests before arrival, follows up enquiries, sends the advance link, keeps the monthly-room waiting list and invites past guests who agreed to book direct.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos from the guest house's own footage, such as an AC room, a balcony or the way from Kumarapuram Junction.
+  - **Creative & Content Loop: retention:** reconfirms app guests before arrival, follows up enquiries, sends the advance link, keeps the monthly-room waiting list and invites past guests who agreed to book direct.
 - **Key risk:** Room count is not known, and the payback depends on it. Parking is a weak point, so never oversell it. The calendar works only if staff mark every walk-in. Published ratings vary by date; do not quote one. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: reconfirmation and follow-up need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 7.1 months.
 - **Blueprint:** [Hotels, Stays & Travel](../../playbook/industries/hotels-stays-travel.md)

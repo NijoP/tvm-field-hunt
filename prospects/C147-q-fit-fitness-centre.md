@@ -2,7 +2,8 @@
 
 - **Stop:** C147 (segment C), **left** side of the road
 - **Industry:** Salons, Spas & Fitness ([blueprint](../playbook/industries/salons-spas-fitness.md))
-- **Ecosystem model:** Slot-Fill & Rebooking Loop
+- **Universal link:** Keeping every chair, slot and membership full
+- **AI Factory product:** Full Chair AI Factory ([pitch deck](../decks/salons-spas-fitness/index.html) | [prep mode](../decks/salons-spas-fitness/index.html?prep=1))
 - **Where:** Hussain's Plaza, TC 22/228, Vellayambalam-Sasthamangalam Road
 - **Phone:** +91 90726 99444
 - **Decision-maker:** Likely Owner On-Site

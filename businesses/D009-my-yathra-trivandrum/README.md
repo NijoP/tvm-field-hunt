@@ -7,6 +7,9 @@
 | Stop | D009, unknown side of the road |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Type | Travel agency |
 | Where | 1st Floor, Annas Arcade, near Spencer Junction, MG Road |
 | Phone | +91 95398 89888 |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=My%20Yathra%20%28Trivandrum%29%2C%20Thiruvananthapuram) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Slow reply loses the lead to the next agency; leads lie in personal WhatsApp
 
 **Walk-in question:** Oru maasam ethra room-night booking site vazhi aanu varunnath, ethra direct aayi?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A direct booking page with live room availability and rates; the front desk updates rooms in one tap.
+- **Monitor & Diagnosis:** Tracks enquiries against bookings, empty nights by weekday, and how much comes through booking sites.
 - **Growth & Ads:** Recommends which empty dates to discount for direct bookers and which search terms or audiences to test.
-- **Creative & Content:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
-- **Conversion & Retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
+- **Creative & Content Loop: Reels:** Produces short room and neighbourhood videos scripted around the dates that are not filling.
+- **Creative & Content Loop: retention:** Answers enquiries at any hour, holds a room against payment, confirms, and invites past guests back directly.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

@@ -2,7 +2,8 @@
 
 - **Stop:** D104 (segment D), **left** side of the road
 - **Industry:** Jewellery, Footwear, Opticians & Accessories ([blueprint](../playbook/industries/jewellery-footwear-opticians-accessories.md))
-- **Ecosystem model:** Catalogue-to-Occasion Loop
+- **Universal link:** Matching the right piece to the right occasion before the customer goes elsewhere
+- **AI Factory product:** Occasion AI Factory ([pitch deck](../decks/jewellery-footwear-opticians-accessories/index.html) | [prep mode](../decks/jewellery-footwear-opticians-accessories/index.html?prep=1))
 - **Where:** Opposite SP Grand Days Hotel, Panavila Junction
 - **Phone:** +91 79948 86660
 - **Decision-maker:** Independent

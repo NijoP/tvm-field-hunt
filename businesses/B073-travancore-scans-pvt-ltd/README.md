@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Scans%20Pvt%20Ltd%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519252,76.93149) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing each patient back for the next lab test, scan or health checkup they are due, with their consent, and keeping the MRI and CT slots used.
+- **Revenue leak:** The website fails, so its booking, home-collection and report pages cannot be reached. Reviews also describe waits of over 2 hours, and the dossier names idle scanner slots, no-shows and queues that send patients elsewhere as its margin leaks.
 - **Walk-in question:** "With the website showing an error, how do MRI and health-package bookings reach you now, and how many MRI slots stay empty in a day?"
   Manglish: "Website ippo error aanallo, MRI-yum package-um booking engane varunnu? Oru divasam ethra MRI slot ozhinju kidakkum?" (say it in your own words)
 - **Storefront:** Restore travancorescans.in or replace it with a working booking page for MRI, CT, lab tests, packages and home collection, tied to a slot and token list. Retry the site before you walk in. Reception updates slots, preparation sheets and the "running late" button.
-- **Agent loop:**
-  - **Monitor:** tracks arrival-to-collection time, empty MRI slots, no-shows and which tests are booked. Counts only, no patient details.
+- **Factory loop:**
+  - **Storefront layer:** a working booking page for MRI, CT, lab tests, packages and home collection, tied to a slot and token list.
+  - **Monitor & Diagnosis:** tracks arrival-to-collection time, empty MRI slots, no-shows and which tests are booked. Counts only, no patient details.
   - **Growth & Ads:** suggests which health package or quiet scanner hours to promote, and which employers to approach.
-  - **Creative & Content** (Creative Loop upgrade): short videos on fasting or how to book a late slot, with wording the centre approves. No patients shown.
-  - **Conversion & Retention:** delay alerts, waiting-list offers, corporate enquiry follow-up, and checkup reminders for patients who agreed.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos on fasting or how to book a late slot, with wording the centre approves. No patients shown.
+  - **Creative & Content Loop: retention:** delay alerts, waiting-list offers, corporate enquiry follow-up, and checkup reminders for patients who agreed.
 - **Key risk:** A company with several directors may need board approval. The first costing assumed 4,000 replies and 5,000 utility messages a month, well above this tier's caps, so agree overage or a smaller scope in writing. The website fix needs the hosting login. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: delay alerts and follow-up need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 7.5 months, or 9.5 with overage.
 - **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)

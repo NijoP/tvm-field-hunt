@@ -1,0 +1,189 @@
+{
+  "slug": "jewellery-footwear-opticians-accessories",
+  "label": "Jewellery, Footwear, Opticians & Accessories",
+  "factory_name": "Occasion AI Factory",
+  "tagline": "The right piece, for the right occasion, before they go elsewhere",
+  "universal_link": {
+    "heading": "Show the right piece before the occasion arrives",
+    "reality": [
+      "Families ask for designs on WhatsApp, save photos from Reels, and visit several shops before one wedding.",
+      "Gulf returnees shop in a short holiday; a late reply can miss the whole visit.",
+      "Large chains advertise before every festival, while your best pieces wait quietly inside the display."
+    ],
+    "seasons": [
+      "Wedding season",
+      "Onam",
+      "Vishu and Akshaya Tritiya",
+      "School reopening",
+      "Gulf-returnee holidays"
+    ],
+    "leak": "The customer asked, the occasion passed, and nobody followed up. The matching piece is still in your display."
+  },
+  "why_websites_fail": {
+    "heading": "A catalogue is only photos without follow-up",
+    "points": [
+      "You already send photos on WhatsApp. A page with the same photos changes nothing.",
+      "It does not ask the occasion date, the size needed or the budget.",
+      "It cannot tell you which necklace, sandal or frame people viewed but did not buy."
+    ],
+    "pivot": "A catalogue alone is just photos. This knows what people asked for and which pieces are stuck, suggests what to show before each occasion, and follows up with the person who asked."
+  },
+  "factory": {
+    "inputs": [
+      "Photos of pieces",
+      "Price or \"ask price\"",
+      "Sold and size taps"
+    ],
+    "storefront": "Live catalogue by occasion, with reserve and enquiry buttons; eye-test booking for opticians, bulk form for bag makers.",
+    "monitor": "Shows ten movers, ten stuck pieces and unanswered enquiries weekly, with the likely reason.",
+    "ads": "Matches stock to the occasion calendar: bridal for weddings, school shoes before June.",
+    "creative": "Follows up before the occasion; Creative Loop adds four videos a month of your real pieces.",
+    "outputs": [
+      "Shop visits booked",
+      "Display stock moving",
+      "Customers returning"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: a light necklace set before wedding season",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example shop: a light reception necklace set gets many catalogue views and WhatsApp enquiries, but has not sold in three months."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "Customers asked its weight and got no quick reply. The photo also hides how light it looks when worn."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "With a new photo, the agent suggests a small wedding-season ad nearby. You approve. Budget rises only when enquiries become visits."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Enquirers are asked their occasion date and followed up before it. Creative Loop adds a Reel: three light necklaces for a reception."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How a piece in the display becomes a sale",
+    "steps": [
+      {
+        "label": "Your pieces",
+        "detail": "Photograph the piece, pick category and size, add price or \"ask price\"."
+      },
+      {
+        "label": "Occasion catalogue",
+        "detail": "Customers browse by wedding, birthday, school or office, then reserve or book."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "See movers and stuck pieces; you decide price, display and reorder."
+      },
+      {
+        "label": "Occasion spend",
+        "detail": "Small local ads before the occasion, only when sizes are in stock."
+      },
+      {
+        "label": "Sales and margin",
+        "detail": "Pieces move, and every sale or refusal guides the next collection."
+      }
+    ],
+    "note": "You pay Meta or Google directly from your own ad account. We suggest; you approve every ad and budget."
+  },
+  "funnel": {
+    "heading": "From a saved Reel to the next occasion",
+    "stages": [
+      {
+        "label": "Discovery",
+        "detail": "Reels, Google Maps and local ads show pieces you really have."
+      },
+      {
+        "label": "Design enquiry",
+        "detail": "WhatsApp reply shares matching pieces and asks the occasion date."
+      },
+      {
+        "label": "Visit and purchase",
+        "detail": "Customer visits to try it; your staff close the final price."
+      },
+      {
+        "label": "Next occasion",
+        "detail": "Consenting customers hear about matching pieces, eye tests or ready spectacles."
+      },
+      {
+        "label": "Reason recorded",
+        "detail": "Sold, refused or \"not my size\" shapes the next reorder."
+      }
+    ],
+    "compounding": "Every enquiry can add an occasion, a size or a style, with consent. By month six you order for customers you know, not only from the supplier's album."
+  },
+  "before_after": {
+    "before": [
+      "Design photos sent, then nobody follows up",
+      "Pieces sit in the display for months",
+      "Old customers hear nothing before a wedding",
+      "Spectacles ready, but customer not informed"
+    ],
+    "after": [
+      "Follow-up after two days and before the occasion",
+      "Weekly list of ten stuck pieces with reasons",
+      "Consenting customers with a matching occasion hear from you",
+      "Uncollected spectacles get a reminder"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Asking the occasion date and following up before it starts at this tier. Small footwear or fancy shops can begin with Foundation.",
+    "cap_rule": "Daily gold-rate or festival blasts break the cap. Put those on Status or a free WhatsApp Channel; paid messages go only to matching customers."
+  },
+  "payback": {
+    "heading": "A few extra bills a month cover the fee",
+    "assumptions": [
+      {
+        "label": "Spectacles",
+        "value": "₹1,800 at 50% margin = ₹900"
+      },
+      {
+        "label": "Jewellery",
+        "value": "₹40,000 at 10% margin = ₹4,000"
+      },
+      {
+        "label": "Footwear or accessories",
+        "value": "₹900 at 35% margin = ₹315"
+      },
+      {
+        "label": "Fee spread over",
+        "value": "12 months"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "3 spectacles, or 1 jewellery bill, or 7 footwear bills extra monthly"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "5 spectacles, or 1 jewellery bill, or 12 footwear bills extra monthly"
+      },
+      {
+        "tier": "Creative Loop",
+        "fee": "₹75,000",
+        "covers": "7 spectacles, or 2 jewellery bills, or 20 footwear bills extra monthly"
+      }
+    ],
+    "note": "This is an estimate. Pick the line for your trade and put in your own bill and margin."
+  },
+  "day7": {
+    "deliverable": "A live catalogue of 30 real pieces with an enquiry button and counter QR code. Staff can add a piece and mark it sold.",
+    "needs": [
+      "30 pieces to photograph, with price or \"ask price\"",
+      "WhatsApp number and Google profile access",
+      "One staff member for an hour"
+    ],
+    "day30": "Enquiry follow-ups, occasion and eye-test reminders, and the first report on movers and stuck pieces.",
+    "next_step": "Start Growth Loop at ₹45,000, or a Day-7 Pilot at ₹10,000, credited if you continue within 14 days.",
+    "manglish": "Display-il irikkunna piece sheriyaaya customer-inte phone-il, sheriyaaya samayathu ethikkaam."
+  }
+}

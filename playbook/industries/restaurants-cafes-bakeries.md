@@ -1,4 +1,8 @@
 # Restaurants, Cafes & Bakeries: Menu-to-Table Loop
+**Universal link:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours  
+**AI Factory product:** Table & Kitchen AI Factory  
+**Pitch deck:** [open](../../decks/restaurants-cafes-bakeries/index.html) ([prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1))
+
 **In the dataset:** 155 listings: about 79 restaurants, 32 tea, juice, tiffin and small eateries, 21 bakeries, 20 cafes, 3 others. **Skip:** the 15 flagged as chain or franchise, the bar, and tea or juice counters with tiny bills unless they take bulk orders.
 
 ## 1. Walk-in opening and discovery questions
@@ -16,7 +20,9 @@
 - **Staff update:** one phone screen with an on/off switch per item. No typing. Price changes go through the owner.
 - **If nobody updates it:** the page falls back to the standard menu marked "confirm availability", and the owner gets one nudge.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor (all tiers)**
 - Reads item switches, orders, enquiries by hour, and a 30-second closing note on leftovers.
 - Flags slow items, dead hours and enquiries that did not become orders.

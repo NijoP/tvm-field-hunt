@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Power%20Gym%2C%20Thiruvananthapuram) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Keeping every batch, trial slot and membership full, which here means more trials joining and more paid members renewing.
+- **Revenue leak:** The listed website does not respond in the last week before New Year joining season, so people looking for the gym online find a dead page. Hypothesis: renewals are followed up by hand or not at all, and each lost renewal falls almost fully on profit.
 - **Walk-in question:** "Of the members whose fee ended last month, how many renewed, and how many just stopped coming?"
   Manglish: "Kazhinja maasam fee theernna members-il ethra per renew cheythu, ethra per varavu nirthi?" (say it in your own words)
 - **Storefront:** A working gym page replaces the listed website that did not respond on 24 Dec 2026. It shows batches, the fee chart and open trial slots, and takes trial bookings. Staff update batch timings, fees, trial slots and the member expiry sheet.
-- **Agent loop:**
-  - **Monitor:** tracks trials booked against trials joined, renewals due against paid, and which hours between opening and closing are quiet.
+- **Factory loop:**
+  - **Storefront layer:** a working gym page showing batches, the fee chart and open trial slots, which also takes trial bookings.
+  - **Monitor & Diagnosis:** tracks trials booked against trials joined, renewals due against paid, and which hours between opening and closing are quiet.
   - **Growth & Ads** (from Growth Loop): suggests what to push each week, such as a January joining offer or personal training, and to whom.
-  - **Creative & Content** (from Creative Loop): scripts and edits short videos from footage the gym shoots, such as a trainer showing one exercise or a walk through a quiet batch.
-  - **Conversion & Retention** (from Growth Loop): follows up trials, messages members before and after the renewal date, and checks in on absentees.
+  - **Creative & Content Loop: Reels** (from Creative Loop): scripts and edits short videos from footage the gym shoots, such as a trainer showing one exercise or a walk through a quiet batch.
+  - **Creative & Content Loop: retention** (from Growth Loop): follows up trials, messages members before and after the renewal date, and checks in on absentees.
 - **Key risk:** Another gym, Zero Fitness, is listed in the same building. Confirm which one trades here; phone first. Opening on Friday 25 December is not confirmed. Rivals nearby show higher directory scores.
 - **Starting offer:** Foundation Storefront, ₹25,000 for 12 months (1,000 AI replies, 300 utility messages, 0 paid marketing messages a month). Why: the site is down just before joining season, and on the dossier's estimate this tier pays back in about 4 months.
 - **Blueprint:** [Salons, Spas & Fitness](../../playbook/industries/salons-spas-fitness.md)
@@ -76,7 +82,7 @@ One question that replaces the estimate: "How many paid members are active this 
 - Trial enquiries by phone are not logged.
 
 ## 5. The fix: an autonomous AI system
-**Gym storefront plus the four-agent loop.** Foundation covers the storefront and the Monitor Agent. The other three agents are upgrades, not part of the ₹25,000.
+**Gym storefront plus the AI Factory loop.** Foundation covers the storefront and the Monitor Agent. The other three agents are upgrades, not part of the ₹25,000.
 
 1. **Storefront (Foundation):** an enquirer sees fees and timings, asks a question on WhatsApp and books a trial slot.
 2. **Monitor (Foundation):** the owner gets a weekly report: trials booked and joined, renewals due, paid and lapsed, and quiet hours. Staff call the names on the list.

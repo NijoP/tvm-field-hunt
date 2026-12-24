@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sri%20Ananthapuri%20Vegetarian%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5294286,76.9387317) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning the breakfast dosa customer into a regular who also orders parcels, family meals and party food, and filling the hours after the morning peak.
+- **Revenue leak:** Reviews report slow service on early-morning visits. Hypothesis: party and office orders phoned in during the rush are lost or written down wrongly.
 - **Walk-in question:** "After the morning dosa rush, what is usually left over, and how many party or office orders could nobody write down during that rush?"
   - Manglish (say it in your own words): "Raavilathe dosa thirakku kazhinjaal enthaanu baakki varunnath? Aa thirakkil ethra party, office order ezhuthi edukkaan pattaathe pokunnund?"
 - **Storefront:** A menu page and WhatsApp ordering for dosas, parcels and party orders on one number. Staff update what is available, prices and the party notice period. Every order asks "Vada veno?" and repeats the total, so nothing unwanted is billed.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): counts orders by item and hour, such as mushroom masala dosa and vada, and shows what slows after the breakfast peak and which party enquiries went quiet.
+- **Factory loop:**
+  - **Storefront layer:** a menu page and WhatsApp ordering for dosas, parcels and party orders on one number, with the total repeated before the order is confirmed.
+  - **Monitor & Diagnosis** (included in Foundation): counts orders by item and hour, such as mushroom masala dosa and vada, and shows what slows after the breakfast peak and which party enquiries went quiet.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests what to promote after the breakfast peak, or whether to test a small ad for family dinners. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, for example a mushroom masala dosa being made, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages regulars who agreed to offers, then reports who ordered.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video, for example a mushroom masala dosa being made, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up party quotes that got no answer and messages regulars who agreed to offers, then reports who ordered.
 - **Key risk:**
   - No Swiggy or Zomato page turned up in search, but that is not proof. Check the apps before saying so to the owner.
   - "New Ananthapuri" in Jawahar Nagar is a separate listing with no established link. Do not mix them up.
@@ -78,7 +84,7 @@ No public figures found. Public filings: not found. No registered company name c
 - There is no list of regular customers to message on a slow day.
 
 ## 5. The fix: an autonomous AI system
-**Ananthapuri Order Desk**: a working storefront with a four-agent loop behind it.**
+**Ananthapuri Order Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer scans a QR code or messages on WhatsApp.

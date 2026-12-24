@@ -2,7 +2,8 @@
 
 - **Stop:** C004 (segment C), **right** side of the road
 - **Industry:** Restaurants, Cafes & Bakeries ([blueprint](../playbook/industries/restaurants-cafes-bakeries.md))
-- **Ecosystem model:** Menu-to-Table Loop
+- **Universal link:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours
+- **AI Factory product:** Table & Kitchen AI Factory ([pitch deck](../decks/restaurants-cafes-bakeries/index.html) | [prep mode](../decks/restaurants-cafes-bakeries/index.html?prep=1))
 - **Where:** Ground Floor, Koluthara Towers, Marappalam Rd, Pattom
 - **Phone:** +91 93870 87066
 - **Decision-maker:** Independent

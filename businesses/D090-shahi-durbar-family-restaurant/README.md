@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Shahi%20Durbar%20Family%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4891389,76.9540757) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Shahi Durbar this means bringing family diners and party customers back, and filling the quiet hours of a day that runs from 8 am to midnight.
+
+**Revenue leak:** Orders with nowhere to land: the listed website and the Swiggy page found are both dead, so a customer who tries either cannot order or enquire there. Hypothesis: party-order calls are also missed at peak time.
+
 **Walk-in question:** How many party or bulk orders come in a month, who takes those calls at peak time, and which hours of your long day are quietest?
 
 *Manglish (say it in your own words):* "Oru maasam ethra party allenkil bulk order varum? Thirakkulla samayathu aa call aaraanu edukkunnathu, ettavum thirakku kuranja samayam ethaanu?"
 
 **Storefront:** A one-page menu and party-order site to replace the listed address that does not open. A guest sees the al faham, biryani and other dishes, or sends date, headcount, menu and budget for a party. Staff update prices, the party menu and finished items; the manager approves every quote.
 
-**Agent loop:**
-- **Monitor:** tracks party enquiries against confirmed orders, complaints by dish, and quiet hours between 8 am and midnight.
+**Factory loop:**
+- **Storefront layer:** a one-page menu and party-order site to replace the listed address that does not open.
+- **Monitor & Diagnosis:** tracks party enquiries against confirmed orders, complaints by dish, and quiet hours between 8 am and midnight.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example a family al faham offer for a quiet weekday or party menus before a holiday, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as al faham with porotta coming off the grill, filmed by the kitchen.
-- **Conversion & Retention (Growth Loop and above):** follows up party quotes that went quiet and, with consent, contacts past party customers before the next occasion.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as al faham with porotta coming off the grill, filmed by the kitchen.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up party quotes that went quiet and, with consent, contacts past party customers before the next occasion.
 
 **Key risk:** Compliance: never ask only happy customers for reviews; it breaks Google policy. Every guest gets the same link. The listed website is dead, so do not send anyone to it. 25 December is a Friday, and listings show a break from 12:30 to 1:30 pm. Margin is thin, so hold the caps.
 
@@ -79,7 +87,7 @@ One question that replaces the estimate: "How many bills on a normal weekday, an
 - Management hears about bad meals from Google, not from the table.
 
 ## 5. The fix: an autonomous AI system
-**Table and Party Agent: a storefront with the four-agent loop behind it**
+**Table and Party Agent: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a one-page menu site and WhatsApp desk. Someone asking for a party or bulk order gives date, headcount, menu and budget; the agent sends the set menu and a draft quote.
 2. The manager approves the price; the agent collects the confirmation.

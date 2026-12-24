@@ -2,7 +2,8 @@
 
 - **Stop:** D100 (segment D), **right** side of the road
 - **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
-- **Ecosystem model:** Direct Booking Loop
+- **Universal link:** Filling every room-night, booked direct
+- **AI Factory product:** Direct Booking AI Factory ([pitch deck](../decks/hotels-stays-travel/index.html) | [prep mode](../decks/hotels-stays-travel/index.html?prep=1))
 - **Where:** Opposite Deshabhimani, Manorama Road, Aristo Junction
 - **Phone:** +91 81378 37801 / +91 471 2330005
 - **Decision-maker:** Independent

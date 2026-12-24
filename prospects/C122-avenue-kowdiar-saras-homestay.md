@@ -2,7 +2,8 @@
 
 - **Stop:** C122 (segment C), **right** side of the road
 - **Industry:** Hotels, Stays & Travel ([blueprint](../playbook/industries/hotels-stays-travel.md))
-- **Ecosystem model:** Direct Booking Loop
+- **Universal link:** Filling every room-night, booked direct
+- **AI Factory product:** Direct Booking AI Factory ([pitch deck](../decks/hotels-stays-travel/index.html) | [prep mode](../decks/hotels-stays-travel/index.html?prep=1))
 - **Where:** Saras, Kowdiar Avenue, opposite Raj Bhavan
 - **Phone:** +91 471 2310030 / +91 94974 03000
 - **Decision-maker:** Independent

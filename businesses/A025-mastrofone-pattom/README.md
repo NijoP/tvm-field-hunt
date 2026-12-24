@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MASTROFONE%20PATTOM%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5181367,76.9425854) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Selling phones, tablets and accessories before newer models replace them, and turning each price, exchange or repair question at the Pattom counter into a sale or a service job.
+- **Revenue leak:** The shop's website does not open, and the shop and service centre have different addresses and numbers, so callers can reach the wrong counter. Hypothesis: price and exchange enquiries that do not buy the same day are not followed up.
 - **Walk-in question:** "How many people a day ask a phone's price or exchange value, say they will think about it, and leave without you having their number?"
   - Manglish (say it in your own words): "Oru divasam ethra per phone-inte vila-yo exchange-o chodichittu 'aalochikkam' ennu paranju pokunnund? Avarude number edukkaarundo?"
 - **Storefront:** A working one-page site and WhatsApp desk for the Pattom counter: price and exchange enquiries, and repair job status. It fills the gap left by mastrofone.in, which did not open when checked. Staff update the price list and each job's status from a phone form.
-- **Agent loop:**
-  - **Monitor** (included in Growth Loop): counts which models and accessories are asked about but not bought, status questions per day, and phones ready but not collected.
+- **Factory loop:**
+  - **Storefront layer:** a one-page site and WhatsApp desk for the Pattom counter, handling price and exchange enquiries and repair job status.
+  - **Monitor & Diagnosis** (included in Growth Loop): counts which models and accessories are asked about but not bought, status questions per day, and phones ready but not collected.
   - **Growth & Ads** (included in Growth Loop): suggests which phone, accessory or exchange offer to promote, for example around Onam or a new launch, with budget rules. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as an exchange offer explained at the counter, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
-  - **Conversion & Retention** (included in Growth Loop): follows up a price or exchange enquiry once after two days, and sends one upgrade offer about eleven months after purchase to customers who agreed.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video, such as an exchange offer explained at the counter, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Creative & Content Loop: retention** (included in Growth Loop): follows up a price or exchange enquiry once after two days, and sends one upgrade offer about eleven months after purchase to customers who agreed.
 - **Key risk:**
   - The ₹45,000 Growth Loop takes about 14.1 months to pay back on the dossier's assumptions.
   - It has a website address, mastrofone.in, but it failed when checked on 24 Dec 2026. Say it does not open, not that there is none, and recheck first.
@@ -70,7 +76,7 @@ Main costs: stock, salaries, rent, card/EMI charges. Margin leaks through online
 - Price and exchange enquiries that do not buy the same day are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Mastrofone Repair and Upgrade Desk**: a working storefront with a four-agent loop behind it.**
+**Mastrofone Repair and Upgrade Desk**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A job is entered on a phone form and gets a job number.

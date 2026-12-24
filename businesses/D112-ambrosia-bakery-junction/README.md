@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ambrosia%20%28Bakery%20Junction%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.500032,76.9538199) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Ambrosia at Bakery Junction this means turning one birthday or Christmas cake order into next year's order, and selling slow flavours midweek.
+
+**Revenue leak:** Hypothesis: cake orders from phone, counter, website and app are copied by hand to the central kitchen, so money goes on remakes and unsold cakes, and last year's birthday customers are not contacted. What was observed is complaints about food quality and delivery timing.
+
 **Walk-in question:** How does a cake order taken by phone reach the central kitchen, how many come in a day across the outlets, and which cakes are left unsold?
 
 *Manglish (say it in your own words):* "Phone-il edukkunna cake order kitchen-il engane aanu ethunnathu? Ella outlet-um cherthu oru divasam ethra cake order, ethu cake aanu baakki varunnathu?"
 
 **Storefront:** Keep the web shop and add a cake-order desk for Bakery Junction: date, weight, flavour, message on the cake, photo and pickup. It makes one ticket for the kitchen and the outlet. Staff update the price list, daily limit, cut-off time and finished cakes.
 
-**Agent loop:**
-- **Monitor:** tracks cakes by flavour and day, orders that were started but not paid, mistakes per 100 orders, and complaints.
+**Factory loop:**
+- **Storefront layer:** the web shop stays, with a cake-order desk added for Bakery Junction that takes date, weight, flavour, message, photo and pickup.
+- **Monitor & Diagnosis:** tracks cakes by flavour and day, orders that were started but not paid, mistakes per 100 orders, and complaints.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote, for example plum and rum-and-raisin cake before Christmas or a slow flavour midweek, with a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a Chocolate Truffle cake being finished, filmed in the kitchen.
-- **Conversion & Retention (Growth Loop and above):** follows up unfinished cake orders and, with consent, messages three weeks before the same birthday next year.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a Chocolate Truffle cake being finished, filmed in the kitchen.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up unfinished cake orders and, with consent, messages three weeks before the same birthday next year.
 
 **Key risk:** This is a peak week: ask only for a short January appointment and leave. The website already sells online. It has several outlets and a central kitchen, so Foundation covers Bakery Junction only; all outlets together is a Scale quote. The owners' names come from a search extract, so confirm them.
 
@@ -82,7 +90,7 @@ A partnership's accounts are not normally published; no public figures found.
 - Owners learn of a bad cake from a public review.
 
 ## 5. The fix: an autonomous AI system
-**Cake Desk: the web shop as storefront, with the four-agent loop behind it**
+**Cake Desk: the web shop as storefront, with the AI Factory loop behind it**
 
 1. **Storefront:** the web shop stays. A customer messages the Bakery Junction cake desk, which asks for date, weight, flavour, message on the cake, photo and pickup time.
 2. It checks the kitchen's cut-off and daily limit, gives the price and reads the order back. It sends a payment link for the advance and creates one ticket for kitchen and outlet.

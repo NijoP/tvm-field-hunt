@@ -2,7 +2,8 @@
 
 - **Stop:** C024 (segment C), **left** side of the road
 - **Industry:** Pet, Kids & Specialty Retail ([blueprint](../playbook/industries/general-specialty-retail.md))
-- **Ecosystem model:** Shelf-to-Screen Loop
+- **Universal link:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time
+- **AI Factory product:** Smart Shelf AI Factory ([pitch deck](../decks/general-specialty-retail/index.html) | [prep mode](../decks/general-specialty-retail/index.html?prep=1))
 - **Where:** Pattom-Kowdiar Rd, Kalpaka Nagar, near Marappalam Junction
 - **Phone:** 0471 401 0200
 - **Decision-maker:** Chain or Corporate Blocker

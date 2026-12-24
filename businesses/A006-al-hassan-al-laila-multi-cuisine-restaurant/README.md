@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Al%20Hassan%20/%20Al%20Laila%20Multi%20Cuisine%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5142401,76.9456658) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning people who come once for the chicken biriyani or Afghani tandoor chicken, at the counter or through Zomato, into repeat diners and party-order customers, and filling the quieter hours between noon and midnight.
+- **Revenue leak:** Wrong orders: a Zomato customer reported receiving uncooked chicken instead of chilli beef, and the dossier lists refunds on wrong orders as a probable leak. Hypothesis: party and bulk enquiries are also lost at rush hour.
 - **Walk-in question:** "On a busy evening, which goes first, the chicken biriyani or the Afghani tandoor chicken, and how many parcel or party orders can nobody take down during the rush?"
   - Manglish (say it in your own words): "Thirakkulla vaikunneram aadyam theerunnath chicken biriyani aano Afghani tandoor aano? Aa samayam ethra parcel, party order edukkaan pattaathe pokunnund?"
 - **Storefront:** A menu page and WhatsApp ordering on one number, covering biriyani, tandoor, porotta and party orders, with pickup time and a read-back before the kitchen starts. Staff mark sold-out items and update prices from the counter phone. The Google profile carries the same name and number as the signboard.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): counts orders by dish and hour, such as chicken biriyani against chicken stew and oratti, and lists party enquiries that stopped after the quote.
+- **Factory loop:**
+  - **Storefront layer:** a menu page and WhatsApp ordering on one number for biriyani, tandoor, porotta and party orders, with a read-back before the kitchen starts.
+  - **Monitor & Diagnosis** (included in Foundation): counts orders by dish and hour, such as chicken biriyani against chicken stew and oratti, and lists party enquiries that stopped after the quote.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which dish or party pack to promote on which evening, and whether a small ad to people nearby is worth testing. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): turns that into a short video plan, for example the Afghani tandoor chicken coming out, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): follows up a party quote that got no answer and messages past party customers who agreed to offers, then reports which ones ordered.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): turns that into a short video plan, for example the Afghani tandoor chicken coming out, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): follows up a party quote that got no answer and messages past party customers who agreed to offers, then reports which ones ordered.
 - **Key risk:**
   - Renamed: now listed as Al Laila. Read the signboard before using a name.
   - A change of ownership is likely but not confirmed, so ask who decides today.
@@ -73,7 +79,7 @@ Main costs: meat and rice, kitchen wages, rent, gas and app commission. Margin p
 - No list of regular customers exists.
 
 ## 5. The fix: an autonomous AI system
-**Al Laila Order Desk** (use the name on the signboard): a working storefront with a four-agent loop behind it.**
+**Al Laila Order Desk** (use the name on the signboard): a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer scans the QR or messages the restaurant's WhatsApp number.

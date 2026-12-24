@@ -1,4 +1,8 @@
 # Coaching, Education & Books: Admission Funnel Loop
+**Universal link:** Turning enquiries into admissions and filling every batch  
+**AI Factory product:** Admissions AI Factory  
+**Pitch deck:** [open](../../decks/coaching-education-books/index.html) ([prep mode](../../decks/coaching-education-books/index.html?prep=1))
+
 33 in the dataset: coaching, skills and study-abroad centres (12), bookshops (8), stationery, sports and office supplies (5), music, dance and arts (4), preschools and children's classes (3), lending library (1). **Skip on the walk:** national chains, franchise branches and bookshop chains.
 
 ## 1. Walk-in opening and discovery questions
@@ -20,7 +24,9 @@ Bookshop version of question 2: *"Chodicha book illaathe ethra per madangi pokun
 - **Updating:** the counsellor taps "joined" and seats reduce by one. New batch: send a voice note, approve the draft.
 - **If nobody updates:** after 7 days "seats left" is hidden and replaced by "ask for seats".
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads enquiries by course, demo attendance, seats left and joining dates.
 - Finds the leak: no reply, demo missed, fee, or timing.

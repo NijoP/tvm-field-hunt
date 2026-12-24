@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aashirwaad%20Dental%20Center%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520904,76.9417717) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | High: one listing marks Fridays closed, and 25 Dec 2026 is a Friday |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing each dental patient back for the six-month check-up, the next orthodontic visit or the root canal they were advised, with reminders only where the patient agreed.
+- **Revenue leak:** The listed website does not open and opening hours differ across three listings, so a patient can arrive to a closed door. Hypothesis: quoted treatments such as root canals and braces are not followed up, and six-month recalls are not chased.
 - **Walk-in question:** "Of the patients you advised a root canal or braces last month, how many have not started yet?"
   - Manglish (say it in your own words): "Doctor, kazhinja maasam root canal-o braces-o venamennu paranja patients-il ethra per ithuvare thudangiyittilla?"
 - **Storefront:** A one-page site with the correct hours, and WhatsApp appointment booking against the clinic's real calendar. Staff update free slots, leave days and holiday closures. It replaces the listed website, which does not open.
-- **Agent loop:**
-  - **Monitor** (included in Growth Loop): tracks requested and free slots, no-shows, and how many advised treatments were not started. The clinic sees counts, not patient details in reports.
+- **Factory loop:**
+  - **Storefront layer:** a one-page site with the correct hours, and WhatsApp appointment booking against the clinic's real calendar.
+  - **Monitor & Diagnosis** (included in Growth Loop): tracks requested and free slots, no-shows, and how many advised treatments were not started. The clinic sees counts, not patient details in reports.
   - **Growth & Ads** (included in Growth Loop): suggests which general service to promote, such as check-ups in school holidays, with budget rules. No patient data in ads and no medical claims. The clinic approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as a dentist showing the clinic or how to book, with a script and posting day. No patient stories. The four edited videos a month come only with the Creative Loop, ₹75,000.
-  - **Conversion & Retention** (included in Growth Loop): only with patient consent, reminds about appointments and six-month check-ups, and sends one polite follow-up on an unstarted plan, then stops.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video, such as a dentist showing the clinic or how to book, with a script and posting day. No patient stories. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Creative & Content Loop: retention** (included in Growth Loop): only with patient consent, reminds about appointments and six-month check-ups, and sends one polite follow-up on an unstarted plan, then stops.
 - **Key risk:**
   - The listed website is dead. Phone first.
   - One listing marks Fridays closed, and 25 Dec 2026 is a Friday. Do not ride there without a call.
@@ -78,7 +84,7 @@ One question that replaces the estimate: "How many patients do you see on a norm
 - Quoted treatments (root canal, braces) are not followed up.
 
 ## 5. The fix: an autonomous AI system
-**Clinic Recall Agent**, on WhatsApp in Malayalam and English: a working storefront with a four-agent loop behind it.**
+**Clinic Recall Agent**, on WhatsApp in Malayalam and English: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A patient messages or scans a QR code. The storefront offers free slots and books one.

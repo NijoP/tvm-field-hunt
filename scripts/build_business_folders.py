@@ -61,6 +61,9 @@ for r in rows:
 | Stop | {r['stop_id']}, {r['side']} side of the road |
 | Industry | {r['industry_category']} |
 | Ecosystem model | {r['ecosystem_model']} |
+| Universal link | {r['universal_link']} |
+| AI Factory product | {r['ai_factory_product']} |
+| Pitch deck | [open deck](../../{r['deck_path']}) / [prep mode](../../{r['deck_path']}?prep=1) |
 | Type | {r['category']} |
 | Where | {r['landmark_or_address'] or 'see map pin'} |
 | Phone | {r['phone'] or 'not found'} |
@@ -71,7 +74,11 @@ for r in rows:
 | Confidence | {r['confidence']} |
 | Map | [Google Maps]({r['google_maps']}){' / [pin](' + r['pin'] + ')' if r['pin'] else ''} |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** {r['universal_link']}. That is what the {r['ai_factory_product']} is built to do for this business.
+
+**Revenue leak (hypothesis):** {r['likely_blockers']}
 
 **Walk-in question:** {r['entry_question']}
 
@@ -79,11 +86,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** {store}
 
-**Agent loop (example for this type of business):**
-- **Monitor:** {mon}
+**Factory loop (example for this type of business):**
+- **Storefront layer:** {store}
+- **Monitor & Diagnosis:** {mon}
 - **Growth & Ads:** {ads}
-- **Creative & Content:** {creative}
-- **Conversion & Retention:** {conv}
+- **Creative & Content Loop: Reels:** {creative}
+- **Creative & Content Loop: retention:** {conv}
 
 **Key risk:**
 {chr(10).join('- ' + x for x in risks)}

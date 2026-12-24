@@ -1,0 +1,185 @@
+{
+  "slug": "auto-two-wheeler",
+  "label": "Auto & Two-Wheeler",
+  "factory_name": "Service Bay AI Factory",
+  "tagline": "Every vehicle back for service, every enquiry to a test ride",
+  "universal_link": {
+    "heading": "Every vehicle I service should come back here",
+    "reality": [
+      "Owners often remember service only when the bike makes a noise, then go to whichever workshop is nearest.",
+      "Customers ask tyre, battery and service rates on WhatsApp before deciding where to take the vehicle.",
+      "Buyers watch bike Reels, take a test ride, say \"vilikkaam\", and then go quiet."
+    ],
+    "seasons": [
+      "Before monsoon",
+      "Onam",
+      "School and college reopening",
+      "Long weekends",
+      "Gulf-returnee holidays"
+    ],
+    "leak": "Old job cards hold the next due dates, but nobody has time to call. Bays stay empty on quiet days."
+  },
+  "why_websites_fail": {
+    "heading": "A website will not call an overdue vehicle",
+    "points": [
+      "It shows your services, but does not know which scooter is two months late.",
+      "It cannot tell a customer whether the vehicle is ready, so the phone keeps ringing.",
+      "It does not notice that a test-ride customer never heard from your salesperson again."
+    ],
+    "pivot": "A website will not call someone whose service is two months late. This knows the last job and next due date, reminds the owner, and offers your quiet days first."
+  },
+  "factory": {
+    "inputs": [
+      "Service price list",
+      "Bays and hours",
+      "Job card taps"
+    ],
+    "storefront": "Service booking with \"from\" prices and open slots, tyre and battery sizes, test-ride form, and job-status link.",
+    "monitor": "Lists overdue vehicles, lost enquiries, quiet days, and tyre or battery sizes people asked for.",
+    "ads": "Matches quiet days to the season, such as pre-monsoon brakes; stops when bays are full.",
+    "creative": "Sends consented due reminders and test-ride follow-ups; Creative Loop adds four mechanic videos a month.",
+    "outputs": [
+      "Returning vehicles",
+      "Fuller bays",
+      "Test rides booked"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: brake service for scooters before the monsoon",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example workshop: Wednesdays have open bays in May, and several scooters are past their service due date."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "Owners were never told the due date. Those asking brake pad rates on WhatsApp got a price, but no booking slot."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "The agent suggests a pre-monsoon brake check ad near the workshop. You approve. It stops when the bays are full."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Consenting owners get one due reminder offering Wednesday, and one follow-up. Creative Loop adds a Reel: three signs of finished brake pads."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How a job card becomes the next service",
+    "steps": [
+      {
+        "label": "Workshop details",
+        "detail": "Services, \"from\" prices, bays, hours, and a due date tapped at delivery."
+      },
+      {
+        "label": "Booking and job board",
+        "detail": "Customers book a slot and check status; staff tap each stage."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "See overdue vehicles and quiet days; you set capacity and stock."
+      },
+      {
+        "label": "Small local spend",
+        "detail": "One offer a week around the workshop, only when bays are open."
+      },
+      {
+        "label": "Jobs and margin",
+        "detail": "Returning vehicles fill quiet days; every visit sets the next due date."
+      }
+    ],
+    "note": "You pay Meta or Google directly from your own ad account. Dealers check the brand's rules before any offer."
+  },
+  "funnel": {
+    "heading": "From rate enquiry to the next due date",
+    "stages": [
+      {
+        "label": "Discovery",
+        "detail": "Google Maps, a mechanic's Reel or a local ad near the workshop."
+      },
+      {
+        "label": "Enquiry",
+        "detail": "WhatsApp reply gives your \"from\" price and offers a slot or test ride."
+      },
+      {
+        "label": "Job card",
+        "detail": "Vehicle comes in; the owner follows progress on a status link."
+      },
+      {
+        "label": "Next service",
+        "detail": "Consenting owners get one reminder and one follow-up when due."
+      },
+      {
+        "label": "Dates corrected",
+        "detail": "Returned, postponed or lost: each vehicle updates the list."
+      }
+    ],
+    "compounding": "Every delivered vehicle can add a due date and a consent. By month six, more of your quiet days can be planned from your own job cards."
+  },
+  "before_after": {
+    "before": [
+      "Due dates stay inside old job cards",
+      "\"Vandi ready aayo?\" calls interrupt the mechanic",
+      "Test-ride customers go quiet",
+      "Quiet days are accepted as normal"
+    ],
+    "after": [
+      "Consenting owners reminded, nearest due date first",
+      "Status link, plus one message when ready",
+      "Follow-up on day 1 and day 5",
+      "Quiet-day report, and those slots offered first"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Automatic due reminders and test-ride follow-up start at this tier. A one- or two-bay workshop can begin with Foundation.",
+    "cap_rule": "Reminding years of old job cards at once breaks the cap. Remind 150 consenting owners a month, two messages each, nearest due first."
+  },
+  "payback": {
+    "heading": "Count the extra services, not the bike sales",
+    "assumptions": [
+      {
+        "label": "Two-wheeler service",
+        "value": "₹800 at 40% margin = ₹320"
+      },
+      {
+        "label": "Tyre or battery sale",
+        "value": "₹4,500 at 12% margin = ₹540"
+      },
+      {
+        "label": "Fee spread over",
+        "value": "12 months"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "7 extra services, or 4 tyre or battery sales, a month"
+      },
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "12 extra services, or 7 tyre or battery sales, a month"
+      },
+      {
+        "tier": "Creative Loop",
+        "fee": "₹75,000",
+        "covers": "20 extra services, or 12 tyre or battery sales, a month"
+      }
+    ],
+    "note": "This is an estimate. Replace our bill and margin with your own numbers before you decide."
+  },
+  "day7": {
+    "deliverable": "A live booking page and job board used on real vehicles, with a customer status link. Dealers get a test-ride form and lead list instead.",
+    "needs": [
+      "Service list with \"from\" prices, bays and hours",
+      "WhatsApp number and one counter phone",
+      "Your job card writer for 30 minutes"
+    ],
+    "day30": "First due reminders to consenting owners (up to 150), test-ride follow-up and the quiet-day report.",
+    "next_step": "Start Growth Loop at ₹45,000, or a Day-7 Pilot at ₹10,000, credited if you continue within 14 days.",
+    "manglish": "Vandi service due aayaal customer marannaalum system marakkilla."
+  }
+}

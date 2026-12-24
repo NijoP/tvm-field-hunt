@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a2022" media="(prefers-color-scheme: dark)">
+<title>Service Bay AI Factory | Tusk Innovation Global</title>
+<link rel="icon" href="data:,">
+<style>
+/* Tusk deck engine. Inlined into every deck by scripts/build_decks.py. No external assets. */
+:root{
+  color-scheme:light;
+  --bg:#fafbfa;--surface:#ffffff;--tint:#e2efec;--fg:#14191a;--muted:#4b5557;--line:#cbd3d1;--edge:#77827f;
+  --accent:#0a5f55;--on-accent:#ffffff;
+  --body:clamp(1.0625rem,.95rem + min(.55vw,1vh),1.625rem);
+  --small:clamp(.9375rem,.87rem + min(.32vw,.6vh),1.25rem);
+  --tiny:clamp(.8125rem,.78rem + .15vw,1rem);
+  --lead:clamp(1.25rem,1rem + min(1.1vw,2vh),2.25rem);
+  --h:clamp(1.75rem,1.2rem + min(2.6vw,4.6vh),4rem);
+  --mega:clamp(2.5rem,1.6rem + min(4.6vw,8vh),6.5rem);
+  --gap:clamp(1rem,.7rem + 1.2vw,2.25rem);
+  --pad:clamp(.75rem,.6rem + .5vw,1.35rem);
+  --side:clamp(1.25rem,5vw,6rem);
+  --rail:1.75rem;
+  --r:.375rem;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#101415;--surface:#1a2022;--tint:#17322d;--fg:#f0f3f2;--muted:#b0bab9;--line:#37413f;--edge:#7d8a88;
+    --accent:#62d2bf;--on-accent:#06211c;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101415;--surface:#1a2022;--tint:#17322d;--fg:#f0f3f2;--muted:#b0bab9;--line:#37413f;--edge:#7d8a88;
+  --accent:#62d2bf;--on-accent:#06211c;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--body)/1.45 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,dl,dd,table,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-weight:750;line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:var(--h);max-width:24ch}
+h3{font-size:var(--body);font-weight:700;line-height:1.25}
+p{text-wrap:pretty}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.muted{color:var(--muted)}
+.small{font-size:var(--small)}
+.lead{font-size:var(--lead);line-height:1.32}
+.tag{font-size:var(--tiny);font-weight:650;color:var(--accent)}
+
+/* Slides. Without JavaScript they simply stack as one long page. */
+.slide{display:flex;flex-direction:column;outline:none}
+.inner{width:100%;max-width:92rem;margin:auto;padding:clamp(1.5rem,4vh,4rem) var(--side);display:flex;flex-direction:column;gap:clamp(1.25rem,3.4vh,2.75rem);min-width:0}
+.inner>header{display:grid;gap:.5rem}
+.kicker{font-size:var(--small);font-weight:600;color:var(--accent)}
+[data-internal]{display:none}
+.prep [data-internal]{display:flex}
+.slide-foot{display:none}
+
+.js body{height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.js .stage{position:relative;min-height:0;touch-action:pan-y pinch-zoom}
+.js .slide{display:none;position:absolute;inset:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.js .slide.on{display:flex;animation:in .2s ease-out}
+@keyframes in{from{opacity:0;transform:translateX(var(--from,0))}}
+
+/* Chrome: progress, footer, controls */
+.progress{height:4px;background:var(--line)}
+.progress i{display:block;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:0 50%;transition:transform .2s ease-out}
+.badge{display:none;position:fixed;top:calc(.75rem + env(safe-area-inset-top));right:.75rem;z-index:5;background:var(--fg);color:var(--bg);font-size:.75rem;font-weight:700;line-height:1;padding:.4rem .55rem;border-radius:var(--r);pointer-events:none}
+.prep .badge{display:block}
+.more{position:absolute;left:50%;bottom:.4rem;width:2rem;height:2rem;margin-left:-1rem;padding:.4rem;border-radius:50%;background:var(--accent);color:var(--on-accent);z-index:4;pointer-events:none;opacity:0;transition:opacity .15s}
+.more.show{opacity:1}
+.more .arr{width:100%;height:100%;color:inherit;transform:rotate(90deg);display:block}
+.bar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.35rem .75rem;border-top:1px solid var(--line);background:var(--surface);padding:.4rem max(.75rem,env(safe-area-inset-right)) calc(.5rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left))}
+.brand{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .75rem;font-size:.75rem;line-height:1.35;color:var(--muted)}
+.brand b{font-weight:650;color:var(--fg)}
+.tools,.nav{display:flex;align-items:center;gap:.5rem}
+.nav{justify-self:end}
+.btn{display:inline-grid;place-items:center;width:3rem;height:3rem;padding:0;border:1px solid var(--edge);border-radius:var(--r);background:var(--surface);color:var(--fg);cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn[hidden]{display:none}
+.btn:disabled{opacity:.35;cursor:default}
+.nav .btn{width:3.75rem}
+.nav .next{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.prev svg{transform:rotate(180deg)}
+.count{min-width:4.2rem;text-align:center;font-size:1rem;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+html:not(.js) .bar,html:not(.js) .progress,html:not(.js) .more{display:none}
+html:not(.js) .slide{border-bottom:1px solid var(--line)}
+@media (max-width:21.5rem){.nav .btn{width:3rem}.count{min-width:3.6rem}}
+@media (min-width:44rem){
+  .bar{grid-template-columns:auto 1fr auto}
+  .brand{grid-column:2;grid-row:1;justify-content:center;gap:0 1.25rem;font-size:.8125rem}
+  .tools{grid-column:1;grid-row:1}
+  .nav{grid-column:3;grid-row:1}
+}
+
+/* Shared parts */
+.arr{flex:none;width:1.5rem;height:1.5rem;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.more .arr{stroke:currentColor;stroke-width:2.5}
+.box{background:var(--surface);border:1px solid var(--edge);border-radius:var(--r);padding:var(--pad);min-width:0}
+.box p{font-size:var(--small);margin-top:.3rem}
+.note{font-size:var(--small);color:var(--muted);max-width:70ch}
+.callout{background:var(--tint);border-radius:var(--r);padding:calc(var(--pad)*1.1) calc(var(--pad)*1.3)}
+.callout h3{color:var(--accent);margin-bottom:.25rem}
+.cols{display:grid;gap:var(--gap)}
+.rules>li{border-top:2px solid var(--fg);padding-top:.7rem}
+
+/* Return arrow: drawn behind opaque boxes, so only the part outside them shows */
+.looped{position:relative;isolation:isolate;padding-right:var(--rail)}
+.looped>:not(.rail){position:relative;z-index:1}
+.rail{position:absolute;z-index:0;left:50%;right:.35rem;top:1.6rem;bottom:1.6rem;border:2px solid var(--accent);border-left:0;border-radius:0 .75rem .75rem 0}
+.rail::before{content:"";position:absolute;top:-7px;right:calc(var(--rail) - .35rem - 12px);border:6px solid transparent;border-right:9px solid var(--accent);border-left:0}
+
+/* 1 title */
+.title{display:grid;gap:clamp(1.25rem,4vh,3rem)}
+.title h1{font-size:var(--mega);line-height:1;letter-spacing:-.035em}
+.title .tusk{font-weight:700}
+.title .words{display:grid;gap:clamp(.9rem,2.4vh,1.75rem)}
+.emblem{width:clamp(6.5rem,26vw,24rem);height:auto;fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.emblem .shop{stroke:var(--fg)}
+
+/* 2 year strip */
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;margin:.6rem 0 .8rem}
+.year span{border:1px solid var(--line);background:var(--surface);text-align:center;font-size:var(--tiny);line-height:1;padding:.6rem 0;color:var(--muted)}
+.year .peak{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
+.seasons{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;font-size:var(--small)}
+.seasons b{font-weight:700}
+
+/* 4 factory */
+.factory{display:flex;flex-direction:column;align-items:stretch;gap:.6rem}
+.factory>.arr{align-self:center;transform:rotate(90deg)}
+.io h3,.behind{font-size:var(--small);color:var(--muted);font-weight:600;margin-bottom:.4rem}
+.io ul{display:flex;flex-wrap:wrap;gap:.5rem}
+.io li{flex:1 1 auto;text-align:center;background:var(--surface);border:1px dashed var(--edge);border-radius:var(--r);padding:.5rem .7rem;font-size:var(--small);font-weight:600;line-height:1.25}
+.out li{border:1px solid var(--accent);background:var(--tint)}
+.store{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.agents{display:grid;gap:.35rem;justify-items:stretch}
+.agents>.arr{justify-self:center;transform:rotate(90deg)}
+.agents>.back{display:none}
+@media (min-width:44rem),print{
+  .loop.looped{padding-right:0}
+  .loop .rail{display:none}
+  .agents{grid-template-columns:minmax(0,1fr) 1.75rem minmax(0,1fr);gap:.45rem;align-items:stretch}
+  .agents>.arr{align-self:center}
+  .a-mon{grid-area:1/1/2/4}
+  .a-ads{grid-area:3/3/4/4}
+  .a-cre{grid-area:3/1/4/2}
+  .agents>.arr1{grid-area:2/3/3/4;transform:rotate(90deg)}
+  .agents>.arr2{grid-area:3/2/4/3;transform:rotate(180deg)}
+  .agents>.back{display:block;grid-area:2/1/3/2;transform:rotate(-90deg)}
+}
+@media (min-width:75rem){
+  .factory{display:grid;grid-template-columns:minmax(8rem,1fr) auto minmax(0,1.7fr) auto minmax(0,3.6fr) auto minmax(8rem,1fr);align-items:center;gap:.9rem}
+  .factory>.arr{transform:none;width:2rem;height:2rem}
+  .io ul{flex-direction:column}
+  .store{padding:calc(var(--pad)*1.4) var(--pad)}
+}
+
+/* 5, 6, 12 flows */
+.flow{display:flex;flex-direction:column;gap:.35rem}
+.flow>li{display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.flow .arr{align-self:center;transform:rotate(90deg)}
+.num{display:inline-grid;place-items:center;width:1.9em;height:1.9em;margin-right:.45rem;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.85em;font-variant-numeric:tabular-nums}
+.end .flow>li:last-child .box,.flow.end>li:last-child .box{background:var(--tint);border-color:var(--accent)}
+.box ul{display:grid;gap:.35rem;margin-top:.4rem;font-size:var(--small)}
+.box ul li{padding-left:1rem;position:relative}
+.box ul li::before{content:"";position:absolute;left:0;top:.62em;width:.4rem;height:2px;background:var(--accent)}
+@media (min-width:60rem),print{
+  .flow{flex-direction:row;align-items:stretch;gap:.4rem}
+  .flow>li{flex:1 1 0;flex-direction:row;gap:.4rem}
+  .flow>li:not(:first-child){flex-basis:1.9rem}
+  .flow .arr{transform:none}
+  .flow .box{flex:1 1 0}
+  .cycle.looped{padding:0 0 2.25rem}
+  .cycle .rail{left:11%;right:11%;top:50%;bottom:.25rem;border:2px solid var(--accent);border-top:0;border-radius:0 0 .75rem .75rem}
+  .cycle .rail::before{top:auto;right:auto;left:-7px;bottom:calc(2rem - 12px);border:6px solid transparent;border-bottom:9px solid var(--accent);border-top:0}
+  .c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .c2{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start}
+  .title{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .title .emblem{order:2}
+}
+
+/* 7 funnel */
+.funnel{display:grid;gap:.4rem;--step:6%}
+.funnel li{width:calc(100% - var(--i)*var(--step));margin-inline:auto;background:var(--tint);border:1px solid var(--accent);border-radius:var(--r);padding:.5rem .7rem;text-align:center;line-height:1.3}
+.funnel li:nth-child(1){--i:0}.funnel li:nth-child(2){--i:1}.funnel li:nth-child(3){--i:2}.funnel li:nth-child(4){--i:3}.funnel li:nth-child(5){--i:4}
+.funnel p{font-size:var(--small)}
+@media (min-width:44rem),print{.funnel{--step:10%}}
+.curve{display:grid;gap:.6rem}
+.curve svg{width:100%;max-height:34vh;height:auto;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.curve .axis{stroke:var(--edge);stroke-width:1.5}
+.curve .line{stroke:var(--accent);stroke-width:4}
+.curve .ends{display:flex;justify-content:space-between;font-size:var(--tiny);color:var(--muted)}
+.curve figcaption{font-size:var(--tiny);color:var(--muted)}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:.7rem .8rem;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font-size:var(--small);color:var(--muted);font-weight:650;border-bottom:2px solid var(--fg)}
+.ba{table-layout:fixed}
+.ba thead th{font-size:var(--body);color:var(--fg)}
+.ba th+th,.ba td+td{background:var(--tint);font-weight:600}
+.ba thead th+th{color:var(--accent)}
+.ba td:first-child{color:var(--muted);padding-left:0}
+.ba th:first-child{padding-left:0}
+.assume th{font-weight:500;padding-left:0}
+.assume td{font-weight:700;text-align:right;padding-right:0;font-variant-numeric:tabular-nums}
+.assume{font-size:var(--small)}
+
+/* 10 packages */
+.tiers{font-size:var(--small)}
+.tiers tbody th{font-size:var(--body);font-weight:700;line-height:1.25}
+.tiers .price{font-size:var(--body);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tiers .term{display:block;font-size:var(--tiny);font-weight:400;color:var(--muted)}
+.tiers .pick>*{background:var(--tint);border-bottom-color:var(--accent);border-top:2px solid var(--accent);border-bottom-width:2px}
+.start{display:block;font-size:var(--tiny);font-weight:650;color:var(--accent)}
+.fixed{display:grid;gap:.4rem;font-weight:650}
+@media screen and (max-width:47.99rem){
+  .tiers,.tiers tbody{display:block}
+  .tiers thead{display:none}
+  .tiers tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem .8rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+  .tiers tr>*{display:block;padding:0;border:0}
+  .tiers .wide{grid-column:1/-1}
+  .tiers .price{text-align:right}
+  .tiers .pick{background:var(--tint);border:2px solid var(--accent);border-radius:var(--r);padding:.9rem}
+  .tiers .pick>*{border:0}
+}
+@media (min-width:48rem),print{.tiers .lbl{display:none}}
+
+/* 11 payback */
+.figures{display:grid;gap:var(--gap)}
+.figures li{border-top:2px solid var(--fg);padding-top:.7rem}
+.figures .fee{font-size:clamp(2.25rem,1.6rem + min(2.6vw,4vh),4rem);font-weight:750;line-height:1.05;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+@media (min-width:60rem),print{
+  .figures li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:var(--gap);align-items:center}
+  .figures h3{grid-column:1/-1}
+}
+
+/* 12 close */
+.close{display:grid;gap:.8rem}
+.close .next-step{font-size:var(--lead);font-weight:700;line-height:1.3}
+
+/* 9 leads */
+.leads{columns:22rem 3;column-gap:var(--gap)}
+.leads li{break-inside:avoid;border-top:1px solid var(--line);padding:.65rem 0;font-size:var(--small);line-height:1.35}
+.leads .id{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;margin-right:.4rem}
+.leads .flag{margin-top:.2rem;padding-left:.7rem;font-weight:600;text-indent:-.7rem}
+.leads .flag::before{content:"! ";color:var(--accent);font-weight:800}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Print: one slide per landscape page, light theme, no controls */
+@page{size:A4 landscape;margin:10mm}
+@media print{
+  :root,:root[data-theme],:root:not([data-theme="light"]){
+    color-scheme:light;
+    --bg:#ffffff;--surface:#ffffff;--tint:#e2efec;--fg:#14191a;--muted:#4b5557;--line:#cbd3d1;--edge:#77827f;--accent:#0a5f55;--on-accent:#ffffff;
+    --body:12pt;--small:10.5pt;--tiny:9pt;--lead:15pt;--h:25pt;--mega:40pt;--gap:16pt;--pad:9pt;--side:0;
+  }
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body,.js body{display:block;height:auto;overflow:visible;background:#fff}
+  .js .stage{display:block;position:static}
+  .slide,.js .slide,.js .slide.on{display:flex;position:static;overflow:visible;min-height:186mm;break-after:page;page-break-after:always;animation:none}
+  .slide:last-of-type,.js .slide:last-of-type{break-after:auto;page-break-after:auto}
+  .slide[data-internal],.js .slide[data-internal]{display:none}
+  .prep .slide[data-internal]{display:flex}
+  .inner{padding:0;gap:13pt;max-width:none}
+  .emblem{width:60mm}
+  .curve svg{max-height:55mm}
+  .bar,.progress,.badge,.more{display:none!important}
+  .slide-foot{display:flex;justify-content:space-between;font-size:9pt;color:var(--muted);padding-top:6pt}
+  .box,.callout,tr,.figures li{break-inside:avoid}
+}
+
+
+
+</style>
+<script>
+(function(d){d.classList.add("js");if(/[?&]prep=1(&|$)/.test(location.search))d.classList.add("prep");
+try{var t=localStorage.getItem("tusk-theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t)}catch(e){}})(document.documentElement);
+</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="fill"></i></div>
+<main class="stage" id="stage">
+
+<section class="slide" data-n="1" aria-labelledby="h1"><div class="inner"><div class="title">
+  <svg class="emblem" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M57 26A85 85 0 0 1 184 88M174 76l10 13 11-13"/><path d="M178 133A85 85 0 0 1 60 175M75 172l-16 2 4 16"/><path d="M27 143A85 85 0 0 1 35 46M21 51l15-6 5 15"/>
+    <path class="shop" d="M66 92v42h68V92M58 92l9-26h66l9 26zM90 134v-22h20v22"/>
+  </svg>
+  <div class="words">
+    <p class="kicker">Auto &amp; Two-Wheeler</p>
+    <h1 id="h1">Service Bay AI Factory</h1>
+    <p class="lead">Every vehicle back for service, every enquiry to a test ride</p>
+    <p class="small"><span class="tusk">Tusk Innovation Global Pvt Ltd</span><br><span class="muted">Thiruvananthapuram</span></p>
+  </div>
+</div></div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="2" aria-labelledby="h2"><div class="inner">
+  <header><p class="kicker">What the business runs on</p><h2 id="h2">Every vehicle I service should come back here</h2></header>
+  <ul class="cols c3 rules"><li>Owners often remember service only when the bike makes a noise, then go to whichever workshop is nearest.</li><li>Customers ask tyre, battery and service rates on WhatsApp before deciding where to take the vehicle.</li><li>Buyers watch bike Reels, take a test ride, say &quot;vilikkaam&quot;, and then go quiet.</li></ul>
+  <div class="callout"><h3>Where the money leaks</h3><p>Old job cards hold the next due dates, but nobody has time to call. Bays stay empty on quiet days.</p></div>
+  <div><h3>Your year</h3>
+    <div class="year" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span class=peak>J</span><span>J</span><span class=peak>A</span><span class=peak>S</span><span>O</span><span>N</span><span>D</span></div>
+    <ul class="seasons"><li><b>Before monsoon</b><span class="muted"></span></li><li><b>Onam</b><span class="muted"> Aug–Sep</span></li><li><b>School and college reopening</b><span class="muted"> Jun</span></li><li><b>Long weekends</b><span class="muted"></span></li><li><b>Gulf-returnee holidays</b><span class="muted"></span></li></ul>
+  </div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="3" aria-labelledby="h3"><div class="inner">
+  <header><p class="kicker">Why a website is not enough</p><h2 id="h3">A website will not call an overdue vehicle</h2></header>
+  <ul class="cols c3 rules"><li>It shows your services, but does not know which scooter is two months late.</li><li>It cannot tell a customer whether the vehicle is ready, so the phone keeps ringing.</li><li>It does not notice that a test-ride customer never heard from your salesperson again.</li></ul>
+  <div class="callout"><h3>"Isn't this just another online shop?"</h3><p class="lead">A website will not call someone whose service is two months late. This knows the last job and next due date, reminds the owner, and offers your quiet days first.</p></div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="4" aria-labelledby="h4"><div class="inner">
+  <header><h2 id="h4">Meet your AI Factory</h2></header>
+  <div class="factory">
+    <div class="io"><h3>You put in</h3><ul><li>Service price list</li><li>Bays and hours</li><li>Job card taps</li></ul></div>
+    <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+    <div><p class="behind">Your customers see</p><div class="box store"><h3>Storefront layer</h3><p>Service booking with &quot;from&quot; prices and open slots, tyre and battery sizes, test-ride form, and job-status link.</p></div></div>
+    <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+    <div><p class="behind">Three agents work behind it, in a loop</p>
+      <div class="loop looped"><div class="agents">
+        <div class="box a-mon"><h3>Monitor &amp; Diagnosis</h3><p>Lists overdue vehicles, lost enquiries, quiet days, and tyre or battery sizes people asked for.</p></div>
+        <svg class="arr arr1" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+        <div class="box a-ads"><h3>Growth &amp; Ads</h3><p>Matches quiet days to the season, such as pre-monsoon brakes; stops when bays are full.</p></div>
+        <svg class="arr arr2" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+        <div class="box a-cre"><h3>Creative &amp; Content Loop</h3><p>Sends consented due reminders and test-ride follow-ups; Creative Loop adds four mechanic videos a month.</p></div>
+        <svg class="arr back" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+      </div><span class="rail" aria-hidden="true"></span></div>
+      <p class="sr">Results from the Creative and Content Loop go back to the Monitor.</p>
+    </div>
+    <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg>
+    <div class="io out"><h3>You get</h3><ul><li>Returning vehicles</li><li>Fuller bays</li><li>Test rides booked</li></ul></div>
+  </div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="5" aria-labelledby="h5"><div class="inner">
+  <header><p class="kicker">The loop in action</p><h2 id="h5">Example: brake service for scooters before the monsoon</h2></header>
+  <div class="cycle looped"><ol class="flow"><li><div class="box"><h3><span class="num">1</span>Monitor</h3><p>Example workshop: Wednesdays have open bays in May, and several scooters are past their service due date.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3><span class="num">2</span>Diagnosis</h3><p>Owners were never told the due date. Those asking brake pad rates on WhatsApp got a price, but no booking slot.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3><span class="num">3</span>Ads &amp; scale</h3><p>The agent suggests a pre-monsoon brake check ad near the workshop. You approve. It stops when the bays are full.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3><span class="num">4</span>Reels &amp; retention</h3><p>Consenting owners get one due reminder offering Wednesday, and one follow-up. Creative Loop adds a Reel: three signs of finished brake pads.</p></div></li></ol><span class="rail" aria-hidden="true"></span></div>
+  <p class="note">What step 4 brings in goes back to step 1, and the loop runs again. This is an example, not a real customer.</p>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="6" aria-labelledby="h6"><div class="inner">
+  <header><p class="kicker">The business model</p><h2 id="h6">How a job card becomes the next service</h2></header>
+  <ol class="flow end"><li><div class="box"><h3>Workshop details</h3><p>Services, &quot;from&quot; prices, bays, hours, and a due date tapped at delivery.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3>Booking and job board</h3><p>Customers book a slot and check status; staff tap each stage.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3>Weekly decision</h3><p>See overdue vehicles and quiet days; you set capacity and stock.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3>Small local spend</h3><p>One offer a week around the workshop, only when bays are open.</p></div></li><li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3>Jobs and margin</h3><p>Returning vehicles fill quiet days; every visit sets the next due date.</p></div></li></ol>
+  <p class="callout">You pay Meta or Google directly from your own ad account. Dealers check the brand&#x27;s rules before any offer.</p>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="7" aria-labelledby="h7"><div class="inner">
+  <header><p class="kicker">How sales grow and compound</p><h2 id="h7">From rate enquiry to the next due date</h2></header>
+  <div class="cols c2">
+    <div><div class="looped"><ol class="funnel"><li><h3>Discovery</h3><p>Google Maps, a mechanic&#x27;s Reel or a local ad near the workshop.</p></li><li><h3>Enquiry</h3><p>WhatsApp reply gives your &quot;from&quot; price and offers a slot or test ride.</p></li><li><h3>Job card</h3><p>Vehicle comes in; the owner follows progress on a status link.</p></li><li><h3>Next service</h3><p>Consenting owners get one reminder and one follow-up when due.</p></li><li><h3>Dates corrected</h3><p>Returned, postponed or lost: each vehicle updates the list.</p></li></ol><span class="rail" aria-hidden="true"></span></div>
+      <p class="sr">The last stage feeds back into the first.</p></div>
+    <figure class="curve">
+      <p>Every delivered vehicle can add a due date and a consent. By month six, more of your quiet days can be planned from your own job cards.</p>
+      <div>
+        <svg viewBox="0 0 320 130" role="img" aria-label="A curve that starts nearly flat and rises more steeply over time"><path class="axis" d="M4 4v122h312"/><path class="line" d="M8 118C110 114 220 92 308 14"/></svg>
+        <p class="ends"><span>Start</span><span>Over time</span></p>
+      </div>
+      <figcaption>Illustration, not a forecast.</figcaption>
+    </figure>
+  </div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="8" aria-labelledby="h8"><div class="inner">
+  <header><h2 id="h8">Before and after</h2></header>
+  <table class="ba"><thead><tr><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody><tr><td>Due dates stay inside old job cards</td><td>Consenting owners reminded, nearest due date first</td></tr><tr><td>&quot;Vandi ready aayo?&quot; calls interrupt the mechanic</td><td>Status link, plus one message when ready</td></tr><tr><td>Test-ride customers go quiet</td><td>Follow-up on day 1 and day 5</td></tr><tr><td>Quiet days are accepted as normal</td><td>Quiet-day report, and those slots offered first</td></tr></tbody></table>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="9" data-internal aria-labelledby="h9"><div class="inner">
+  <header><p class="kicker">Internal: not for the shop owner</p><h2 id="h9">Leads on our TVM loop</h2><p>11 businesses in this industry on the loop. None at priority 4 or 5, so these are priority 3 stops (4 of 4).</p></header>
+  <ul class="leads"><li><p><span class="id">A002</span><b>TVS - Logtech Motors</b></p><p class="muted">TC 12/67, PMG, opposite Lourdes Church</p></li><li><p><span class="id">A032</span><b>Yamaha showroom</b></p><p class="muted">Pattom; about 1.6 km from PMG Junction</p></li><li><p><span class="id">B025</span><b>Hilton Yamaha / Hilton Autos (Ulloor)</b></p><p class="muted">2/15, 1st floor, Ulloor</p></li><li><p><span class="id">C114</span><b>United Tyres</b></p><p class="muted">Kowdiar Avenue, near Kowdiar Junction / Tennis Club</p></li></ul>
+  <p class="note">Opening on 25 December and owner presence are unconfirmed.</p>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="10" aria-labelledby="h10"><div class="inner">
+  <header><h2 id="h10">Packages</h2><p>Automatic due reminders and test-ride follow-up start at this tier. A one- or two-bay workshop can begin with Foundation.</p></header>
+  <table class="tiers" role="table">
+    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Package</th><th scope="col" role="columnheader">Price</th><th scope="col" role="columnheader">What is included</th><th scope="col" role="columnheader">Monthly caps</th></tr></thead>
+    <tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">Foundation Storefront</th><td role="cell" class="price">₹25,000<span class="term">for 12 months</span></td><td role="cell" class="wide">The storefront layer and the Monitor &amp; Diagnosis Agent</td><td role="cell" class="wide"><span class="lbl muted">Caps: </span>1,000 AI replies, 300 utility messages, no paid marketing messages a month</td></tr><tr role="row" class=pick><th scope="row" role="rowheader">Growth Loop<span class=start>Where we would start</span></th><td role="cell" class="price">₹45,000<span class="term">for 12 months</span></td><td role="cell" class="wide">Everything in Foundation, plus the Growth &amp; Ads Agent and WhatsApp follow-up for repeat customers</td><td role="cell" class="wide"><span class="lbl muted">Caps: </span>2,000 AI replies, 500 utility and 300 marketing messages a month</td></tr><tr role="row"><th scope="row" role="rowheader">Creative Loop</th><td role="cell" class="price">₹75,000<span class="term">for 12 months</span></td><td role="cell" class="wide">Everything in Growth Loop, plus 4 Reels a month edited from footage you shoot</td><td role="cell" class="wide"><span class="lbl muted">Caps: </span>3,000 AI replies, 800 utility and 500 marketing messages a month, 4 short videos a month</td></tr><tr role="row"><th scope="row" role="rowheader">Scale</th><td role="cell" class="price">from ₹1,20,000<span class="term">quoted</span></td><td role="cell" class="wide">Several branches, chains and custom integrations</td><td role="cell" class="wide"><span class="lbl muted">Caps: </span>Quoted from this floor; usage billed at cost; by appointment only</td></tr><tr role="row"><th scope="row" role="rowheader">Day-7 Pilot</th><td role="cell" class="price">₹10,000<span class="term">one time</span></td><td role="cell" class="wide">One working slice of your factory, shown in 7 days</td><td role="cell" class="wide"><span class="lbl muted">Caps: </span>300 AI replies, no paid messages; credited against any tier within 14 days</td></tr></tbody>
+  </table>
+  <p>Reminding years of old job cards at once breaks the cap. Remind 150 consenting owners a month, two messages each, nearest due first.</p>
+  <div class="fixed"><p>Every tier has monthly caps, so nothing is open-ended.</p><p>Ad spend is paid by you directly to the platform, never through us.</p></div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="11" aria-labelledby="h11"><div class="inner">
+  <header><p class="kicker">What it takes to pay for itself</p><h2 id="h11">Count the extra services, not the bike sales</h2></header>
+  <div class="cols c2">
+    <ul class="figures"><li><h3>Foundation Storefront</h3><p class="fee">₹25,000</p><p class="lead">7 extra services, or 4 tyre or battery sales, a month</p></li><li><h3>Growth Loop</h3><p class="fee">₹45,000</p><p class="lead">12 extra services, or 7 tyre or battery sales, a month</p></li><li><h3>Creative Loop</h3><p class="fee">₹75,000</p><p class="lead">20 extra services, or 12 tyre or battery sales, a month</p></li></ul>
+    <div><h3>What we assumed</h3><table class="assume"><tbody><tr><th scope="row">Two-wheeler service</th><td>₹800 at 40% margin = ₹320</td></tr><tr><th scope="row">Tyre or battery sale</th><td>₹4,500 at 12% margin = ₹540</td></tr><tr><th scope="row">Fee spread over</th><td>12 months</td></tr></tbody></table></div>
+  </div>
+  <p class="note">This is an estimate. Replace our bill and margin with your own numbers before you decide.</p>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<section class="slide" data-n="12" aria-labelledby="h12"><div class="inner">
+  <header><h2 id="h12">What you see in seven days</h2></header>
+  <ol class="flow">
+    <li><div class="box"><h3>Day 1: what we need from you</h3><ul><li>Service list with &quot;from&quot; prices, bays and hours</li><li>WhatsApp number and one counter phone</li><li>Your job card writer for 30 minutes</li></ul></div></li>
+    <li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box store"><h3>Day 7: what you see working</h3><p>A live booking page and job board used on real vehicles, with a customer status link. Dealers get a test-ride form and lead list instead.</p></div></li>
+    <li><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg><div class="box"><h3>Day 30</h3><p>First due reminders to consenting owners (up to 150), test-ride follow-up and the quiet-day report.</p></div></li>
+  </ol>
+  <div class="close">
+    <p class="next-step">Start Growth Loop at ₹45,000, or a Day-7 Pilot at ₹10,000, credited if you continue within 14 days.</p>
+    <p class="lead" lang="ml-Latn">Vandi service due aayaal customer marannaalum system marakkilla.</p>
+    <p class="muted">Three new clients a week is our limit.</p>
+  </div>
+</div><footer class="slide-foot"><span>Tusk Innovation Global Pvt Ltd</span><span>Service Bay AI Factory</span></footer></section>
+
+<div class="more" id="more" aria-hidden="true"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M14 5l7 7-7 7"/></svg></div>
+</main>
+<div class="badge">Prep mode</div>
+<div class="bar">
+  <p class="brand"><span>Tusk Innovation Global Pvt Ltd</span><b>Service Bay AI Factory</b></p>
+  <div class="tools">
+    <button class="btn" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <button class="btn" id="full" type="button" aria-label="Enter fullscreen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+  </div>
+  <nav class="nav" aria-label="Slides">
+    <button class="btn prev" id="prev" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+    <span class="count" id="count" aria-hidden="true"></span>
+    <button class="btn next" id="next" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+  </nav>
+</div>
+<div class="sr" id="live" aria-live="polite"></div>
+<script>
+/* Tusk deck engine. Inlined into every deck by scripts/build_decks.py. */
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  var $ = function (id) { return document.getElementById(id); };
+  var stage = $("stage"), prev = $("prev"), next = $("next"), theme = $("theme"), full = $("full");
+  var prep = /[?&]prep=1(&|$)/.test(location.search);
+  root.classList.add("js");
+  root.classList.toggle("prep", prep);
+
+  var slides = Array.prototype.slice.call(document.querySelectorAll(".slide")).filter(function (s) {
+    return prep || !s.hasAttribute("data-internal");
+  });
+  var at = -1;
+
+  /* The hash is the slide's fixed number (1 to 12), so a link means the same slide in both modes. */
+  function number(s) { return parseInt(s.getAttribute("data-n"), 10); }
+  function fromHash() {
+    var n = parseInt(location.hash.slice(1), 10);
+    if (isNaN(n)) return 0;
+    for (var i = 0; i < slides.length; i++) if (number(slides[i]) >= n) return i;
+    return slides.length - 1;
+  }
+
+  function hint() {
+    var s = slides[at];
+    $("more").classList.toggle("show", s.scrollHeight - s.clientHeight - s.scrollTop > 24);
+  }
+
+  function show(i) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    if (i === at) return;
+    var s = slides[i];
+    s.style.setProperty("--from", at < 0 ? "0" : i > at ? "1.5rem" : "-1.5rem");
+    if (at >= 0) slides[at].classList.remove("on");
+    s.classList.add("on");
+    s.scrollTop = 0;
+    at = i;
+    $("count").textContent = (i + 1) + " / " + slides.length;
+    $("fill").style.transform = "scaleX(" + (i + 1) / slides.length + ")";
+    $("live").textContent = "Slide " + (i + 1) + " of " + slides.length + ": " + s.querySelector("h1,h2").textContent;
+    /* Move focus off a button before disabling it, or the keyboard loses its place. */
+    if (i === 0 && document.activeElement === prev) next.focus();
+    if (i === slides.length - 1 && document.activeElement === next) prev.focus();
+    prev.disabled = i === 0;
+    next.disabled = i === slides.length - 1;
+    var hash = "#" + number(s);
+    if (location.hash !== hash) {
+      try { history.replaceState(null, "", hash); } catch (e) { location.hash = hash; }
+    }
+    hint();
+  }
+  function go(step) { show(at + step); }
+
+  prev.addEventListener("click", function () { go(-1); });
+  next.addEventListener("click", function () { go(1); });
+  window.addEventListener("hashchange", function () { show(fromHash()); });
+  window.addEventListener("resize", hint);
+  slides.forEach(function (s) { s.addEventListener("scroll", hint, { passive: true }); });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var onControl = e.target.closest && e.target.closest("button,a");
+    switch (e.key) {
+      case "ArrowRight": case "PageDown": go(1); break;
+      case "ArrowLeft": case "PageUp": go(-1); break;
+      case " ": if (onControl) return; go(e.shiftKey ? -1 : 1); break;
+      case "Home": show(0); break;
+      case "End": show(slides.length - 1); break;
+      case "ArrowDown": slides[at].scrollTop += 80; break;
+      case "ArrowUp": slides[at].scrollTop -= 80; break;
+      default: return;
+    }
+    e.preventDefault();
+  });
+
+  /* Swipe: clearly sideways, one finger, not zoomed in, not from the edge iOS uses for "back". */
+  var start = null;
+  stage.addEventListener("touchstart", function (e) {
+    var t = e.touches[0], zoomed = window.visualViewport && window.visualViewport.scale > 1.05;
+    start = e.touches.length === 1 && !zoomed && t.clientX > 20 && t.clientX < window.innerWidth - 20
+      ? { x: t.clientX, y: t.clientY, time: Date.now() } : null;
+  }, { passive: true });
+  stage.addEventListener("touchend", function (e) {
+    if (!start) return;
+    var t = e.changedTouches[0], dx = t.clientX - start.x, dy = t.clientY - start.y;
+    var ok = Date.now() - start.time < 900 && Math.abs(dx) > 48 && Math.abs(dx) > 1.5 * Math.abs(dy);
+    start = null;
+    if (ok) go(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  stage.addEventListener("touchcancel", function () { start = null; }, { passive: true });
+
+  /* Theme */
+  var system = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : { matches: false };
+  function isDark() {
+    var set = root.getAttribute("data-theme");
+    return set ? set === "dark" : system.matches;
+  }
+  function label() { theme.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme"); }
+  theme.addEventListener("click", function () {
+    var to = isDark() ? "light" : "dark";
+    root.setAttribute("data-theme", to);
+    try { localStorage.setItem("tusk-theme", to); } catch (e) { /* private mode: the choice lasts for this visit */ }
+    label();
+  });
+  if (system.addEventListener) system.addEventListener("change", label);
+  label();
+
+  /* Fullscreen: iPhone Safari has no API for pages, so the button stays hidden there. */
+  var enter = root.requestFullscreen || root.webkitRequestFullscreen;
+  var leave = document.exitFullscreen || document.webkitExitFullscreen;
+  function isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  if (enter && leave && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) {
+    full.hidden = false;
+    full.addEventListener("click", function () {
+      var p = isFull() ? leave.call(document) : enter.call(root);
+      if (p && p.catch) p.catch(function () {});
+    });
+    ["fullscreenchange", "webkitfullscreenchange"].forEach(function (n) {
+      document.addEventListener(n, function () {
+        full.setAttribute("aria-label", isFull() ? "Exit fullscreen" : "Enter fullscreen");
+      });
+    });
+  }
+
+  show(fromHash());
+})();
+
+</script>
+</body>
+</html>

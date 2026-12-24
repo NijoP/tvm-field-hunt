@@ -2,25 +2,35 @@
 
 Print on company letterhead or write by hand. Two signed copies, one each. Photograph both.
 
-- **A. Service agreement:** the default, for any tier.
+- **A. AI Factory service agreement:** the default, for any tier.
 - **B. Loan note:** only if the owner offers to lend instead.
 - **C. Day-7 Pilot:** for the ₹10,000 pilot.
 
 Fill every blank. Strike out what does not apply. Tiers and caps are in `packages.md`.
 
-## A. Service advance agreement (the default)
+## A. AI Factory service agreement, paid in advance (the default)
 
-**SERVICE AGREEMENT** dated ____________
+**AI FACTORY SERVICE AGREEMENT** dated ____________
 
 1. **Parties.** Tusk Innovation Global Pvt Ltd, CIN ____________, GSTIN ____________, office at ____________ ("Provider"), and ____________ of ____________ ("Client").
 
-2. **Tier and scope.** The Client has chosen (tick one):
+2. **Tier and scope.** The service is the Provider's AI Factory, set up for the Client's business. The Client has chosen (tick one):
    - [ ] Foundation Storefront, ₹25,000
    - [ ] Growth Loop, ₹45,000
    - [ ] Creative Loop, ₹75,000
    - [ ] Scale, ₹____________, with the written scope attached
 
-   The Provider will deliver:
+   The chosen tier includes only the parts marked "Yes" in its column:
+
+   | Part of the AI Factory | Foundation | Growth | Creative | Scale |
+   |---|---|---|---|---|
+   | 1. Operations / Storefront Layer: storefront or web app tied to live operations, Google Business Profile, enquiry capture | Yes | Yes | Yes | ________ |
+   | 2. Monitor & Diagnosis Agent: tracking and a weekly owner report | Yes | Yes | Yes | ________ |
+   | 3. Growth & Ads Agent: weekly recommendations and ad setup guidance | No | Yes | Yes | ________ |
+   | 4a. Creative & Content Loop, Retention half: follow-ups, reminders, repeat customers | No | Yes | Yes | ________ |
+   | 4b. Creative & Content Loop, Reels half: 4 short videos a month edited from footage the Client shoots, with scripts, hooks and a posting calendar | No | No | Yes | ________ |
+
+   Within those parts, the Provider will deliver:
    1. ____________
    2. ____________
    3. ____________
@@ -106,7 +116,7 @@ Borrower: ____________  Lender: ____________  Witness: ____________
 **PILOT AGREEMENT** dated ____________
 
 1. **Parties.** Tusk Innovation Global Pvt Ltd, CIN ____________, GSTIN ____________ ("Provider"), and ____________ of ____________ ("Client").
-2. **Deliverable.** One working slice, shown to the Client by ____________ (date, 7 days from today). It is, specifically:
+2. **Deliverable.** One working slice of the AI Factory, shown to the Client by ____________ (date, 7 days from today). It is, specifically:
 
    ____________________________________________
 

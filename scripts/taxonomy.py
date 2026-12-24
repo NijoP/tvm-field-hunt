@@ -207,3 +207,22 @@ LOOPS = {
         "Drafts short explainer posts and videos on the questions clients ask most.",
         "Captures every enquiry, books a call or visit, follows up, and reminds clients about renewals and deadlines."),
 }
+
+# slug: (universal_link, ai_factory_product)
+FACTORY = {
+    "restaurants-cafes-bakeries": ("Turning walk-ins and one-time orders into repeat diners, and filling the dead hours", "Table & Kitchen AI Factory"),
+    "hotels-stays-travel": ("Filling every room-night, booked direct", "Direct Booking AI Factory"),
+    "clothing-textiles-boutiques": ("Selling garments intelligently: moving new arrivals fast and clearing dead stock", "Garment Flow AI Factory"),
+    "salons-spas-fitness": ("Keeping every chair, slot and membership full", "Full Chair AI Factory"),
+    "clinics-dental-diagnostics": ("Bringing every patient back for the follow-up, test or recall they are due", "Patient Recall AI Factory"),
+    "pharmacy-medical-supplies": ("Keeping every regular's monthly refill in this shop", "Refill AI Factory"),
+    "mobile-electronics-computers": ("Selling stock before it loses value, and turning every price enquiry into a sale or a service job", "Fast Stock AI Factory"),
+    "jewellery-footwear-opticians-accessories": ("Matching the right piece to the right occasion before the customer goes elsewhere", "Occasion AI Factory"),
+    "grocery-fresh-specialty-food": ("Selling today's stock today, and locking in the weekly basket", "Daily Basket AI Factory"),
+    "home-furniture-interiors": ("Turning every enquiry into a quote, a site visit and an order", "Quote-to-Order AI Factory"),
+    "auto-two-wheeler": ("Bringing every vehicle back for its next service, and every enquiry to a test ride", "Service Bay AI Factory"),
+    "coaching-education-books": ("Turning enquiries into admissions and filling every batch", "Admissions AI Factory"),
+    "general-specialty-retail": ("Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time", "Smart Shelf AI Factory"),
+    "offices-business-services": ("Converting business enquiries into signed clients", "Deal Desk AI Factory"),
+}
+NEW_COLS += ["category_slug", "universal_link", "ai_factory_product", "deck_path"]

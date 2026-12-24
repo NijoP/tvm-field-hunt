@@ -1,0 +1,188 @@
+{
+  "slug": "home-furniture-interiors",
+  "label": "Home, Furniture & Interiors",
+  "factory_name": "Quote-to-Order AI Factory",
+  "tagline": "Every price enquiry followed through to a quote, visit and order.",
+  "universal_link": {
+    "heading": "Every enquiry should become a quote, a visit, an order",
+    "reality": [
+      "Families save sofa and curtain ideas from Reels, then ask \"price?\" on WhatsApp with no size or room photo.",
+      "They check your Google Maps photos, visit two or three showrooms, then go home to discuss it.",
+      "Gulf returnees and house-warming families buy within a short holiday, so a late quote often means no order."
+    ],
+    "seasons": [
+      "House-warming season",
+      "Wedding season",
+      "Onam",
+      "Gulf holidays"
+    ],
+    "leak": "The quote goes out once and nobody calls back. The order goes to the shop that did, while your display piece takes up floor space."
+  },
+  "why_websites_fail": {
+    "heading": "A website shows the sofa, then waits",
+    "points": [
+      "It cannot tell you who asked for a price last week and never replied.",
+      "It does not ask for size, budget and a room photo before you quote.",
+      "It never tells you which display piece people ask about but do not buy."
+    ],
+    "pivot": "The page is only the part you can see. Behind it, the system remembers who asked, follows up the quote, books the site visit and shows which quotes are going cold."
+  },
+  "factory": {
+    "inputs": [
+      "Photos and sizes",
+      "Price bands",
+      "WhatsApp enquiries"
+    ],
+    "storefront": "Live catalogue with photo, size, material and price band, plus Get a quote and Book a site visit.",
+    "monitor": "Tracks quotes without replies, lost reasons and how long each display piece has stood.",
+    "ads": "Picks one weekly push for new-home and wedding buyers. You approve the area and budget.",
+    "creative": "Before/after and workshop Reels, plus WhatsApp follow-up on day 2, 7 and 15.",
+    "outputs": [
+      "Clear quotes",
+      "Booked site visits",
+      "Confirmed orders"
+    ]
+  },
+  "loop_example": {
+    "heading": "Example: one L-shaped sofa goes through the loop",
+    "steps": [
+      {
+        "stage": "Monitor",
+        "text": "Example: a grey L-shaped fabric sofa gets many WhatsApp price enquiries, but has stood on the floor for two months."
+      },
+      {
+        "stage": "Diagnosis",
+        "text": "The lost reasons say \"size\". Families cannot tell whether it fits their hall, so they stop replying after the quote."
+      },
+      {
+        "stage": "Ads & scale",
+        "text": "The agent suggests a small local ad offering free hall measurement. Budget goes up only if site visits rise, not likes."
+      },
+      {
+        "stage": "Reels & retention",
+        "text": "Quoted families get three follow-ups, then it stops. On Creative Loop, a \"will it fit?\" Reel is added. Results return to Monitor."
+      }
+    ]
+  },
+  "business_model": {
+    "heading": "How one enquiry becomes profit",
+    "steps": [
+      {
+        "label": "Pieces and prices",
+        "detail": "You send a photo and a voice note with size and price band."
+      },
+      {
+        "label": "Quote page",
+        "detail": "Customers ask for a quote or site visit; every enquiry lands in one list."
+      },
+      {
+        "label": "Weekly decision",
+        "detail": "Agents show cold quotes and slow pieces, and suggest one thing to push."
+      },
+      {
+        "label": "Small ad test",
+        "detail": "You approve it. Spend rises only when site visits rise."
+      },
+      {
+        "label": "Orders and profit",
+        "detail": "Won and lost reasons decide next week's featured piece."
+      }
+    ],
+    "note": "You pay Meta or Google directly from your own ad account. Ad spend is never part of our fee."
+  },
+  "funnel": {
+    "heading": "From a Reel to a finished room",
+    "stages": [
+      {
+        "label": "Discover",
+        "detail": "A Reel, a Google Maps search or a QR tag on the piece."
+      },
+      {
+        "label": "Enquire",
+        "detail": "Size, budget, date and room photo collected on WhatsApp."
+      },
+      {
+        "label": "Quote and visit",
+        "detail": "You set the final price; your staff measure at the site."
+      },
+      {
+        "label": "Next room",
+        "detail": "After delivery, ask every customer for a review and their next need."
+      },
+      {
+        "label": "Learn",
+        "detail": "Every won or lost reason goes back to the Monitor."
+      }
+    ],
+    "compounding": "By month six you hold months of lost reasons: price, size, timing or bought elsewhere. Featured pieces and follow-up wording are chosen from those, not from guesswork."
+  },
+  "before_after": {
+    "before": [
+      "Photos searched for in the phone gallery each time",
+      "Quote sent once, then forgotten",
+      "Site visits kept in someone's memory",
+      "Slow pieces noticed only when space runs out"
+    ],
+    "after": [
+      "One live catalogue link with size and price band",
+      "Three polite follow-ups per quote, then stop",
+      "Site visits confirmed and listed on your phone",
+      "Weekly note on pieces standing too long"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Your money is lost after the quote, and follow-up starts at this tier. Paint, electrical and hardware shops can start with Foundation Storefront.",
+    "cap_rule": "Festival blasts and endless design chats break the caps. Rule: three follow-ups per quote, then stop; after two design rounds, book a visit."
+  },
+  "payback": {
+    "heading": "Six extra orders a year cover the fee",
+    "assumptions": [
+      {
+        "label": "Average order",
+        "value": "₹30,000"
+      },
+      {
+        "label": "Gross margin",
+        "value": "25%"
+      },
+      {
+        "label": "Profit per order",
+        "value": "₹7,500"
+      },
+      {
+        "label": "Growth Loop per month",
+        "value": "₹3,750"
+      }
+    ],
+    "rows": [
+      {
+        "tier": "Growth Loop",
+        "fee": "₹45,000",
+        "covers": "6 extra orders a year, or one every two months"
+      },
+      {
+        "tier": "Creative Loop",
+        "fee": "₹75,000",
+        "covers": "10 extra orders a year"
+      },
+      {
+        "tier": "Foundation Storefront",
+        "fee": "₹25,000",
+        "covers": "6 extra ₹2,500 hardware bills a month at 15% margin"
+      }
+    ],
+    "note": "This is an estimate, not a promise. Put in your own average order and margin, and work it out again."
+  },
+  "day7": {
+    "deliverable": "A live catalogue of 20 items with a working quote form, QR tags on the pieces, and the enquiry list on your phone.",
+    "needs": [
+      "20 photos with size and price band",
+      "WhatsApp number and Google profile access",
+      "One person to tap approvals"
+    ],
+    "day30": "Automatic quote follow-ups, a site-visit calendar and the first ad recommendation, once WhatsApp verification is through.",
+    "next_step": "Start Growth Loop, or a Day-7 Pilot at ₹10,000, credited in full if you continue within 14 days.",
+    "manglish": "Website alla chetta, vila chodichu poyavare thirichu vilikkunna system aanu."
+  }
+}

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Meduza%20Hair%20Salon%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5291354,76.9388036) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Keeping the stylists' chairs full by booking colour, spa, straightening and smoothening into empty slots and bringing each client back when the next visit is due.
+- **Revenue leak:** No website, booking page or social profile turned up in searches, so a new customer searching online finds chains first. Hypothesis: calls are missed while the stylist is working, and chairs sit empty on weekday afternoons.
 - **Walk-in question:** "When you are in the middle of a smoothening or colour job, how many calls do you miss, and which afternoon is the chair empty?"
   - Manglish (say it in your own words): "Smoothening allenkil colour cheyyumbol ethra call edukkaan pattaathe pokunnund? Chair ozhinju kidakkunnath ethu divasam uchakku shesham aanu?"
 - **Storefront:** A simple page and WhatsApp booking for the main services, such as colour, spa, straightening and smoothening, showing open slots. Staff update working hours, stylist availability and prices from one phone. The Google profile uses the name on the signboard.
-- **Agent loop:**
-  - **Monitor** (included in Foundation): tracks bookings by service and hour, and shows empty weekday-afternoon slots and enquiries that did not book.
+- **Factory loop:**
+  - **Storefront layer:** a simple page and WhatsApp booking for colour, spa, straightening and smoothening, showing open slots.
+  - **Monitor & Diagnosis** (included in Foundation): tracks bookings by service and hour, and shows empty weekday-afternoon slots and enquiries that did not book.
   - **Growth & Ads** (added with Growth Loop, ₹45,000): suggests which service to promote for which empty slot, and whether to test a small ad nearby. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video of a colour or smoothening job, filmed only with the customer's permission, with a hook, a script and a posting day.
-  - **Conversion & Retention** (added with Growth Loop, ₹45,000): invites customers who agreed to rebook, about 30 days after a cut and longer after colour, then reports who returned.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video of a colour or smoothening job, filmed only with the customer's permission, with a hook, a script and a posting day.
+  - **Creative & Content Loop: retention** (added with Growth Loop, ₹45,000): invites customers who agreed to rebook, about 30 days after a cut and longer after colour, then reports who returned.
 - **Key risk:**
   - Public information is thin: no price list, hours, rating, reviews or owner's name were found.
   - The name differs between listings (Meduza Hair Salon / Meduza Hair Style). Check the signboard.
@@ -72,7 +78,7 @@ No public figures and no company registration were found.
 No review themes can be quoted, because no reviews were found.
 
 ## 5. The fix: an autonomous AI system
-**Meduza Always-Booked**: a working storefront with a four-agent loop behind it.**
+**Meduza Always-Booked**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A customer messages on WhatsApp, or gets a WhatsApp link after a missed call.

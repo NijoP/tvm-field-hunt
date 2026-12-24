@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Safire%20Residency%2C%20Thiruvananthapuram) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Safire Residency this means filling its 19 rooms each night, with returning guests booking through its own page or front desk instead of an app.
+
+**Revenue leak:** Commission on repeat guests: over 80% of the reviews Kayak shows come from Booking.com, a sign of reliance on it, though not a booking share. Hypothesis: regulars rebook through an app because nobody offers a direct route; the dossier's general industry figure is ₹150-₹250 on a ₹1,000 room, and the hotel's own rate is unknown.
+
 **Walk-in question:** When a guest comes back a second time, do they call you directly or book through the app again, and how many room-nights a month go that way?
 
 *Manglish (say it in your own words):* "Thirichu varunna guests direct aayi vilikkumo, atho app-il thanne book cheyyumo? Maasam ethra room-night angane pokunnu?"
 
 **Storefront:** Keep the live website and booking page; do not sell a new site. Add a WhatsApp desk that gives room type, today's price and every charge, then sends the guest to the existing booking page or the front desk. Staff update daily rates, availability and one approved set of house rules.
 
-**Agent loop:**
-- **Monitor:** tracks enquiries by hour, room types that stay empty, questions about charges, and how many repeat guests book direct.
+**Factory loop:**
+- **Storefront layer:** the live website and booking page stay, with a WhatsApp desk added that gives room type, today's price and every charge.
+- **Monitor & Diagnosis:** tracks enquiries by hour, room types that stay empty, questions about charges, and how many repeat guests book direct.
 - **Growth & Ads:** suggests which nights and room types to promote, for example AC or deluxe rooms in the Sabarimala and exam periods, with an audience and a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as a room walk-through or how the 24-hour stay rule helps a train passenger.
-- **Conversion & Retention:** follows up unanswered enquiries, warns the desk about late arrivals and, with consent, invites past guests to book direct next time.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as a room walk-through or how the 24-hour stay rule helps a train passenger.
+- **Creative & Content Loop: retention:** follows up unanswered enquiries, warns the desk about late arrivals and, with consent, invites past guests to book direct next time.
 
 **Key risk:** It already has a live website with online booking: pitch the agent loop, not a site. A Managing Director is mentioned on the site but not named, and nobody knows if they are on site. Linking to the booking software would be a custom integration (Scale). The case depends on moving repeat guests to direct booking. House rules on child charges conflict and must be settled first.
 
@@ -83,7 +91,7 @@ No public figures or filing found.
 - Regular guests rebook through an app because nobody offers a direct route.
 
 ## 5. The fix: an autonomous AI system
-**Direct Desk: the existing site as storefront, with the four-agent loop behind it**
+**Direct Desk: the existing site as storefront, with the AI Factory loop behind it**
 
 1. **Storefront:** the current website and booking page stay. A guest messages at any hour and gets room types, AC or non-AC, today's price and the full rules, including every extra charge.
 2. It takes dates and arrival time, checks the desk's availability sheet or asks the desk, then sends a UPI link and a confirmation that repeats room type and total payable.

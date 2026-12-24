@@ -1,4 +1,8 @@
 # Auto & Two-Wheeler: Service Reminder & Test-Ride Loop
+**Universal link:** Bringing every vehicle back for its next service, and every enquiry to a test ride  
+**AI Factory product:** Service Bay AI Factory  
+**Pitch deck:** [open](../../decks/auto-two-wheeler/index.html) ([prep mode](../../decks/auto-two-wheeler/index.html?prep=1))
+
 11 listings: 4 two-wheeler dealers, 3 car or vehicle dealerships, 2 workshops (one auto-electrical), 1 tyre shop, 1 battery dealer. Skip large dealership groups as walk-in closes. Best first: independent workshops, tyre and battery shops, and owner-run two-wheeler dealers.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Dealers:** tap test ride done, then hot, later or lost.
 - **If nobody updates it:** the link shows the last status with its time, and the owner gets a list of open jobs at closing. No due date means no reminder.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads job cards, empty bays, due dates, test rides and tyre or battery sizes asked for.
 - Finds vehicles that did not return and test rides with no next step.

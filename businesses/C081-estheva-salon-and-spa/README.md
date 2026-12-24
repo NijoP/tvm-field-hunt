@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Estheva%20Salon%20and%20Spa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523332,76.954404) |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Estheva it means keeping each stylist's chair and the spa's treatment slots booked through the weekday hours, and bringing clients back when a cut or colour is due.
+
+**Revenue leak:** Observed: quality depends on which beautician is assigned, and men's haircuts attract the most criticism. Hypothesis: margin goes on redoing unhappy haircuts, empty weekday chairs and missed appointments, and clients are not asked back when a cut or colour is due.
+
 **Walk-in question:** "When a client wants a particular stylist for a cut or colour, how do they book today, and which weekday hours are chairs empty?"  
 Manglish (say it in your own words): "Client-inu oru prathyeka stylist-ine venamenkil ippo engane aanu book cheyyunnathu? Ethu divasam, ethu samayam aanu chair ozhinju kidakkunnath?"
 
 **Storefront:** A booking page that shows services, prices, free times and the stylists who do each service, linked from the salon's existing free-builder website and Google profile. Managers update the rota, prices and blocked hours.
 
-**Agent loop:**
-- **Monitor:** shows empty chair hours, no-shows, and which services such as colour, facial or massage are asked for but not booked, by stylist.
+**Factory loop:**
+- **Storefront layer:** a booking page that shows services, prices, free times and the stylists who do each service, linked from the salon's existing website and Google profile.
+- **Monitor & Diagnosis:** shows empty chair hours, no-shows, and which services such as colour, facial or massage are asked for but not booked, by stylist.
 - **Growth & Ads:** suggests which quiet weekday hours or which service, such as balayage or glass hair, to promote nearby. The salon pays for ads directly.
-- **Creative & Content:** a script and shot list for a stylist explaining a colour service, using clients only with their permission.
-- **Conversion & Retention:** reminds the client the day before, offers freed slots to a waiting list, and invites consenting clients back to the same stylist when a cut or colour is due.
+- **Creative & Content Loop: Reels:** a script and shot list for a stylist explaining a colour service, using clients only with their permission.
+- **Creative & Content Loop: retention:** reminds the client the day before, offers freed slots to a waiting list, and invites consenting clients back to the same stylist when a cut or colour is due.
 
 **Key risk:** No audit note. A basic website already exists. Reviews mention uneven service, hygiene and privacy concerns, which need management action and not software. Who can decide is not confirmed; a review refers to managers. Payback depends on repeat visits. Sunday hours conflict and Christmas opening is not confirmed.
 

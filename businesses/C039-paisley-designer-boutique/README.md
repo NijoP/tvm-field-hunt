@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paisley%20Designer%20Boutique%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52171,76.94969) |
 | Industry | Clothing, Textiles & Boutiques |
 | Ecosystem model | Live Stock-to-Reels Loop |
+| Universal link | Selling garments intelligently: moving new arrivals fast and clearing dead stock |
+| AI Factory product | Garment Flow AI Factory |
+| Pitch deck | [open deck](../../decks/clothing-textiles-boutiques/index.html) / [prep mode](../../decks/clothing-textiles-boutiques/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Paisley it means moving new sarees, kurtis and salwar sets quickly, spotting the designs that sit, and getting custom-stitched orders out on time so buyers return.
+
+**Revenue leak:** Observed: the policy pages say nothing about alterations or stitching time, so customers have to ask. Hypothesis: margin goes on staff time for "is it ready?" calls, re-stitching and slow-moving designs that past customers never hear about.
+
 **Walk-in question:** "Which designs are sitting longest right now, and how many "is it ready?" calls do you get about stitching in a day?"  
 Manglish (say it in your own words): "Ippol ethu design aanu kooduthal naal irikkunnath? Oru divasam 'ready aayo' ennu chodichu ethra call varunnu?"
 
 **Storefront:** The existing website and online store stay. We add a stitching-order tracker and a live new-arrivals view fed from that store. Staff enter an order once, tap each stage (cutting, stitching, ready) and mark designs that are sold out.
 
-**Agent loop:**
-- **Monitor:** tracks which sarees, kurtis and salwar sets sell or stall, late stitching orders, and how many orders come back for alteration.
+**Factory loop:**
+- **Storefront layer:** the existing website and online store stay, with a stitching-order tracker and a live new-arrivals view fed from that store added to them.
+- **Monitor & Diagnosis:** tracks which sarees, kurtis and salwar sets sell or stall, late stitching orders, and how many orders come back for alteration.
 - **Growth & Ads:** suggests one slow design or a customisation-included set to promote each week, with audience and budget guidance; Paisley pays Meta directly.
-- **Creative & Content:** a script and hook showing one "Styled by Paisley" outfit from fabric to finish, with a posting plan.
-- **Conversion & Retention:** answers order-status questions, books a trial when an order is ready, and tells consenting past buyers when something suits their saved measurements.
+- **Creative & Content Loop: Reels:** a script and hook showing one "Styled by Paisley" outfit from fabric to finish, with a posting plan.
+- **Creative & Content Loop: retention:** answers order-status questions, books a trial when an order is ready, and tells consenting past buyers when something suits their saved measurements.
 
 **Key risk:** No audit note. A website, online store, WhatsApp, Instagram and YouTube already exist, so never pitch a website. The payback margin is thin. Opening hours, owner presence and Christmas opening are not confirmed.
 

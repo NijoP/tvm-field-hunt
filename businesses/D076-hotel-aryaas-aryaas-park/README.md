@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Aryaas%20/%20Aryaas%20Park%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4882562,76.9503367) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Aryaas Park this means turning rushed train and bus passengers, and tour or pilgrim groups, into parcel orders, planned group meals and return visits, including outside the lunch rush.
+
+**Revenue leak:** The lunch rush: a July 2026 reviewer found the ordinary section full and took AC seating instead. Hypothesis: travellers with little time see the crowd and leave without buying, and few diners can be contacted again.
+
 **Walk-in question:** At lunch, when the ordinary section is full, how many people look at the crowd and leave, and which dishes could you have packed for them quickly?
 
 *Manglish (say it in your own words):* "Uchakku ordinary section full aakumbol, crowd kandu thirichu pokunnavar ethra per undaakum? Avarkku pettennu pack cheythu kodukkaan pattunna items ethokkeyaanu?"
 
 **Storefront:** A parcel and group-booking page, opened from a QR code or a WhatsApp link, showing only what is available at that hour (for example, no meals at night). A train passenger picks items and a pickup time; a group gives headcount and arrival time. Staff update the menu by time of day, packing times and sold-out items.
 
-**Agent loop:**
-- **Monitor:** counts parcel pre-orders, group enquiries and cancellations by hour, so the owner sees when the lunch rush turns people away and which quick items move.
+**Factory loop:**
+- **Storefront layer:** a parcel and group-booking page, opened from a QR code or a WhatsApp link, showing only what is available at that hour.
+- **Monitor & Diagnosis:** counts parcel pre-orders, group enquiries and cancellations by hour, so the owner sees when the lunch rush turns people away and which quick items move.
 - **Growth & Ads (Growth Loop and above):** suggests what to push and when, for example quick parcels before the lunch rush or group meals in Sabarimala season, with an audience and a small test budget the owner approves.
-- **Creative & Content (Creative Loop only):** turns that into a short video plan, for example "order before your train, collect it packed", filmed by staff at the packing counter.
-- **Conversion & Retention (Growth Loop and above):** follows up group enquiries that did not confirm and invites past group organisers, with their consent, to book again.
+- **Creative & Content Loop: Reels (Creative Loop only):** turns that into a short video plan, for example "order before your train, collect it packed", filmed by staff at the packing counter.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up group enquiries that did not confirm and invites past group organisers, with their consent, to book again.
 
 **Key risk:** Three similar names stand within about 65 m, so confirm you are in Aryaas Park before pitching. The owner and registered company were not found. Margin is thin at this price: keep replies and messages inside the caps, because the volume first assumed for this restaurant (2,500 replies a month) is above the Foundation cap.
 
@@ -84,7 +92,7 @@ Main costs are likely provisions, a large kitchen and service team, prime-locati
 - With thousands of diners, few can be contacted again.
 
 ## 5. The fix: an autonomous AI system
-**Train-Time Parcel & Group Desk: a storefront with the four-agent loop behind it**
+**Train-Time Parcel & Group Desk: a storefront with the AI Factory loop behind it**
 
 1. **Storefront:** a traveller scans a QR code or messages before arriving, and gives items, number of people and pickup or train time.
 2. It shows only what is available then, totals the bill and sends the restaurant's UPI details.

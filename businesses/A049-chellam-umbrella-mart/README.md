@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chellam%20Umbrella%20Mart%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5238479,76.939873) |
 | Industry | Home, Furniture & Interiors |
 | Ecosystem model | Quote-to-Site-Visit Loop |
+| Universal link | Turning every enquiry into a quote, a site visit and an order |
+| AI Factory product | Quote-to-Order AI Factory |
+| Pitch deck | [open deck](../../decks/home-furniture-interiors/index.html) / [prep mode](../../decks/home-furniture-interiors/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning each person who tries a mattress or asks about a bed, pillow, umbrella or bag into a clear price, a visit to the shop and an order.
+- **Revenue leak:** Hypothesis: people who try a mattress and say "we will think about it" are not followed up. The listed mattresses are ₹8,295 and ₹12,585, so each one who does not return is a sizeable lost bill.
 - **Walk-in question:** "In a week, how many people try a mattress, say they will think about it, and never hear from the shop again?"
   - Manglish (say it in your own words): "Aazhchayil ethra per mattress try cheythittu 'aalochikkam' ennu paranju pokunnund? Avare pinne aarenkilum vilikkaarundo?"
 - **Storefront:** Chellam's own catalogue page with WhatsApp, covering the mattresses on display, pillows, umbrellas and bags, and a "book a visit" option. Staff update prices, what is on display and umbrella stock. The Duroflex store page stays as it is.
-- **Agent loop:**
-  - **Monitor** (included in Growth Loop): tracks which mattress people ask about, such as LiveIn or Back Magic Pro, where they stop, and which umbrella stock is not moving before the season ends.
+- **Factory loop:**
+  - **Storefront layer:** Chellam's own catalogue page with WhatsApp, covering mattresses on display, pillows, umbrellas and bags, with a "book a visit" option.
+  - **Monitor & Diagnosis** (included in Growth Loop): tracks which mattress people ask about, such as LiveIn or Back Magic Pro, where they stop, and which umbrella stock is not moving before the season ends.
   - **Growth & Ads** (included in Growth Loop): suggests what to promote and when, such as umbrellas before the monsoon and school reopening, with budget rules. The owner approves, and pays Meta or Google directly.
-  - **Creative & Content** (added with Creative Loop, ₹75,000): plans a short video, such as comparing two mattresses in the hub, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
-  - **Conversion & Retention** (included in Growth Loop): follows up on day 2 and day 6 with visitors who agreed, and sends one umbrella offer in May to customers who opted in.
+  - **Creative & Content Loop: Reels** (added with Creative Loop, ₹75,000): plans a short video, such as comparing two mattresses in the hub, with a script and posting day. The four edited videos a month come only with the Creative Loop, ₹75,000.
+  - **Creative & Content Loop: retention** (included in Growth Loop): follows up on day 2 and day 6 with visitors who agreed, and sends one umbrella offer in May to customers who opted in.
 - **Key risk:**
   - Margin: the old ₹30,000 offer only broke even at assumed volumes. Sell with message caps.
   - The ₹45,000 Growth Loop takes about 18.8 months to pay back on the dossier's assumptions.
@@ -78,7 +84,7 @@ Main costs are likely stock, rent, staff and unsold seasonal stock. Margin proba
 - Past umbrella buyers are not on any contact list, so each monsoon starts from zero.
 
 ## 5. The fix: an autonomous AI system
-**Chellam Follow-up Assistant**: a working storefront with a four-agent loop behind it.**
+**Chellam Follow-up Assistant**: a working storefront with an AI Factory loop behind it.**
 
 **The storefront:**
 1. A visitor scans a QR code at the mattress display and agrees to WhatsApp messages.

@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Gopinath%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) |
 | Industry | Clinics, Dental & Diagnostics |
 | Ecosystem model | Patient Recall Loop |
+| Universal link | Bringing every patient back for the follow-up, test or recall they are due |
+| AI Factory product | Patient Recall AI Factory |
+| Pitch deck | [open deck](../../decks/clinics-dental-diagnostics/index.html) / [prep mode](../../decks/clinics-dental-diagnostics/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Bringing patients back for the yearly checkup or next test they are due, with their consent, and getting each scan patient who walks in through the queue.
+- **Revenue leak:** Two separate Google reviews describe a long wait for scans, and one says the waiting space is small. Hypothesis: some scan patients leave without being scanned, while afternoon slots sit idle.
 - **Walk-in question:** "How many scan patients leave each day because of the wait, and which afternoon hours are the scan rooms idle?"
   Manglish: "Scan-inu vannittu wait cheyyaan pattaathe thirichu pokunnavar oru divasam ethra per undaakum? Uchakku shesham ethu samayam aanu scan room ozhinju kidakkunnathu?" (say it in your own words)
 - **Storefront:** A live token page for the Medical College centre, linked from drgopinaths.com, where a patient picks the scan type, gets a token and sees the queue. Online reports and home collection already work, so leave them alone. Front-desk staff tap "next" and update scan types, preparation notes and hours.
-- **Agent loop:**
-  - **Monitor:** tracks tokens issued and not served, average wait by scan type, and idle afternoon hours. Counts only, no patient details.
+- **Factory loop:**
+  - **Storefront layer:** a live token page for the Medical College centre, linked from drgopinaths.com, where a patient picks the scan type, gets a token and sees the queue.
+  - **Monitor & Diagnosis:** tracks tokens issued and not served, average wait by scan type, and idle afternoon hours. Counts only, no patient details.
   - **Growth & Ads:** suggests which health package (₹1,000, ₹2,000 or ₹3,500) or quiet slot to promote, and to which area.
-  - **Creative & Content** (Creative Loop upgrade): short videos on how the token works or how to prepare for a test, using notes the centre approves. No patients shown.
-  - **Conversion & Retention:** turn alerts, missed-token handling, and a yearly checkup reminder for patients who agreed to it.
+  - **Creative & Content Loop: Reels** (Creative Loop upgrade): short videos on how the token works or how to prepare for a test, using notes the centre approves. No patients shown.
+  - **Creative & Content Loop: retention:** turn alerts, missed-token handling, and a yearly checkup reminder for patients who agreed to it.
 - **Key risk:** The first costing assumed 3,100 utility messages a month; Growth Loop includes 500, so turn alerts must be limited or paid as overage. The owner's presence is unknown, and branch lists and Sunday hours disagree on the website. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Growth Loop, ₹45,000 for 12 months (2,000 AI replies, 500 utility, 300 marketing messages a month). Why: turn alerts and checkup recall need the Conversion & Retention Agent, and the dossier's estimate pays it back in about 7 months.
 - **Blueprint:** [Clinics, Dental & Diagnostics](../../playbook/industries/clinics-dental-diagnostics.md)

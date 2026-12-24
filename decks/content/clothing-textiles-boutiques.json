@@ -1,0 +1,108 @@
+{
+  "slug": "clothing-textiles-boutiques",
+  "label": "Clothing, Textiles & Boutiques",
+  "factory_name": "Garment Flow AI Factory",
+  "tagline": "Selling garments intelligently: moving new arrivals fast and clearing dead stock",
+  "universal_link": {
+    "heading": "Move new arrivals fast, and clear the dead stock",
+    "reality": [
+      "Customers see a dress on Reels, then send 'price please' and 'size L undo?' to several shops on WhatsApp.",
+      "You buy heavily for Onam and weddings, and what does not sell stays folded on the shelf.",
+      "Big textile showrooms and online apps show hundreds of designs. Your best pieces are seen only by people who walk in."
+    ],
+    "seasons": ["Onam", "Wedding season", "Christmas", "Vishu", "School reopening"],
+    "leak": "Your money sits folded on the shelf. Each month a piece waits, it looks older and usually sells for less."
+  },
+  "why_websites_fail": {
+    "heading": "An online shop is just a second shelf",
+    "points": [
+      "Stock can sit unsold online just as long as it sits in the shop.",
+      "It shows size L after the last one is sold, because nobody updated it.",
+      "It cannot say whether people missed the saree, or saw it and left."
+    ],
+    "pivot": "No. An online shop is a second shelf. This starts from stock that is not moving, finds out why, suggests what to film and who to show, and replies when they ask for the size."
+  },
+  "factory": {
+    "inputs": ["Stock photos", "Sizes and prices", "Sold taps"],
+    "storefront": "Live page of pieces really in shop, with price, sizes left and a 'keep this for me' button.",
+    "monitor": "Flags pieces unsold after 45 days: nobody saw it, or many asked and nobody bought.",
+    "ads": "Suggests five pieces to push, to whom, and raises budget on holds, not likes.",
+    "creative": "Turns slow pieces into 15-second Reels. Tells opted-in customers when their size arrives.",
+    "outputs": ["Holds and visits", "Dead stock cleared", "Repeat customers"]
+  },
+  "loop_example": {
+    "heading": "Example: one mustard cotton saree, 45 days unsold",
+    "steps": [
+      {"stage": "Monitor", "text": "Say a mustard cotton saree at ₹2,500 has waited 45 days. Many opened its photo, but nobody asked to keep it."},
+      {"stage": "Diagnosis", "text": "So people did see it. The likely reason: the photo shows it folded, and they cannot picture it worn or matched."},
+      {"stage": "Ads & scale", "text": "The agent suggests a small ad before Vishu to saree buyers nearby. You approve. The budget rises only if holds or visits come."},
+      {"stage": "Reels & retention", "text": "Staff film 'one saree, three blouses'. Those who asked get a follow-up, twice at most. Holds and sales go back to Monitor."}
+    ]
+  },
+  "business_model": {
+    "heading": "How a folded piece turns back into cash",
+    "steps": [
+      {"label": "You add stock", "detail": "Take a photo, tap category, price and sizes. Start with 30 to 50 pieces."},
+      {"label": "Customers pick", "detail": "They see what is really in the shop, then ask to hold it or visit."},
+      {"label": "Agents choose", "detail": "They list slow pieces and suggest what to push. You decide any discount."},
+      {"label": "You fund ads", "detail": "A small ad for the chosen pieces. More money only if holds or visits come."},
+      {"label": "Cash comes back", "detail": "Stock money returns with its margin, ready for the next season's buying."}
+    ],
+    "note": "You pay Meta directly from your own ad account. Ad spend is never inside our fee, and you approve every discount."
+  },
+  "funnel": {
+    "heading": "From a Reel to a regular customer",
+    "stages": [
+      {"label": "Seen", "detail": "They see the piece in a Reel, an ad or your WhatsApp Status."},
+      {"label": "Asks", "detail": "'Price ethra, size undo?' is answered from live stock, not from memory."},
+      {"label": "Buys", "detail": "They hold the piece or fix a visit. Staff handle fitting and bargaining."},
+      {"label": "Returns", "detail": "Opted-in customers hear when their size, style or wedding need arrives."},
+      {"label": "Teaches", "detail": "Holds, visits and sales per piece decide the next Reel and next purchase."}
+    ],
+    "compounding": "By month 6 you have your own record of which colours, sizes and prices moved and which sat. The next Onam purchase starts from that, not from memory."
+  },
+  "before_after": {
+    "before": [
+      "Dead stock noticed only at year-end cleaning",
+      "'Size L undo?' answered hours later",
+      "Reels made of whatever looks nice that day",
+      "Wedding enquiry comes once and goes quiet"
+    ],
+    "after": [
+      "Slow pieces listed every week, with the likely reason",
+      "Price and size answered from live stock entries",
+      "Reels planned around stock that needs to move",
+      "Occasion and date saved, followed up twice at most"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Moving stock needs ad guidance and customer follow-up, and both start here. Creative Loop adds four edited Reels a month from your footage.",
+    "cap_rule": "Sending new arrivals to the full customer list weekly breaks the cap. Rule: use the free Channel; pay only for size, style or occasion requests."
+  },
+  "payback": {
+    "heading": "Five extra boutique bills a month cover it",
+    "assumptions": [
+      {"label": "Boutique bill", "value": "₹2,500, 35% margin = ₹875"},
+      {"label": "Textile shop bill", "value": "₹1,200, 25% margin = ₹300"},
+      {"label": "Bridal bill", "value": "₹15,000, 25% margin = ₹3,750"}
+    ],
+    "rows": [
+      {"tier": "Foundation Storefront", "fee": "₹25,000", "covers": "3 extra boutique bills, or 7 textile bills, a month"},
+      {"tier": "Growth Loop", "fee": "₹45,000", "covers": "5 extra boutique bills, or 13 textile bills, a month"},
+      {"tier": "Creative Loop", "fee": "₹75,000", "covers": "8 extra boutique bills, or 21 textile bills, a month"}
+    ],
+    "note": "This is an estimate over 12 months. Use your own bill and real selling price; discounts cut the margin. Ad spend is on top."
+  },
+  "day7": {
+    "deliverable": "A live page of 30 pieces with sizes and a 'keep this for me' button, plus your first slow-stock list.",
+    "needs": [
+      "30 pieces you choose, at least 10 slow ones",
+      "Prices, sizes and rough arrival month",
+      "WhatsApp number and one staff member for photos"
+    ],
+    "day30": "Wedding follow-ups, size alerts and ad recommendations are running. Creative Loop adds the video calendar.",
+    "next_step": "Start Growth Loop at ₹45,000, or test your staff's photo habit with a Day-7 Pilot at ₹10,000.",
+    "manglish": "Shelf-il kettikidakkunna stock aanu nammude aadyathe Reel."
+  }
+}

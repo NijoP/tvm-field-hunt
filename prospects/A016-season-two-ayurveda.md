@@ -2,7 +2,8 @@
 
 - **Stop:** A016 (segment A), **unknown** side of the road
 - **Industry:** Clinics, Dental & Diagnostics ([blueprint](../playbook/industries/clinics-dental-diagnostics.md))
-- **Ecosystem model:** Patient Recall Loop
+- **Universal link:** Bringing every patient back for the follow-up, test or recall they are due
+- **AI Factory product:** Patient Recall AI Factory ([pitch deck](../decks/clinics-dental-diagnostics/index.html) | [prep mode](../decks/clinics-dental-diagnostics/index.html?prep=1))
 - **Where:** 1st Floor, Koluthara Towers, near Marappalam, Pattom
 - **Phone:** +91 82811 10357
 - **Decision-maker:** Chain or Corporate Blocker

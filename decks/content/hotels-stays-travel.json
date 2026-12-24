@@ -1,0 +1,108 @@
+{
+  "slug": "hotels-stays-travel",
+  "label": "Hotels, Stays & Travel",
+  "factory_name": "Direct Booking AI Factory",
+  "tagline": "Fill the empty weekday rooms, and keep the commission.",
+  "universal_link": {
+    "heading": "Filling every room-night, booked direct",
+    "reality": [
+      "Booking sites bring new guests, then take a commission again when the same guest comes back.",
+      "Guests check photos on Google Maps, then ask tariff and availability on WhatsApp, often late at night.",
+      "Festival weeks fill up. Ordinary weekdays leave rooms empty while staff, power and rent still cost the same."
+    ],
+    "seasons": ["Christmas and New Year", "Onam", "Attukal Pongala", "Wedding season", "Exam dates"],
+    "leak": "An empty room tonight cannot be sold tomorrow. A slow reply at 11 pm and a commission on a returning guest cost you too."
+  },
+  "why_websites_fail": {
+    "heading": "A room page cannot answer at 11 pm",
+    "points": [
+      "It shows room photos, but not whether a room is free tonight.",
+      "It does not follow up the guest who asked the tariff and went silent.",
+      "It cannot warn you that the week after next looks empty."
+    ],
+    "pivot": "No. Your website shows a room. This replies at midnight, checks with your desk, follows up, and shows empty nights early. Keep booking sites for new guests; let returning guests book direct."
+  },
+  "factory": {
+    "inputs": ["Rooms free tonight", "Tariff and photos", "Guest enquiries"],
+    "storefront": "Room page with real photos, tariff, tonight's availability and a WhatsApp booking request. Agencies show tour packages.",
+    "monitor": "Tracks empty dates, late-night enquiries, lost quotes, and direct nights against booking-site nights.",
+    "ads": "Picks empty dates 7 to 21 days ahead, which guests to reach, and when to stop.",
+    "creative": "Films the station walk and room tour. Follows up quotes and invites opted-in guests back.",
+    "outputs": ["Direct bookings", "Fuller weekdays", "Returning guests"]
+  },
+  "loop_example": {
+    "heading": "Example: an AC double room on Sunday nights",
+    "steps": [
+      {"stage": "Monitor", "text": "Say AC doubles at ₹1,500 look empty for the next two Sundays, and some late-night WhatsApp enquiries went unanswered."},
+      {"stage": "Diagnosis", "text": "The likely reason: exam candidates and hospital families ask after 10 pm, get no reply, and book elsewhere by morning."},
+      {"stage": "Ads & scale", "text": "The agent suggests a small search ad for those Sundays. You set the lowest rate. It stops if each booking costs too much."},
+      {"stage": "Reels & retention", "text": "A station-to-room walk becomes a Reel. Unanswered quotes get a follow-up, twice at most. Booked and lost stays go back to Monitor."}
+    ]
+  },
+  "business_model": {
+    "heading": "How an empty night becomes a direct booking",
+    "steps": [
+      {"label": "Desk updates rooms", "detail": "Reception taps plus or minus for rooms free, morning and evening."},
+      {"label": "Guests ask direct", "detail": "They see tariff and photos and send dates on WhatsApp, day or night."},
+      {"label": "Agents plan ahead", "detail": "They spot empty dates and suggest which room to push and to whom."},
+      {"label": "You fund ads", "detail": "You approve a small search or map ad for those dates only."},
+      {"label": "Profit stays", "detail": "Reception confirms and takes payment. No booking-site commission on that direct night."}
+    ],
+    "note": "You pay Google or Meta directly from your own ad account. Ad spend is never inside our fee, and you set the lowest rate."
+  },
+  "funnel": {
+    "heading": "From a map search to a returning guest",
+    "stages": [
+      {"label": "Found", "detail": "Guests find you on Google Maps, a search ad or a Reel."},
+      {"label": "Enquires", "detail": "They ask on WhatsApp. Dates, guests and arrival time are collected at once."},
+      {"label": "Books", "detail": "Reception confirms the room. Confirmation and directions go to the guest."},
+      {"label": "Comes back", "detail": "Every guest is asked for a review. Opted-in guests hear about open dates."},
+      {"label": "Teaches", "detail": "Booked, lost and repeat stays change which dates and guests come next."}
+    ],
+    "compounding": "By month 6 the system knows your weak weekdays, why quotes were lost, and which opted-in guests may return. Each empty week is spotted from your own records."
+  },
+  "before_after": {
+    "before": [
+      "11 pm enquiry seen the next morning",
+      "Returning guest books again through a booking site",
+      "Empty weekday noticed on the same evening",
+      "Tariff sent once, then forgotten"
+    ],
+    "after": [
+      "Tariff and photos sent at night; reception confirms the room",
+      "Returning guest messages your own number to book",
+      "Empty dates flagged 7 to 21 days ahead",
+      "Quote followed up, twice at most, and result recorded"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Growth Loop",
+    "why": "Filling empty dates needs quote follow-up and ad guidance, and both start here. Hostels, taxi services and very small lodges can begin with Foundation.",
+    "cap_rule": "Season offers to the whole guest register break the cap. Rule: paid offers only to opted-in past guests, for a dated empty period."
+  },
+  "payback": {
+    "heading": "Four extra room-nights a month cover it",
+    "assumptions": [
+      {"label": "Extra room-night", "value": "₹1,500"},
+      {"label": "Kept from an empty room filled", "value": "80% = ₹1,200"},
+      {"label": "Night moved from site to direct", "value": "18% commission = ₹270"}
+    ],
+    "rows": [
+      {"tier": "Foundation Storefront", "fee": "₹25,000", "covers": "2 extra nights, or 8 nights moved direct, a month"},
+      {"tier": "Growth Loop", "fee": "₹45,000", "covers": "4 extra nights, or 14 nights moved direct, a month"},
+      {"tier": "Creative Loop", "fee": "₹75,000", "covers": "6 extra nights, or 24 nights moved direct, a month"}
+    ],
+    "note": "This is an estimate that assumes staff and rent are already paid. Use your own tariff and commission. Ad spend is on top."
+  },
+  "day7": {
+    "deliverable": "A room page with tariff and photos, a two-tap room counter, and enquiries answered with details collected for reception.",
+    "needs": [
+      "Room list, tariff, photos and cancellation rule",
+      "WhatsApp number and Google profile access",
+      "Name of the person on night duty"
+    ],
+    "day30": "Quote follow-ups, review requests to every guest, and the first empty-date recommendations are running.",
+    "next_step": "Start Growth Loop at ₹45,000, or show your partner a Day-7 Pilot at ₹10,000 first.",
+    "manglish": "Booking site puthiya guest-ine tharum; pazhaya guest nerittu ningale vilikkatte, commission illaathe."
+  }
+}

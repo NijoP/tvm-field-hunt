@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sanchi%20Bags%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4959563,76.9550973) |
 | Industry | Jewellery, Footwear, Opticians & Accessories |
 | Ecosystem model | Catalogue-to-Occasion Loop |
+| Universal link | Matching the right piece to the right occasion before the customer goes elsewhere |
+| AI Factory product | Occasion AI Factory |
+| Pitch deck | [open deck](../../decks/jewellery-footwear-opticians-accessories/index.html) / [prep mode](../../decks/jewellery-footwear-opticians-accessories/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Sanchi Bags this means matching the right bag, kit or gift box to each conference, wedding or year-end order before the organiser goes to another supplier.
+
+**Revenue leak:** Bulk enquiries: the wholesale page shows no price band, minimum quantity or delivery time, and buyers are sent to a general form. Hypothesis: quotes are then not chased, and yearly events are not contacted before their next edition.
+
 **Walk-in question:** How many bulk quotes do you send in a month, how many become orders, and which clients order again for the same event every year?
 
 *Manglish (say it in your own words):* "Oru maasam ethra bulk quote ayakkunnu, athil ethra order aakunnu? Ella varshavum athe event-inu veendum order tharunna clients aarokkeyaanu?"
 
 **Storefront:** Keep the Shopify site and add a bulk-quote desk for conference kits, jute shoppers, laptop bags and gift boxes. A buyer gives quantity, logo, colours, event date and budget and gets an approved price range. Staff update price bands, lead times and the catalogue; the sales person sends the final quote.
 
-**Agent loop:**
-- **Monitor:** tracks which bulk products are asked for, which quotes stall and at what quantity, and which showroom lines are slow.
+**Factory loop:**
+- **Storefront layer:** the Shopify site stays, with a bulk-quote desk added for conference kits, jute shoppers, laptop bags and gift boxes.
+- **Monitor & Diagnosis:** tracks which bulk products are asked for, which quotes stall and at what quantity, and which showroom lines are slow.
 - **Growth & Ads (Growth Loop and above):** suggests what to promote and when, for example 2027 diaries now or delegate bags before conference season, with an audience and a budget rule.
-- **Creative & Content (Creative Loop only):** plans short videos such as screen printing a logo or stitching a delegate bag, shot at the unit or showroom.
-- **Conversion & Retention (Growth Loop and above):** follows up quotes on day 2 and day 5 and writes to past bulk clients ten months later, before the event returns.
+- **Creative & Content Loop: Reels (Creative Loop only):** plans short videos such as screen printing a logo or stitching a delegate bag, shot at the unit or showroom.
+- **Creative & Content Loop: retention (Growth Loop and above):** follows up quotes on day 2 and day 5 and writes to past bulk clients ten months later, before the event returns.
 
 **Key risk:** It already has a Shopify site, so do not pitch a website. The average bulk order value is unknown and decides the payback. The founder may or may not be at the Panavila showroom. The contact page gives two PIN codes for it. Reading live stock from Shopify by custom integration would be Scale; the first version uses a price and catalogue sheet.
 
@@ -80,7 +88,7 @@ Every input is an assumption. The claimed 500 bags a day was not used, because i
 - Yearly events are not contacted before their next edition.
 
 ## 5. The fix: an autonomous AI system
-**Sanchi Bulk Quote Desk: the Shopify site as storefront, with the four-agent loop behind it**
+**Sanchi Bulk Quote Desk: the Shopify site as storefront, with the AI Factory loop behind it**
 
 1. **Storefront:** a buyer messages on WhatsApp or fills the site form. The assistant asks product, quantity, logo, colours, event date and budget.
 2. It returns an approved price range, matching catalogue pages and a realistic delivery date, then hands the full brief to the sales person, who confirms the final quote.

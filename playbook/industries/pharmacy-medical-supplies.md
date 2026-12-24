@@ -1,4 +1,8 @@
 # Pharmacy & Medical Supplies: Refill & Reorder Loop
+**Universal link:** Keeping every regular's monthly refill in this shop  
+**AI Factory product:** Refill AI Factory  
+**Pitch deck:** [open](../../decks/pharmacy-medical-supplies/index.html) ([prep mode](../../decks/pharmacy-medical-supplies/index.html?prep=1))
+
 15 listings: 12 medical stores and 3 surgical suppliers. Most look owner-run; one is flagged as a possible chain branch. Skip chain and cooperative branches, and any shop with few monthly regulars.
 
 ## 1. Walk-in opening and discovery questions
@@ -18,7 +22,9 @@
 - **Staff update:** tap accept, call customer, or ready. Non-prescription stock is a simple in/out switch.
 - **If nobody updates it:** requests stay "pharmacist checking" and the shop phone is alerted. Items not confirmed for 7 days show "call to check".
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor** (all tiers)
 - Reads refill requests, uncollected orders, "not in stock" answers and, if available, a billing export with expiry dates.
 - Finds which regulars lapsed and which items stall.

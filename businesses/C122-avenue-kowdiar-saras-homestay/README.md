@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Avenue%20Kowdiar%20%28Saras%20homestay%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.514714,76.960819) |
 | Industry | Hotels, Stays & Travel |
 | Ecosystem model | Direct Booking Loop |
+| Universal link | Filling every room-night, booked direct |
+| AI Factory product | Direct Booking AI Factory |
+| Pitch deck | [open deck](../../decks/hotels-stays-travel/index.html) / [prep mode](../../decks/hotels-stays-travel/index.html?prep=1) |
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Avenue Kowdiar it means filling more nights of the whole eight-bedroom villa with families and groups who book with the owner directly instead of through Airbnb.
+
+**Revenue leak:** Observed: the villa's own site has no online booking or payment, only a Google Calendar link, and it contradicts itself on breakfast. Hypothesis: NRI enquiries that arrive at night, India time, wait for an answer, weekdays stay empty, and fees are paid on Airbnb bookings that could have been direct.
+
 **Walk-in question:** "Last year, how many nights was the villa booked, how many came through Airbnb, and how many group enquiries did not book?"  
 Manglish (say it in your own words): "Kazhinja varsham ethra raathri book aayi, athil ethra Airbnb vazhi? Ethra group enquiry vannittu book aakaathe poyi?"
 
 **Storefront:** A corrected mobile booking page for the whole villa, showing available dates, rate, capacity and house rules, on the domain the family already owns. The owner updates the tariff and blocked dates, and approves every booking. Today the site offers only phone, email and a Google Calendar link.
 
-**Agent loop:**
-- **Monitor:** tracks enquiries by date and purpose, nights booked direct against Airbnb, unanswered dates and empty weekdays.
+**Factory loop:**
+- **Storefront layer:** a corrected mobile booking page for the whole villa, showing available dates, rate, capacity and house rules, on the domain the family already owns.
+- **Monitor & Diagnosis:** tracks enquiries by date and purpose, nights booked direct against Airbnb, unanswered dates and empty weekdays.
 - **Growth & Ads:** suggests which open dates to promote, such as December-January family visits or wedding dates, with a small test budget the owner pays directly.
-- **Creative & Content:** a script and shot list for a walk-through of the restored art deco house and its eight bedrooms.
-- **Conversion & Retention:** answers date and rate questions at night, follows up group enquiries, sends directions, and reminds consenting past guests once a year.
+- **Creative & Content Loop: Reels:** a script and shot list for a walk-through of the restored art deco house and its eight bedrooms.
+- **Creative & Content Loop: retention:** answers date and rate questions at night, follows up group enquiries, sends directions, and reminds consenting past guests once a year.
 
 **Key risk:** No audit note. The owner may not be there, so phone ahead. The ₹25,000 tariff page is dated 2023 and does not say "per night". The website already exists but contradicts itself on breakfast. A few bookings a year decide the payback. Guests may be in residence at Christmas.
 

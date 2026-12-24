@@ -1,4 +1,8 @@
 # Salons, Spas & Fitness: Slot-Fill & Rebooking Loop
+**Universal link:** Keeping every chair, slot and membership full  
+**AI Factory product:** Full Chair AI Factory  
+**Pitch deck:** [open](../../decks/salons-spas-fitness/index.html) ([prep mode](../../decks/salons-spas-fitness/index.html?prep=1))
+
 **In the dataset:** 24 listings: 10 gyms and 14 salons, parlours, spas and barbers, including one tattoo studio; a few businesses appear twice. **Skip:** the 5 flagged as chain or franchise, and walk-in-only barbers with no wish to take bookings.
 
 ## 1. Walk-in opening and discovery questions
@@ -17,7 +21,9 @@
 - **Staff update:** tap a slot to block it for a walk-in, tap "came" or "did not come". Gyms keep one member list with expiry dates.
 - **If nobody updates it:** online slots switch to "request a time", and the front desk confirms each one.
 
-## 3. The four-agent loop
+## 3. The AI Factory loop
+The storefront in section 2 is layer 1 of the factory, and in the deck's four-part naming the Conversion & Retention work below is part of the Creative & Content Loop (Reels + Retention).
+
 **Monitor (all tiers)**
 - Reads slots, walk-in blocks, no-shows and services, gym expiry dates.
 - Flags the emptiest hours, no-show patterns and members due to lapse.

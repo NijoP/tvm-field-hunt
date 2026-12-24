@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sevana%20Medicines%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5031544,76.9505207) |
 | Industry | Pharmacy & Medical Supplies |
 | Ecosystem model | Refill & Reorder Loop |
+| Universal link | Keeping every regular's monthly refill in this shop |
+| AI Factory product | Refill AI Factory |
+| Pitch deck | [open deck](../../decks/pharmacy-medical-supplies/index.html) / [prep mode](../../decks/pharmacy-medical-supplies/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Long-term patients who buy repeat medicines, such as for blood pressure and diabetes, should collect every month's supply from this Palayam counter.
+
+**Revenue leak:** Hypothesis: regular patients get no reminder before their medicines run out, so a lapsed refill can go unnoticed. Near-expiry stock found by hand, too late to move to another branch, is a second possible loss (also hypothesis).
+
 **Walk-in question:**
 - English: "For your regular BP and sugar patients, who notices when someone who comes every month stops coming? And are software decisions made here or at head office?"
 - Manglish: "Ellaa maasavum BP, sugar marunnu vaangunna oraal varaathe aayaal athu aaraanu shradhikkunnathu? Software theerumaanikkunnathu ivideyaano, head office-ilaano?"
 
 **Storefront:** A refill-request page for this branch: the customer sends a prescription photo, the pharmacist approves it, and the customer sees when to collect. Staff update request status and upload the billing and stock export.
 
-**Agent loop:**
-- **Monitor:** reports refill requests, regulars who have lapsed, busy counter hours, and stock expiring within 90 days, in totals with no patient names.
+**Factory loop:**
+- **Storefront layer:** a refill-request page for this branch where the customer sends a prescription photo, the pharmacist approves it and the customer sees when to collect, while staff update status and upload the billing and stock export.
+- **Monitor & Diagnosis:** reports refill requests, regulars who have lapsed, busy counter hours, and stock expiring within 90 days, in totals with no patient names.
 - **Growth & Ads:** suggests promoting the pickup service and opening hours to nearby market shoppers and office staff. Prescription medicines are never advertised and patient data is never used for an audience.
-- **Creative & Content:** scripts short service videos, such as how to send a prescription and collect without waiting. No medical claims.
-- **Conversion & Retention:** with written consent only, reminds a regular five days before the supply runs out and prepares the pharmacist's queue.
+- **Creative & Content Loop: Reels:** scripts short service videos, such as how to send a prescription and collect without waiting. No medical claims.
+- **Creative & Content Loop: retention:** with written consent only, reminds a regular five days before the supply runs out and prepares the pharmacist's queue.
 
 For a chain, which agents run is agreed in the Scale quote. For one branch: at Foundation only the storefront and the Monitor Agent run. Growth & Ads and Conversion & Retention start at Growth Loop (₹45,000); Creative & Content starts at Creative Loop (₹75,000).
 
@@ -82,7 +90,7 @@ Retail margin on price-controlled medicines is about 16%, and a discount shop ke
 - Near-expiry stock is found by hand, too late to move to another branch.
 
 ## 5. The fix: an autonomous AI system
-**Name: Sevana Refill Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Sevana Refill Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends a refill request or prescription photo through the branch page.
 2. **Pharmacist queue:** the request is checked against the stock file. After the pharmacist approves, the customer gets a pickup time.

@@ -7,6 +7,9 @@
 | Stop | C096, left side of the road |
 | Industry | Home, Furniture & Interiors |
 | Ecosystem model | Quote-to-Site-Visit Loop |
+| Universal link | Turning every enquiry into a quote, a site visit and an order |
+| AI Factory product | Quote-to-Order AI Factory |
+| Pitch deck | [open deck](../../decks/home-furniture-interiors/index.html) / [prep mode](../../decks/home-furniture-interiors/index.html?prep=1) |
 | Type | retail |
 | Where | Pattom-Kowdiar Road, just after Kuravankonam Junction |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kelachandra%20PVC%20Pipes%20%26%20Fittings%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523931,76.955973) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** manual stock and billing; no reorder reminders; no online enquiries
 
 **Walk-in question:** Oru maasam ethra enquiry varunnund, athil ethra order aakunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A catalogue and quote-request page with past work; staff add finished jobs and current offers.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks enquiries against quotes against orders, and where prospects go silent.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A catalogue and quote-request page with past work; staff add finished jobs and current offers.
+- **Monitor & Diagnosis:** Tracks enquiries against quotes against orders, and where prospects go silent.
 - **Growth & Ads:** Recommends which product line or project type to advertise and the neighbourhoods to target.
-- **Creative & Content:** Scripts before-and-after and showroom walkthrough videos from the jobs that drew enquiries.
-- **Conversion & Retention:** Captures every enquiry, books site visits, follows up on open quotes, and asks for referrals after delivery.
+- **Creative & Content Loop: Reels:** Scripts before-and-after and showroom walkthrough videos from the jobs that drew enquiries.
+- **Creative & Content Loop: retention:** Captures every enquiry, books site visits, follows up on open quotes, and asks for referrals after delivery.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

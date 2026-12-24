@@ -16,18 +16,24 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Azad%20Restaurant%20%28Medical%20College%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5254454,76.9285466) |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+- **Universal link here:** Turning hospital and college diners into repeat biriyani customers and bulk orders, and filling the slow days.
+- **Revenue leak:** Hypothesis: biriyani batch size is set by habit, not by pre-orders, so margin is lost to leftovers on slow days and sell-outs on busy ones. Department and hostel bulk orders may also be lost, because they come by phone with no written record (also a hypothesis).
 - **Walk-in question:** "In a week, how many bulk biriyani orders come from the hospital and colleges, and on which days do you run out or have some left over?"
   Manglish: "Aazhchayil hospital-il ninnum college-il ninnum ethra bulk biriyani order varum? Ethu divasam aanu theernnu pokunnathu, ethu divasam baakki varunnathu?" (say it in your own words)
 - **Storefront:** A biriyani pre-order page for the Ulloor branch, for parcels and bulk orders with a pickup time; no own ordering page was found. The kitchen gets one confirmed total at each cut-off. Staff update the menu, bulk rates, cut-off times and sold-out items.
-- **Agent loop:**
-  - **Monitor:** tracks biriyani pre-orders against batches cooked, leftovers, sell-outs and slow hours.
+- **Factory loop:**
+  - **Storefront layer:** a biriyani pre-order page for the Ulloor branch, for parcels and bulk orders with a pickup time.
+  - **Monitor & Diagnosis:** tracks biriyani pre-orders against batches cooked, leftovers, sell-outs and slow hours.
   - **Growth & Ads:** suggests what to push, such as pathiri or seafood on a slow day, or bulk biriyani before college events.
-  - **Creative & Content:** scripts and edits short videos from the restaurant's own footage, such as a biriyani batch being opened.
-  - **Conversion & Retention:** follows up department and hostel bulk enquiries, sends the advance link and the "ready" message, and asks every diner for feedback.
+  - **Creative & Content Loop: Reels:** scripts and edits short videos from the restaurant's own footage, such as a biriyani batch being opened.
+  - **Creative & Content Loop: retention:** follows up department and hostel bulk enquiries, sends the advance link and the "ready" message, and asks every diner for feedback.
 - **Key risk:** Azad group: family directors decide, not the branch. Ask for the director's contact. Group ownership of this branch still needs confirming. Parking is the main complaint on its listing. Christmas Day opening is likely but not confirmed.
 - **Starting offer:** Get the decision-maker's contact only; Scale, by appointment (quoted from ₹1,20,000, caps agreed in writing). Why: the branch cannot sign for the group, and one branch's estimated gain does not pay back a Scale fee within 12 months.
 - **Blueprint:** [Restaurants, Cafes & Bakeries](../../playbook/industries/restaurants-cafes-bakeries.md)
@@ -71,7 +77,7 @@ Main costs: meat and rice, a large kitchen and service team, rent and gas. Biriy
 - Batch size is decided by habit, not by pre-orders.
 
 ## 5. The fix: an autonomous AI system
-**Biriyani pre-order storefront plus the four-agent loop**, for one branch first and only with group approval.
+**Biriyani pre-order storefront plus the AI Factory loop**, for one branch first and only with group approval.
 
 1. **Storefront:** a customer scans a QR or opens the page, picks parcel or bulk, and gives quantity, time and name. Bulk orders above a set limit get a manager-approved price and a payment link for the advance.
 2. **Monitor:** at each cut-off the kitchen gets one total; each week the manager gets a report on pre-orders, leftovers, sell-outs and slow items.

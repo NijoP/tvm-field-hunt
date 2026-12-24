@@ -16,21 +16,29 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Electronics%20supermarket%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4914365,76.9474508) |
 | Industry | Mobile, Electronics & Computers |
 | Ecosystem model | Enquiry-to-Sale & Service Loop |
+| Universal link | Selling stock before it loses value, and turning every price enquiry into a sale or a service job |
+| AI Factory product | Fast Stock AI Factory |
+| Pitch deck | [open deck](../../decks/mobile-electronics-computers/index.html) / [prep mode](../../decks/mobile-electronics-computers/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** Items on the shelf should sell before they become dead stock, and every "do you have this?" call or institution's quotation request should get an answer and a follow-up; the product range must be confirmed first.
+
+**Revenue leak:** Observed: no website, product list or online catalogue was found, so a buyer cannot check what is in stock. Hypothesis: quotations to colleges and offices are not chased, and money is tied up in dead stock.
+
 **Walk-in question:**
 - English: "What sells most here, and when a college or office asks for a quotation, who chases it after it is sent?"
 - Manglish: "Ivide kooduthal vilkkunnathu enthaanu? College allengil office quotation koduthaal pinne athu aaraanu follow-up cheyyunnathu?"
 
 **Storefront:** A searchable stock page where a customer types a part name or sends a photo and sees price and availability, with a quotation request for institutions. Staff update stock and prices, even from a photographed register.
 
-**Agent loop:**
-- **Monitor:** lists items asked for but not stocked, stock that does not move, and quotations with no answer.
+**Factory loop:**
+- **Storefront layer:** a searchable stock page where a customer types a part name or sends a photo and sees price and availability, with a quotation request for institutions and stock and prices updated by staff.
+- **Monitor & Diagnosis:** lists items asked for but not stocked, stock that does not move, and quotations with no answer.
 - **Growth & Ads:** suggests which confirmed product line to promote and to whom, such as students in project season if the shop sells components.
-- **Creative & Content:** scripts short videos on an item people keep asking about, filmed at the counter.
-- **Conversion & Retention:** follows up each quotation on days 3 and 7 until the buyer says yes or no.
+- **Creative & Content Loop: Reels:** scripts short videos on an item people keep asking about, filmed at the counter.
+- **Creative & Content Loop: retention:** follows up each quotation on days 3 and 7 until the buyer says yes or no.
 
 The Pilot shows one slice only. Growth Loop runs Monitor, Growth & Ads and Conversion & Retention. Creative & Content starts at Creative Loop (₹75,000).
 
@@ -73,7 +81,7 @@ Likely costs: stock, rent on MG Road, salaries. Margin may leak through dead sto
 - AMC renewals may not apply at all; nothing found shows that the shop sells service contracts.
 
 ## 5. The fix: an autonomous AI system
-**Name: Stock Enquiry & Quotation Loop.** The storefront is the visible layer; four agents work behind it.
+**Name: Stock Enquiry & Quotation Loop.** The storefront is the visible layer; the factory's three agents work behind it.
 
 1. **Storefront:** a customer sends a part name or photo. The assistant matches it to the shop's list and gives price and availability, or asks staff.
 2. **Quotation desk:** for an institution it collects quantity, GST details and delivery place and drafts a quotation. The owner approves and it goes out.

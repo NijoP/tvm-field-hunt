@@ -7,6 +7,9 @@
 | Stop | D012, right side of the road |
 | Industry | Grocery, Fresh & Specialty Food |
 | Ecosystem model | Daily Basket & Standing-Order Loop |
+| Universal link | Selling today's stock today, and locking in the weekly basket |
+| AI Factory product | Daily Basket AI Factory |
+| Pitch deck | [open deck](../../decks/grocery-fresh-specialty-food/index.html) / [prep mode](../../decks/grocery-fresh-specialty-food/index.html?prep=1) |
 | Type | Grocery / food retail |
 | Where | MG Road, Spencer Junction, Thiruvananthapuram |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=S%20%26%20V%20Meat%20Shop%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5007094,76.9487644) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Stock-outs at peak; orders by voice call
 
 **Walk-in question:** Divasavum ethra saadhanam vilkkaathe baakki aakunnund?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A daily availability and order page; staff post today's stock and prices in under a minute.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks what sells out, what is left over each day, and which regulars have gone quiet.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A daily availability and order page; staff post today's stock and prices in under a minute.
+- **Monitor & Diagnosis:** Tracks what sells out, what is left over each day, and which regulars have gone quiet.
 - **Growth & Ads:** Recommends what to push before it spoils and which nearby households to reach.
-- **Creative & Content:** Scripts short videos of today's arrivals and offers for Status and Instagram.
-- **Conversion & Retention:** Takes standing and repeat orders on WhatsApp and confirms pickup or delivery slots.
+- **Creative & Content Loop: Reels:** Scripts short videos of today's arrivals and offers for Status and Instagram.
+- **Creative & Content Loop: retention:** Takes standing and repeat orders on WhatsApp and confirms pickup or delivery slots.
 
 **Key risk:**
 - Christmas/Friday: Low: this type of business is usually open, but nobody confirmed it

@@ -2,7 +2,8 @@
 
 - **Stop:** D005 (segment D), **right** side of the road
 - **Industry:** Pharmacy & Medical Supplies ([blueprint](../playbook/industries/pharmacy-medical-supplies.md))
-- **Ecosystem model:** Refill & Reorder Loop
+- **Universal link:** Keeping every regular's monthly refill in this shop
+- **AI Factory product:** Refill AI Factory ([pitch deck](../decks/pharmacy-medical-supplies/index.html) | [prep mode](../decks/pharmacy-medical-supplies/index.html?prep=1))
 - **Where:** MG Road, Palayam / Saphalyam, Thiruvananthapuram
 - **Phone:** not found
 - **Decision-maker:** Chain or Corporate Blocker

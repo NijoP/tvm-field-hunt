@@ -7,6 +7,9 @@
 | Stop | C143, right side of the road |
 | Industry | Salons, Spas & Fitness |
 | Ecosystem model | Slot-Fill & Rebooking Loop |
+| Universal link | Keeping every chair, slot and membership full |
+| AI Factory product | Full Chair AI Factory |
+| Pitch deck | [open deck](../../decks/salons-spas-fitness/index.html) / [prep mode](../../decks/salons-spas-fitness/index.html?prep=1) |
 | Type | gym (franchise) |
 | Where | Vellayambalam- Sasthamangalam Road |
 | Phone | not found |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gold%27s%20Gym%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511485,76.965593) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** renewals tracked by hand; trial enquiries not followed up; January rush leaks leads
 
 **Walk-in question:** Aazhchayil ethu divasam, ethu samayam aanu chair/slot ozhinju kidakkunnath?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A booking page with live slots, services and prices; staff block or open slots from a phone.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks empty chairs and slots by day and hour, no-shows, and clients who have not rebooked.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A booking page with live slots, services and prices; staff block or open slots from a phone.
+- **Monitor & Diagnosis:** Tracks empty chairs and slots by day and hour, no-shows, and clients who have not rebooked.
 - **Growth & Ads:** Recommends an offer for the dead slots and a local audience to show it to.
-- **Creative & Content:** Scripts short before-and-after or routine videos (with the client's consent) around the services that need filling.
-- **Conversion & Retention:** Books and reminds on WhatsApp, fills cancellations from a waitlist, and nudges rebooking and renewals.
+- **Creative & Content Loop: Reels:** Scripts short before-and-after or routine videos (with the client's consent) around the services that need filling.
+- **Creative & Content Loop: retention:** Books and reminds on WhatsApp, fills cancellations from a waitlist, and nudges rebooking and renewals.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

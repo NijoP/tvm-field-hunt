@@ -16,20 +16,28 @@
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pets%20club%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.521337,76.949208) |
 | Industry | Pet, Kids & Specialty Retail |
 | Ecosystem model | Shelf-to-Screen Loop |
+| Universal link | Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time |
+| AI Factory product | Smart Shelf AI Factory |
+| Pitch deck | [open deck](../../decks/general-specialty-retail/index.html) / [prep mode](../../decks/general-specialty-retail/index.html?prep=1) |
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
-## Ecosystem fit
+## AI Factory fit
+**Universal link here:** For Pets club it means knowing which food, aquarium and bird lines move or sit, and bringing pet owners back when the food bag runs low or grooming is due.
+
+**Revenue leak:** Observed: no website or online booking was found, and review themes include complaints about grooming. Hypothesis: the shop loses food refills to online sellers because nobody tracks when a customer's bag will run out, and groomer hours sit idle.
+
 **Walk-in question:** "Among food, aquarium, birds and grooming, which moves fastest, and how many days before a pet-food customer comes back?"  
 Manglish (say it in your own words): "Food, aquarium, birds, grooming, ithil ethaanu vegam pokunnath? Food vaangunna customer ethra naal koodumbol thirichu varum?"
 
 **Storefront:** A mobile shelf-and-grooming page showing pet food, aquarium items and birds in stock, plus grooming slots. Staff mark items in or out of stock and open or close groomer hours. No website was found, so this would be the shop's first.
 
-**Agent loop:**
-- **Monitor:** tracks which food brands and bag sizes repeat, which aquarium or accessory items sit, and which groomer hours stay idle.
+**Factory loop:**
+- **Storefront layer:** a mobile shelf-and-grooming page showing pet food, aquarium items and birds in stock, plus grooming slots, which would be the shop's first site as none was found.
+- **Monitor & Diagnosis:** tracks which food brands and bag sizes repeat, which aquarium or accessory items sit, and which groomer hours stay idle.
 - **Growth & Ads:** suggests one slow line or idle grooming slot to promote each week to pet owners in Pattom, Kowdiar and Kuravankonam, paid from the shop's own ad account.
-- **Creative & Content:** scripts for short clips of the fish, birds and reptiles, the range that sets this shop apart.
-- **Conversion & Retention:** asks "same bag again?" when food should be running low, and reminds consenting owners about the next grooming.
+- **Creative & Content Loop: Reels:** scripts for short clips of the fish, birds and reptiles, the range that sets this shop apart.
+- **Creative & Content Loop: retention:** asks "same bag again?" when food should be running low, and reminds consenting owners about the next grooming.
 
 **Key risk:** No audit note. The map says "Pets club" and a directory says "Petz Club"; they are assumed to be the same shop, so check the signboard. The phone is directory-listed only and the rating came from a search summary. Bark'ode on the same road is stronger online. Closing time and Christmas opening are not confirmed.
 

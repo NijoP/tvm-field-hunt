@@ -1,0 +1,108 @@
+{
+  "slug": "salons-spas-fitness",
+  "label": "Salons, Spas & Fitness",
+  "factory_name": "Full Chair AI Factory",
+  "tagline": "Fill Tuesday afternoon, not just Saturday evening.",
+  "universal_link": {
+    "heading": "Keeping every chair, slot and membership full",
+    "reality": [
+      "Saturday evening has a queue. Tuesday afternoon has empty chairs, with the same rent and the same staff.",
+      "Clients ask 'slot undo?' and 'rate ethra?' on WhatsApp while your hands are busy with someone's hair.",
+      "Gyms fill in January. Then members slowly stop coming, and nobody notices until the renewal date has passed."
+    ],
+    "seasons": ["Wedding season", "January gym joiners", "Onam", "Christmas and New Year", "Vishu"],
+    "leak": "An empty chair-hour is gone forever. So is the client whose next cut was due and the member who quietly stopped coming."
+  },
+  "why_websites_fail": {
+    "heading": "A website does not notice an empty chair",
+    "points": [
+      "It lists services and rates, but not which slot is free today.",
+      "It does not know who booked and did not come.",
+      "It never tells you that Tuesday afternoon is empty every week."
+    ],
+    "pivot": "No. A website says you exist. This watches your chairs, shows you the gap and takes the booking for it. On Growth Loop it also brings clients back when the next cut is due."
+  },
+  "factory": {
+    "inputs": ["Services and rates", "Staff timings", "Came or missed taps"],
+    "storefront": "Booking page with services, prices and open slots by stylist. Gyms show batches, fees and trial booking.",
+    "monitor": "Finds the emptiest hours, no-show patterns and gym members close to expiry. Reports weekly.",
+    "ads": "Suggests one off-peak offer, like Tuesday hair spa, and pauses ads when slots fill.",
+    "creative": "Makes Reels for services with free slots. Sends reminders, rebooking invites and renewal follow-ups.",
+    "outputs": ["Fuller weekdays", "Clients rebooked", "Memberships renewed"]
+  },
+  "loop_example": {
+    "heading": "Example: hair spa on a Tuesday afternoon",
+    "steps": [
+      {"stage": "Monitor", "text": "Say two chairs sit empty every Tuesday from 2 to 5 pm, while Saturday is so full that clients are sent away."},
+      {"stage": "Diagnosis", "text": "The likely reason: a hair spa needs an unhurried hour, but clients only ever ask for Saturday and never hear Tuesday is free."},
+      {"stage": "Ads & scale", "text": "The agent suggests a Tuesday hair spa offer and a small nearby ad. You approve. It pauses when those slots fill."},
+      {"stage": "Reels & retention", "text": "Staff film a hair spa with client consent. Opted-in clients are invited back when due. Kept and missed slots go back to Monitor."}
+    ]
+  },
+  "business_model": {
+    "heading": "How an empty hour becomes a paid visit",
+    "steps": [
+      {"label": "Staff mark slots", "detail": "Tap to block a walk-in, then tap 'came' or 'did not come'."},
+      {"label": "Clients book", "detail": "They see open slots by stylist and book without waiting for a call back."},
+      {"label": "Agents find gaps", "detail": "They show the emptiest hours and which service could fit there."},
+      {"label": "You promote", "detail": "Growth Loop suggests one off-peak offer and a small ad. You approve both."},
+      {"label": "Profit returns", "detail": "Rent and staff are already paid, so a filled slot adds more."}
+    ],
+    "note": "You pay Meta directly from your own ad account. Ad spend is never inside our fee, and ads pause when the diary is full."
+  },
+  "funnel": {
+    "heading": "From a Reel to a client who rebooks",
+    "stages": [
+      {"label": "Seen", "detail": "They see your work on Reels, or find you on Google Maps nearby."},
+      {"label": "Asks", "detail": "They check rate, time and open slots without calling during your busy hour."},
+      {"label": "Comes in", "detail": "They book a slot or gym trial. Staff tap when they arrive."},
+      {"label": "Rebooks", "detail": "Growth Loop reminds them the day before, and again when due."},
+      {"label": "Teaches", "detail": "Kept, missed and rebooked slots pick the next empty hour to fill."}
+    ],
+    "compounding": "By month 6 the system knows your real empty hours, your no-show pattern and how often clients return. Each offer is aimed at a gap you actually have."
+  },
+  "before_after": {
+    "before": [
+      "Phone rings while you are cutting hair",
+      "Bookings in a notebook, a call log and memory",
+      "Tuesday is slow, but nobody counts how slow",
+      "Next cut or renewal date passes without a word"
+    ],
+    "after": [
+      "Client sees open slots and books on the page",
+      "One list of bookings on your phone",
+      "Weekly report counts the empty chair-hours",
+      "On Growth Loop, a reminder goes when it is due"
+    ]
+  },
+  "pricing": {
+    "lead_tier": "Foundation Storefront",
+    "why": "Small salons start with booking, confirmations and the empty-hours report. Reminders and rebooking begin on Growth Loop, which suits gyms, spas and multi-chair salons.",
+    "cap_rule": "Daily gym class reminders break the cap. Rule: one reminder per appointment; gyms only trial and renewal dates. Batch notices go on the free Channel."
+  },
+  "payback": {
+    "heading": "Five extra salon visits a month cover it",
+    "assumptions": [
+      {"label": "Salon visit", "value": "₹700, 60% margin = ₹420"},
+      {"label": "Barber visit", "value": "₹200, 60% margin = ₹120"},
+      {"label": "Gym member kept 6 months", "value": "₹1,200 a month, 90% margin = ₹6,480"}
+    ],
+    "rows": [
+      {"tier": "Foundation Storefront", "fee": "₹25,000", "covers": "5 extra salon visits, or 18 barber visits, a month"},
+      {"tier": "Growth Loop", "fee": "₹45,000", "covers": "9 extra salon visits a month, or 7 gym members a year"},
+      {"tier": "Creative Loop", "fee": "₹75,000", "covers": "15 extra salon visits, or 53 barber visits, a month"}
+    ],
+    "note": "This is an estimate over 12 months. Use your own bill and margin. Count only extra visits. Ad spend is on top."
+  },
+  "day7": {
+    "deliverable": "A booking page with your real services and slots, and a first test booking on your phone. Gyms get a trial-booking page.",
+    "needs": [
+      "Price list with durations, or gym fees and batches",
+      "Staff timings",
+      "WhatsApp number and Google profile access"
+    ],
+    "day30": "The empty-hours report becomes useful. Growth Loop adds reminders, rebooking, renewals and win-back.",
+    "next_step": "Start Foundation Storefront at ₹25,000, or test whether clients book online with a Day-7 Pilot at ₹10,000.",
+    "manglish": "Ozhinja chair-inum rent undallo; aa samayam niraykkaan aanu ithu."
+  }
+}

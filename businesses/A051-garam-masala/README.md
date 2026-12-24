@@ -7,6 +7,9 @@
 | Stop | A051, right side of the road |
 | Industry | Restaurants, Cafes & Bakeries |
 | Ecosystem model | Menu-to-Table Loop |
+| Universal link | Turning walk-ins and one-time orders into repeat diners, and filling the dead hours |
+| AI Factory product | Table & Kitchen AI Factory |
+| Pitch deck | [open deck](../../decks/restaurants-cafes-bakeries/index.html) / [prep mode](../../decks/restaurants-cafes-bakeries/index.html?prep=1) |
 | Type | restaurant |
 | Where | Kesavadasapuram Road, opposite LG Electronics, Pattom |
 | Phone | +91 471 401 2333 |
@@ -17,7 +20,11 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Garam%20masala%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5242417,76.9400529) |
 
-## Ecosystem fit
+## AI Factory fit
+
+**Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.
+
+**Revenue leak (hypothesis):** Reviews mention wrong orders, late delivery and cleanliness
 
 **Walk-in question:** Ningalude menu-il ettavum kooduthal pokunna item ethaanu, ettavum kuravu pokunnath ethaanu?
 
@@ -25,11 +32,12 @@ This is the category question. Adapt it to what you see on the shelves or the bo
 
 **Storefront:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
 
-**Agent loop (example for this type of business):**
-- **Monitor:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
+**Factory loop (example for this type of business):**
+- **Storefront layer:** A live menu page with ordering, table and party booking; staff mark items sold out from a phone.
+- **Monitor & Diagnosis:** Tracks which dishes sell by hour and day, which are viewed but not ordered, and when the kitchen sits idle.
 - **Growth & Ads:** Recommends one dish or combo to push in each dead hour and a small local-radius ad to test it.
-- **Creative & Content:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
-- **Conversion & Retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
+- **Creative & Content Loop: Reels:** Turns the week's best-selling dish into a short kitchen video script and a posting plan.
+- **Creative & Content Loop: retention:** Takes orders and bookings on WhatsApp, remembers regulars, and sends birthday and repeat-order nudges within the message cap.
 
 **Key risk:**
 - Christmas/Friday: Medium: opening not confirmed

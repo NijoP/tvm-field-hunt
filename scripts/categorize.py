@@ -1,7 +1,7 @@
 """Add the industry and risk columns to data/segment_*.csv. Idempotent. Run from the repo root."""
 import csv, pathlib
 import sys, pathlib as _p; sys.path.insert(0, str(_p.Path(__file__).resolve().parent))
-from taxonomy import INDUSTRIES, CATEGORY_RULES, TEXT_RULES, OVERRIDES, NEW_COLS
+from taxonomy import INDUSTRIES, CATEGORY_RULES, TEXT_RULES, OVERRIDES, NEW_COLS, FACTORY
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "data"
 VAGUE = {"retail", "retail (franchise)"}
@@ -67,6 +67,9 @@ for f in sorted(DATA.glob("segment_?.csv")):
                  christmas_friday_risk=ov.get("christmas_friday_risk", xmas(r)),
                  audit_note=ov.get("audit_note", ""), starting_offer=tier)
         r["starting_offer"] = dossier_offer(sid) or r["starting_offer"]
+        r["category_slug"] = slug
+        r["universal_link"], r["ai_factory_product"] = FACTORY[slug]
+        r["deck_path"] = f"decks/{slug}/index.html"
     with open(f, "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.DictWriter(fh, fieldnames=base + NEW_COLS)
         w.writeheader(); w.writerows(rows)
