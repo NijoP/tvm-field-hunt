@@ -1,2139 +1,2139 @@
 {
-  "A001": {
-    "phone": {
-      "value": "0471-3566666",
-      "status": "Verified",
-      "source": "https://www.preciseeye.in/"
-    },
-    "whatsapp": {
-      "value": "9400004417",
-      "status": "Verified",
-      "source": "https://www.preciseeye.in/ (wa.me link)"
-    },
-    "email": {
-      "value": "mail@preciseeye.in",
-      "status": "Verified",
-      "source": "https://www.preciseeye.in/"
-    },
-    "website": {
-      "value": "https://www.preciseeye.in/",
-      "status": "Verified",
-      "source": "https://www.preciseeye.in/"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/precieseye/",
-      "status": "Verified",
-      "source": "https://www.preciseeye.in/ (spelled this way on the site)"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "https://www.preciseeye.in/ says a group of eye surgeons started it but names no founder",
-      "ask_for": "the hospital administrator or front-office manager; reception cannot decide for a multi-location group"
-    },
-    "current_offering": "Eye hospital: cataract, cornea and LASIK, glaucoma, retina, paediatric and squint, oculoplasty and diabetic eye care, with other centres in southern Kerala.",
-    "digital_footprint": "Own website working, with an online appointment form, WhatsApp link, Instagram, Facebook, X and YouTube links. Booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Appointment form, WhatsApp and phone enquiries may be handled separately, with manual confirmation by the front office.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Follow-up and review reminders may depend on staff phone calls.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: own website is live with an appointment form)",
-    "sources": [
-      "https://www.preciseeye.in/"
-    ]
+ "A001": {
+  "phone": {
+   "value": "0471-3566666",
+   "status": "Verified",
+   "source": "https://www.preciseeye.in/"
   },
-  "A002": {
-    "phone": {
-      "value": "+918590908841",
-      "status": "Listed, not verified",
-      "source": "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home (search-result text; page did not load for us). https://www.bikes4sale.in/new-bike-showrooms/dealer/tvs/kerala/trivandrum/4618/logtech-tvs lists different landlines: 0471-2306444, 0471-2306333"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home",
-      "status": "Listed, not verified",
-      "source": "Dealer page on the TVS Motor site, seen in search results; it failed to load when fetched"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the dealer principal or the showroom sales manager"
-    },
-    "current_offering": "TVS two-wheeler dealership at TC 12/67, PMG, opposite Lourdes Church.",
-    "digital_footprint": "Dealer page on the TVS Motor site found in search but it did not load for us. No separate website found; social media not checked.",
-    "limitations": [
-      {
-        "text": "Walk-in and test-ride enquiries may not be followed up in one place.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "The brand's dealer page may leave the showroom little control over its own online enquiries.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: dealer page in the TVS Motor dealer directory; page not opened)",
-    "sources": [
-      "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home",
-      "https://www.bikes4sale.in/new-bike-showrooms/dealer/tvs/kerala/trivandrum/4618/logtech-tvs"
-    ]
+  "whatsapp": {
+   "value": "9400004417",
+   "status": "Verified",
+   "source": "https://www.preciseeye.in/ (wa.me link)"
   },
-  "A003": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "No online ordering or regular-customer list may be in use.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "way/1208026014"
-    ]
+  "email": {
+   "value": "mail@preciseeye.in",
+   "status": "Verified",
+   "source": "https://www.preciseeye.in/"
   },
-  "A004": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Repair jobs and status calls may be tracked on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/7925702877"
-    ]
+  "website": {
+   "value": "https://www.preciseeye.in/",
+   "status": "Verified",
+   "source": "https://www.preciseeye.in/"
   },
-  "A005": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Walk-in enquiries may leave without follow-up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/2456814084"
-    ]
+  "instagram": {
+   "value": "https://www.instagram.com/precieseye/",
+   "status": "Verified",
+   "source": "https://www.preciseeye.in/ (spelled this way on the site)"
   },
-  "A007": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Furniture, by category; found only as a landmark in the address of the neighbouring Raymond shop.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Walk-in enquiries and quotes may not be followed up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: named only as a landmark in the neighbouring Raymond shop's address; similarly named Raveendra Furnishing is listed at Sreekariyam, link unknown",
-    "sources": [
-      "https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529",
-      "https://pattom.myraymond.com",
-      "https://www.dnb.com/business-directory/company-profiles.raveendra_furnishing.49aa590c12de34faa8053a70faedbb3d.html"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "https://www.preciseeye.in/ says a group of eye surgeons started it but names no founder",
+   "ask_for": "the hospital administrator or front-office manager; reception cannot decide for a multi-location group"
   },
-  "A008": {
-    "phone": {
-      "value": "08044939594",
-      "status": "Listed, not verified",
-      "source": "https://pattom.myraymond.com and https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529 (search-result text only). An older Kerala Tourism list shows +91 471 2330318 for Raymonds, Pattom"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "https://pattom.myraymond.com",
-      "status": "Listed, not verified",
-      "source": "Store page seen in search results; our fetch failed on a certificate error"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "The Raymond Shop, menswear, at Ramachandra Towers, PCB HO Road, Plamoodu.",
-    "digital_footprint": "Has a store page on the Raymond domain, which our fetch could not open (certificate error). Instagram and Facebook not checked.",
-    "limitations": [
-      {
-        "text": "Enquiries may go through a brand call line, so the store may not hold its own customer list.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Alteration and tailoring status may be tracked on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: store page and directory listing agree on address and phone; seen in search results only)",
-    "sources": [
-      "node/11064295010",
-      "https://pattom.myraymond.com",
-      "https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529",
-      "https://www.keralatourism.org/textiles/ac5/varkala-beach/ds328"
-    ]
+  "current_offering": "Eye hospital: cataract, cornea and LASIK, glaucoma, retina, paediatric and squint, oculoplasty and diabetic eye care, with other centres in southern Kerala.",
+  "digital_footprint": "Own website working, with an online appointment form, WhatsApp link, Instagram, Facebook, X and YouTube links. Booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Appointment form, WhatsApp and phone enquiries may be handled separately, with manual confirmation by the front office.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Follow-up and review reminders may depend on staff phone calls.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: own website is live with an appointment form)",
+  "sources": [
+   "https://www.preciseeye.in/"
+  ]
+ },
+ "A002": {
+  "phone": {
+   "value": "+918590908841",
+   "status": "Listed, not verified",
+   "source": "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home (search-result text; page did not load for us). https://www.bikes4sale.in/new-bike-showrooms/dealer/tvs/kerala/trivandrum/4618/logtech-tvs lists different landlines: 0471-2306444, 0471-2306333"
   },
-  "A009": {
-    "phone": {
-      "value": "+91 471 255 4460",
-      "status": "Listed, not verified",
-      "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/qrs-retail-ltd/336098; search results also attach this number to the M.G. Road store. Company hotline on its own site: +91 918 800 1111"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "None shown on the pages opened"
-    },
-    "website": {
-      "value": "https://qrs.in",
-      "status": "Verified",
-      "source": "http://www.qrs.in/pages/aboutus (site loads; the About page shows a 404 message)"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/qrs_retail_ltd",
-      "status": "Verified",
-      "source": "http://www.qrs.in/pages/aboutus (company-wide account)"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not verified",
-      "source": "Company-record sites disagree on the current directors of QRS Retail Limited",
-      "ask_for": "branch staff cannot decide: ask for the regional or head-office contact (registered office: M.G. Road)"
-    },
-    "current_offering": "Home appliances and electronics: refrigerators, air conditioners, washing machines, televisions, kitchen appliances, mobiles and laptops.",
-    "digital_footprint": "Company website works in part, with Instagram, Facebook, X and YouTube links. Store-level pages not checked.",
-    "limitations": [
-      {
-        "text": "The website's About page shows a 404 message.",
-        "basis": "observed",
-        "source": "http://www.qrs.in/pages/aboutus"
-      },
-      {
-        "text": "The site header shows what looks like a placeholder phone number, (+01) - 2345 - 6789.",
-        "basis": "observed",
-        "source": "http://www.qrs.in/pages/aboutus"
-      },
-      {
-        "text": "Store walk-in enquiries may not be logged for follow-up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: company website and directory listing; branch itself not confirmed)",
-    "sources": [
-      "node/2456817098",
-      "http://www.qrs.in/pages/aboutus",
-      "https://yappe.in/kerala/thiruvananthapuram/qrs-retail-ltd/336098",
-      "https://www.tofler.in/qrs-retail-limited/company/U52334KL2006PLC019890/addinformation"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A010": {
-    "phone": {
-      "value": "+91 7902313130",
-      "status": "Listed, not verified",
-      "source": "way/1212044276 (batch entry; two searches did not confirm it)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the branch manager, then the owner of Mastrofone; branch staff may not decide"
-    },
-    "current_offering": "Mobile phones, by category. A Mastrofone at Sophiya Building, Pattom is listed as a Samsung service centre; its link to this branch is not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Repair status calls may take staff time, with no enquiry follow-up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry only for this branch; a Mastrofone Samsung service centre is listed elsewhere in Pattom",
-    "sources": [
-      "way/1212044276",
-      "https://www.gsmspecs.com/service-center/samsung/thiruvananthapuram"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A011": {
-    "phone": {
-      "value": "0471 3063000",
-      "status": "Listed, not verified",
-      "source": "https://www.zurichkotak.com/network-locator/cashless-hospitals/thiruvananthapuram/meditrina-hospital"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "Prathap Kumar",
-      "role": "Managing Director, Meditrina Hospitals Private Limited (that this company runs the Pattom hospital is not confirmed)",
-      "status": "Listed, not verified",
-      "source": "https://www.tofler.in/meditrina-hospitals-private-limited/company/U85110KL2009PTC024400 (company-record site, search-result text)",
-      "ask_for": "the hospital administrator or operations head; reception cannot decide"
-    },
-    "current_offering": "Hospital in Pattom belonging to the Meditrina group; departments were not confirmed.",
-    "digital_footprint": "Listed in insurer and ESI hospital directories. No own website surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "Appointments and insurance queries may be handled mainly by phone.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Purchases probably go through group procurement.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: insurer cashless-hospital listing updated 16/09/2025)",
-    "sources": [
-      "node/6966379111",
-      "https://www.zurichkotak.com/network-locator/cashless-hospitals/thiruvananthapuram/meditrina-hospital",
-      "https://esi.in/health/hospitals/kerala/thiruvananthapuram/meditrina-hospital",
-      "https://www.tofler.in/meditrina-hospitals-private-limited/company/U85110KL2009PTC024400"
-    ]
+  "website": {
+   "value": "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home",
+   "status": "Listed, not verified",
+   "source": "Dealer page on the TVS Motor site, seen in search results; it failed to load when fetched"
   },
-  "A012": {
-    "phone": {
-      "value": "+91 98958 89757",
-      "status": "Listed, not verified",
-      "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/porotta-hut/130992"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Restaurant on Kuranganoor Road, Pattom, open for lunch and dinner; the menu was not confirmed.",
-    "digital_footprint": "Listed on restaurant directories. The Swiggy page found is for a Manacaud outlet, not this one. No own website surfaced; Instagram not checked.",
-    "limitations": [
-      {
-        "text": "Phone orders may be missed at peak hours, and regulars may not be recorded.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and directory listings only",
-    "sources": [
-      "way/763040334",
-      "https://yappe.in/kerala/thiruvananthapuram/porotta-hut/130992",
-      "https://restaurant-guru.in/Porotta-Hut-Thiruvananthapuram",
-      "https://www.swiggy.com/city/thiruvananthapuram/porotta-hut-post-manacaud-rest715495"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A013": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Stock, credit and billing may be kept by hand.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/4841296572"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the dealer principal or the showroom sales manager"
   },
-  "A014": {
-    "phone": {
-      "value": "0471 406 2221",
-      "status": "Listed, not verified",
-      "source": "https://in.callinsider.com/in/04714062221 (caller-ID site; lists Woodland Store, Suffis Arcade, Pattom)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Woodland branded footwear outlet; range at this store not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one caller-ID listing only",
-    "sources": [
-      "node/4841296567",
-      "https://in.callinsider.com/in/04714062221"
-    ]
+  "current_offering": "TVS two-wheeler dealership at TC 12/67, PMG, opposite Lourdes Church.",
+  "digital_footprint": "Dealer page on the TVS Motor site found in search but it did not load for us. No separate website found; social media not checked.",
+  "limitations": [
+   {
+    "text": "Walk-in and test-ride enquiries may not be followed up in one place.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The brand's dealer page may leave the showroom little control over its own online enquiries.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: dealer page in the TVS Motor dealer directory; page not opened)",
+  "sources": [
+   "https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home",
+   "https://www.bikes4sale.in/new-bike-showrooms/dealer/tvs/kerala/trivandrum/4618/logtech-tvs"
+  ]
+ },
+ "A003": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
   },
-  "A015": {
-    "phone": {
-      "value": "+91 96454 55566",
-      "status": "Verified",
-      "source": "https://tigergym.in/"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "https://tigergym.in/ has an enquiry form that opens WhatsApp, but the number is not shown in the page text"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "None shown on the pages opened"
-    },
-    "website": {
-      "value": "https://tigergym.in/",
-      "status": "Verified",
-      "source": "https://tigergym.in/"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "None found on https://tigergym.in/ or in a search"
-    },
-    "owner": {
-      "name": "Anil Raj",
-      "role": "Founder",
-      "status": "Verified",
-      "source": "https://tigergym.in/",
-      "ask_for": "the branch manager first, then the founder; branch staff cannot decide for the group"
-    },
-    "current_offering": "Strength and conditioning gym with personal training, nutrition guidance, wellbeing consultation and a body-composition assessment.",
-    "digital_footprint": "Own website working, with a visit-booking button and a WhatsApp enquiry form. No Instagram link seen on the site; listed on fitness directories.",
-    "limitations": [
-      {
-        "text": "Enquiries sent through the site's WhatsApp form are answered only during gym hours.",
-        "basis": "observed",
-        "source": "https://tigergym.in/"
-      },
-      {
-        "text": "Renewals and lapsed-member follow-up may be manual across branches.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: own website lists the Pattom branch with hours)",
-    "sources": [
-      "https://tigergym.in/",
-      "https://yappe.in/kerala/thiruvananthapuram/tiger-gym-pattom/177399"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A017": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Baby products, by directory category.",
-    "digital_footprint": "One directory entry without contact details. No own website surfaced in two searches; Instagram and Facebook not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory entry only",
-    "sources": [
-      "node/4841296566",
-      "https://www.quickerala.com/trivandrum/baby-care/baby-products/sbct-796-dt-12"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A018": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "https://www.keralatourism.org/jewellery/ac1/ lists +91 471 2472922 for Josco, Thiruvananthapuram, without a branch; it may be another showroom"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask for the regional or head-office contact"
-    },
-    "current_offering": "Josco branded jewellery showroom; range at this store not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry, plus directory addresses of neighbouring businesses that use Josco at Pattom as a landmark",
-    "sources": [
-      "way/1212044029",
-      "https://www.keralatourism.org/jewellery/ac1/",
-      "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096",
-      "https://yappe.in/kerala/thiruvananthapuram/pattom-royal-hotel/69747"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
   },
-  "A019": {
-    "phone": {
-      "value": "+91 90201 00100",
-      "status": "Listed, not verified",
-      "source": "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096; threebestrated.in shows 85900 45900 instead. Head office number on the company site: +91 9745723232"
-    },
-    "whatsapp": {
-      "value": "+919745723232",
-      "status": "Verified",
-      "source": "https://oxygendigitalshop.com/ (wa.me link; company-wide, not this branch)"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "None shown on the pages opened"
-    },
-    "website": {
-      "value": "https://oxygendigitalshop.com/",
-      "status": "Verified",
-      "source": "https://oxygendigitalshop.com/"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/oxygenthedigitalexpert/",
-      "status": "Verified",
-      "source": "https://oxygendigitalshop.com/ (company-wide account)"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask for the regional or head-office contact (head office in Kottayam)"
-    },
-    "current_offering": "Mobile phones, laptops, televisions, air conditioners, kitchen and home appliances, and accessories.",
-    "digital_footprint": "Company website working, with online catalogue, store locator, WhatsApp, Instagram, Facebook, X and YouTube links. No branch-level page checked.",
-    "limitations": [
-      {
-        "text": "The website's published phone and WhatsApp number is company-wide; no Pattom contact is shown on the home page.",
-        "basis": "observed",
-        "source": "https://oxygendigitalshop.com/"
-      },
-      {
-        "text": "Store walk-in enquiries may not be logged for follow-up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: live company website; Pattom branch in directory listings)",
-    "sources": [
-      "way/763041658",
-      "https://oxygendigitalshop.com/",
-      "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096",
-      "https://threebestrated.in/oxygen-digital-appliance-stores-thiruvananthapuram-kl-VMLSO"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A020": {
-    "phone": {
-      "value": "+91 471 409 9888",
-      "status": "Listed, not verified",
-      "source": "https://yappe.in/kerala/thiruvananthapuram/mochi-shoes/335647"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Mochi branded footwear outlet, listed at Condor Plaza, Pattom.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory listing only",
-    "sources": [
-      "node/14381710447",
-      "https://yappe.in/kerala/thiruvananthapuram/mochi-shoes/335647"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "A022": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/7467464933"
-    ]
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No online ordering or regular-customer list may be in use.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/1208026014"
+  ]
+ },
+ "A004": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
   },
-  "A023": {
-    "phone": {
-      "value": "+91 90375 68368",
-      "status": "Listed, not verified",
-      "source": "https://yappe.in/kerala/thiruvananthapuram/trueself-aesthetic-makeovers/177783"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "www.trueself.co.in",
-      "status": "Listed, not verified",
-      "source": "Address from a directory; the home page returned a 404 when fetched"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the doctor's clinic manager"
-    },
-    "current_offering": "Cosmetic and plastic surgery clinic, with hair transplant, according to directories.",
-    "digital_footprint": "The website named in directories returned a 404. Listed on several clinic and doctor directories; Instagram not checked.",
-    "limitations": [
-      {
-        "text": "The clinic's listed website returned a 404 page.",
-        "basis": "observed",
-        "source": "https://www.trueself.co.in"
-      },
-      {
-        "text": "With no working site, appointment enquiries probably depend on phone calls.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Possibly closed, moved or renamed: the listed website returns a 404, and one doctor directory describes a doctor as previously associated with the clinic; other directories still list it",
-    "sources": [
-      "https://yappe.in/kerala/thiruvananthapuram/trueself-aesthetic-makeovers/177783",
-      "https://www.trueself.co.in",
-      "https://www.whatclinic.com/cosmetic-plastic-surgery/india/trivandrum/trueself-aesthetic-makeovers",
-      "https://myupchar.com/en/doctors/thiruvananthapuram/pattom/plastic-cosmetic-reconstructive-surgery/dr-biju-m-nayar-54557"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A024": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "https://targetstudy.com/coaching/ielts-coaching-in-trivandrum.htm appears to show (0471) 2535300 / 9446898542, 9544882727 for the Pattom branch, but the search text did not tie them to it clearly"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the branch manager; branch staff cannot decide: ask for the head office in Kollam"
-    },
-    "current_offering": "Coaching for IELTS and TOEFL at the Pattom branch, according to one directory; other branches list OET and nursing licence exams.",
-    "digital_footprint": "Listed on several course directories. No own website address surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "Course enquiries may not be followed up quickly or logged.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: directory listings only",
-    "sources": [
-      "https://targetstudy.com/coaching/ielts-coaching-in-trivandrum.htm",
-      "https://targetstudy.com/coaching/41462/bemax-academy/",
-      "https://coursetakers.com/institute/bemax-academy"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A026": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Ramraj Cotton branded clothing outlet; range at this store not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/6887892150"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
   },
-  "A027": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "No online ordering or regular-customer list may be in use.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "way/1579949252"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A028": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Advance cake and bulk orders may be taken by phone and on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "way/750772177"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "A029": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "https://www.keralatourism.org/jewellery/ac1/ lists +91 471 2431231, 2433233 for Sunny Diamonds, Thiruvananthapuram, without a branch"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "https://sunnydiamonds.com/",
-      "status": "Verified",
-      "source": "https://sunnydiamonds.com/ (page title names Sunny Diamonds; the rest of the page gave no readable text)"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask for the regional or head-office contact"
-    },
-    "current_offering": "Diamond jewellery, sold in the showroom and through the brand's online store.",
-    "digital_footprint": "Brand website loads as an online jewellery store, but its text could not be read by our fetch. Instagram and Facebook not checked.",
-    "limitations": [
-      {
-        "text": "Showroom enquiries may not be linked to online-store enquiries.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Brand head office may control systems and spend.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry, plus a GST registration at Pattom Palace Road",
-    "sources": [
-      "way/120911737",
-      "https://sunnydiamonds.com/",
-      "https://www.knowyourgst.com/gst-number-search/sunny-diamonds-private-limited-32AAMCS6006K1ZA",
-      "https://www.keralatourism.org/jewellery/ac1/"
-    ]
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Repair jobs and status calls may be tracked on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7925702877"
+  ]
+ },
+ "A005": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
   },
-  "A030": {
-    "phone": {
-      "value": "4714077777",
-      "status": "Listed, not verified",
-      "source": "https://www.myhospitalnow.com/hospitals/sree-uthradom-thirunal-(sut)-hospital (as printed there, without the leading 0); https://bajajfinservhealth.in/hospitals/thiruvanathapuram/sree-uthradom-thirunal-hospital-pottakkuzhi shows 04714077888 as the emergency number"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "https://sutpattom.com/",
-      "status": "Verified",
-      "source": "https://sutpattom.com/ (page title names SUT Pattom; the rest gave no readable text)"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the hospital administrator or front-office manager; purchases need management approval"
-    },
-    "current_offering": "Multi-speciality hospital in Pattom, also listed as Sree Uthradom Thirunal (SUT) Hospital.",
-    "digital_footprint": "Own website loads, but its text could not be read by our fetch, so booking and social links were not checked. Listed on several hospital directories.",
-    "limitations": [
-      {
-        "text": "Appointment and report queries may still load the phone desk.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Large-hospital procurement will be slow.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: own website loads; several hospital directories list it)",
-    "sources": [
-      "node/14486720259",
-      "https://sutpattom.com/",
-      "https://www.myhospitalnow.com/hospitals/sree-uthradom-thirunal-(sut)-hospital",
-      "https://bajajfinservhealth.in/hospitals/thiruvanathapuram/sree-uthradom-thirunal-hospital-pottakkuzhi"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A031": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Electrical goods and paints, by name and directory category.",
-    "digital_footprint": "One directory entry without contact details seen. No own website surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory entry only",
-    "sources": [
-      "node/7467464931",
-      "https://www.quickerala.com/trivandrum/electrical-and-electronics/electrical/sbct-5548-dt-12"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A032": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the dealer principal or the showroom sales manager"
-    },
-    "current_offering": "Yamaha two-wheeler showroom. A dealer directory lists Hilton Yamaha at Pattom, probably this showroom, but that is not confirmed.",
-    "digital_footprint": "A dealer directory lists Hilton Yamaha, Pattom, without a visible phone number. No own website surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "Walk-in and test-ride enquiries may leave without follow-up.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry, plus a dealer-directory listing for Hilton Yamaha at Pattom",
-    "sources": [
-      "node/7245270259",
-      "https://91wheels.com/bike-dealers/yamaha/thiruvananthapuram"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
   },
-  "A034": {
-    "phone": {
-      "value": "+91-471-2445751",
-      "status": "Listed, not verified",
-      "source": "node/3898452796 (batch entry; two searches found no other listing)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the proprietor or the front-office manager"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Bookings may depend on walk-ins and phone calls, with no direct online booking.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/3898452796"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A035": {
-    "phone": {
-      "value": "+91 62388 28883",
-      "status": "Listed, not verified",
-      "source": "https://yappe.in/kerala/thiruvananthapuram/baskin-robbins-pattom/1722650"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "www.baskinrobbinsindia.com",
-      "status": "Listed, not verified",
-      "source": "Brand website named in the directory listing; not opened"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Baskin-Robbins ice cream parlour on Kesavadasapuram Road, Pattom.",
-    "digital_footprint": "Brand website named in a directory, not opened. Outlet listed in a directory; delivery apps and Instagram not checked for this outlet.",
-    "limitations": [
-      {
-        "text": "Party and cake orders may be taken by phone.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory listing only",
-    "sources": [
-      "node/7242709839",
-      "https://yappe.in/kerala/thiruvananthapuram/baskin-robbins-pattom/1722650"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "A036": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Advance cake and bulk orders may be taken by phone and on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/7245250367"
-    ]
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Walk-in enquiries may leave without follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/2456814084"
+  ]
+ },
+ "A007": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
   },
-  "A037": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Listings conflict: https://quickerala.com/amp/trivandrum/pattom/spring-garden-medical-specialists-family-clinic/4807 shows 2449869; https://www.latlong.net/poi/spring-garden-medical-clinic-394951 shows +914714011441"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the doctor's clinic manager"
-    },
-    "current_offering": "Family and specialist clinic, listed as Spring Garden Medical Specialists & Family Clinic, Kulangara Lane, Pattom.",
-    "digital_footprint": "Listed on local and doctor directories. No own website surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "Appointments may be handled only by phone and in person.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and directory listings only, under a slightly different name",
-    "sources": [
-      "way/845786074",
-      "https://quickerala.com/amp/trivandrum/pattom/spring-garden-medical-specialists-family-clinic/4807",
-      "https://www.latlong.net/poi/spring-garden-medical-clinic-394951"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A038": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Refill reminders and stock-expiry tracking may be manual.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "way/845785188"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A039": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the centre's licensed operator (Akshaya entrepreneur)"
-    },
-    "current_offering": "Akshaya e-centre, a Kerala public digital-services centre; services at this centre were not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Application status queries may take up counter time and be tracked on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry; its name says Nalanchira but the map point is near Pattom, so check the location",
-    "sources": [
-      "node/8396254411"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
   },
-  "A040": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Louis Philippe branded clothing outlet; range at this store not confirmed.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry; directories show Louis Philippe stores at Pulimoodu, Kowdiar and Mall of Travancore, and none surfaced for Pattom",
-    "sources": [
-      "node/3898452799",
-      "https://yappe.in/kerala/thiruvananthapuram/louis-philippe/335494",
-      "https://yappe.in/kerala/thiruvananthapuram/louis-philippe-exclusive-store/1708703",
-      "https://yappe.in/kerala/thiruvananthapuram/louis-philippe/590233"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A041": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "Repeat eye-test reminders may not be sent, and prescriptions may be kept on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "node/3898452802"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "A042": {
-    "phone": {
-      "value": "+91 471 244 7925",
-      "status": "Listed, not verified",
-      "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/ambalapatt-restaurant/177788"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Small low-price Kerala restaurant opposite the LIC office, listed as open from morning to night.",
-    "digital_footprint": "Listed on District, Wanderlog and a local directory. No own website surfaced; Instagram and delivery apps not checked.",
-    "limitations": [
-      {
-        "text": "Phone orders may be missed at peak hours, and regulars may not be recorded.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and directory listings only",
-    "sources": [
-      "way/1208607482",
-      "https://yappe.in/kerala/thiruvananthapuram/ambalapatt-restaurant/177788",
-      "https://wanderlog.com/place/details/1163983/ambalapatt-restaurant",
-      "https://www.district.in/dining/trivandrum/ambalapatt-restaurant-kesavadasapuram"
-    ]
+  "current_offering": "Furniture, by category; found only as a landmark in the address of the neighbouring Raymond shop.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Walk-in enquiries and quotes may not be followed up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: named only as a landmark in the neighbouring Raymond shop's address; similarly named Raveendra Furnishing is listed at Sreekariyam, link unknown",
+  "sources": [
+   "https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529",
+   "https://pattom.myraymond.com",
+   "https://www.dnb.com/business-directory/company-profiles.raveendra_furnishing.49aa590c12de34faa8053a70faedbb3d.html"
+  ]
+ },
+ "A008": {
+  "phone": {
+   "value": "08044939594",
+   "status": "Listed, not verified",
+   "source": "https://pattom.myraymond.com and https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529 (search-result text only). An older Kerala Tourism list shows +91 471 2330318 for Raymonds, Pattom"
   },
-  "A043": {
-    "phone": {
-      "value": "08071639311",
-      "status": "Verified",
-      "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home has a WhatsApp button but shows no number"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "None shown on the pages opened"
-    },
-    "website": {
-      "value": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home",
-      "status": "Verified",
-      "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/justbuycycles/",
-      "status": "Verified",
-      "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home (brand-wide account)"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the store manager, then the franchise owner or brand office; branch staff may not decide"
-    },
-    "current_offering": "Bicycles for children and adults, e-bikes and accessories, with test rides and bike rental.",
-    "digital_footprint": "Store page on the brand's site works, with call-back form, WhatsApp button, Instagram, Facebook and YouTube links.",
-    "limitations": [
-      {
-        "text": "Call-back requests and walk-in enquiries may be followed up by hand.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Service reminders for sold cycles may not be sent.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: live store page with products and prices)",
-    "sources": [
-      "node/3898452803",
-      "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A044": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Electronics service, by name. A directory lists an Angel Electronics in Pattom without details.",
-    "digital_footprint": "One directory entry without contact details. No own website surfaced in two searches; social media not checked.",
-    "limitations": [
-      {
-        "text": "Repair jobs and status calls may be tracked on paper.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory entry only",
-    "sources": [
-      "node/3898452804",
-      "https://www.quickerala.com/trivandrum/electrical-and-electronics/electronics/sbct-5571-dt-12"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A045": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No listing or page found in web search"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
-    "limitations": [
-      {
-        "text": "The shop may have no customer list for repeat sales or offers.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry",
-    "sources": [
-      "way/1208607539"
-    ]
+  "website": {
+   "value": "https://pattom.myraymond.com",
+   "status": "Listed, not verified",
+   "source": "Store page seen in search results; our fetch failed on a certificate error"
   },
-  "A046": {
-    "phone": {
-      "value": "+91 96051 22020",
-      "status": "Listed, not verified",
-      "source": "https://yappe.in/kerala/thiruvananthapuram/nilgiris-supermarket/335604 (Sivamangalam Lane, Pattom; assumed to be the same store)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "No own website found in web search"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Not checked separately; none seen in search results"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "No owner named on an own website or company record found",
-      "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
-    },
-    "current_offering": "Supermarket selling groceries, fruit and vegetables.",
-    "digital_footprint": "Listed in a local directory. Brand website, delivery apps and social media not checked.",
-    "limitations": [
-      {
-        "text": "Home-delivery orders may be taken by phone without a customer list.",
-        "basis": "hypothesis",
-        "source": ""
-      },
-      {
-        "text": "Head office may control systems and spending.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Unconfirmed: map entry and one directory listing only",
-    "sources": [
-      "way/933179185",
-      "https://yappe.in/kerala/thiruvananthapuram/nilgiris-supermarket/335604"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
   },
-  "A047": {
-    "phone": {
-      "value": "+91-0471-2444607",
-      "status": "Verified",
-      "source": "https://www.indroyal.com/"
-    },
-    "whatsapp": {
-      "value": "9446494607",
-      "status": "Verified",
-      "source": "https://www.indroyal.com/ (WhatsApp chat link)"
-    },
-    "email": {
-      "value": "",
-      "status": "Not verified",
-      "source": "https://www.indroyal.com/ shows an email address that is hidden from our fetch"
-    },
-    "website": {
-      "value": "https://www.indroyal.com/",
-      "status": "Verified",
-      "source": "https://www.indroyal.com/"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/indroyalfurniture.official",
-      "status": "Verified",
-      "source": "https://www.indroyal.com/"
-    },
-    "owner": {
-      "name": "Sugathan Janardhanan",
-      "role": "Director, Indroyal Furniture Company Private Limited",
-      "status": "Listed, not verified",
-      "source": "https://www.tofler.in/indroyal-furniture-company-private-limited/company/U36101KL1997PTC011728/directors (company-record site, search-result text)",
-      "ask_for": "the showroom manager first, then a director at the Royal Plaza office"
-    },
-    "current_offering": "Home and office furniture, mattresses, kitchens and interior work.",
-    "digital_footprint": "Own website working, with quote form, WhatsApp chat, Instagram, Facebook and YouTube links.",
-    "limitations": [
-      {
-        "text": "The website's WhatsApp link gives the number without the 91 country code, so it may not open a chat correctly.",
-        "basis": "observed",
-        "source": "https://www.indroyal.com/"
-      },
-      {
-        "text": "Quote-form, WhatsApp and showroom enquiries may be followed up separately.",
-        "basis": "hypothesis",
-        "source": ""
-      }
-    ],
-    "trading_status": "Appears active (evidence: own website is live with products and a quote form)",
-    "sources": [
-      "node/3898452806",
-      "https://www.indroyal.com/",
-      "https://www.tofler.in/indroyal-furniture-company-private-limited/company/U36101KL1997PTC011728/directors"
-    ]
-  }
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "The Raymond Shop, menswear, at Ramachandra Towers, PCB HO Road, Plamoodu.",
+  "digital_footprint": "Has a store page on the Raymond domain, which our fetch could not open (certificate error). Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Enquiries may go through a brand call line, so the store may not hold its own customer list.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Alteration and tailoring status may be tracked on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: store page and directory listing agree on address and phone; seen in search results only)",
+  "sources": [
+   "node/11064295010",
+   "https://pattom.myraymond.com",
+   "https://yappe.in/kerala/thiruvananthapuram/the-raymond-shop/585529",
+   "https://www.keralatourism.org/textiles/ac5/varkala-beach/ds328"
+  ]
+ },
+ "A009": {
+  "phone": {
+   "value": "+91 471 255 4460",
+   "status": "Listed, not verified",
+   "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/qrs-retail-ltd/336098; search results also attach this number to the M.G. Road store. Company hotline on its own site: +91 918 800 1111"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None shown on the pages opened"
+  },
+  "website": {
+   "value": "https://qrs.in",
+   "status": "Verified",
+   "source": "http://www.qrs.in/pages/aboutus (site loads; the About page shows a 404 message)"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/qrs_retail_ltd",
+   "status": "Verified",
+   "source": "http://www.qrs.in/pages/aboutus (company-wide account)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "Company-record sites disagree on the current directors of QRS Retail Limited",
+   "ask_for": "branch staff cannot decide: ask for the regional or head-office contact (registered office: M.G. Road)"
+  },
+  "current_offering": "Home appliances and electronics: refrigerators, air conditioners, washing machines, televisions, kitchen appliances, mobiles and laptops.",
+  "digital_footprint": "Company website works in part, with Instagram, Facebook, X and YouTube links. Store-level pages not checked.",
+  "limitations": [
+   {
+    "text": "The website's About page shows a 404 message.",
+    "basis": "observed",
+    "source": "http://www.qrs.in/pages/aboutus"
+   },
+   {
+    "text": "The site header shows what looks like a placeholder phone number, (+01) - 2345 - 6789.",
+    "basis": "observed",
+    "source": "http://www.qrs.in/pages/aboutus"
+   },
+   {
+    "text": "Store walk-in enquiries may not be logged for follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: company website and directory listing; branch itself not confirmed)",
+  "sources": [
+   "node/2456817098",
+   "http://www.qrs.in/pages/aboutus",
+   "https://yappe.in/kerala/thiruvananthapuram/qrs-retail-ltd/336098",
+   "https://www.tofler.in/qrs-retail-limited/company/U52334KL2006PLC019890/addinformation"
+  ]
+ },
+ "A010": {
+  "phone": {
+   "value": "+91 7902313130",
+   "status": "Listed, not verified",
+   "source": "way/1212044276 (batch entry; two searches did not confirm it)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the branch manager, then the owner of Mastrofone; branch staff may not decide"
+  },
+  "current_offering": "Mobile phones, by category. A Mastrofone at Sophiya Building, Pattom is listed as a Samsung service centre; its link to this branch is not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Repair status calls may take staff time, with no enquiry follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry only for this branch; a Mastrofone Samsung service centre is listed elsewhere in Pattom",
+  "sources": [
+   "way/1212044276",
+   "https://www.gsmspecs.com/service-center/samsung/thiruvananthapuram"
+  ]
+ },
+ "A011": {
+  "phone": {
+   "value": "0471 3063000",
+   "status": "Listed, not verified",
+   "source": "https://www.zurichkotak.com/network-locator/cashless-hospitals/thiruvananthapuram/meditrina-hospital"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "One unconfirmed listing; name withheld.",
+   "ask_for": "the hospital administrator or operations head; reception cannot decide"
+  },
+  "current_offering": "Hospital in Pattom belonging to the Meditrina group; departments were not confirmed.",
+  "digital_footprint": "Listed in insurer and ESI hospital directories. No own website surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "Appointments and insurance queries may be handled mainly by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Purchases probably go through group procurement.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: insurer cashless-hospital listing updated 16/09/2025)",
+  "sources": [
+   "node/6966379111",
+   "https://www.zurichkotak.com/network-locator/cashless-hospitals/thiruvananthapuram/meditrina-hospital",
+   "https://esi.in/health/hospitals/kerala/thiruvananthapuram/meditrina-hospital",
+   "https://www.tofler.in/meditrina-hospitals-private-limited/company/U85110KL2009PTC024400"
+  ]
+ },
+ "A012": {
+  "phone": {
+   "value": "+91 98958 89757",
+   "status": "Listed, not verified",
+   "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/porotta-hut/130992"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Restaurant on Kuranganoor Road, Pattom, open for lunch and dinner; the menu was not confirmed.",
+  "digital_footprint": "Listed on restaurant directories. The Swiggy page found is for a Manacaud outlet, not this one. No own website surfaced; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Phone orders may be missed at peak hours, and regulars may not be recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and directory listings only",
+  "sources": [
+   "way/763040334",
+   "https://yappe.in/kerala/thiruvananthapuram/porotta-hut/130992",
+   "https://restaurant-guru.in/Porotta-Hut-Thiruvananthapuram",
+   "https://www.swiggy.com/city/thiruvananthapuram/porotta-hut-post-manacaud-rest715495"
+  ]
+ },
+ "A013": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Stock, credit and billing may be kept by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/4841296572"
+  ]
+ },
+ "A014": {
+  "phone": {
+   "value": "0471 406 2221",
+   "status": "Listed, not verified",
+   "source": "https://in.callinsider.com/in/04714062221 (caller-ID site; lists Woodland Store, Suffis Arcade, Pattom)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Woodland branded footwear outlet; range at this store not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one caller-ID listing only",
+  "sources": [
+   "node/4841296567",
+   "https://in.callinsider.com/in/04714062221"
+  ]
+ },
+ "A015": {
+  "phone": {
+   "value": "+91 96454 55566",
+   "status": "Verified",
+   "source": "https://tigergym.in/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "https://tigergym.in/ has an enquiry form that opens WhatsApp, but the number is not shown in the page text"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None shown on the pages opened"
+  },
+  "website": {
+   "value": "https://tigergym.in/",
+   "status": "Verified",
+   "source": "https://tigergym.in/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None found on https://tigergym.in/ or in a search"
+  },
+  "owner": {
+   "name": "Anil Raj",
+   "role": "Founder",
+   "status": "Verified",
+   "source": "https://tigergym.in/",
+   "ask_for": "the branch manager first, then the founder; branch staff cannot decide for the group"
+  },
+  "current_offering": "Strength and conditioning gym with personal training, nutrition guidance, wellbeing consultation and a body-composition assessment.",
+  "digital_footprint": "Own website working, with a visit-booking button and a WhatsApp enquiry form. No Instagram link seen on the site; listed on fitness directories.",
+  "limitations": [
+   {
+    "text": "Enquiries sent through the site's WhatsApp form are answered only during gym hours.",
+    "basis": "observed",
+    "source": "https://tigergym.in/"
+   },
+   {
+    "text": "Renewals and lapsed-member follow-up may be manual across branches.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: own website lists the Pattom branch with hours)",
+  "sources": [
+   "https://tigergym.in/",
+   "https://yappe.in/kerala/thiruvananthapuram/tiger-gym-pattom/177399"
+  ]
+ },
+ "A017": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Baby products, by directory category.",
+  "digital_footprint": "One directory entry without contact details. No own website surfaced in two searches; Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory entry only",
+  "sources": [
+   "node/4841296566",
+   "https://www.quickerala.com/trivandrum/baby-care/baby-products/sbct-796-dt-12"
+  ]
+ },
+ "A018": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://www.keralatourism.org/jewellery/ac1/ lists +91 471 2472922 for Josco, Thiruvananthapuram, without a branch; it may be another showroom"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask for the regional or head-office contact"
+  },
+  "current_offering": "Josco branded jewellery showroom; range at this store not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry, plus directory addresses of neighbouring businesses that use Josco at Pattom as a landmark",
+  "sources": [
+   "way/1212044029",
+   "https://www.keralatourism.org/jewellery/ac1/",
+   "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096",
+   "https://yappe.in/kerala/thiruvananthapuram/pattom-royal-hotel/69747"
+  ]
+ },
+ "A019": {
+  "phone": {
+   "value": "+91 90201 00100",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096; threebestrated.in shows 85900 45900 instead. Head office number on the company site: +91 9745723232"
+  },
+  "whatsapp": {
+   "value": "+919745723232",
+   "status": "Verified",
+   "source": "https://oxygendigitalshop.com/ (wa.me link; company-wide, not this branch)"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None shown on the pages opened"
+  },
+  "website": {
+   "value": "https://oxygendigitalshop.com/",
+   "status": "Verified",
+   "source": "https://oxygendigitalshop.com/"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/oxygenthedigitalexpert/",
+   "status": "Verified",
+   "source": "https://oxygendigitalshop.com/ (company-wide account)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask for the regional or head-office contact (head office in Kottayam)"
+  },
+  "current_offering": "Mobile phones, laptops, televisions, air conditioners, kitchen and home appliances, and accessories.",
+  "digital_footprint": "Company website working, with online catalogue, store locator, WhatsApp, Instagram, Facebook, X and YouTube links. No branch-level page checked.",
+  "limitations": [
+   {
+    "text": "The website's published phone and WhatsApp number is company-wide; no Pattom contact is shown on the home page.",
+    "basis": "observed",
+    "source": "https://oxygendigitalshop.com/"
+   },
+   {
+    "text": "Store walk-in enquiries may not be logged for follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live company website; Pattom branch in directory listings)",
+  "sources": [
+   "way/763041658",
+   "https://oxygendigitalshop.com/",
+   "https://yappe.in/kerala/thiruvananthapuram/oxygen-digital/336096",
+   "https://threebestrated.in/oxygen-digital-appliance-stores-thiruvananthapuram-kl-VMLSO"
+  ]
+ },
+ "A020": {
+  "phone": {
+   "value": "+91 471 409 9888",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/mochi-shoes/335647"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Mochi branded footwear outlet, listed at Condor Plaza, Pattom.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory listing only",
+  "sources": [
+   "node/14381710447",
+   "https://yappe.in/kerala/thiruvananthapuram/mochi-shoes/335647"
+  ]
+ },
+ "A022": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464933"
+  ]
+ },
+ "A023": {
+  "phone": {
+   "value": "+91 90375 68368",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/trueself-aesthetic-makeovers/177783"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "www.trueself.co.in",
+   "status": "Listed, not verified",
+   "source": "Address from a directory; the home page returned a 404 when fetched"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the doctor's clinic manager"
+  },
+  "current_offering": "Cosmetic and plastic surgery clinic, with hair transplant, according to directories.",
+  "digital_footprint": "The website named in directories returned a 404. Listed on several clinic and doctor directories; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "The clinic's listed website returned a 404 page.",
+    "basis": "observed",
+    "source": "https://www.trueself.co.in"
+   },
+   {
+    "text": "With no working site, appointment enquiries probably depend on phone calls.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: the listed website returns a 404, and one doctor directory describes a doctor as previously associated with the clinic; other directories still list it",
+  "sources": [
+   "https://yappe.in/kerala/thiruvananthapuram/trueself-aesthetic-makeovers/177783",
+   "https://www.trueself.co.in",
+   "https://www.whatclinic.com/cosmetic-plastic-surgery/india/trivandrum/trueself-aesthetic-makeovers",
+   "https://myupchar.com/en/doctors/thiruvananthapuram/pattom/plastic-cosmetic-reconstructive-surgery/dr-biju-m-nayar-54557"
+  ]
+ },
+ "A024": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://targetstudy.com/coaching/ielts-coaching-in-trivandrum.htm appears to show (0471) 2535300 / 9446898542, 9544882727 for the Pattom branch, but the search text did not tie them to it clearly"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the branch manager; branch staff cannot decide: ask for the head office in Kollam"
+  },
+  "current_offering": "Coaching for IELTS and TOEFL at the Pattom branch, according to one directory; other branches list OET and nursing licence exams.",
+  "digital_footprint": "Listed on several course directories. No own website address surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "Course enquiries may not be followed up quickly or logged.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: directory listings only",
+  "sources": [
+   "https://targetstudy.com/coaching/ielts-coaching-in-trivandrum.htm",
+   "https://targetstudy.com/coaching/41462/bemax-academy/",
+   "https://coursetakers.com/institute/bemax-academy"
+  ]
+ },
+ "A026": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Ramraj Cotton branded clothing outlet; range at this store not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/6887892150"
+  ]
+ },
+ "A027": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No online ordering or regular-customer list may be in use.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/1579949252"
+  ]
+ },
+ "A028": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Advance cake and bulk orders may be taken by phone and on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/750772177"
+  ]
+ },
+ "A029": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://www.keralatourism.org/jewellery/ac1/ lists +91 471 2431231, 2433233 for Sunny Diamonds, Thiruvananthapuram, without a branch"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "https://sunnydiamonds.com/",
+   "status": "Verified",
+   "source": "https://sunnydiamonds.com/ (page title names Sunny Diamonds; the rest of the page gave no readable text)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask for the regional or head-office contact"
+  },
+  "current_offering": "Diamond jewellery, sold in the showroom and through the brand's online store.",
+  "digital_footprint": "Brand website loads as an online jewellery store, but its text could not be read by our fetch. Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Showroom enquiries may not be linked to online-store enquiries.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Brand head office may control systems and spend.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry, plus a GST registration at Pattom Palace Road",
+  "sources": [
+   "way/120911737",
+   "https://sunnydiamonds.com/",
+   "https://www.knowyourgst.com/gst-number-search/sunny-diamonds-private-limited-32AAMCS6006K1ZA",
+   "https://www.keralatourism.org/jewellery/ac1/"
+  ]
+ },
+ "A030": {
+  "phone": {
+   "value": "4714077777",
+   "status": "Listed, not verified",
+   "source": "https://www.myhospitalnow.com/hospitals/sree-uthradom-thirunal-(sut)-hospital (as printed there, without the leading 0); https://bajajfinservhealth.in/hospitals/thiruvanathapuram/sree-uthradom-thirunal-hospital-pottakkuzhi shows 04714077888 as the emergency number"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "https://sutpattom.com/",
+   "status": "Verified",
+   "source": "https://sutpattom.com/ (page title names SUT Pattom; the rest gave no readable text)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the hospital administrator or front-office manager; purchases need management approval"
+  },
+  "current_offering": "Multi-speciality hospital in Pattom, also listed as Sree Uthradom Thirunal (SUT) Hospital.",
+  "digital_footprint": "Own website loads, but its text could not be read by our fetch, so booking and social links were not checked. Listed on several hospital directories.",
+  "limitations": [
+   {
+    "text": "Appointment and report queries may still load the phone desk.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Large-hospital procurement will be slow.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: own website loads; several hospital directories list it)",
+  "sources": [
+   "node/14486720259",
+   "https://sutpattom.com/",
+   "https://www.myhospitalnow.com/hospitals/sree-uthradom-thirunal-(sut)-hospital",
+   "https://bajajfinservhealth.in/hospitals/thiruvanathapuram/sree-uthradom-thirunal-hospital-pottakkuzhi"
+  ]
+ },
+ "A031": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Electrical goods and paints, by name and directory category.",
+  "digital_footprint": "One directory entry without contact details seen. No own website surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory entry only",
+  "sources": [
+   "node/7467464931",
+   "https://www.quickerala.com/trivandrum/electrical-and-electronics/electrical/sbct-5548-dt-12"
+  ]
+ },
+ "A032": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the dealer principal or the showroom sales manager"
+  },
+  "current_offering": "Yamaha two-wheeler showroom. A dealer directory lists Hilton Yamaha at Pattom, probably this showroom, but that is not confirmed.",
+  "digital_footprint": "A dealer directory lists Hilton Yamaha, Pattom, without a visible phone number. No own website surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "Walk-in and test-ride enquiries may leave without follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry, plus a dealer-directory listing for Hilton Yamaha at Pattom",
+  "sources": [
+   "node/7245270259",
+   "https://91wheels.com/bike-dealers/yamaha/thiruvananthapuram"
+  ]
+ },
+ "A034": {
+  "phone": {
+   "value": "+91-471-2445751",
+   "status": "Listed, not verified",
+   "source": "node/3898452796 (batch entry; two searches found no other listing)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the proprietor or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Bookings may depend on walk-ins and phone calls, with no direct online booking.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/3898452796"
+  ]
+ },
+ "A035": {
+  "phone": {
+   "value": "+91 62388 28883",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/baskin-robbins-pattom/1722650"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "www.baskinrobbinsindia.com",
+   "status": "Listed, not verified",
+   "source": "Brand website named in the directory listing; not opened"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Baskin-Robbins ice cream parlour on Kesavadasapuram Road, Pattom.",
+  "digital_footprint": "Brand website named in a directory, not opened. Outlet listed in a directory; delivery apps and Instagram not checked for this outlet.",
+  "limitations": [
+   {
+    "text": "Party and cake orders may be taken by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory listing only",
+  "sources": [
+   "node/7242709839",
+   "https://yappe.in/kerala/thiruvananthapuram/baskin-robbins-pattom/1722650"
+  ]
+ },
+ "A036": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Advance cake and bulk orders may be taken by phone and on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7245250367"
+  ]
+ },
+ "A037": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Listings conflict: https://quickerala.com/amp/trivandrum/pattom/spring-garden-medical-specialists-family-clinic/4807 shows 2449869; https://www.latlong.net/poi/spring-garden-medical-clinic-394951 shows +914714011441"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the doctor's clinic manager"
+  },
+  "current_offering": "Family and specialist clinic, listed as Spring Garden Medical Specialists & Family Clinic, Kulangara Lane, Pattom.",
+  "digital_footprint": "Listed on local and doctor directories. No own website surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "Appointments may be handled only by phone and in person.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and directory listings only, under a slightly different name",
+  "sources": [
+   "way/845786074",
+   "https://quickerala.com/amp/trivandrum/pattom/spring-garden-medical-specialists-family-clinic/4807",
+   "https://www.latlong.net/poi/spring-garden-medical-clinic-394951"
+  ]
+ },
+ "A038": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Refill reminders and stock-expiry tracking may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/845785188"
+  ]
+ },
+ "A039": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the centre's licensed operator (Akshaya entrepreneur)"
+  },
+  "current_offering": "Akshaya e-centre, a Kerala public digital-services centre; services at this centre were not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Application status queries may take up counter time and be tracked on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry; its name says Nalanchira but the map point is near Pattom, so check the location",
+  "sources": [
+   "node/8396254411"
+  ]
+ },
+ "A040": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Louis Philippe branded clothing outlet; range at this store not confirmed.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry; directories show Louis Philippe stores at Pulimoodu, Kowdiar and Mall of Travancore, and none surfaced for Pattom",
+  "sources": [
+   "node/3898452799",
+   "https://yappe.in/kerala/thiruvananthapuram/louis-philippe/335494",
+   "https://yappe.in/kerala/thiruvananthapuram/louis-philippe-exclusive-store/1708703",
+   "https://yappe.in/kerala/thiruvananthapuram/louis-philippe/590233"
+  ]
+ },
+ "A041": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "Repeat eye-test reminders may not be sent, and prescriptions may be kept on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/3898452802"
+  ]
+ },
+ "A042": {
+  "phone": {
+   "value": "+91 471 244 7925",
+   "status": "Listed, not verified",
+   "source": "Batch entry (map or directory) and https://yappe.in/kerala/thiruvananthapuram/ambalapatt-restaurant/177788"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Small low-price Kerala restaurant opposite the LIC office, listed as open from morning to night.",
+  "digital_footprint": "Listed on District, Wanderlog and a local directory. No own website surfaced; Instagram and delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Phone orders may be missed at peak hours, and regulars may not be recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and directory listings only",
+  "sources": [
+   "way/1208607482",
+   "https://yappe.in/kerala/thiruvananthapuram/ambalapatt-restaurant/177788",
+   "https://wanderlog.com/place/details/1163983/ambalapatt-restaurant",
+   "https://www.district.in/dining/trivandrum/ambalapatt-restaurant-kesavadasapuram"
+  ]
+ },
+ "A043": {
+  "phone": {
+   "value": "08071639311",
+   "status": "Verified",
+   "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home has a WhatsApp button but shows no number"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None shown on the pages opened"
+  },
+  "website": {
+   "value": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home",
+   "status": "Verified",
+   "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/justbuycycles/",
+   "status": "Verified",
+   "source": "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home (brand-wide account)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the store manager, then the franchise owner or brand office; branch staff may not decide"
+  },
+  "current_offering": "Bicycles for children and adults, e-bikes and accessories, with test rides and bike rental.",
+  "digital_footprint": "Store page on the brand's site works, with call-back form, WhatsApp button, Instagram, Facebook and YouTube links.",
+  "limitations": [
+   {
+    "text": "Call-back requests and walk-in enquiries may be followed up by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Service reminders for sold cycles may not be sent.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live store page with products and prices)",
+  "sources": [
+   "node/3898452803",
+   "https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home"
+  ]
+ },
+ "A044": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Electronics service, by name. A directory lists an Angel Electronics in Pattom without details.",
+  "digital_footprint": "One directory entry without contact details. No own website surfaced in two searches; social media not checked.",
+  "limitations": [
+   {
+    "text": "Repair jobs and status calls may be tracked on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory entry only",
+  "sources": [
+   "node/3898452804",
+   "https://www.quickerala.com/trivandrum/electrical-and-electronics/electronics/sbct-5571-dt-12"
+  ]
+ },
+ "A045": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No listing or page found in web search"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The shop may have no customer list for repeat sales or offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/1208607539"
+  ]
+ },
+ "A046": {
+  "phone": {
+   "value": "+91 96051 22020",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/nilgiris-supermarket/335604 (Sivamangalam Lane, Pattom; assumed to be the same store)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found in web search"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Not checked separately; none seen in search results"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website or company record found",
+   "ask_for": "branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office"
+  },
+  "current_offering": "Supermarket selling groceries, fruit and vegetables.",
+  "digital_footprint": "Listed in a local directory. Brand website, delivery apps and social media not checked.",
+  "limitations": [
+   {
+    "text": "Home-delivery orders may be taken by phone without a customer list.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Head office may control systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry and one directory listing only",
+  "sources": [
+   "way/933179185",
+   "https://yappe.in/kerala/thiruvananthapuram/nilgiris-supermarket/335604"
+  ]
+ },
+ "A047": {
+  "phone": {
+   "value": "+91-0471-2444607",
+   "status": "Verified",
+   "source": "https://www.indroyal.com/"
+  },
+  "whatsapp": {
+   "value": "9446494607",
+   "status": "Verified",
+   "source": "https://www.indroyal.com/ (WhatsApp chat link)"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://www.indroyal.com/ shows an email address that is hidden from our fetch"
+  },
+  "website": {
+   "value": "https://www.indroyal.com/",
+   "status": "Verified",
+   "source": "https://www.indroyal.com/"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/indroyalfurniture.official",
+   "status": "Verified",
+   "source": "https://www.indroyal.com/"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "One unconfirmed listing; name withheld.",
+   "ask_for": "the showroom manager first, then a director at the Royal Plaza office"
+  },
+  "current_offering": "Home and office furniture, mattresses, kitchens and interior work.",
+  "digital_footprint": "Own website working, with quote form, WhatsApp chat, Instagram, Facebook and YouTube links.",
+  "limitations": [
+   {
+    "text": "The website's WhatsApp link gives the number without the 91 country code, so it may not open a chat correctly.",
+    "basis": "observed",
+    "source": "https://www.indroyal.com/"
+   },
+   {
+    "text": "Quote-form, WhatsApp and showroom enquiries may be followed up separately.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: own website is live with products and a quote form)",
+  "sources": [
+   "node/3898452806",
+   "https://www.indroyal.com/",
+   "https://www.tofler.in/indroyal-furniture-company-private-limited/company/U36101KL1997PTC011728/directors"
+  ]
+ }
 }

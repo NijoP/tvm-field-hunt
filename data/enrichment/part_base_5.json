@@ -1,2250 +1,2250 @@
 {
-  "C027": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Small takeaway restaurant; a travel listing names pepper chicken as the speciality.",
-    "digital_footprint": "Listed on Wanderlog and MakeMyTrip. No own website or Instagram surfaced in two searches; delivery apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no customer list.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated Wanderlog listing under the same name in Trivandrum; it does not confirm the street address)",
-    "sources": [
-      "node/7467464916",
-      "https://wanderlog.com/place/details/1163941",
-      "https://www.makemytrip.com/tripideas/attractions/golden-fork"
-    ]
+ "C027": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C028": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no customer list.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467464914"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C029": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "www.chaicult.com",
-      "status": "Listed, not verified",
-      "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/chai-cult/177645. The domain redirects to http://chaicult.godaddysites.com/, whose home page loads but does not name an address or Thiruvananthapuram"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Tea house and takeaway; its Swiggy menu lists chai such as elachi, saffron and Bombay cutting chai.",
-    "digital_footprint": "A directory lists chaicult.com, which redirects to a generic website-builder page. Has a Swiggy listing. No Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "The home page of the listed website shows no phone, address or social links.",
-        "basis": "observed",
-        "source": "http://chaicult.godaddysites.com/"
-      },
-      {
-        "text": "Possible: very low ticket size.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: walk-in trade.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated directory and Swiggy listings at Pattom-Kowdiar Road; Swiggy showed it closed and not delivering when captured)",
-    "sources": [
-      "node/7467464913",
-      "https://yappe.in/kerala/thiruvananthapuram/chai-cult/177645",
-      "https://www.swiggy.com/city/thiruvananthapuram/chai-cult-kowdiar-road-pattom-rest587934",
-      "http://chaicult.godaddysites.com/"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C030": {
-    "phone": {
-      "value": "+91 471 401 4015",
-      "status": "Listed, not verified",
-      "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/bab-arabia/178191"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Arabian and Turkish restaurant, with Chinese dishes also listed.",
-    "digital_footprint": "Listed on EazyDiner and Wanderlog. No own website or Instagram for this outlet surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no customer list.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated EazyDiner and directory listings at Marappalam)",
-    "sources": [
-      "way/1582000683",
-      "https://yappe.in/kerala/thiruvananthapuram/bab-arabia/178191",
-      "https://www.eazydiner.com/thiruvananthapuram/bab-arabia-marappalam-thiruvananthapuram-687015"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C031": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "https://www.firstcry.com/",
-      "status": "Listed, not verified",
-      "source": "way/797931717 (OpenStreetMap); brand-wide site, not a page for this store"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "branch staff cannot decide: ask for the franchise owner, or the FirstCry regional or head-office contact"
-    },
-    "current_offering": "Baby and kids products store of the FirstCry chain.",
-    "digital_footprint": "The map entry gives the brand's national website. No listing for this store surfaced in one search; store-level social pages not checked.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "way/797931717"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C032": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the hostel owner or the warden"
-    },
-    "current_offering": "Women's hostel accommodation.",
-    "digital_footprint": "One QuickerAla directory entry at Marappalam with a generic description. No own website or Instagram surfaced in one search.",
-    "limitations": [
-      {
-        "text": "Possible: enquiries by phone.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: vacancy not visible.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry and an undated directory entry",
-    "sources": [
-      "node/7467464899",
-      "https://www.quickerala.com/trivandrum/hostels/ladies-hostels/sbct-400-dt-12"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "C033": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "Bhima Bhatter Govindan",
-      "role": "Director, Urbanscape Properties Private Limited",
-      "status": "Listed, not verified",
-      "source": "Company-registry aggregator, seen in search results: https://qorpiq.com/company/urbanscape-properties-private-limited/U68200KL2026PTC100177. Link between the company and this office inferred from the name and the Kuravankonam office address on CommonFloor",
-      "ask_for": "branch staff cannot decide: ask for the sales or marketing head at the company office"
-    },
-    "current_offering": "Residential property developer (Urbanscape Properties); listings show apartments and villas in Thiruvananthapuram, including Urbanscape Dynasty at Kuravankonam.",
-    "digital_footprint": "Projects appear on property portals (CommonFloor, Houssed). No own website or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: slow response to portal leads.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no overnight NRI reply.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: registry aggregators show the private limited company incorporated in January 2026)",
-    "sources": [
-      "way/797931720",
-      "https://qorpiq.com/company/urbanscape-properties-private-limited/U68200KL2026PTC100177",
-      "https://www.paperli.ai/company/urbanscape-properties-private-limited-U68200KL2026PTC100177",
-      "https://www.commonfloor.com/urbanscape-properties/builder/fzgj2c",
-      "https://houssed.com/thiruvananthapuram/urbanscape-properties/urbanscape-dynasty-162265"
-    ]
+  "current_offering": "Small takeaway restaurant; a travel listing names pepper chicken as the speciality.",
+  "digital_footprint": "Listed on Wanderlog and MakeMyTrip. No own website or Instagram surfaced in two searches; delivery apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no customer list.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated Wanderlog listing under the same name in Trivandrum; it does not confirm the street address)",
+  "sources": [
+   "node/7467464916",
+   "https://wanderlog.com/place/details/1163941",
+   "https://www.makemytrip.com/tripideas/attractions/golden-fork"
+  ]
+ },
+ "C028": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C034": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Cafe; a restaurant directory lists salads, beef, pasta and desserts.",
-    "digital_footprint": "Listed on Restaurant Guru. No own website or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated Restaurant Guru listing on Pattom-Kowdiar Road)",
-    "sources": [
-      "node/13919134861",
-      "https://restaurant-guru.in/Kadalas-Cafe-Thiruvananthapuram"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C035": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: stock enquiries answered one by one.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: order status calls.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467464896"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C036": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the principal or the proprietor"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: enquiries not followed up.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: fee reminders manual.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467464895"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C038": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: very low ticket size.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: walk-in trade.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/13926194840"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C040": {
-    "phone": {
-      "value": "1800 571 5501 / 1800 103 5501",
-      "status": "Listed, not verified",
-      "source": "Company-wide toll-free lines, search snippet of https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "customercare@geojit.com",
-      "status": "Listed, not verified",
-      "source": "Company-wide address, search snippet of Geojit's branch pages: https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
-    },
-    "website": {
-      "value": "https://branch.geojit.com/geojit-financial-services-ltd-stock-broker-kuravankonam-thiruvananthapuram-287227/Map",
-      "status": "Listed, not verified",
-      "source": "Geojit's own branch page, seen in search results; direct fetch returned HTTP 403"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "branch staff cannot decide: ask for the branch manager, then the regional or head-office contact"
-    },
-    "current_offering": "Investment services. Geojit's branch directory lists a Geojit Financial Services branch at Kuravankonam; whether the Private Wealth office is the same premises is not confirmed.",
-    "digital_footprint": "The parent company runs branch pages, including one for Kuravankonam. Social pages not checked.",
-    "limitations": [
-      {
-        "text": "Possible: repeated client queries.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: manual document chasing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: Geojit's own branch directory lists a Kuravankonam branch, though not under the Private Wealth name)",
-    "sources": [
-      "node/13926199068",
-      "https://branch.geojit.com/geojit-financial-services-ltd-stock-broker-kuravankonam-thiruvananthapuram-287227/Map",
-      "https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "C041": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the proprietor or the centre head"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: enquiries not followed up.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: fee reminders manual.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467464891"
-    ]
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no customer list.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467464914"
+  ]
+ },
+ "C029": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C042": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "sylcon.in",
-      "status": "Listed, not verified",
-      "source": "Search snippet of a directory entry for another Sylcon outlet (https://in.worldorgs.com/catalog/erattupetta/consultant/sylcon); the site could not be loaded (temporary DNS lookup error)"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "branch staff cannot decide: ask for the store manager, then the Sylcon head-office contact"
-    },
-    "current_offering": "Outlet of the Kerala footwear chain Sylcon, which sells footwear, bags and accessories.",
-    "digital_footprint": "A directory gives sylcon.in as the chain's website; it could not be loaded when tried. No page for this outlet or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry for this outlet; the chain itself has press coverage",
-    "sources": [
-      "way/798399581",
-      "https://in.worldorgs.com/catalog/erattupetta/consultant/sylcon",
-      "https://newsable.asianetnews.com/pr-spot/sylcons-evolution-into-south-indias-retail-powerhouse/articleshow-q522g1r"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C043": {
-    "phone": {
-      "value": "0471 243 6173",
-      "status": "Verified",
-      "source": "Two listings agree: https://threebestrated.in/nikunjam-constructions-pvt-ltd-construction-companies-thiruvananthapuram-kl-U6gMK (recorded in the batch) and https://www.constructionplacements.com/top-construction-companies-in-trivandrum-2024-updated-list/ (seen in search results)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not verified",
-      "source": "A 2024 list refers to a company website, but no address was found in two searches"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the managing director's office or the sales and marketing manager"
-    },
-    "current_offering": "Builder and apartment developer; portals list projects such as Nikunjam Rialto, Meridian and iPark.",
-    "digital_footprint": "Projects appear on Housing.com, CommonFloor and Houssed. Own website not located in two searches; no Instagram surfaced.",
-    "limitations": [
-      {
-        "text": "Possible: slow response to portal leads.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no overnight NRI reply.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated portal listings showing one ongoing project)",
-    "sources": [
-      "node/7467464890",
-      "https://threebestrated.in/nikunjam-constructions-pvt-ltd-construction-companies-thiruvananthapuram-kl-U6gMK",
-      "https://www.constructionplacements.com/top-construction-companies-in-trivandrum-2024-updated-list/",
-      "https://www.commonfloor.com/nikunjam-constructions-pvt-ltd/builder/mhuou9",
-      "https://houssed.com/thiruvananthapuram/sale/builder/nikunjam-constructions-816985"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C044": {
-    "phone": {
-      "value": "+91 94950 15888 / +91 8138 940 888",
-      "status": "Verified",
-      "source": "https://www.fortuneias.com/contact-us/"
-    },
-    "whatsapp": {
-      "value": "https://wa.me/9495015888",
-      "status": "Verified",
-      "source": "https://www.fortuneias.com/contact-us/"
-    },
-    "email": {
-      "value": "enquiries@fortuneias.com / fortuneiasacademy@gmail.com",
-      "status": "Verified",
-      "source": "https://www.fortuneias.com/contact-us/"
-    },
-    "website": {
-      "value": "https://www.fortuneias.com",
-      "status": "Verified",
-      "source": "https://www.fortuneias.com/contact-us/"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/fortune.ias/",
-      "status": "Verified",
-      "source": "https://www.fortuneias.com/contact-us/ (the page also links https://www.instagram.com/fortune_ias_academy/)"
-    },
-    "owner": {
-      "name": "Sajulal TR",
-      "role": "Managing Director",
-      "status": "Listed, not verified",
-      "source": "Team page of the academy's own site, seen only in search results: https://www.fortuneias.com/?p=107",
-      "ask_for": "the managing director or the admissions / front-office manager"
-    },
-    "current_offering": "UPSC and Kerala Administrative Service coaching: prelims-cum-mains, test series, interview mentorship, foundation, junior and online courses.",
-    "digital_footprint": "Working website with a WhatsApp link, plus Instagram, Facebook, YouTube, Telegram and LinkedIn links.",
-    "limitations": [
-      {
-        "text": "The contact page links two different Instagram accounts, which can split enquiries.",
-        "basis": "observed",
-        "source": "https://www.fortuneias.com/contact-us/"
-      },
-      {
-        "text": "Possible: enquiries not followed up.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: fee reminders manual.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: working website with a brochure uploaded in May 2026)",
-    "sources": [
-      "node/13917432240",
-      "https://www.fortuneias.com/contact-us/",
-      "https://www.fortuneias.com/?p=107",
-      "https://www.fortuneias.com/wp-content/uploads/2026/05/Fortune-IAS-Junior-Brochure.pdf"
-    ]
+  "website": {
+   "value": "www.chaicult.com",
+   "status": "Listed, not verified",
+   "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/chai-cult/177645. The domain redirects to http://chaicult.godaddysites.com/, whose home page loads but does not name an address or Thiruvananthapuram"
   },
-  "C045": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "A handle is listed for a Peni Ice Candy outlet in Kozhikode; no link to this outlet was found"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the outlet owner or franchise owner; if it is a chain outlet, branch staff cannot decide"
-    },
-    "current_offering": "Ice cream or dessert outlet per the map entry. It may belong to the Peni Ice Candy brand, but that is not confirmed.",
-    "digital_footprint": "Swiggy and QuickerAla list Peni Ice Candy at Sasthamangalam, not here. No own website surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/14398211113",
-      "https://www.swiggy.com/city/thiruvananthapuram/peni-ice-candy-sasthamangalam-rest792588",
-      "https://www.quickerala.com/trivandrum/sasthamangalam/peni-ice-candy/467557"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C047": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/13926191023"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "C049": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business. The domain listed for it, oldskooldiner.com, redirects to an unrelated site"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not verified",
-      "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No listing under the mapped name in two searches. District and other directories list OldSkool Cafe & Diner in Kuravankonam.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Possibly closed, moved or renamed: no listing under this name, while a similarly named OldSkool Cafe & Diner is listed at TC 18/1820, Pattom-Kowdiar Road, Kuravankonam",
-    "sources": [
-      "node/7467444280",
-      "https://www.district.in/dining/trivandrum/oldskool-cafe-diner-ambalamukku",
-      "https://yappe.in/kerala/thiruvananthapuram/oldskool-cafe-diner/177971"
-    ]
+  "current_offering": "Tea house and takeaway; its Swiggy menu lists chai such as elachi, saffron and Bombay cutting chai.",
+  "digital_footprint": "A directory lists chaicult.com, which redirects to a generic website-builder page. Has a Swiggy listing. No Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "The home page of the listed website shows no phone, address or social links.",
+    "basis": "observed",
+    "source": "http://chaicult.godaddysites.com/"
+   },
+   {
+    "text": "Possible: very low ticket size.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: walk-in trade.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated directory and Swiggy listings at Pattom-Kowdiar Road; Swiggy showed it closed and not delivering when captured)",
+  "sources": [
+   "node/7467464913",
+   "https://yappe.in/kerala/thiruvananthapuram/chai-cult/177645",
+   "https://www.swiggy.com/city/thiruvananthapuram/chai-cult-kowdiar-road-pattom-rest587934",
+   "http://chaicult.godaddysites.com/"
+  ]
+ },
+ "C030": {
+  "phone": {
+   "value": "+91 471 401 4015",
+   "status": "Listed, not verified",
+   "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/bab-arabia/178191"
   },
-  "C050": {
-    "phone": {
-      "value": "+91 90611 33214",
-      "status": "Verified",
-      "source": "https://www.fruitbae.com/"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "info@fruitbae.com",
-      "status": "Verified",
-      "source": "https://www.fruitbae.com/ (brand-wide address)"
-    },
-    "website": {
-      "value": "https://www.fruitbae.com",
-      "status": "Verified",
-      "source": "https://www.fruitbae.com/"
-    },
-    "instagram": {
-      "value": "https://www.instagram.com/fruit_bae/",
-      "status": "Verified",
-      "source": "https://www.fruitbae.com/ (brand-wide account)"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the franchise owner of this outlet; counter staff cannot decide, and brand-level choices sit with the FruitBae head office"
-    },
-    "current_offering": "Fruit juices and shakes, sold as free of added essence, colour or syrups.",
-    "digital_footprint": "Working brand website that lists this outlet, with Instagram, Facebook, YouTube and Pinterest links.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: the brand's own website lists the Kuravankonam outlet)",
-    "sources": [
-      "node/7467444279",
-      "https://www.fruitbae.com/"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C051": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/2444936665"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C052": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the salon owner or franchise owner; if it is a chain outlet, branch staff cannot decide"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: phone bookings, no-shows, no rebooking reminder.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/13926157343"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C053": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the lab owner or the lab manager"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: no-shows.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: reception phone load.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467444277"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C054": {
-    "phone": {
-      "value": "+91 471 272 7722",
-      "status": "Verified",
-      "source": "Two listings agree, both seen in search results: https://yappe.in/kerala/thiruvananthapuram/supreme-upper-crust/69670 and https://threebestrated.in/supreme-upper-crust-italian-restaurants-thiruvananthapuram-kl-dX5Ad"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "info@supreme-group.in",
-      "status": "Verified",
-      "source": "http://supremebakers.in/ (group head office, Kollam)"
-    },
-    "website": {
-      "value": "http://supremebakers.in",
-      "status": "Verified",
-      "source": "http://supremebakers.in/ (group site; lists Supreme UpperCrust in Trivandrum). The separate supremeuppercrust.com failed to load: expired certificate"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact"
-    },
-    "current_offering": "Cafe-restaurant of the Supreme bakery group; directories list it under Italian and continental food.",
-    "digital_footprint": "The group website works; the restaurant's own site, supremeuppercrust.com, failed on an expired certificate. Listed on District. No Instagram surfaced.",
-    "limitations": [
-      {
-        "text": "The restaurant's own site fails to load because its security certificate has expired.",
-        "basis": "observed",
-        "source": "http://supremeuppercrust.com"
-      },
-      {
-        "text": "The group site's four social icons link nowhere.",
-        "basis": "observed",
-        "source": "http://supremebakers.in/"
-      },
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: group website lists the brand in Trivandrum, and directories list the Kuravankonam outlet)",
-    "sources": [
-      "node/7467444278",
-      "http://supremebakers.in/",
-      "http://supremeuppercrust.com",
-      "https://yappe.in/kerala/thiruvananthapuram/supreme-upper-crust/69670",
-      "https://threebestrated.in/supreme-upper-crust-italian-restaurants-thiruvananthapuram-kl-dX5Ad",
-      "https://www.district.in/dining/trivandrum/supreme-upper-crust-ambalamukku"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
   },
-  "C055": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: demand guessed each morning.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: wastage.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/13926109172"
-    ]
+  "current_offering": "Arabian and Turkish restaurant, with Chinese dishes also listed.",
+  "digital_footprint": "Listed on EazyDiner and Wanderlog. No own website or Instagram for this outlet surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no customer list.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated EazyDiner and directory listings at Marappalam)",
+  "sources": [
+   "way/1582000683",
+   "https://yappe.in/kerala/thiruvananthapuram/bab-arabia/178191",
+   "https://www.eazydiner.com/thiruvananthapuram/bab-arabia-marappalam-thiruvananthapuram-687015"
+  ]
+ },
+ "C031": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C056": {
-    "phone": {
-      "value": "+91 471 272 3322",
-      "status": "Listed, not verified",
-      "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/supreme-bakers/1703584; ThreeBestRated lists different numbers for the same address (https://threebestrated.in/supreme-bakers-cake-shops-thiruvananthapuram-kl-78aQs)"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "info@supreme-group.in",
-      "status": "Verified",
-      "source": "http://supremebakers.in/ (group head office, Kollam)"
-    },
-    "website": {
-      "value": "http://supremebakers.in",
-      "status": "Verified",
-      "source": "http://supremebakers.in/"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact"
-    },
-    "current_offering": "Cakes, pastries, breads, halwa, biscuits, Indian sweets, traditional snacks and gift hampers.",
-    "digital_footprint": "Working group website with no ordering function described; its social icons link nowhere. Has a Swiggy listing for Pattom-Kowdiar Road.",
-    "limitations": [
-      {
-        "text": "The group site's four social icons link nowhere.",
-        "basis": "observed",
-        "source": "http://supremebakers.in/"
-      },
-      {
-        "text": "No online cake ordering is described on the site's home page.",
-        "basis": "observed",
-        "source": "http://supremebakers.in/"
-      },
-      {
-        "text": "Possible: cake orders taken by phone and paper.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: working group website and a Swiggy listing for this road)",
-    "sources": [
-      "node/6767324031",
-      "http://supremebakers.in/",
-      "https://yappe.in/kerala/thiruvananthapuram/supreme-bakers/1703584",
-      "https://threebestrated.in/supreme-bakers-cake-shops-thiruvananthapuram-kl-78aQs",
-      "https://www.swiggy.com/city/thiruvananthapuram/supreme-bakers-pattom-kowdiar-road-rest191933"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C057": {
-    "phone": {
-      "value": "+91 95392 25555",
-      "status": "Listed, not verified",
-      "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241, listed as Welgate Lifestyle"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "welgatelifestyle.co.in",
-      "status": "Listed, not verified",
-      "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241; the domain does not resolve"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Organic food shop; a directory also lists dairy and fresh produce.",
-    "digital_footprint": "A directory lists welgatelifestyle.co.in, which does not resolve. No Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "The listed website does not load (domain not found).",
-        "basis": "observed",
-        "source": "http://welgatelifestyle.co.in"
-      },
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Possibly closed, moved or renamed: listed on the same road as Welgate Lifestyle, so probably renamed rather than closed",
-    "sources": [
-      "node/6767322264",
-      "https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C058": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the proprietor or the studio manager"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: quotes followed up irregularly.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: portfolio not searchable.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467444271"
-    ]
+  "website": {
+   "value": "https://www.firstcry.com/",
+   "status": "Listed, not verified",
+   "source": "way/797931717 (OpenStreetMap); brand-wide site, not a page for this store"
   },
-  "C059": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the franchise owner; branch staff cannot decide"
-    },
-    "current_offering": "Hair and beauty salon of the Naturals chain.",
-    "digital_footprint": "An offers directory lists this outlet at Bognor Regis, 2nd floor, without a phone. No outlet page or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: phone bookings, no-shows, no rebooking reminder.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry and an undated directory entry",
-    "sources": [
-      "node/13926133126",
-      "https://www.upto75.com/naturals-salon-Thiruvananthapuram-offers/address-2968-phone"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C060": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the doctor's clinic manager"
-    },
-    "current_offering": "Plastic and cosmetic surgery and cosmetic dermatology, per the map entry; a doctor directory lists facial aesthetics and Botox.",
-    "digital_footprint": "Named in one doctor directory (DocIndia). No own website or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: no-shows.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: reception phone load.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry and an undated doctor-directory entry, which gives the address as Level 2, KGM Grandeur",
-    "sources": [
-      "way/797906243",
-      "https://www.docindia.org/doctors/thiruvananthapuram/dr-shaheen-habeebulla-plastic-surgery"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the franchise owner, or the FirstCry regional or head-office contact"
   },
-  "C061": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the franchise owner or outlet manager; branch staff cannot decide"
-    },
-    "current_offering": "Outlet of the Falooda Nation dessert chain: faloodas, ice cream, shakes and other desserts.",
-    "digital_footprint": "Listed on EazyDiner. No official website or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated EazyDiner listing at Kuravankonam)",
-    "sources": [
-      "way/1534779545",
-      "https://www.eazydiner.com/thiruvananthapuram/falooda-nation-kuravankonam-thiruvananthapuram-688578",
-      "https://www.onmanorama.com/travel/kerala/2018/06/20/falooda-nation-eatout-kozhikode.html"
-    ]
+  "current_offering": "Baby and kids products store of the FirstCry chain.",
+  "digital_footprint": "The map entry gives the brand's national website. No listing for this store surfaced in one search; store-level social pages not checked.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "way/797931717"
+  ]
+ },
+ "C032": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C062": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: stock enquiries answered one by one.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: order status calls.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "way/1534779546"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C063": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "way/1534779542"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C064": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the outlet or franchise owner; branch staff may not be able to decide"
-    },
-    "current_offering": "Waffle and dessert cafe; outlets under the same name are listed in Kochi and Kottayam.",
-    "digital_footprint": "Listed on Restaurant Guru and another directory. No website or Instagram for this outlet surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: no loyalty record.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: Instagram enquiries answered late.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated directory listings on Pattom-Kowdiar Road)",
-    "sources": [
-      "node/13984704704",
-      "https://yappe.in/kerala/thiruvananthapuram/waffee-house-trivandrum/177694",
-      "https://restaurant-guru.in/Waffee-House-Trivandrum-Thiruvananthapuram"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C065": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: manual stock and billing.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no reorder reminders.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "way/1534779541"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
   },
-  "C066": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the studio owner or lead artist"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: Instagram enquiries.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no-shows without deposit.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/7467444263"
-    ]
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the hostel owner or the warden"
   },
-  "C067": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no customer list.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "way/797906242"
-    ]
+  "current_offering": "Women's hostel accommodation.",
+  "digital_footprint": "One QuickerAla directory entry at Marappalam with a generic description. No own website or Instagram surfaced in one search.",
+  "limitations": [
+   {
+    "text": "Possible: enquiries by phone.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: vacancy not visible.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and an undated directory entry",
+  "sources": [
+   "node/7467464899",
+   "https://www.quickerala.com/trivandrum/hostels/ladies-hostels/sbct-400-dt-12"
+  ]
+ },
+ "C033": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C068": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the managing director or the sales manager"
-    },
-    "current_offering": "Small property developer; a listing shows Paithrika - Paarijaatham, a RERA-registered plot layout at Vilappil, Kattakkada.",
-    "digital_footprint": "Appears on CommonFloor and 1acre. No own website, phone or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: slow response to portal leads.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no overnight NRI reply.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: 1acre lists a plot layout with a 2026 Kerala RERA number)",
-    "sources": [
-      "https://www.commonfloor.com/paithrika-homes-estates/builder/iug4cb",
-      "https://wisebooks.in/company/paithrika-homes-and-estates-private-limited-u45200kl2011ptc030037",
-      "https://1acre.in/rera-approved-layouts/kerala/paithrika-paarijaatham-kattakkada-24683"
-    ]
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C069": {
-    "phone": {
-      "value": "",
-      "status": "Not verified",
-      "source": "WhatClinic hides the number behind a reveal button (https://www.whatclinic.com/dentists/india/trivandrum/dental-designs); no number was visible in the search results"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in two web searches, 2026-12-24",
-      "ask_for": "the dentist in charge or the clinic manager"
-    },
-    "current_offering": "Dental clinic: smile design, implants, root canals, crowns and bridges.",
-    "digital_footprint": "Listed on WhatClinic, QuickerAla and Bajaj Finserv Health. No own website or Instagram surfaced in two searches.",
-    "limitations": [
-      {
-        "text": "Possible: patient recall is probably manual.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: appointments probably depend on phone calls to reception.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Appears active (evidence: undated entries in several health directories)",
-    "sources": [
-      "https://www.whatclinic.com/dentists/india/trivandrum/dental-designs",
-      "https://www.quickerala.com/trivandrum/kowdiar/dental-designs/265066",
-      "https://bajajfinservhealth.in/doctor/thiruvanathapuram/dentist/dr-gins-paul"
-    ]
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C070": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: calls missed at peak hours.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: no customer list.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/2444936669"
-    ]
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C071": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: very low ticket size.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: walk-in trade.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/14063082056"
-    ]
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
   },
-  "C072": {
-    "phone": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "whatsapp": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "email": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "website": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "instagram": {
-      "value": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24"
-    },
-    "owner": {
-      "name": "",
-      "role": "",
-      "status": "Not publicly listed",
-      "source": "Not found in one web search, 2026-12-24",
-      "ask_for": "the owner (muthalali) or the manager on duty"
-    },
-    "current_offering": "Only the category is known from the map entry.",
-    "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
-    "limitations": [
-      {
-        "text": "Possible: very low ticket size.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      },
-      {
-        "text": "Possible: walk-in trade.",
-        "basis": "hypothesis",
-        "source": "Inferred from the category"
-      }
-    ],
-    "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
-    "sources": [
-      "node/14063082057"
-    ]
-  }
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "One unconfirmed listing; name withheld.",
+   "ask_for": "branch staff cannot decide: ask for the sales or marketing head at the company office"
+  },
+  "current_offering": "Residential property developer (Urbanscape Properties); listings show apartments and villas in Thiruvananthapuram, including Urbanscape Dynasty at Kuravankonam.",
+  "digital_footprint": "Projects appear on property portals (CommonFloor, Houssed). No own website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: slow response to portal leads.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no overnight NRI reply.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: registry aggregators show the private limited company incorporated in January 2026)",
+  "sources": [
+   "way/797931720",
+   "https://qorpiq.com/company/urbanscape-properties-private-limited/U68200KL2026PTC100177",
+   "https://www.paperli.ai/company/urbanscape-properties-private-limited-U68200KL2026PTC100177",
+   "https://www.commonfloor.com/urbanscape-properties/builder/fzgj2c",
+   "https://houssed.com/thiruvananthapuram/urbanscape-properties/urbanscape-dynasty-162265"
+  ]
+ },
+ "C034": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Cafe; a restaurant directory lists salads, beef, pasta and desserts.",
+  "digital_footprint": "Listed on Restaurant Guru. No own website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated Restaurant Guru listing on Pattom-Kowdiar Road)",
+  "sources": [
+   "node/13919134861",
+   "https://restaurant-guru.in/Kadalas-Cafe-Thiruvananthapuram"
+  ]
+ },
+ "C035": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: stock enquiries answered one by one.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: order status calls.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467464896"
+  ]
+ },
+ "C036": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the principal or the proprietor"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: enquiries not followed up.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: fee reminders manual.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467464895"
+  ]
+ },
+ "C038": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: very low ticket size.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: walk-in trade.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/13926194840"
+  ]
+ },
+ "C040": {
+  "phone": {
+   "value": "1800 571 5501 / 1800 103 5501",
+   "status": "Listed, not verified",
+   "source": "Company-wide toll-free lines, search snippet of https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "customercare@geojit.com",
+   "status": "Listed, not verified",
+   "source": "Company-wide address, search snippet of Geojit's branch pages: https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
+  },
+  "website": {
+   "value": "https://branch.geojit.com/geojit-financial-services-ltd-stock-broker-kuravankonam-thiruvananthapuram-287227/Map",
+   "status": "Listed, not verified",
+   "source": "Geojit's own branch page, seen in search results; direct fetch returned HTTP 403"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the branch manager, then the regional or head-office contact"
+  },
+  "current_offering": "Investment services. Geojit's branch directory lists a Geojit Financial Services branch at Kuravankonam; whether the Private Wealth office is the same premises is not confirmed.",
+  "digital_footprint": "The parent company runs branch pages, including one for Kuravankonam. Social pages not checked.",
+  "limitations": [
+   {
+    "text": "Possible: repeated client queries.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: manual document chasing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: Geojit's own branch directory lists a Kuravankonam branch, though not under the Private Wealth name)",
+  "sources": [
+   "node/13926199068",
+   "https://branch.geojit.com/geojit-financial-services-ltd-stock-broker-kuravankonam-thiruvananthapuram-287227/Map",
+   "https://branch.geojit.com/geojit-financial-services-ltd-investment-services-mg-road-thiruvananthapuram-287117/Home"
+  ]
+ },
+ "C041": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the proprietor or the centre head"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: enquiries not followed up.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: fee reminders manual.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467464891"
+  ]
+ },
+ "C042": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "sylcon.in",
+   "status": "Listed, not verified",
+   "source": "Search snippet of a directory entry for another Sylcon outlet (https://in.worldorgs.com/catalog/erattupetta/consultant/sylcon); the site could not be loaded (temporary DNS lookup error)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the store manager, then the Sylcon head-office contact"
+  },
+  "current_offering": "Outlet of the Kerala footwear chain Sylcon, which sells footwear, bags and accessories.",
+  "digital_footprint": "A directory gives sylcon.in as the chain's website; it could not be loaded when tried. No page for this outlet or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry for this outlet; the chain itself has press coverage",
+  "sources": [
+   "way/798399581",
+   "https://in.worldorgs.com/catalog/erattupetta/consultant/sylcon",
+   "https://newsable.asianetnews.com/pr-spot/sylcons-evolution-into-south-indias-retail-powerhouse/articleshow-q522g1r"
+  ]
+ },
+ "C043": {
+  "phone": {
+   "value": "0471 243 6173",
+   "status": "Verified",
+   "source": "Two listings agree: https://threebestrated.in/nikunjam-constructions-pvt-ltd-construction-companies-thiruvananthapuram-kl-U6gMK (recorded in the batch) and https://www.constructionplacements.com/top-construction-companies-in-trivandrum-2024-updated-list/ (seen in search results)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "A 2024 list refers to a company website, but no address was found in two searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the managing director's office or the sales and marketing manager"
+  },
+  "current_offering": "Builder and apartment developer; portals list projects such as Nikunjam Rialto, Meridian and iPark.",
+  "digital_footprint": "Projects appear on Housing.com, CommonFloor and Houssed. Own website not located in two searches; no Instagram surfaced.",
+  "limitations": [
+   {
+    "text": "Possible: slow response to portal leads.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no overnight NRI reply.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated portal listings showing one ongoing project)",
+  "sources": [
+   "node/7467464890",
+   "https://threebestrated.in/nikunjam-constructions-pvt-ltd-construction-companies-thiruvananthapuram-kl-U6gMK",
+   "https://www.constructionplacements.com/top-construction-companies-in-trivandrum-2024-updated-list/",
+   "https://www.commonfloor.com/nikunjam-constructions-pvt-ltd/builder/mhuou9",
+   "https://houssed.com/thiruvananthapuram/sale/builder/nikunjam-constructions-816985"
+  ]
+ },
+ "C044": {
+  "phone": {
+   "value": "+91 94950 15888 / +91 8138 940 888",
+   "status": "Verified",
+   "source": "https://www.fortuneias.com/contact-us/"
+  },
+  "whatsapp": {
+   "value": "https://wa.me/9495015888",
+   "status": "Verified",
+   "source": "https://www.fortuneias.com/contact-us/"
+  },
+  "email": {
+   "value": "enquiries@fortuneias.com / fortuneiasacademy@gmail.com",
+   "status": "Verified",
+   "source": "https://www.fortuneias.com/contact-us/"
+  },
+  "website": {
+   "value": "https://www.fortuneias.com",
+   "status": "Verified",
+   "source": "https://www.fortuneias.com/contact-us/"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/fortune.ias/",
+   "status": "Verified",
+   "source": "https://www.fortuneias.com/contact-us/ (the page also links https://www.instagram.com/fortune_ias_academy/)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "One unconfirmed listing; name withheld.",
+   "ask_for": "the managing director or the admissions / front-office manager"
+  },
+  "current_offering": "UPSC and Kerala Administrative Service coaching: prelims-cum-mains, test series, interview mentorship, foundation, junior and online courses.",
+  "digital_footprint": "Working website with a WhatsApp link, plus Instagram, Facebook, YouTube, Telegram and LinkedIn links.",
+  "limitations": [
+   {
+    "text": "The contact page links two different Instagram accounts, which can split enquiries.",
+    "basis": "observed",
+    "source": "https://www.fortuneias.com/contact-us/"
+   },
+   {
+    "text": "Possible: enquiries not followed up.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: fee reminders manual.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with a brochure uploaded in May 2026)",
+  "sources": [
+   "node/13917432240",
+   "https://www.fortuneias.com/contact-us/",
+   "https://www.fortuneias.com/?p=107",
+   "https://www.fortuneias.com/wp-content/uploads/2026/05/Fortune-IAS-Junior-Brochure.pdf"
+  ]
+ },
+ "C045": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "A handle is listed for a Peni Ice Candy outlet in Kozhikode; no link to this outlet was found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the outlet owner or franchise owner; if it is a chain outlet, branch staff cannot decide"
+  },
+  "current_offering": "Ice cream or dessert outlet per the map entry. It may belong to the Peni Ice Candy brand, but that is not confirmed.",
+  "digital_footprint": "Swiggy and QuickerAla list Peni Ice Candy at Sasthamangalam, not here. No own website surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/14398211113",
+   "https://www.swiggy.com/city/thiruvananthapuram/peni-ice-candy-sasthamangalam-rest792588",
+   "https://www.quickerala.com/trivandrum/sasthamangalam/peni-ice-candy/467557"
+  ]
+ },
+ "C047": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/13926191023"
+  ]
+ },
+ "C049": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business. The domain listed for it, oldskooldiner.com, redirects to an unrelated site"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Listings exist only for the similarly named OldSkool Cafe & Diner; not confirmed as the same business"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No listing under the mapped name in two searches. District and other directories list OldSkool Cafe & Diner in Kuravankonam.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: no listing under this name, while a similarly named OldSkool Cafe & Diner is listed at TC 18/1820, Pattom-Kowdiar Road, Kuravankonam",
+  "sources": [
+   "node/7467444280",
+   "https://www.district.in/dining/trivandrum/oldskool-cafe-diner-ambalamukku",
+   "https://yappe.in/kerala/thiruvananthapuram/oldskool-cafe-diner/177971"
+  ]
+ },
+ "C050": {
+  "phone": {
+   "value": "+91 90611 33214",
+   "status": "Verified",
+   "source": "https://www.fruitbae.com/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "info@fruitbae.com",
+   "status": "Verified",
+   "source": "https://www.fruitbae.com/ (brand-wide address)"
+  },
+  "website": {
+   "value": "https://www.fruitbae.com",
+   "status": "Verified",
+   "source": "https://www.fruitbae.com/"
+  },
+  "instagram": {
+   "value": "https://www.instagram.com/fruit_bae/",
+   "status": "Verified",
+   "source": "https://www.fruitbae.com/ (brand-wide account)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the franchise owner of this outlet; counter staff cannot decide, and brand-level choices sit with the FruitBae head office"
+  },
+  "current_offering": "Fruit juices and shakes, sold as free of added essence, colour or syrups.",
+  "digital_footprint": "Working brand website that lists this outlet, with Instagram, Facebook, YouTube and Pinterest links.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: the brand's own website lists the Kuravankonam outlet)",
+  "sources": [
+   "node/7467444279",
+   "https://www.fruitbae.com/"
+  ]
+ },
+ "C051": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/2444936665"
+  ]
+ },
+ "C052": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the salon owner or franchise owner; if it is a chain outlet, branch staff cannot decide"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: phone bookings, no-shows, no rebooking reminder.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/13926157343"
+  ]
+ },
+ "C053": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the lab owner or the lab manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: no-shows.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: reception phone load.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467444277"
+  ]
+ },
+ "C054": {
+  "phone": {
+   "value": "+91 471 272 7722",
+   "status": "Verified",
+   "source": "Two listings agree, both seen in search results: https://yappe.in/kerala/thiruvananthapuram/supreme-upper-crust/69670 and https://threebestrated.in/supreme-upper-crust-italian-restaurants-thiruvananthapuram-kl-dX5Ad"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "info@supreme-group.in",
+   "status": "Verified",
+   "source": "http://supremebakers.in/ (group head office, Kollam)"
+  },
+  "website": {
+   "value": "http://supremebakers.in",
+   "status": "Verified",
+   "source": "http://supremebakers.in/ (group site; lists Supreme UpperCrust in Trivandrum). The separate supremeuppercrust.com failed to load: expired certificate"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact"
+  },
+  "current_offering": "Cafe-restaurant of the Supreme bakery group; directories list it under Italian and continental food.",
+  "digital_footprint": "The group website works; the restaurant's own site, supremeuppercrust.com, failed on an expired certificate. Listed on District. No Instagram surfaced.",
+  "limitations": [
+   {
+    "text": "The restaurant's own site fails to load because its security certificate has expired.",
+    "basis": "observed",
+    "source": "http://supremeuppercrust.com"
+   },
+   {
+    "text": "The group site's four social icons link nowhere.",
+    "basis": "observed",
+    "source": "http://supremebakers.in/"
+   },
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: group website lists the brand in Trivandrum, and directories list the Kuravankonam outlet)",
+  "sources": [
+   "node/7467444278",
+   "http://supremebakers.in/",
+   "http://supremeuppercrust.com",
+   "https://yappe.in/kerala/thiruvananthapuram/supreme-upper-crust/69670",
+   "https://threebestrated.in/supreme-upper-crust-italian-restaurants-thiruvananthapuram-kl-dX5Ad",
+   "https://www.district.in/dining/trivandrum/supreme-upper-crust-ambalamukku"
+  ]
+ },
+ "C055": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: demand guessed each morning.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: wastage.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/13926109172"
+  ]
+ },
+ "C056": {
+  "phone": {
+   "value": "+91 471 272 3322",
+   "status": "Listed, not verified",
+   "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/supreme-bakers/1703584; ThreeBestRated lists different numbers for the same address (https://threebestrated.in/supreme-bakers-cake-shops-thiruvananthapuram-kl-78aQs)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "info@supreme-group.in",
+   "status": "Verified",
+   "source": "http://supremebakers.in/ (group head office, Kollam)"
+  },
+  "website": {
+   "value": "http://supremebakers.in",
+   "status": "Verified",
+   "source": "http://supremebakers.in/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact"
+  },
+  "current_offering": "Cakes, pastries, breads, halwa, biscuits, Indian sweets, traditional snacks and gift hampers.",
+  "digital_footprint": "Working group website with no ordering function described; its social icons link nowhere. Has a Swiggy listing for Pattom-Kowdiar Road.",
+  "limitations": [
+   {
+    "text": "The group site's four social icons link nowhere.",
+    "basis": "observed",
+    "source": "http://supremebakers.in/"
+   },
+   {
+    "text": "No online cake ordering is described on the site's home page.",
+    "basis": "observed",
+    "source": "http://supremebakers.in/"
+   },
+   {
+    "text": "Possible: cake orders taken by phone and paper.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: working group website and a Swiggy listing for this road)",
+  "sources": [
+   "node/6767324031",
+   "http://supremebakers.in/",
+   "https://yappe.in/kerala/thiruvananthapuram/supreme-bakers/1703584",
+   "https://threebestrated.in/supreme-bakers-cake-shops-thiruvananthapuram-kl-78aQs",
+   "https://www.swiggy.com/city/thiruvananthapuram/supreme-bakers-pattom-kowdiar-road-rest191933"
+  ]
+ },
+ "C057": {
+  "phone": {
+   "value": "+91 95392 25555",
+   "status": "Listed, not verified",
+   "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241, listed as Welgate Lifestyle"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "welgatelifestyle.co.in",
+   "status": "Listed, not verified",
+   "source": "Search snippet of https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241; the domain does not resolve"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Organic food shop; a directory also lists dairy and fresh produce.",
+  "digital_footprint": "A directory lists welgatelifestyle.co.in, which does not resolve. No Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "The listed website does not load (domain not found).",
+    "basis": "observed",
+    "source": "http://welgatelifestyle.co.in"
+   },
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: listed on the same road as Welgate Lifestyle, so probably renamed rather than closed",
+  "sources": [
+   "node/6767322264",
+   "https://yappe.in/kerala/thiruvananthapuram/welgate-lifestyle/1709241"
+  ]
+ },
+ "C058": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the proprietor or the studio manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: quotes followed up irregularly.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: portfolio not searchable.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467444271"
+  ]
+ },
+ "C059": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the franchise owner; branch staff cannot decide"
+  },
+  "current_offering": "Hair and beauty salon of the Naturals chain.",
+  "digital_footprint": "An offers directory lists this outlet at Bognor Regis, 2nd floor, without a phone. No outlet page or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: phone bookings, no-shows, no rebooking reminder.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and an undated directory entry",
+  "sources": [
+   "node/13926133126",
+   "https://www.upto75.com/naturals-salon-Thiruvananthapuram-offers/address-2968-phone"
+  ]
+ },
+ "C060": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the doctor's clinic manager"
+  },
+  "current_offering": "Plastic and cosmetic surgery and cosmetic dermatology, per the map entry; a doctor directory lists facial aesthetics and Botox.",
+  "digital_footprint": "Named in one doctor directory (DocIndia). No own website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: no-shows.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: reception phone load.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and an undated doctor-directory entry, which gives the address as Level 2, KGM Grandeur",
+  "sources": [
+   "way/797906243",
+   "https://www.docindia.org/doctors/thiruvananthapuram/dr-shaheen-habeebulla-plastic-surgery"
+  ]
+ },
+ "C061": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the franchise owner or outlet manager; branch staff cannot decide"
+  },
+  "current_offering": "Outlet of the Falooda Nation dessert chain: faloodas, ice cream, shakes and other desserts.",
+  "digital_footprint": "Listed on EazyDiner. No official website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated EazyDiner listing at Kuravankonam)",
+  "sources": [
+   "way/1534779545",
+   "https://www.eazydiner.com/thiruvananthapuram/falooda-nation-kuravankonam-thiruvananthapuram-688578",
+   "https://www.onmanorama.com/travel/kerala/2018/06/20/falooda-nation-eatout-kozhikode.html"
+  ]
+ },
+ "C062": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: stock enquiries answered one by one.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: order status calls.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "way/1534779546"
+  ]
+ },
+ "C063": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "way/1534779542"
+  ]
+ },
+ "C064": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the outlet or franchise owner; branch staff may not be able to decide"
+  },
+  "current_offering": "Waffle and dessert cafe; outlets under the same name are listed in Kochi and Kottayam.",
+  "digital_footprint": "Listed on Restaurant Guru and another directory. No website or Instagram for this outlet surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: no loyalty record.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: Instagram enquiries answered late.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated directory listings on Pattom-Kowdiar Road)",
+  "sources": [
+   "node/13984704704",
+   "https://yappe.in/kerala/thiruvananthapuram/waffee-house-trivandrum/177694",
+   "https://restaurant-guru.in/Waffee-House-Trivandrum-Thiruvananthapuram"
+  ]
+ },
+ "C065": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: manual stock and billing.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no reorder reminders.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "way/1534779541"
+  ]
+ },
+ "C066": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the studio owner or lead artist"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: Instagram enquiries.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no-shows without deposit.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/7467444263"
+  ]
+ },
+ "C067": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no customer list.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "way/797906242"
+  ]
+ },
+ "C068": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the managing director or the sales manager"
+  },
+  "current_offering": "Small property developer; a listing shows Paithrika - Paarijaatham, a RERA-registered plot layout at Vilappil, Kattakkada.",
+  "digital_footprint": "Appears on CommonFloor and 1acre. No own website, phone or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: slow response to portal leads.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no overnight NRI reply.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: 1acre lists a plot layout with a 2026 Kerala RERA number)",
+  "sources": [
+   "https://www.commonfloor.com/paithrika-homes-estates/builder/iug4cb",
+   "https://wisebooks.in/company/paithrika-homes-and-estates-private-limited-u45200kl2011ptc030037",
+   "https://1acre.in/rera-approved-layouts/kerala/paithrika-paarijaatham-kattakkada-24683"
+  ]
+ },
+ "C069": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "WhatClinic hides the number behind a reveal button (https://www.whatclinic.com/dentists/india/trivandrum/dental-designs); no number was visible in the search results"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches, 2026-12-24",
+   "ask_for": "the dentist in charge or the clinic manager"
+  },
+  "current_offering": "Dental clinic: smile design, implants, root canals, crowns and bridges.",
+  "digital_footprint": "Listed on WhatClinic, QuickerAla and Bajaj Finserv Health. No own website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Possible: patient recall is probably manual.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: appointments probably depend on phone calls to reception.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Appears active (evidence: undated entries in several health directories)",
+  "sources": [
+   "https://www.whatclinic.com/dentists/india/trivandrum/dental-designs",
+   "https://www.quickerala.com/trivandrum/kowdiar/dental-designs/265066",
+   "https://bajajfinservhealth.in/doctor/thiruvanathapuram/dentist/dr-gins-paul"
+  ]
+ },
+ "C070": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: calls missed at peak hours.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: no customer list.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/2444936669"
+  ]
+ },
+ "C071": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: very low ticket size.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: walk-in trade.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/14063082056"
+  ]
+ },
+ "C072": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search, 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.",
+  "limitations": [
+   {
+    "text": "Possible: very low ticket size.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   },
+   {
+    "text": "Possible: walk-in trade.",
+    "basis": "hypothesis",
+    "source": "Inferred from the category"
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry (entry date not checked)",
+  "sources": [
+   "node/14063082057"
+  ]
+ }
 }
