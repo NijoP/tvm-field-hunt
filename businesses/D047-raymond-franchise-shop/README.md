@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Raymond%20%28franchise%20shop%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4933388,76.9478033) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 08044939596 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://palayam.myraymond.com | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; branch staff cannot decide
+- **Riding order:** stop D047 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4933388,76.9478033) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4933388,76.9478033)
+- **What they do now:** Raymond fabrics and clothing.
+- **Digital footprint:** A Raymond store page exists for an MG Road shop described as Palayam; it could not be opened. Instagram not separately checked.
+- **Trading status:** Unconfirmed: a map entry, plus a Raymond store page for an MG Road address that may be this shop
+
+**Current limitations:**
+- Raymond's page for the MG Road store failed to load because of a certificate error. (observed)
+- Festival offers to past customers may go out by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

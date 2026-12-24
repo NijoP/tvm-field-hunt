@@ -20,7 +20,7 @@ The dossier has a question written for this business. Use that one if you have r
 24/7 home nursing, elderly and palliative care, physiotherapy at home, wheelchair/bed rental, patient taxi
 
 ## Audit note
-None recorded. Still confirm the name on the signboard and that the owner is in.
+Has its own website (guardianhealthcare.in), though it still carries template filler. Do not say it has no site.
 
 ## Starting offer
 Growth Loop at **₹45,000** for 12 months. Caps: 2,000 AI replies, 500 utility and 300 marketing messages a month. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.

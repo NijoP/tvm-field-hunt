@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bhima%20Jewellery%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4903945,76.946957) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 85477 71777 | Verified |
+| WhatsApp | 918547771777 | Verified |
+| Email | care@bhimajewellery.com | Verified |
+| Website | https://www.bhimajewellery.com | Verified |
+| Instagram | bhimajewelleryofficial | Verified |
+
+- **Owner / decision-maker:** Dr. B. Govindan (Chairman): Verified
+- **Ask for:** branch staff cannot decide: ask for the showroom manager, then the head-office contact
+- **Riding order:** stop D059 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4903945,76.946957) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4903945,76.946957)
+- **What they do now:** Bridal, traditional Kerala, antique, diamond, silver, lightweight, platinum and gemstone jewellery at a multi-level flagship showroom.
+- **Digital footprint:** Own website with cart and checkout, WhatsApp link, Instagram, Facebook, X, Pinterest and YouTube.
+- **Trading status:** Appears active (evidence: company site reports the Trivandrum flagship showroom relaunched on 17 August 2025)
+
+**Current limitations:**
+- Buying decisions probably sit with head office, not the showroom floor (hypothesis)
+- Wedding and scheme enquiries at the counter may not reach the online customer list (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

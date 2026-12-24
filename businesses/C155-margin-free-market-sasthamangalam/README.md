@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Margin%20Free%20Market%2C%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512988,76.970788) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the store owner or manager
+- **Riding order:** stop C155 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512988,76.970788) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512988,76.970788)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** One web search found several Margin Free outlets, none clearly this one. Own website and social pages for this outlet did not surface.
+- **Trading status:** Unconfirmed: only a map entry; a similar outlet is listed nearby but could not be matched
+
+**Current limitations:**
+- Possible gap: manual stock and billing (hypothesis)
+- Possible gap: no reorder reminders (hypothesis)
+- Possible gap: no online enquiries (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

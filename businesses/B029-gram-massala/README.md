@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gram%20Massala%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.530548,76.9287763) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop B029 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.530548,76.9287763) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.530548,76.9287763)
+- **What they do now:** Probably the restaurant listed as Garam Masala at Ulloor Junction, whose Swiggy menu includes biryani and chicken curry. The match rests on the similar name and location.
+- **Digital footprint:** A Swiggy listing exists for Garam Masala, Ulloor Junction (probable match). No own website or Instagram surfaced in two web searches; Facebook not checked.
+- **Trading status:** Appears active (evidence: Swiggy listing for Garam Masala, Ulloor Junction, assuming the map name is a misspelling; listing undated)
+
+**Current limitations:**
+- Owner is probably busy at the counter, so enquiries may go unanswered at rush time. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

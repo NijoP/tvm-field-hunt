@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Regal%20Jewellers%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 070649 09090 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.regaljewellers.net/ | Verified |
+| Instagram | regaljewellers_in | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop D044 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Regal%20Jewellers%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Regal%20Jewellers%2C%20Thiruvananthapuram)
+- **What they do now:** Gold, diamond, precious-stone and platinum jewellery, with gold purchase plans, advance booking and exchange.
+- **Digital footprint:** Company website works, with a page for this showroom, and links Instagram, Facebook, YouTube and Pinterest. Online shopping not confirmed.
+- **Trading status:** Appears active (evidence: the company website has a page for this showroom with opening hours)
+
+**Current limitations:**
+- No WhatsApp number or enquiry email was seen on the showroom's page. (observed)
+- Purchase-plan reminders may be made by phone from the branch. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=OYO%202079%20near%20Medical%20College%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5259882,76.9282539) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner of the property; branch staff cannot decide, and OYO controls the brand's booking systems
+- **Riding order:** stop B048 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5259882,76.9282539) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5259882,76.9282539)
+- **What they do now:** Budget hotel rooms on Ulloor-Medical College Road; booking sites list free WiFi, parking and breakfast.
+- **Digital footprint:** Listed on Expedia-group booking sites and Kayak under the OYO name. No own website or Instagram surfaced; Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus undated booking-site listings; check whether the OYO name is still on the signboard
+
+**Current limitations:**
+- Probably depends on OYO and booking sites rather than direct bookings. (hypothesis)
+- Late-night enquiries may go unanswered. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

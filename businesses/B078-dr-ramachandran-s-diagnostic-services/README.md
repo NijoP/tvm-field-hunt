@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 9847043944 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | mr.diag@yahoo.co.in | Verified |
+| Website | https://drramachandranonline.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre manager, or the doctor in charge
+- **Riding order:** stop B078 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Dr.%20Ramachandran%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Dr.%20Ramachandran%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram)
+- **What they do now:** Clinical lab, digital X-ray, ultrasound, ECG, lung function test, diabetes clinic, health packages and home sample collection.
+- **Digital footprint:** Working website with package prices, a booking form and advertised online reports; no social media links on the site. Booking apps: not checked.
+- **Trading status:** Appears active (evidence: working website with prices, hours and phones; no dated recent activity seen)
+
+**Current limitations:**
+- The packages page shows prices but has no booking step; booking is a separate form. (observed)
+- Published hours end at 4 pm, Monday to Saturday. (observed)
+- Enquiries made after 4 pm probably wait until the next morning. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing each patient back for the next HbA1c, yearly check-up or scan they are due, at the interval the doctor sets and only with their consent.
 - **Revenue leak:** The centre closes at 16:00 with no Sunday hours while rivals run later, and its packages page has prices but no booking step. Hypothesis: after-hours enquiries wait until morning, and nobody calls last year's check-up customers.

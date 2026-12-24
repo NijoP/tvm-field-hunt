@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Karim%27s%20IAS%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 4017175 / 9745647400 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the director or the academy manager
+- **Riding order:** stop D107 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Karim%27s%20IAS%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Karim%27s%20IAS%2C%20Thiruvananthapuram)
+- **What they do now:** Coaching for Kerala PSC exams, per one coaching blog.
+- **Digital footprint:** Only a coaching blog mention found. No own website found in two searches; Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: one old coaching-blog listing; no recent evidence found
+
+**Current limitations:**
+- Enquiries come in bursts and are not followed up (hypothesis)
+- Fee collection by phone (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Cochin%20Super%20Coolers%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523469,76.955704) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2433614 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the service manager
+- **Riding order:** stop C088 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523469,76.955704) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523469,76.955704)
+- **What they do now:** AC repair for cars, plus refrigerators, deep freezers and bottle coolers, per a car-enthusiast forum thread.
+- **Digital footprint:** Only a customer forum thread was found. No own website found. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus an old forum thread placing it on the Kowdiar to Kuravankonam road
+
+**Current limitations:**
+- Possible: service status calls (hypothesis)
+- Possible: no AMC reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

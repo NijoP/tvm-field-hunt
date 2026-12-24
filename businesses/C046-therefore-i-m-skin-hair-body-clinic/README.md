@@ -22,6 +22,32 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9072344011 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.thereforeim.in | Verified |
+| Instagram | https://www.instagram.com/thereforeim.in/ | Verified |
+
+- **Owner / decision-maker:** Fathima Sheriff (Director of Nilufer Aesthetics Private Limited, the operating company): Verified
+- **Ask for:** branch staff cannot decide: ask for the Kochi corporate-office contact
+- **Riding order:** stop C046 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522609,76.950412) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522609,76.950412)
+- **What they do now:** Skin, hair, body and wellness treatments, with a Rs 500 consultation registration fee. The company also sells its own skincare and supplements online.
+- **Digital footprint:** Working clinic website with online consultation booking and payment, plus a separate product shop; the clinic site links to Instagram, Facebook and X. Social activity: not checked.
+- **Trading status:** Appears active (evidence: branch listed on the clinic site with phone and hours, online booking live)
+
+**Current limitations:**
+- The callback form promises a reply only within one working day. (observed)
+- The clinic and the product shop run on two separate websites. (observed)
+- Patients on multi-session courses may drop out midway without a prompt. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For this branch it means bringing each consenting patient back for the next session of a multi-session course at the interval the doctor sets, and for product refills.
 

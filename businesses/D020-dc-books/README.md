@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=DC%20Books%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4980852,76.9480845) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 245 3379 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | dcbookstore.trivandrum@dcbookshop.in | Listed, not verified |
+| Website | www.dcbooks.com | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop D020 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4980852,76.9480845) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4980852,76.9480845)
+- **What they do now:** Bookshop branch of the Kerala publisher DC Books, in the Karimpanal building at Statue.
+- **Digital footprint:** The publisher has a website, dcbooks.com, which was not opened. Branch Instagram and online stock lookup not checked.
+- **Trading status:** Appears active (evidence: two directories list the branch with matching phone; one other listing shows it as Closed, which may only be an opening-hours label)
+
+**Current limitations:**
+- Title-availability questions probably come by phone or at the counter. (hypothesis)
+- Branch staff probably cannot choose their own systems. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

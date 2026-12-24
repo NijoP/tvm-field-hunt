@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Margin%20Free%20Market%20%28Medical%20College%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5212508,76.9296344) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; branch staff cannot decide
+- **Riding order:** stop B068 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5212508,76.9296344) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5212508,76.9296344)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** Directories give a chain website, www.mfreem.com (not opened). No Instagram surfaced in one web search; Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry; a directory lists a Margin Free Market on Pazhaya Road that may or may not be this store
+
+**Current limitations:**
+- Orders probably come by phone or walk-in only. (hypothesis)
+- Stock and expiry are probably checked by eye. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

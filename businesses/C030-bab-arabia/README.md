@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bab%20Arabia%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520057,76.946839) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 401 4015 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C030 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520057,76.946839) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520057,76.946839)
+- **What they do now:** Arabian and Turkish restaurant, with Chinese dishes also listed.
+- **Digital footprint:** Listed on EazyDiner and Wanderlog. No own website or Instagram for this outlet surfaced in two searches.
+- **Trading status:** Appears active (evidence: undated EazyDiner and directory listings at Marappalam)
+
+**Current limitations:**
+- Possible: calls missed at peak hours. (hypothesis)
+- Possible: no customer list. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

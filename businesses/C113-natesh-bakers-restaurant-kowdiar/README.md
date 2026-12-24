@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C113 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519751,76.96065) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519751,76.96065)
+- **What they do now:** Bakery and Indian restaurant on the ground floor with outdoor seating. Menu and prices were not found.
+- **Digital footprint:** No own website, Instagram or listing found for the Kowdiar outlet beyond two map entries. Facebook and delivery apps not checked.
+- **Trading status:** Unconfirmed: only map entries dated October 2025
+
+**Current limitations:**
+- No phone number, menu or website for the Kowdiar outlet turned up in search. (observed)
+- Cake orders are probably written on paper, so dates and designs can go wrong. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Natesh at Kowdiar it means turning a counter visit or one birthday cake into a repeat order each year, and using the restaurant's quiet hours.
 

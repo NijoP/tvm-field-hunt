@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mayura%20Park%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5299061,76.9304614) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the manager on duty, then the owner
+- **Riding order:** stop B020 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5299061,76.9304614) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5299061,76.9304614)
+- **What they do now:** Bar and restaurant, from the map entry.
+- **Digital footprint:** Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Table and party enquiries are probably handled by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

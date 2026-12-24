@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Raymond%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5146504,76.9457129) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 08044939594 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | https://pattom.myraymond.com | Listed, not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office
+- **Riding order:** stop A008 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5146504,76.9457129) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5146504,76.9457129)
+- **What they do now:** The Raymond Shop, menswear, at Ramachandra Towers, PCB HO Road, Plamoodu.
+- **Digital footprint:** Has a store page on the Raymond domain, which our fetch could not open (certificate error). Instagram and Facebook not checked.
+- **Trading status:** Appears active (evidence: store page and directory listing agree on address and phone; seen in search results only)
+
+**Current limitations:**
+- Enquiries may go through a brand call line, so the store may not hold its own customer list. (hypothesis)
+- Alteration and tailoring status may be tracked on paper. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

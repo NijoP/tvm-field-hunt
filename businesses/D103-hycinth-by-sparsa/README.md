@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hycinth%20by%20Sparsa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4918123,76.9534145) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-6662999 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not verified |
+| Website | https://www.hycinthhotels.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the general manager or the events (MICE) manager; group decisions sit above the hotel
+- **Riding order:** stop D103 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4918123,76.9534145) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4918123,76.9534145)
+- **What they do now:** Rooms and suites, several restaurants, bars, pool, spa, gym, and event and wedding spaces.
+- **Digital footprint:** Own website with online booking through Swiftbook. No social links seen on the home page; no Instagram found in search.
+- **Trading status:** Possibly closed, moved or renamed: trading, but its site and booking sites now use Hycinth Hotels rather than Hycinth by Sparsa
+
+**Current limitations:**
+- Home page code contains unrelated online-casino text, which suggests the site has been tampered with (observed)
+- Home page shows no WhatsApp or social links (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

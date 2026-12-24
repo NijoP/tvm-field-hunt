@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop D101 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4911473,76.9540449) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4911473,76.9540449)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, booking-site listing or social page under this name appeared in searches.
+- **Trading status:** Unconfirmed: only a map entry dated January 2019
+
+**Current limitations:**
+- Its map entry carries no phone or website, and no booking listing under this name was found in searches. (observed)
+- It may depend on walk-in guests and phone calls. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Rajaram Tourist Home, if it still trades, this means filling the rooms that stay empty on a normal night through direct calls and WhatsApp enquiries.
 

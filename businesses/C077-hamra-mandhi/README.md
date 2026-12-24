@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hamra%20Mandhi%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.524294,76.95373) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C077 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.524294,76.95373) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.524294,76.95373)
+- **What they do now:** Arabian food including mandhi, per the EazyDiner listing for 'Shawarmashi Hamra Mandhi' in Kuravankonam, which looks like the same outlet.
+- **Digital footprint:** EazyDiner listing found. No own website or Instagram found in search; Facebook not checked.
+- **Trading status:** Appears active (evidence: undated EazyDiner listing with opening hours, under the fuller name 'Shawarmashi Hamra Mandhi')
+
+**Current limitations:**
+- Possible: calls missed at peak hours (hypothesis)
+- Possible: no customer list (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

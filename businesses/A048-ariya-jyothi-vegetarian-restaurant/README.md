@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 254 5645 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A048 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5236874,76.9403373) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5236874,76.9403373)
+- **What they do now:** Pure vegetarian South Indian restaurant known for breakfast: rava onion, rava masala and podi masala dosa, and poori. Chilli porotta is served in the evening.
+- **Digital footprint:** No website or Instagram found. A Swiggy page exists under the name 'Ariya Jyoti', but whether it is this restaurant and taking orders is unconfirmed. Facebook not checked.
+- **Trading status:** Appears active (evidence: customer reviews dated June and July 2026 on Wanderlog, not marked closed)
+
+**Current limitations:**
+- No own website found, and the name is spelled differently across the map (Arya Jyothi), Swiggy (Ariya Jyoti) and Wanderlog (Ariya Jyothi). (observed)
+- Reviewers say roadside parking is hard to get. (observed)
+- Parcel and party orders by phone at peak time may be missed. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning the breakfast dosa crowd into regulars who also order parcels, and filling the idle afternoon tables before the evening chilli porotta.
 - **Revenue leak:** Several reviews say roadside, paid parking is hard to get. Hypothesis: people who cannot park go elsewhere, though a ready parcel would keep them.

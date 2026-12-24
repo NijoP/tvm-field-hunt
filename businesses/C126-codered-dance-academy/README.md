@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=CodeRed%20Dance%20Academy%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511367,76.963081) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the academy's founder or centre manager
+- **Riding order:** stop C126 in segment C, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511367,76.963081) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511367,76.963081)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, social page or directory entry surfaced in two web searches. Facebook, Instagram and delivery or booking apps not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible gap: enquiries not followed up (hypothesis)
+- Possible gap: fee reminders manual (hypothesis)
+- Possible gap: closed-day calls lost (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

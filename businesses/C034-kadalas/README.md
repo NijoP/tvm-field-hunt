@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kadalas%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.521432,76.948757) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C034 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.521432,76.948757) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.521432,76.948757)
+- **What they do now:** Cafe; a restaurant directory lists salads, beef, pasta and desserts.
+- **Digital footprint:** Listed on Restaurant Guru. No own website or Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: undated Restaurant Guru listing on Pattom-Kowdiar Road)
+
+**Current limitations:**
+- Possible: no loyalty record. (hypothesis)
+- Possible: Instagram enquiries answered late. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=ibaco%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512768,76.971302) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 96295 59081 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; branch staff cannot decide
+- **Riding order:** stop C161 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512768,76.971302) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512768,76.971302)
+- **What they do now:** Ice cream shop of the ibaco chain, selling ice cream and ice cream cakes.
+- **Digital footprint:** Directory entry found for this outlet. Chain website, Instagram and delivery apps not checked.
+- **Trading status:** Unconfirmed: a map entry and one undated directory listing
+
+**Current limitations:**
+- Possible gap: no loyalty record (hypothesis)
+- Possible gap: Instagram enquiries answered late (hypothesis)
+- Possible gap: weekday gaps (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

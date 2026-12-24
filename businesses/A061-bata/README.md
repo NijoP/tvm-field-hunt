@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bata%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5268699,76.9389011) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact
+- **Riding order:** stop A061 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5268699,76.9389011) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5268699,76.9389011)
+- **What they do now:** Bata shoe shop.
+- **Digital footprint:** A yappe.in search result lists a Bata shop at Kailash Nagar, Kesavadasapuram, without a phone. Brand store locator not checked.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Brand head office probably controls software and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Indroyal%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5233862,76.9401199) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-0471-2444607 | Verified |
+| WhatsApp | 9446494607 | Verified |
+| Email | - | Not verified |
+| Website | https://www.indroyal.com/ | Verified |
+| Instagram | https://www.instagram.com/indroyalfurniture.official | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the showroom manager first, then a director at the Royal Plaza office
+- **Riding order:** stop A047 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5233862,76.9401199) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5233862,76.9401199)
+- **What they do now:** Home and office furniture, mattresses, kitchens and interior work.
+- **Digital footprint:** Own website working, with quote form, WhatsApp chat, Instagram, Facebook and YouTube links.
+- **Trading status:** Appears active (evidence: own website is live with products and a quote form)
+
+**Current limitations:**
+- The website's WhatsApp link gives the number without the 91 country code, so it may not open a chat correctly. (observed)
+- Quote-form, WhatsApp and showroom enquiries may be followed up separately. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

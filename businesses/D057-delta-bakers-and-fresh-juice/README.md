@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the person at the counter
+- **Riding order:** stop D057 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4908822,76.9465553) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4908822,76.9465553)
+- **What they do now:** Only the category is known from the map entry. The name suggests baked goods and fresh juice.
+- **Digital footprint:** No website, social page or delivery-app listing appeared in searches; only map and directory name entries exist.
+- **Trading status:** Unconfirmed: only a map entry dated September 2020 and undated directory entries
+
+**Current limitations:**
+- No phone number appears on its map entry, and none was found in searches. (observed)
+- Cake or phone orders, if taken, may be written by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** People who walk in for a bake or a juice should come back, and, if the shop takes custom cakes (not confirmed), order the next birthday cake here too.
 

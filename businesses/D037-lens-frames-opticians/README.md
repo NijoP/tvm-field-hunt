@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Lens%20%26%20Frames%20Opticians%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4948109,76.9476442) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98464 23471 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | customercare@lensandframes.com | Verified |
+| Website | https://lensandframes.com | Verified |
+| Instagram | lensandframesindia | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop D037 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4948109,76.9476442) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4948109,76.9476442)
+- **What they do now:** Optician chain branch offering eye examinations, spectacles, sunglasses and contact lenses.
+- **Digital footprint:** Own website works, with a store locator, and links Instagram and Facebook.
+- **Trading status:** Appears active (evidence: company website loads; branch listed on two directories)
+
+**Current limitations:**
+- No online eye-test booking was seen on the homepage. (observed)
+- The homepage footer still links to the website builder's own social accounts. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

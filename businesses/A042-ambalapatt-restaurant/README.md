@@ -20,6 +20,30 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ambalapatt%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5224257,76.9407136) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 244 7925 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A042 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5224257,76.9407136) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5224257,76.9407136)
+- **What they do now:** Small low-price Kerala restaurant opposite the LIC office, listed as open from morning to night.
+- **Digital footprint:** Listed on District, Wanderlog and a local directory. No own website surfaced; Instagram and delivery apps not checked.
+- **Trading status:** Unconfirmed: map entry and directory listings only
+
+**Current limitations:**
+- Phone orders may be missed at peak hours, and regulars may not be recorded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

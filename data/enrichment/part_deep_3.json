@@ -1,0 +1,683 @@
+{
+  "A021": {
+    "phone": {
+      "value": "+91 963 395 4888",
+      "status": "Verified",
+      "source": "https://www.pattomroyal.com/ (own website; also gives the landline (+91) (471) 422 8888); https://keralatourism.org/hotels/pattom-royal-hotel/4020"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "own website and contact page checked; no WhatsApp number or link"
+    },
+    "email": {
+      "value": "reservations@pattomroyal.com",
+      "status": "Verified",
+      "source": "https://www.pattomroyal.com/ ; https://keralatourism.org/hotels/pattom-royal-hotel/4020"
+    },
+    "website": {
+      "value": "https://www.pattomroyal.com/",
+      "status": "Verified",
+      "source": "loads; footer reads Copyright Pattom Royal Hotel; also listed at https://keralatourism.org/hotels/pattom-royal-hotel/4020"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "own website checked: only Facebook is linked, the other social icons lead nowhere"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "own website and a company search checked; no owner or director named",
+      "ask_for": "the general manager or front-office manager, then the owner"
+    },
+    "current_offering": "Hotel with 45 rooms (Kayak) in Standard, Superior, Deluxe and Suite categories, a restaurant, and banquet and meeting halls.",
+    "digital_footprint": "Working own website with a \"Book Online\" link to a Swiftbook booking engine, plus a Facebook page. Also sold on Booking.com, Agoda, Trip.com, ixigo, Expedia and Hotels.com.",
+    "limitations": [
+      {
+        "text": "The other social icons on its website (everything except Facebook) lead nowhere.",
+        "basis": "observed",
+        "source": "https://www.pattomroyal.com/"
+      },
+      {
+        "text": "The website shows the Standard room from Rs 3,000 plus tax, while ixigo showed it at Rs 2,126 plus taxes, so a guest comparing prices may choose the booking site. The dates compared may differ.",
+        "basis": "observed",
+        "source": "https://www.pattomroyal.com/ ; https://www.ixigo.com/hotels/pattom-royal-hotel-in-thiruvananthapuram-15611-d"
+      },
+      {
+        "text": "Repeat guests may still book through booking sites although a direct route exists.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: own website with a booking link, and current listings on several booking sites; not confirmed by contact)",
+    "sources": [
+      "https://www.pattomroyal.com/",
+      "https://www.pattomroyal.com/contact",
+      "https://keralatourism.org/hotels/pattom-royal-hotel/4020",
+      "https://www.kayak.com/Thiruvananthapuram-Hotels-Pattom-Royal-Hotel.509842.ksp",
+      "https://www.ixigo.com/hotels/pattom-royal-hotel-in-thiruvananthapuram-15611-d",
+      "https://nz.trip.com/hotels/thiruvananthapuram-hotel-detail-3690499/pattom-royal-hotel"
+    ]
+  },
+  "A068": {
+    "phone": {
+      "value": "+91 471 400 0040",
+      "status": "Verified",
+      "source": "https://wanderlog.com/place/details/1280137/cofi-club ; https://restaurant-guru.in/Cofi-Club-Thiruvananthapuram"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; only directory pages found"
+    },
+    "instagram": {
+      "value": "@coficlubtvm",
+      "status": "Listed, not verified",
+      "source": "https://restaurant-guru.in/Cofi-Club-Thiruvananthapuram"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; no own website or registered company found",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "First-floor cafe serving coffee, mojitos, burgers, pasta, steaks and fish and chips. The map entry also tags billiards, snooker and foosball, which review pages do not mention.",
+    "digital_footprint": "No own website found. Restaurant Guru lists an Instagram handle and shows a Facebook rating; also listed on EazyDiner and Wanderlog. No online booking link seen on the pages opened.",
+    "limitations": [
+      {
+        "text": "Opening hours differ between listings: 12:00-22:30 on Wanderlog and Restaurant Guru, 11:00-22:00 on EazyDiner.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/1280137/cofi-club ; https://restaurant-guru.in/Cofi-Club-Thiruvananthapuram ; https://www.eazydiner.com/thiruvananthapuram/cofi-club-kesavadasapuram-thiruvananthapuram-687277"
+      },
+      {
+        "text": "Birthday and group bookings probably depend on someone answering the phone.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: Restaurant Guru and Wanderlog show daily opening hours and no permanent-closure notice; not confirmed by contact)",
+    "sources": [
+      "https://wanderlog.com/place/details/1280137/cofi-club",
+      "https://restaurant-guru.in/Cofi-Club-Thiruvananthapuram",
+      "https://www.eazydiner.com/thiruvananthapuram/cofi-club-kesavadasapuram-thiruvananthapuram-687277",
+      "node/4841296573"
+    ]
+  },
+  "B024": {
+    "phone": {
+      "value": "+91 89072 88617",
+      "status": "Verified",
+      "source": "https://feminas.in/ ; https://wanderlog.com/place/details/12333014/feminas-family-makeover-studio"
+    },
+    "whatsapp": {
+      "value": "+91 9633928599",
+      "status": "Verified",
+      "source": "https://feminas.in/contact (published as the WhatsApp number; the home page links to wa.me/919633928599)"
+    },
+    "email": {
+      "value": "",
+      "status": "Not verified",
+      "source": "An address is published on https://feminas.in/contact but hidden from automated readers by the site's email protection; open the page in a browser to read it"
+    },
+    "website": {
+      "value": "https://feminas.in/",
+      "status": "Verified",
+      "source": "loads; also listed at https://wanderlog.com/place/details/12333014/feminas-family-makeover-studio"
+    },
+    "instagram": {
+      "value": "@feminas_family_makeover_studio",
+      "status": "Verified",
+      "source": "https://feminas.in/ (links to instagram.com/feminas_family_makeover_studio/)"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "own home and contact pages and Wanderlog checked; no owner named",
+      "ask_for": "the owner or the studio manager"
+    },
+    "current_offering": "Bridal and guest makeup, facials, hair styling, colouring and smoothing, spa, manicure, pedicure and mehendi.",
+    "digital_footprint": "Working own website with an appointment page, a WhatsApp button, Instagram and Facebook. Also listed on Wanderlog and WeddingBazaar.",
+    "limitations": [
+      {
+        "text": "The map entry uses the older He & She name while its website trades as Feminas Family Makeover Studio, so customers can meet two names for one salon.",
+        "basis": "observed",
+        "source": "node/14398211160 ; https://wanderlog.com/place/details/12333014/feminas-family-makeover-studio"
+      },
+      {
+        "text": "Clients may not be reminded when their next facial or hair colour is due.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website with current offers and a map entry edited in November 2026). Renamed: now trades as Feminas Family Makeover Studio; check the signboard",
+    "sources": [
+      "https://feminas.in/",
+      "https://feminas.in/contact",
+      "https://wanderlog.com/place/details/12333014/feminas-family-makeover-studio",
+      "node/14398211160",
+      "https://www.weddingbazaar.com/bridal-makeup-artists/thiruvananthapuram/feminas-family-makeover-studio"
+    ]
+  },
+  "B077": {
+    "phone": {
+      "value": "0471 407 2786",
+      "status": "Verified",
+      "source": "https://www.deviscans.com/ (own website; also lists 0471 407 2725 and customer care +91 8086 673 866)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "own home page checked; no WhatsApp number or link"
+    },
+    "email": {
+      "value": "deviscansmail@gmail.com",
+      "status": "Verified",
+      "source": "https://www.deviscans.com/"
+    },
+    "website": {
+      "value": "https://www.deviscans.com/",
+      "status": "Verified",
+      "source": "loads"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "own home page checked: its Instagram icon still points to the website builder's account, not its own; search found none"
+    },
+    "owner": {
+      "name": "Noushad Abdul Rahuman",
+      "role": "Managing Director",
+      "status": "Verified",
+      "source": "https://www.deviscans.com/ (names the Managing Director and four other directors)",
+      "ask_for": "the centre manager; decisions sit with the head-office directors, so ask for the Managing Director's office"
+    },
+    "current_offering": "MRI, CT, ultrasound, DEXA, mammography, X-ray, ECG and other heart tests, a full laboratory and home sample collection. This is the head office of a chain listing about 40 locations.",
+    "digital_footprint": "Working own website with Book Now and a results portal. No own Instagram, Facebook or WhatsApp link found on its home page; also listed on Justdial and a CGHS directory.",
+    "limitations": [
+      {
+        "text": "The social icons on its home page open the website builder's (Wix) accounts instead of its own.",
+        "basis": "observed",
+        "source": "https://www.deviscans.com/"
+      },
+      {
+        "text": "The home page has a working-hours heading but no hours under it.",
+        "basis": "observed",
+        "source": "https://www.deviscans.com/"
+      },
+      {
+        "text": "Delays at a machine may not be passed on to waiting patients.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working own website naming this address as head office; not confirmed by contact)",
+    "sources": [
+      "https://www.deviscans.com/",
+      "https://cghshospitals.com/facility/devi-scans-private-limited-2884",
+      "https://www.tofler.in/devi-scans-pvt-ltd/company/U85195KL1994PTC008358"
+    ]
+  },
+  "C039": {
+    "phone": {
+      "value": "+91 471 231 3188",
+      "status": "Verified",
+      "source": "https://www.paisleygetdesigned.com/pages/contact"
+    },
+    "whatsapp": {
+      "value": "+91 8547354614",
+      "status": "Verified",
+      "source": "https://www.paisleygetdesigned.com/pages/contact"
+    },
+    "email": {
+      "value": "paisleytrivandrum@gmail.com",
+      "status": "Verified",
+      "source": "https://www.paisleygetdesigned.com/pages/contact"
+    },
+    "website": {
+      "value": "https://www.paisleygetdesigned.com",
+      "status": "Verified",
+      "source": "loads"
+    },
+    "instagram": {
+      "value": "@paisleydesignerboutique",
+      "status": "Verified",
+      "source": "https://www.paisleygetdesigned.com/pages/contact (links to instagram.com/paisleydesignerboutique)"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "own home and contact pages checked; no owner named",
+      "ask_for": "the owner or the head designer"
+    },
+    "current_offering": "Sarees, dress materials, kurtis, salwar sets and shirts, with customisation on selected products and occasion outfits designed under \"Styled by Paisley\".",
+    "digital_footprint": "Working own online store with cart and checkout, a WhatsApp number, Instagram, Facebook and YouTube.",
+    "limitations": [
+      {
+        "text": "The shipping policy says nothing about stitching or alteration time, so customers have to ask.",
+        "basis": "observed",
+        "source": "https://www.paisleygetdesigned.com/policies/shipping-policy"
+      },
+      {
+        "text": "The contact page gives no opening hours.",
+        "basis": "observed",
+        "source": "https://www.paisleygetdesigned.com/pages/contact"
+      },
+      {
+        "text": "Measurements and promised dates are probably kept in order books.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working online store that was advertising for staff in December 2026)",
+    "sources": [
+      "https://www.paisleygetdesigned.com/",
+      "https://www.paisleygetdesigned.com/pages/contact",
+      "https://www.paisleygetdesigned.com/policies/shipping-policy",
+      "node/7467464893"
+    ]
+  },
+  "C113": {
+    "phone": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "none found for Kowdiar; a search snippet shows +91 94473 10028 for a Natesh Bakers at Peroorkada, link to this shop not confirmed"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; none named",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Bakery and Indian restaurant on the ground floor with outdoor seating. Menu and prices were not found.",
+    "digital_footprint": "No own website, Instagram or listing found for the Kowdiar outlet beyond two map entries. Facebook and delivery apps not checked.",
+    "limitations": [
+      {
+        "text": "No phone number, menu or website for the Kowdiar outlet turned up in search.",
+        "basis": "observed",
+        "source": "searches on 24 Dec 2026; node/13188737199 ; node/13188945054"
+      },
+      {
+        "text": "Cake orders are probably written on paper, so dates and designs can go wrong.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only map entries dated October 2025",
+    "sources": [
+      "node/13188737199",
+      "node/13188945054",
+      "https://yappe.in/kerala/thiruvananthapuram/natesh-bakers/1726631 (search-result snippet only, page not opened)"
+    ]
+  },
+  "D005": {
+    "phone": {
+      "value": "+91 92872 00843",
+      "status": "Listed, not verified",
+      "source": "https://www.mappls.com/place-sevana+medicines-mahatma+gandhi+road-palayam-thiruvananthapuram-kerala-695033-o1zs6l@zdata=OC41MDMyMjQrNzYuOTUwNTExKzE3K28xenM2bCsred (one listing opened; a yappe.in search snippet shows the same number)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not verified",
+      "source": "the Sevana chain site gives cro@sevanamedicines.com, but no link between the chain and this shop is proven"
+    },
+    "website": {
+      "value": "",
+      "status": "Not verified",
+      "source": "https://www.sevanamedicines.com/ is the Sevana chain's site and loads, but its store list shows no Thiruvananthapuram shop"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not verified",
+      "source": "The chain's registered company, A M Pharmaceuticals (India) Pvt Ltd, has directors on record at https://www.tofler.in/a-m-pharmaceuticals-india-private-limited/company/U24233KL2010PTC026018 but its link to this shop is not proven, so no name is recorded",
+      "ask_for": "the pharmacist or manager on duty: ask whether this is a chain branch, and for the regional or head-office contact"
+    },
+    "current_offering": "Pharmacy selling medicines, listed as open 9:00 AM to 8:30 PM daily.",
+    "digital_footprint": "Listed on Mappls and Justdial. No website of its own confirmed; the Sevana chain site does not list this shop. Instagram searched, none found; delivery apps not checked.",
+    "limitations": [
+      {
+        "text": "The Sevana chain's store page lists only Ernakulam, Kottayam and Thrissur shops, so a customer cannot find this one there.",
+        "basis": "observed",
+        "source": "https://www.sevanamedicines.com/stores"
+      },
+      {
+        "text": "Regular patients may get no reminder before their medicines run out.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: Mappls lists daily hours with no date; the map entry is dated April 2020",
+    "sources": [
+      "https://www.mappls.com/place-sevana+medicines-mahatma+gandhi+road-palayam-thiruvananthapuram-kerala-695033-o1zs6l@zdata=OC41MDMyMjQrNzYuOTUwNTExKzE3K28xenM2bCsred",
+      "https://www.sevanamedicines.com/",
+      "https://www.sevanamedicines.com/stores",
+      "https://www.tofler.in/a-m-pharmaceuticals-india-private-limited/company/U24233KL2010PTC026018",
+      "node/7365925427",
+      "https://yappe.in/kerala/thiruvananthapuram/sevana-medicines/582947 (search-result snippet only, page not opened)"
+    ]
+  },
+  "D024": {
+    "phone": {
+      "value": "+91 98953 41051",
+      "status": "Listed, not verified",
+      "source": "https://yellowpages.webindia123.com/d-t/kerala/thiruvananthapuram/mobile-n-more/23616/ (one listing opened; idbf.in and yappe.in search snippets show the same number)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "old Google business page mobilenmorecellphonestore.business.site returned 404; no other site found"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; the webindia123 listing shows no contact person",
+      "ask_for": "the proprietor"
+    },
+    "current_offering": "Mobile phones, accessories and phone repair.",
+    "digital_footprint": "No working website; its old Google business page is dead. Listed on Justdial and webindia123. Instagram searched, none found; Facebook not checked.",
+    "limitations": [
+      {
+        "text": "Its old Google business page no longer opens and no other website was found.",
+        "basis": "observed",
+        "source": "https://mobilenmorecellphonestore.business.site/"
+      },
+      {
+        "text": "Repair-status calls probably interrupt the technician.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only directory listings, one showing hours last updated in January 2024",
+    "sources": [
+      "https://yellowpages.webindia123.com/d-t/kerala/thiruvananthapuram/mobile-n-more/23616/",
+      "https://mobilenmorecellphonestore.business.site/",
+      "https://thiruvananthapuram.idbf.in/502894/mobile-n-more (search-result snippet only)",
+      "https://yappe.in/kerala/thiruvananthapuram/mobile-n-more/336101 (search-result snippet only, page not opened)"
+    ]
+  },
+  "D045": {
+    "phone": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; none named",
+      "ask_for": "the owner-barber (proprietor)"
+    },
+    "current_offering": "Only the category is known from the map entry.",
+    "digital_footprint": "No website, Instagram or directory listing turned up in search. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "No phone number, hours or listing turned up under this name.",
+        "basis": "observed",
+        "source": "searches on 24 Dec 2026; way/774874547"
+      },
+      {
+        "text": "Probably walk-in only, with quiet weekday hours.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only a map entry dated June 2024",
+    "sources": [
+      "way/774874547"
+    ]
+  },
+  "D085": {
+    "phone": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; none named",
+      "ask_for": "the owner (muthalali) or whoever runs the counter"
+    },
+    "current_offering": "Only the category is known from the map entry: it is tagged as a nut shop.",
+    "digital_footprint": "No website, Instagram or directory listing turned up in search. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "No phone number, hours or listing turned up under this name.",
+        "basis": "observed",
+        "source": "searches on 24 Dec 2026; node/13985736133"
+      },
+      {
+        "text": "Travellers who buy once probably have no way to reorder.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only a map entry dated July 2026",
+    "sources": [
+      "node/13985736133"
+    ]
+  },
+  "D097": {
+    "phone": {
+      "value": "+91 79092 33400",
+      "status": "Listed, not verified",
+      "source": "https://www.district.in/dining/trivandrum/banana-leaf-restaurant-thycaud (Zomato, District's sister platform, shows the same number; HungryFoody instead lists the landline 0471 233 3400)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "the site linked from HungryFoody, bananaleaf-restaurant-restaurant.business.site, returns 404; no other site found"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; none named",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Dine-in, takeaway and delivery restaurant serving Kerala, South Indian, North Indian and Mughlai dishes, including biriyani, porotta and fish curry.",
+    "digital_footprint": "Old Google business page is dead. Listed on Zomato (with delivery) and District; HungryFoody links a Facebook page (facebook.com/bananaleaftvm, not opened). No Instagram found in search.",
+    "limitations": [
+      {
+        "text": "The website linked from its HungryFoody listing no longer opens.",
+        "basis": "observed",
+        "source": "https://bananaleaf-restaurant-restaurant.business.site/"
+      },
+      {
+        "text": "Different phone numbers appear on different listings.",
+        "basis": "observed",
+        "source": "https://www.district.in/dining/trivandrum/banana-leaf-restaurant-thycaud ; https://www.hungryfoody.com/in/bananaleaf-restaurant-trivandrum/"
+      },
+      {
+        "text": "Calls are probably missed during the lunch rush.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: District shows daily opening from 9:30 AM; not confirmed by contact). Another listing gives a different door number at the same junction, so check the shopfront",
+    "sources": [
+      "https://www.district.in/dining/trivandrum/banana-leaf-restaurant-thycaud",
+      "https://www.hungryfoody.com/in/bananaleaf-restaurant-trivandrum/",
+      "https://www.zomato.com/trivandrum/banana-leaf-restaurant-thycaud (read for the existing dossier; did not load in this check)",
+      "https://yappe.in/kerala/thiruvananthapuram/bananaleaf-restaurant/178166 (search-result snippet only, page not opened)"
+    ]
+  },
+  "D111": {
+    "phone": {
+      "value": "094470 26868",
+      "status": "Verified",
+      "source": "node/11637374356 ; https://magicpin.in/Thiruvananthapuram/Palayam/Electronics/Pc-Land/store/11a050a/"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "email": {
+      "value": "service.pcland@gmail.com",
+      "status": "Listed, not verified",
+      "source": "node/11637374356"
+    },
+    "website": {
+      "value": "https://pcland.co.in",
+      "status": "Listed, not verified",
+      "source": "node/11637374356 ; fails to load: the domain did not resolve on 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "searched; none found"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "searched; own website is down and no listing names an owner",
+      "ask_for": "the proprietor"
+    },
+    "current_offering": "Computer repair shop fixing PC hardware and software faults. Product sales and maintenance contracts are not confirmed.",
+    "digital_footprint": "The website on its map entry does not load. Listed on magicpin and Justdial. Instagram searched, none found; Facebook not checked.",
+    "limitations": [
+      {
+        "text": "The website on its map entry does not open.",
+        "basis": "observed",
+        "source": "https://pcland.co.in ; node/11637374356"
+      },
+      {
+        "text": "Opening hours differ: 9:00-20:00 Monday to Saturday on the map entry, 10:00-22:00 on magicpin.",
+        "basis": "observed",
+        "source": "node/11637374356 ; https://magicpin.in/Thiruvananthapuram/Palayam/Electronics/Pc-Land/store/11a050a/"
+      },
+      {
+        "text": "Quotes given by phone are probably not followed up.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: map entry checked on 2 December 2026)",
+    "sources": [
+      "node/11637374356",
+      "https://magicpin.in/Thiruvananthapuram/Palayam/Electronics/Pc-Land/store/11a050a/",
+      "https://pcland.co.in"
+    ]
+  }
+}

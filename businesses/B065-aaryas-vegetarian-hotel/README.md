@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aaryas%20Vegetarian%20Hotel%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5213755,76.9296624) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty; the Aryaas name is used by several outlets, so ask whether this one is independently owned
+- **Riding order:** stop B065 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5213755,76.9296624) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5213755,76.9296624)
+- **What they do now:** Vegetarian restaurant; the probable Swiggy match, Hotel Aryaas at Medical College, sells South Indian items and fried rice.
+- **Digital footprint:** Probable Swiggy listing as Hotel Aryaas, Medical College. No own website or Instagram surfaced in two web searches; Facebook not checked.
+- **Trading status:** Appears active (evidence: Swiggy listing for Hotel Aryaas, Medical College, a probable match; undated)
+
+**Current limitations:**
+- Phone orders may be missed at peak hours. (hypothesis)
+- Probably keeps no list of regular customers for repeat or bulk orders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

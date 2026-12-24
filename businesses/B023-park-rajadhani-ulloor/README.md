@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Park%20Rajadhani%20%28Ulloor%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.530304,76.9302143) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 244 2627 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the front-office manager, then the hotel owner or group office
+- **Riding order:** stop B023 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.530304,76.9302143) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.530304,76.9302143)
+- **What they do now:** Budget hotel near the Medical College, with laundry service and meeting rooms according to Frommer's.
+- **Digital footprint:** Listed on Momondo, Kayak, Cvent and Frommer's. The Rajadhani group website does not list it. No own website found.
+- **Trading status:** Possibly closed, moved or renamed: the Rajadhani group homepage does not list it, and Momondo's page address for it reads Hotel Chanakya
+
+**Current limitations:**
+- The Rajadhani group homepage does not list this hotel. (observed)
+- Direct enquiries probably depend on phone and travel sites. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

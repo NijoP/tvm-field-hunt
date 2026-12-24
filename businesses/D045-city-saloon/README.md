@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner-barber (proprietor)
+- **Riding order:** stop D045 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4943498,76.9475929) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4943498,76.9475929)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, Instagram or directory listing turned up in search. Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry dated June 2024
+
+**Current limitations:**
+- No phone number, hours or listing turned up under this name. (observed)
+- Probably walk-in only, with quiet weekday hours. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Quiet weekday chairs should be filled with haircuts, and regulars should come back on time; no membership was found, so talk only about chairs and slots.
 

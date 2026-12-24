@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Old%27s%20Cool%20Bistro%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522558,76.950707) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C049 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522558,76.950707) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522558,76.950707)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No listing under the mapped name in two searches. District and other directories list OldSkool Cafe & Diner in Kuravankonam.
+- **Trading status:** Possibly closed, moved or renamed: no listing under this name, while a similarly named OldSkool Cafe & Diner is listed at TC 18/1820, Pattom-Kowdiar Road, Kuravankonam
+
+**Current limitations:**
+- Possible: no loyalty record. (hypothesis)
+- Possible: Instagram enquiries answered late. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

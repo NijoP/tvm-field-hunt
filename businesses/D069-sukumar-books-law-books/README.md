@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sukumar%20Books%20%28Law%20Books%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4885351,76.9491218) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.sukumarbookstall.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor; same group as Sukumar Book Stall (D062), so one conversation may cover both
+- **Riding order:** stop D069 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4885351,76.9491218) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4885351,76.9491218)
+- **What they do now:** Law books; a publisher profile places it in the same group as Sukumar Book Stall (D062) and Sukumar Publishing House.
+- **Digital footprint:** No page of its own found; the group shop site sells law books online.
+- **Trading status:** Unconfirmed: map entry plus an undated publisher profile naming Sukumar Law Books
+
+**Current limitations:**
+- No separate phone or page found for the law-book shop (observed)
+- Stock questions probably come by phone or walk-in (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

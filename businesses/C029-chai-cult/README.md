@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chai%20cult%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520127,76.946723) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | www.chaicult.com | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C029 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520127,76.946723) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520127,76.946723)
+- **What they do now:** Tea house and takeaway; its Swiggy menu lists chai such as elachi, saffron and Bombay cutting chai.
+- **Digital footprint:** A directory lists chaicult.com, which redirects to a generic website-builder page. Has a Swiggy listing. No Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: undated directory and Swiggy listings at Pattom-Kowdiar Road; Swiggy showed it closed and not delivering when captured)
+
+**Current limitations:**
+- The home page of the listed website shows no phone, address or social links. (observed)
+- Possible: very low ticket size. (hypothesis)
+- Possible: walk-in trade. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -1,0 +1,2246 @@
+{
+ "D056": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the franchise owner; counter staff of a franchise outlet cannot decide"
+  },
+  "current_offering": "Tea, coffee, juice and snacks cafe; the name matches the Dessi Cuppa franchise brand, though no listing for this MG Road outlet was found.",
+  "digital_footprint": "No listing for the MG Road outlet found. Dessi Cuppa outlets elsewhere in the city (Nalanchira, Kulathoor) appear in directories and on Swiggy. Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Low ticket size and thin margin",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Little appetite for software",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry; directories show Dessi Cuppa outlets elsewhere in the city but none on MG Road",
+  "sources": [
+   "way/801986881",
+   "https://www.smergers.com/franchise/dessicuppa/86dy0/",
+   "https://www.swiggy.com/menu/114548"
+  ]
+ },
+ "D059": {
+  "phone": {
+   "value": "+91 85477 71777",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events (company line; Kerala Tourism separately lists +91 471 2463645 for the Thiruvananthapuram shop)"
+  },
+  "whatsapp": {
+   "value": "918547771777",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events (wa.me link)"
+  },
+  "email": {
+   "value": "care@bhimajewellery.com",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events"
+  },
+  "website": {
+   "value": "https://www.bhimajewellery.com",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events"
+  },
+  "instagram": {
+   "value": "bhimajewelleryofficial",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events"
+  },
+  "owner": {
+   "name": "Dr. B. Govindan",
+   "role": "Chairman",
+   "status": "Verified",
+   "source": "https://www.bhimajewellery.com/pages/news-and-events",
+   "ask_for": "branch staff cannot decide: ask for the showroom manager, then the head-office contact"
+  },
+  "current_offering": "Bridal, traditional Kerala, antique, diamond, silver, lightweight, platinum and gemstone jewellery at a multi-level flagship showroom.",
+  "digital_footprint": "Own website with cart and checkout, WhatsApp link, Instagram, Facebook, X, Pinterest and YouTube.",
+  "limitations": [
+   {
+    "text": "Buying decisions probably sit with head office, not the showroom floor",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Wedding and scheme enquiries at the counter may not reach the online customer list",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: company site reports the Trivandrum flagship showroom relaunched on 17 August 2025)",
+  "sources": [
+   "way/763019936",
+   "https://www.bhimajewellery.com/pages/news-and-events",
+   "https://www.keralatourism.org/jewellery/ac1/"
+  ]
+ },
+ "D060": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Bills do not feed a customer list",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Festival offers go out by hand or not at all",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/958359327"
+  ]
+ },
+ "D061": {
+  "phone": {
+   "value": "0471 429 9999",
+   "status": "Verified",
+   "source": "https://www.jayalakshmisilks.com/ (Thiruvananthapuram branch)"
+  },
+  "whatsapp": {
+   "value": "917034119119",
+   "status": "Verified",
+   "source": "https://www.jayalakshmisilks.com/ (wa.me link, company stylist line)"
+  },
+  "email": {
+   "value": "customercare@jayalakshmi.in",
+   "status": "Verified",
+   "source": "https://www.jayalakshmisilks.com/"
+  },
+  "website": {
+   "value": "https://www.jayalakshmisilks.com/",
+   "status": "Verified",
+   "source": "https://www.jayalakshmisilks.com/"
+  },
+  "instagram": {
+   "value": "jayalakshmionline",
+   "status": "Verified",
+   "source": "https://www.jayalakshmisilks.com/"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "branch staff cannot decide: ask for the store manager, then the Kochi head-office contact"
+  },
+  "current_offering": "Silk, cotton and designer sarees, lehengas, dresses and bridal wear; the MG Road, Overbridge branch of a Kochi-based chain.",
+  "digital_footprint": "Own website with cart, video-consultation booking and WhatsApp stylist, plus Instagram, Facebook, YouTube and Pinterest.",
+  "limitations": [
+   {
+    "text": "Chain with head office in Kochi, so the branch probably cannot buy on its own",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Walk-in bridal enquiries at the branch may not be logged alongside online consultations",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: branch address, hours and phone on the company website)",
+  "sources": [
+   "node/1693171368",
+   "https://www.jayalakshmisilks.com/"
+  ]
+ },
+ "D062": {
+  "phone": {
+   "value": "+91 471 2333320",
+   "status": "Listed, not verified",
+   "source": "https://www.keralatourism.org/book-shops/ac2/st-josephs-cathedral-palayam/ds433 (a separate directory snippet, https://yappe.in/kerala/thiruvananthapuram/sukumar-book-stall/1718361, gives a different number: +91 94472 33500)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "sukumarbooks@gmail.com",
+   "status": "Listed, not verified",
+   "source": "https://www.keralatourism.org/book-shops/ac2/st-josephs-cathedral-palayam/ds433"
+  },
+  "website": {
+   "value": "https://www.sukumarbookstall.com/",
+   "status": "Verified",
+   "source": "https://www.sukumarbookstall.com/ (loads; also named in directory listing)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Law books and bare acts, Kerala government publications, PSC, departmental and bar exam books, forms and registers.",
+  "digital_footprint": "Own website with cart and checkout. No phone, email or social links seen on its home page.",
+  "limitations": [
+   {
+    "text": "Home page shows no phone, WhatsApp or email for stock questions",
+    "basis": "observed",
+    "source": "https://www.sukumarbookstall.com/"
+   },
+   {
+    "text": "Counter stock and website stock may be tracked separately",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working online shop with current titles)",
+  "sources": [
+   "way/798760411",
+   "https://www.sukumarbookstall.com/",
+   "https://www.keralatourism.org/book-shops/ac2/st-josephs-cathedral-palayam/ds433",
+   "https://yappe.in/kerala/thiruvananthapuram/sukumar-book-stall/1718361"
+  ]
+ },
+ "D063": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Likely dependence on walk-ins and booking apps",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One front desk handling calls, WhatsApp and check-ins at once",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/11044461405"
+  ]
+ },
+ "D064": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Calls likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No customer list to call back",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Menu may be outdated online",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/12475832448"
+  ]
+ },
+ "D065": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Low ticket size and thin margin",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Little appetite for software",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/12475544773"
+  ]
+ },
+ "D066": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Vegetarian restaurant near Overbridge junction. No room or lodging listing was found, so it may be a restaurant only.",
+  "digital_footprint": "Appears on Wanderlog and Restaurant Guru without a phone number. No own website found; Instagram, Facebook and delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Two restaurant listings show no phone number",
+    "basis": "observed",
+    "source": "https://restaurant-guru.in/Arulakam-Veg-Restaurant-Thiruvananthapuram"
+   },
+   {
+    "text": "Calls and takeaway orders are probably handled at the cash counter in the rush",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: restaurant listings with opening hours on two directories; undated)",
+  "sources": [
+   "node/13981135417",
+   "https://wanderlog.com/place/details/1164471/sri-arulakam-restaurant",
+   "https://restaurant-guru.in/Arulakam-Veg-Restaurant-Thiruvananthapuram"
+  ]
+ },
+ "D067": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Map name is too generic to match. Sangeetha Tourist Home is listed at Overbridge on booking sites, but nothing shows it is the same lodge.",
+  "limitations": [
+   {
+    "text": "Likely dependence on walk-ins and booking apps",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One front desk handling calls, WhatsApp and check-ins at once",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry; possibly the lodge listed elsewhere as Sangeetha Tourist Home, not confirmed",
+  "sources": [
+   "node/11044461605",
+   "https://ph.trip.com/hotels/thiruvananthapuram-hotel-detail-10562353/sangeetha-tourist-home"
+  ]
+ },
+ "D068": {
+  "phone": {
+   "value": "+91 99953 67729",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/malabar-express/404025 (search snippet)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Kerala and Indian non-vegetarian meals at Thampanoor junction.",
+  "digital_footprint": "Directory pages on Yappe and Wanderlog. No own website or Instagram found in two searches; delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Calls likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No customer list to call back",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Menu may be outdated online",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: two directory listings near the station; undated)",
+  "sources": [
+   "node/11044461705",
+   "https://yappe.in/kerala/thiruvananthapuram/malabar-express/404025",
+   "https://wanderlog.com/place/details/4599311/malabar-express"
+  ]
+ },
+ "D069": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Only group numbers found: +91 471 2333320 and +91 94472 33500 for Sukumar Book Stall, +91 80788 14000 for Sukumar Publishing House; none is tied to this shop"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "https://www.sukumarbookstall.com/",
+   "status": "Listed, not verified",
+   "source": "https://www.sukumarbookstall.com/ (group shop site selling law books; https://www.publishersglobal.com/directory/publisher-profile/22890 says Sukumar Law Books belongs to the same group)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the proprietor; same group as Sukumar Book Stall (D062), so one conversation may cover both"
+  },
+  "current_offering": "Law books; a publisher profile places it in the same group as Sukumar Book Stall (D062) and Sukumar Publishing House.",
+  "digital_footprint": "No page of its own found; the group shop site sells law books online.",
+  "limitations": [
+   {
+    "text": "No separate phone or page found for the law-book shop",
+    "basis": "observed",
+    "source": "https://www.publishersglobal.com/directory/publisher-profile/22890"
+   },
+   {
+    "text": "Stock questions probably come by phone or walk-in",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry plus an undated publisher profile naming Sukumar Law Books",
+  "sources": [
+   "node/6978880598",
+   "https://www.publishersglobal.com/directory/publisher-profile/22890",
+   "https://www.sukumarbookstall.com/",
+   "https://yappe.in/kerala/thiruvananthapuram/sukumar-book-stall/1718361"
+  ]
+ },
+ "D070": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No listing found for this shop. A Chandra Book Stall is listed at Pappanamcode, with no evidence of a link. Social pages not checked.",
+  "limitations": [
+   {
+    "text": "Stock questions come by phone",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers leave when a title is not found",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7925785035",
+   "https://www.keralatourism.org/book-shops/ac2/varkala-beach/ds328"
+  ]
+ },
+ "D072": {
+  "phone": {
+   "value": "+91 4713012800",
+   "status": "Verified",
+   "source": "way/1189670707 and https://www.kayak.co.uk/Thiruvananthapuram-Hotels-Hotel-Blue-Nest.741358.ksp agree"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "https://www.hotelbluenest.in/",
+   "status": "Listed, not verified",
+   "source": "way/1189670707; secure page failed to load on 2026-12-24 (certificate does not match the domain)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Hotel rooms on Manjalikulam Road, Thampanoor.",
+  "digital_footprint": "Website listed on the map entry fails its security check. Listed on Kayak, Momondo and Cvent. Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Website fails to load securely: the certificate does not cover its domain",
+    "basis": "observed",
+    "source": "https://www.hotelbluenest.in/"
+   },
+   {
+    "text": "Likely dependence on travel sites for bookings",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: current travel-site listings with matching phone number)",
+  "sources": [
+   "way/1189670707",
+   "https://www.kayak.co.uk/Thiruvananthapuram-Hotels-Hotel-Blue-Nest.741358.ksp",
+   "https://cvent.com/venues/thiruvananthapuram/hotel/hotel-blue-nest/venue-aa1c2da7-c58d-4f91-b94d-b8735733ce2e"
+  ]
+ },
+ "D073": {
+  "phone": {
+   "value": "+91 471 232 5888",
+   "status": "Listed, not verified",
+   "source": "https://uk.trip.com/travel-guide/foods/Thiruvananthapuram-15140-restaurant/Mammamia%20Restaurant-34843130"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Family restaurant with breakfast, Chinese and fast food, per a directory snippet.",
+  "digital_footprint": "Listed on Trip.com and Yappe. No own website found; Instagram and delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Two listings give different street names (P. Subramaniam Road and SS Kovil Road)",
+    "basis": "observed",
+    "source": "https://uk.trip.com/travel-guide/foods/Thiruvananthapuram-15140-restaurant/Mammamia%20Restaurant-34843130"
+   },
+   {
+    "text": "Calls are likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: two directory listings in Thampanoor; undated)",
+  "sources": [
+   "node/4710027091",
+   "https://uk.trip.com/travel-guide/foods/Thiruvananthapuram-15140-restaurant/Mammamia%20Restaurant-34843130",
+   "https://yappe.in/kerala/thiruvananthapuram/mamma-mia-restaurant/22343"
+  ]
+ },
+ "D074": {
+  "phone": {
+   "value": "+91 471 2331222",
+   "status": "Listed, not verified",
+   "source": "https://www.keralatourism.org/theatres/ac14/kcs-panicker-gallery-trivandrum/ds216 (one shared listing for Sree Kumar / Sree Visakh)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the theatre manager; ownership sits with a cinema company (a 2018 report names Merryland), so ask for the management office"
+  },
+  "current_offering": "Cinema at Thampanoor, listed jointly as Sree Kumar / Sree Visakh.",
+  "digital_footprint": "Kerala Tourism lists the pair with one phone. No own website or booking page found in two searches; ticketing apps and Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Group and advertising enquiries are probably not logged",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One shared phone line may serve both screens",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: no recent evidence found; Kerala Tourism listing is undated",
+  "sources": [
+   "way/737539204",
+   "https://www.keralatourism.org/theatres/ac14/kcs-panicker-gallery-trivandrum/ds216",
+   "https://onmanorama.com/entertainment/entertainment-news/2018/04/20/after-39-years-merryland-studio-back-with-love-action-drama.html"
+  ]
+ },
+ "D075": {
+  "phone": {
+   "value": "+91 471 2331222",
+   "status": "Listed, not verified",
+   "source": "https://www.keralatourism.org/theatres/ac14/kcs-panicker-gallery-trivandrum/ds216 (one shared listing for Sree Kumar / Sree Visakh)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the theatre manager; ownership sits with a cinema company (a 2018 report names Merryland), so ask for the management office"
+  },
+  "current_offering": "Cinema at Thampanoor, listed jointly as Sree Kumar / Sree Visakh.",
+  "digital_footprint": "Kerala Tourism lists the pair with one phone. No own website or booking page found in two searches; ticketing apps and Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Group and advertising enquiries are probably not logged",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One shared phone line may serve both screens",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: no recent evidence found; Kerala Tourism listing is undated",
+  "sources": [
+   "way/737539205",
+   "https://www.keralatourism.org/theatres/ac14/kcs-panicker-gallery-trivandrum/ds216",
+   "https://onmanorama.com/entertainment/entertainment-news/2018/04/20/after-39-years-merryland-studio-back-with-love-action-drama.html"
+  ]
+ },
+ "D077": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Likely dependence on walk-ins and booking apps",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One front desk handling calls, WhatsApp and check-ins at once",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/13981105799"
+  ]
+ },
+ "D078": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Low ticket size and thin margin",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Little appetite for software",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/11067323405"
+  ]
+ },
+ "D079": {
+  "phone": {
+   "value": "+91 70123 36551",
+   "status": "Listed, not verified",
+   "source": "https://www.onmanorama.com/travel/travel-news/2026/01/29/ksrtc-rail-rolls-food-delivery.html (company hotline, not the outlet)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "https://railrolls.in/ksrtc",
+   "status": "Verified",
+   "source": "https://railrolls.in/ksrtc"
+  },
+  "instagram": {
+   "value": "railrolls",
+   "status": "Verified",
+   "source": "https://railrolls.in/ksrtc"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "outlet staff cannot decide: ask for the Rail Rolls company contact"
+  },
+  "current_offering": "Egg and chicken wraps and rolls with soft drinks for bus passengers, run with KSRTC.",
+  "digital_footprint": "Own website with log-in and cart, Instagram and Facebook. The menu did not load when checked.",
+  "limitations": [
+   {
+    "text": "Online menu stayed on \"Loading Menu\" when fetched",
+    "basis": "observed",
+    "source": "https://railrolls.in/ksrtc"
+   },
+   {
+    "text": "The outlet probably relies on walk-up sales between buses",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: January 2026 news report on the KSRTC outlets and a live company site; this outlet itself not confirmed)",
+  "sources": [
+   "node/13981177595",
+   "https://www.onmanorama.com/travel/travel-news/2026/01/29/ksrtc-rail-rolls-food-delivery.html",
+   "https://railrolls.in/ksrtc"
+  ]
+ },
+ "D080": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Low ticket size and thin margin",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Little appetite for software",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/11044461805"
+  ]
+ },
+ "D081": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Phone orders written by hand",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No reminder to last year's birthday customers",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/8869446023"
+  ]
+ },
+ "D082": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Bills do not feed a customer list",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Festival offers go out by hand or not at all",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/8869446025"
+  ]
+ },
+ "D083": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner-barber"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Walk-in only",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Empty weekday hours",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/11042696005"
+  ]
+ },
+ "D084": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Low ticket size and thin margin",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Little appetite for software",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/12816781567"
+  ]
+ },
+ "D088": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "A bare Dun & Bradstreet page exists for a Hotel Aristo; no contact details, website or booking page found in two searches. Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Likely dependence on walk-ins and booking apps",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "One front desk handling calls, WhatsApp and check-ins at once",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry plus a business-directory page with no details",
+  "sources": [
+   "node/11064294907",
+   "https://www.dnb.com/business-directory/company-profiles.hotel_aristo.152adb98ebea2d1890a1ed199786de00.html"
+  ]
+ },
+ "D091": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Hotel rooms at Thampanoor.",
+  "digital_footprint": "Listed on Skyscanner and Routard. No own website or phone found; Instagram not checked. An Expedia page for \"Fabhotel Pk Residency\" could not be matched.",
+  "limitations": [
+   {
+    "text": "No direct phone or own site surfaced in two searches, so guests likely book through travel sites",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: listed on travel booking sites; undated)",
+  "sources": [
+   "node/13092826807",
+   "https://www.skyscanner.co.za/hotels/india/thiruvananthapuram-hotels/pk-residency/ht-216209130",
+   "https://hotel.routard.com/hotel/in/pk-residency-1.html?aid=304142"
+  ]
+ },
+ "D092": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Calls likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No customer list to call back",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Menu may be outdated online",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/13092826808"
+  ]
+ },
+ "D093": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "North Indian and Indo-Chinese food, if this is the Sharma's Punjabi Dhaba listed at Aristo Junction.",
+  "digital_footprint": "Probable match on District (Sharma's Punjabi Dhaba) and Swiggy (Sharma Dhaba Since 1990, Aristo Junction). No phone or own website found; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Trades under differing names across listings, which makes it harder to find",
+    "basis": "observed",
+    "source": "https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam"
+   },
+   {
+    "text": "Calls are likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: District lists Sharma's Punjabi Dhaba at Aristo Junction as open; match is probable, not confirmed)",
+  "sources": [
+   "node/13985177462",
+   "https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam",
+   "https://www.swiggy.com/city/thiruvananthapuram/sharma-dhaba-since-1990-sasthamangalam-rest699603"
+  ]
+ },
+ "D094": {
+  "phone": {
+   "value": "+91 471 233 1296",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/sree-lekshmi-narayana-bhavan/69655 (search snippet)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Pure vegetarian South Indian breakfast and meals.",
+  "digital_footprint": "Listed on Yappe and Wanderlog. No own website found; Instagram and delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Calls likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No customer list to call back",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Menu may be outdated online",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: two directory listings at the same address; undated)",
+  "sources": [
+   "node/7056334187",
+   "https://yappe.in/kerala/thiruvananthapuram/sree-lekshmi-narayana-bhavan/69655",
+   "https://wanderlog.com/place/details/1533327/sree-lekshmi-narayana-bhavanpure-veg"
+  ]
+ },
+ "D095": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Pure vegetarian food using farm products, if this is the Agastya listed at Thampanoor.",
+  "digital_footprint": "Listed on Wanderlog and Quickerala without a phone in the results. No own website found; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Directory address (bus terminal basement) differs from the map position (Aristo Junction)",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/5659063/agastya-farm-pure-veg-restaurant"
+   },
+   {
+    "text": "Calls are likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: a directory places Agastya in the Thampanoor Bus Terminal basement, while the map entry is at Aristo Junction; may also be a second outlet",
+  "sources": [
+   "node/13089389321",
+   "https://wanderlog.com/place/details/5659063/agastya-farm-pure-veg-restaurant",
+   "https://www.quickerala.com/trivandrum/restaurant/dst-12-ct-412"
+  ]
+ },
+ "D098": {
+  "phone": {
+   "value": "+91 471 233 4006",
+   "status": "Listed, not verified",
+   "source": "https://www.kayak.co.uk/Thiruvananthapuram-Hotels-Teekay-Palace.2866869.ksp (under the former name; OYO shows only its central line)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the property owner or manager; OYO may control pricing and booking tools"
+  },
+  "current_offering": "Hotel rooms sold as Collection O through OYO.",
+  "digital_footprint": "Listed on OYO, Booking.com and Kayak. No own website found; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "OYO page shows a central booking line instead of a hotel number",
+    "basis": "observed",
+    "source": "https://www.oyorooms.com/228422/"
+   },
+   {
+    "text": "Repeat guests probably belong to the platform rather than the hotel",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: renamed, OYO describes it as Collection O, formerly Hotel Teekay Palace; still listed for booking",
+  "sources": [
+   "node/4681352010",
+   "https://www.oyorooms.com/228422/",
+   "https://www.kayak.co.uk/Thiruvananthapuram-Hotels-Teekay-Palace.2866869.ksp"
+  ]
+ },
+ "D099": {
+  "phone": {
+   "value": "+91 471 232 6888",
+   "status": "Verified",
+   "source": "https://www.thehotelhorizon.com/contact-us (also lists +91 82811 82811)"
+  },
+  "whatsapp": {
+   "value": "9446466665",
+   "status": "Verified",
+   "source": "https://www.thehotelhorizon.com/contact-us"
+  },
+  "email": {
+   "value": "reservations@thehotelhorizon.com",
+   "status": "Verified",
+   "source": "https://www.thehotelhorizon.com/contact-us"
+  },
+  "website": {
+   "value": "https://www.thehotelhorizon.com/",
+   "status": "Verified",
+   "source": "https://www.thehotelhorizon.com/contact-us"
+  },
+  "instagram": {
+   "value": "thehotelhorizon",
+   "status": "Verified",
+   "source": "https://www.thehotelhorizon.com/contact-us"
+  },
+  "owner": {
+   "name": "Madhavan Pillai Shashidharan; Suresh Madhavan Pillai",
+   "role": "Directors, Padmasree Hotels Private Limited",
+   "status": "Listed, not verified",
+   "source": "https://tofler.in/padmasree-hotels-private-limited/company/U55101KL1980PTC003190 (registry data republished by Tofler, read in a search snippet)",
+   "ask_for": "the general manager or front-office manager; purchases go to the directors of Padmasree Hotels"
+  },
+  "current_offering": "Business hotel with rooms, dining, and meeting and event space.",
+  "digital_footprint": "Own website with online booking, WhatsApp link, Instagram, Facebook and LinkedIn.",
+  "limitations": [
+   {
+    "text": "Event and banquet enquiries may be tracked outside the room-booking system",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with live booking link)",
+  "sources": [
+   "way/800964883",
+   "https://www.thehotelhorizon.com/contact-us",
+   "https://tofler.in/padmasree-hotels-private-limited/company/U55101KL1980PTC003190"
+  ]
+ },
+ "D102": {
+  "phone": {
+   "value": "+91 471 4001999 / +91 73564 44300",
+   "status": "Verified",
+   "source": "https://thecentralresidency.com/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "info@thecentralresidency.com",
+   "status": "Verified",
+   "source": "https://thecentralresidency.com/"
+  },
+  "website": {
+   "value": "https://thecentralresidency.com",
+   "status": "Verified",
+   "source": "https://thecentralresidency.com/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the general manager or front-office manager"
+  },
+  "current_offering": "Suite, deluxe and executive rooms, restaurant, bar, fitness centre, conference and banquet halls.",
+  "digital_footprint": "Own website with online booking through Swiftbook. No social links on the home page; no Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Home page has no WhatsApp or social media links",
+    "basis": "observed",
+    "source": "https://thecentralresidency.com/"
+   },
+   {
+    "text": "Banquet enquiries are probably handled by phone",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with live booking link)",
+  "sources": [
+   "way/799186167",
+   "https://thecentralresidency.com/"
+  ]
+ },
+ "D103": {
+  "phone": {
+   "value": "0471-6662999",
+   "status": "Verified",
+   "source": "https://www.hycinthhotels.com/ (reservations: 9400000740)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://www.hycinthhotels.com/ (an address is published but hidden by email protection, so it could not be read)"
+  },
+  "website": {
+   "value": "https://www.hycinthhotels.com/",
+   "status": "Verified",
+   "source": "https://www.hycinthhotels.com/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the general manager or the events (MICE) manager; group decisions sit above the hotel"
+  },
+  "current_offering": "Rooms and suites, several restaurants, bars, pool, spa, gym, and event and wedding spaces.",
+  "digital_footprint": "Own website with online booking through Swiftbook. No social links seen on the home page; no Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Home page code contains unrelated online-casino text, which suggests the site has been tampered with",
+    "basis": "observed",
+    "source": "https://www.hycinthhotels.com/"
+   },
+   {
+    "text": "Home page shows no WhatsApp or social links",
+    "basis": "observed",
+    "source": "https://www.hycinthhotels.com/"
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: trading, but its site and booking sites now use Hycinth Hotels rather than Hycinth by Sparsa",
+  "sources": [
+   "way/497977548",
+   "https://www.hycinthhotels.com/",
+   "https://www.keralatourism.org/hotels/hycinth-by-sparsa/2283",
+   "https://www.hotels.com/ho441802/hycinth-hotels-thiruvananthapuram-india/"
+  ]
+ },
+ "D106": {
+  "phone": {
+   "value": "+91 471 4090000 / +91 97454 03344",
+   "status": "Verified",
+   "source": "https://spgranddays.com/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "info@spgranddays.com",
+   "status": "Verified",
+   "source": "https://spgranddays.com/"
+  },
+  "website": {
+   "value": "https://spgranddays.com/",
+   "status": "Verified",
+   "source": "https://spgranddays.com/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "S. Pottivelu",
+   "role": "Founder, SP Group",
+   "status": "Listed, not verified",
+   "source": "https://spgranddays.com/about.html (own site, read in a search snippet only)",
+   "ask_for": "the general manager; group decisions sit with SP Group management"
+  },
+  "current_offering": "Rooms and suites, multicuisine and rooftop restaurants, and conference halls for 10 to 1,800 people.",
+  "digital_footprint": "Own website with online booking through ResAvenue, plus Facebook. No Instagram link on the site.",
+  "limitations": [
+   {
+    "text": "Site links to Google Plus, a closed service, and to generic Twitter and Pinterest home pages",
+    "basis": "observed",
+    "source": "https://spgranddays.com/"
+   },
+   {
+    "text": "Site shows no WhatsApp number",
+    "basis": "observed",
+    "source": "https://spgranddays.com/"
+   }
+  ],
+  "trading_status": "Appears active (evidence: site carries a 2026-2027 classification certificate and live booking link)",
+  "sources": [
+   "way/800962752",
+   "https://spgranddays.com/",
+   "https://spgranddays.com/about.html"
+  ]
+ },
+ "D107": {
+  "phone": {
+   "value": "0471 4017175 / 9745647400",
+   "status": "Listed, not verified",
+   "source": "https://blog.oureducation.in/best-kpsc-coaching-centers-in-trivendrum/ (from the batch record; not confirmed by search)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the director or the academy manager"
+  },
+  "current_offering": "Coaching for Kerala PSC exams, per one coaching blog.",
+  "digital_footprint": "Only a coaching blog mention found. No own website found in two searches; Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Enquiries come in bursts and are not followed up",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Fee collection by phone",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: one old coaching-blog listing; no recent evidence found",
+  "sources": [
+   "https://blog.oureducation.in/best-kpsc-coaching-centers-in-trivendrum/"
+  ]
+ },
+ "D109": {
+  "phone": {
+   "value": "7994058393 / 0471 4858866",
+   "status": "Verified",
+   "source": "https://www.enliteias.com/ (mobile); landline on https://targetstudy.com/coaching/upsc-coaching-in-trivandrum.htm and https://www.clearias.com/top-ias-coaching-institutes-in-trivandrum/"
+  },
+  "whatsapp": {
+   "value": "07994058393",
+   "status": "Listed, not verified",
+   "source": "https://www.schoolandcollegelistings.com/IN/Thiruvananthapuram/726160210892001/Enlite-IAS (search snippet; own site has a chat widget with no number shown)"
+  },
+  "email": {
+   "value": "enliteias@gmail.com",
+   "status": "Verified",
+   "source": "https://www.enliteias.com/"
+  },
+  "website": {
+   "value": "https://www.enliteias.com/",
+   "status": "Verified",
+   "source": "https://www.enliteias.com/"
+  },
+  "instagram": {
+   "value": "enliteias",
+   "status": "Verified",
+   "source": "https://www.enliteias.com/"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the director or the centre manager"
+  },
+  "current_offering": "UPSC and KAS prelims and mains courses, test series, optional subjects and interview guidance; also has a Kozhikode centre.",
+  "digital_footprint": "Own website with online admission form and learning system, Instagram, Facebook, Telegram and YouTube.",
+  "limitations": [
+   {
+    "text": "Old 2022 to 2025 batch forms are still on the site beside current courses",
+    "basis": "observed",
+    "source": "https://www.enliteias.com/"
+   },
+   {
+    "text": "Enquiries probably peak around notifications and are not all followed up",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: site offers 2026 and 2027 batches)",
+  "sources": [
+   "https://www.enliteias.com/",
+   "https://targetstudy.com/coaching/upsc-coaching-in-trivandrum.htm"
+  ]
+ },
+ "D110": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the centre manager; staff at the counter cannot decide"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Phone queue at the counter",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Reports collected in person",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/867043509"
+  ]
+ },
+ "D113": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No Pankanam listing found. A similarly named restaurant, Pankayam, in Palayam is listed with +91 94950 29029 (yappe.in snippet); not confirmed as the same place"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry. If it is Pankayam, that is a Kerala and seafood restaurant.",
+  "digital_footprint": "Nothing under this spelling. Pankayam in Palayam has directory listings. Social pages not checked.",
+  "limitations": [
+   {
+    "text": "Calls likely missed during the lunch and dinner rush",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "No customer list to call back",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Menu may be outdated online",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry; the name may be a misspelling of Pankayam in Palayam",
+  "sources": [
+   "node/13031456801",
+   "https://wanderlog.com/place/details/1280146"
+  ]
+ },
+ "D115": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in one web search on 2026-12-24",
+   "ask_for": "the bar manager, then the licence holder or owner"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Group enquiries not logged",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/6566126285"
+  ]
+ },
+ "D117": {
+  "phone": {
+   "value": "+918044010942",
+   "status": "Listed, not verified",
+   "source": "IndiaMART listing with a Palayam address (search snippet; may be an IndiaMART forwarding number)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Not found in two web searches on 2026-12-24",
+   "ask_for": "the franchise owner or centre manager; branch staff cannot decide"
+  },
+  "current_offering": "Computer and software courses.",
+  "digital_footprint": "Has IndiaMART pages for the City Center, Palayam branch. No official page for this centre found; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "Enquiries come in bursts and are not followed up",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Fee collection by phone",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: map entry plus undated IndiaMART listings for a Palayam centre",
+  "sources": [
+   "way/497980141",
+   "https://m.indiamart.com/gtec-education",
+   "https://m.indiamart.com/gtec-computer-education-thiruvananthapuram"
+  ]
+ }
+}

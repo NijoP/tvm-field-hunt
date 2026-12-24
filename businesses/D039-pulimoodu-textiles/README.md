@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 96333 73900 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the shop manager
+- **Riding order:** stop D039 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Pulimoodu%20Textiles%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Pulimoodu%20Textiles%2C%20Thiruvananthapuram)
+- **What they do now:** Bridal wear and clothing shop, according to one directory. Nothing more is known.
+- **Digital footprint:** No website or Instagram found in web searches. The only listing found is one directory. Facebook not checked.
+- **Trading status:** Unconfirmed: only one undated directory listing found
+
+**Current limitations:**
+- Only one directory listing was found; no website, catalogue or social page. (observed)
+- Wedding enquiries may not be recorded or followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** New bridal and clothing stock should be seen by wedding families early, and pieces that are not moving should be shown again before they have to be discounted.
 

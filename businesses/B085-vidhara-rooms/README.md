@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 9447343460 | Verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop B085 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5138549,76.9272235) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5138549,76.9272235)
+- **What they do now:** Budget rooms rented by the day and by the month near the Medical College, with AC rooms and a 24-hour front desk listed.
+- **Digital footprint:** No own website found. Listed on Booking.com, EaseMyTrip and Bag2Bag, so online booking runs through travel sites.
+- **Trading status:** Appears active (evidence: Booking.com, EaseMyTrip and Bag2Bag listings; map entry edited November 2023; not confirmed by phone)
+
+**Current limitations:**
+- Online booking was found only on third-party travel sites, not on an own site. (observed)
+- Availability may be tracked by hand, so app bookings and walk-ins can collide. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Filling every daily and monthly room with patients' families, medical visitors and short-stay workers, booked directly with the guest house.
 - **Revenue leak:** A guest who had booked on an app arrived at night in March 2024 and was told there was no room because no advance had been paid. App nights also carry commission, roughly ₹150 on a ₹1,000 room by industry guides, and no own website was found to take direct bookings.

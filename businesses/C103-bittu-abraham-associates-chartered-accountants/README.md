@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bittu%20Abraham%20%26%20Associates%2C%20Chartered%20Accountants%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52248,76.958831) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the principal or a partner of the firm, through the office manager
+- **Riding order:** stop C103 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52248,76.958831) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52248,76.958831)
+- **What they do now:** Chartered accountants: auditing, accounting, system audits, management consulting and tax and GST returns, per directory listings.
+- **Digital footprint:** RegisterKaro and Wanderlog listings found, no phone number shown. No own website found. Instagram and Facebook not checked.
+- **Trading status:** Appears active (evidence: undated RegisterKaro and Wanderlog listings at TVS Towers, Pattom-Kowdiar Road)
+
+**Current limitations:**
+- Possible: repeated client queries (hypothesis)
+- Possible: manual document chasing (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

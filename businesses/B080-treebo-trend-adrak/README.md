@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Treebo%20Trend%20Adrak%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5171749,76.9282265) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the front-office manager, then the property owner; branch staff cannot decide on chain systems (Treebo head office)
+- **Riding order:** stop B080 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5171749,76.9282265) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5171749,76.9282265)
+- **What they do now:** 3-star hotel with 33 rooms, a restaurant, a business centre and free parking, according to travel-site listings.
+- **Digital footprint:** Bookable-hotel listings on Hotels.com, Expedia and Trip.com. Treebo's own site and Instagram were not checked.
+- **Trading status:** Unconfirmed: listed on several travel sites, but no dated evidence was checked
+
+**Current limitations:**
+- Late-night enquiries may go unanswered, and bookings may depend on travel sites and walk-ins. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

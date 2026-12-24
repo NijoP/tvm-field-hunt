@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=SAMS%20School%20of%20Music%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5306442,76.9289769) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch head; other branches are listed, so ask who decides for the whole school
+- **Riding order:** stop B027 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5306442,76.9289769) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5306442,76.9289769)
+- **What they do now:** Music classes including piano, guitar, drums and vocal training, according to a third-party class directory (search result).
+- **Digital footprint:** Listed on a class directory under several Trivandrum branches. Two web searches found no own website or Instagram; Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus undated class-directory listings for an Ulloor branch
+
+**Current limitations:**
+- Enquiry follow-up and fee or class reminders are probably done by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

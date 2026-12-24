@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sunny%20Diamond%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5189461,76.9425596) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | https://sunnydiamonds.com/ | Verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop A029 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5189461,76.9425596) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5189461,76.9425596)
+- **What they do now:** Diamond jewellery, sold in the showroom and through the brand's online store.
+- **Digital footprint:** Brand website loads as an online jewellery store, but its text could not be read by our fetch. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: map entry, plus a GST registration at Pattom Palace Road
+
+**Current limitations:**
+- Showroom enquiries may not be linked to online-store enquiries. (hypothesis)
+- Brand head office may control systems and spend. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

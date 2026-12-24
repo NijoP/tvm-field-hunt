@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=DDNMRC%20%28nuclear%20medicine%20%26%20PET-CT%29%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2442686/2982666; 9447790093, 8589980009, 9207255888 | Verified |
+| WhatsApp | 8589980009 | Verified |
+| Email | contact@ddnmrcpetscans.com | Verified |
+| Website | https://ddnmrc.com | Verified |
+| Instagram | https://www.instagram.com/ddnmrcdiagnostic/ | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the centre manager; branch staff cannot decide: ask for the directors or head-office contact
+- **Riding order:** stop B051 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=DDNMRC%20%28nuclear%20medicine%20%26%20PET-CT%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=DDNMRC%20%28nuclear%20medicine%20%26%20PET-CT%29%2C%20Thiruvananthapuram)
+- **What they do now:** Nuclear medicine, PET/CT scans, CT scans and radionuclide therapy.
+- **Digital footprint:** Own website works and has an appointment request form; it links to Instagram, Facebook, Twitter, Pinterest and LinkedIn (pages not opened).
+- **Trading status:** Appears active (evidence: own website loads and publishes opening hours, though its copyright year is 2019)
+
+**Current limitations:**
+- Appointments are requested by form, and the site says the team will contact the patient with details; no instant confirmation is shown. (observed)
+- The website footer shows a 2019 copyright year. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

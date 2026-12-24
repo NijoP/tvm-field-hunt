@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Supreme%20UpperCrust%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522645,76.950944) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 272 7722 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@supreme-group.in | Verified |
+| Website | http://supremebakers.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact
+- **Riding order:** stop C054 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522645,76.950944) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522645,76.950944)
+- **What they do now:** Cafe-restaurant of the Supreme bakery group; directories list it under Italian and continental food.
+- **Digital footprint:** The group website works; the restaurant's own site, supremeuppercrust.com, failed on an expired certificate. Listed on District. No Instagram surfaced.
+- **Trading status:** Appears active (evidence: group website lists the brand in Trivandrum, and directories list the Kuravankonam outlet)
+
+**Current limitations:**
+- The restaurant's own site fails to load because its security certificate has expired. (observed)
+- The group site's four social icons link nowhere. (observed)
+- Possible: calls missed at peak hours. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

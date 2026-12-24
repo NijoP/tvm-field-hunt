@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Asife%20Biryani%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5292747,76.932429) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 9888368887 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | admin@aasifebiriyani.com | Listed, not verified |
+| Website | https://aasifebiriyani.com/ | Listed, not verified |
+| Instagram | aasife_biriyani_official | Listed, not verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the outlet manager; branch staff cannot decide: ask for the Aasife Biriyani corporate office
+- **Riding order:** stop B013 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5292747,76.932429) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5292747,76.932429)
+- **What they do now:** Biryani restaurant, probably an outlet of the Aasife Biriyani chain (map spelling: Asife).
+- **Digital footprint:** If it is the Aasife Biriyani chain: working website, app, online ordering and Instagram. EazyDiner lists a Kesavadasapuram branch.
+- **Trading status:** Appears active (evidence: EazyDiner lists a Kesavadasapuram branch and the chain's site lists a Thiruvananthapuram outlet; this exact outlet is not confirmed)
+
+**Current limitations:**
+- Chain head office probably controls ordering systems and spending. (hypothesis)
+- Bulk-order enquiries at the outlet are probably handled by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

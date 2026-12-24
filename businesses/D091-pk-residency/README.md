@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=PK%20Residency%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.489253,76.9537615) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop D091 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.489253,76.9537615) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.489253,76.9537615)
+- **What they do now:** Hotel rooms at Thampanoor.
+- **Digital footprint:** Listed on Skyscanner and Routard. No own website or phone found; Instagram not checked. An Expedia page for "Fabhotel Pk Residency" could not be matched.
+- **Trading status:** Appears active (evidence: listed on travel booking sites; undated)
+
+**Current limitations:**
+- No direct phone or own site surfaced in two searches, so guests likely book through travel sites (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

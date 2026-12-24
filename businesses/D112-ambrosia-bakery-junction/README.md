@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2332211 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not verified |
+| Website | https://theambrosia.com | Verified |
+| Instagram | https://www.instagram.com/theambrosiabakehouse/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owners or the operations manager; the outlet manager can direct you
+- **Riding order:** stop D112 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.500032,76.9538199) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.500032,76.9538199)
+- **What they do now:** Bakery, cafe and restaurant with several outlets supplied by one central kitchen; sells cakes, desserts and snacks at the counter and through its web shop.
+- **Digital footprint:** Working website with an online shop and cart; it links to Instagram, Facebook and LinkedIn. A review mentions Zomato orders; delivery-app pages were not opened.
+- **Trading status:** Appears active (evidence: working web shop and a customer review from October 2025)
+
+**Current limitations:**
+- The site footer shows "305 8520 103" as the call number, which matches none of its outlet numbers. (observed)
+- The home page says 3 outlets and 2 pickup counters, while the contact page lists four locations. (observed)
+- Cake orders probably arrive by phone, counter, web shop and apps, and are passed to the kitchen by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Ambrosia at Bakery Junction this means turning one birthday or Christmas cake order into next year's order, and selling slow flavours midweek.
 

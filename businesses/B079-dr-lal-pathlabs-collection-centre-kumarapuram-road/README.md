@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr%20Lal%20PathLabs%20collection%20centre%20%28Kumarapuram%20Road%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.518327,76.928159) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918071889479 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home | Verified |
+| Instagram | lalpathlabs_ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the franchise owner, or the regional or head-office contact
+- **Riding order:** stop B079 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.518327,76.928159) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.518327,76.928159)
+- **What they do now:** Sample collection for blood tests and health-check packages (thyroid, lipid, liver, kidney, diabetes and others).
+- **Digital footprint:** Working page on the chain's site with a 'Book Your Test' call-back form. Social accounts belong to the national brand.
+- **Trading status:** Appears active (evidence: live centre page with opening hours and test booking)
+
+**Current limitations:**
+- The booking form collects a name and mobile number for a call back; the page shows no WhatsApp number. (observed)
+- Local follow-up for repeat tests may depend on the chain's central system. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

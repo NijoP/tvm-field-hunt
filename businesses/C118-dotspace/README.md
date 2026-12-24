@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dotspace%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.51876,76.960126) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94473 25886 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | dotspace.work | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the community or centre manager, then the owner or head-office contact for a decision
+- **Riding order:** stop C118 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.51876,76.960126) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.51876,76.960126)
+- **What they do now:** Coworking desks, private offices and virtual office addresses in the Ushasandya Building, Devaswom Board Junction.
+- **Digital footprint:** Its listed website failed on an expired certificate. Listed on myHQ, Office-Hub and other coworking portals. No Instagram found in search; Facebook not checked.
+- **Trading status:** Appears active (evidence: undated listings on myHQ and Office-Hub at the Kowdiar address)
+
+**Current limitations:**
+- The website listed for the business failed to load because of an expired certificate (2026-12-24) (observed)
+- Possible: enquiries answered only in office hours (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

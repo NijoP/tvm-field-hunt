@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Enlite%20IAS%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 7994058393 / 0471 4858866 | Verified |
+| WhatsApp | 07994058393 | Listed, not verified |
+| Email | enliteias@gmail.com | Verified |
+| Website | https://www.enliteias.com/ | Verified |
+| Instagram | enliteias | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the director or the centre manager
+- **Riding order:** stop D109 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Enlite%20IAS%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Enlite%20IAS%2C%20Thiruvananthapuram)
+- **What they do now:** UPSC and KAS prelims and mains courses, test series, optional subjects and interview guidance; also has a Kozhikode centre.
+- **Digital footprint:** Own website with online admission form and learning system, Instagram, Facebook, Telegram and YouTube.
+- **Trading status:** Appears active (evidence: site offers 2026 and 2027 batches)
+
+**Current limitations:**
+- Old 2022 to 2025 batch forms are still on the site beside current courses (observed)
+- Enquiries probably peak around notifications and are not all followed up (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

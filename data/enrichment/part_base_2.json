@@ -1,0 +1,2159 @@
+{
+ "A050": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Not checked: the map entry has no business name to search for.",
+  "limitations": [
+   {
+    "text": "Repair-status and price calls probably take counter staff time.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/763017803"
+  ]
+ },
+ "A051": {
+  "phone": {
+   "value": "+91 471 401 2333",
+   "status": "Listed, not verified",
+   "source": "Already in the batch entry (map or Wanderlog); a search for the number did not confirm it"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Restaurant in Pattom; EazyDiner lists Chinese, South Indian and Arabic food.",
+  "digital_footprint": "Listed on EazyDiner, Restaurant Guru, Quickerala and Swiggy. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "No own website turned up, so orders probably depend on phone and third-party apps.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "way/762175785",
+   "https://www.eazydiner.com/thiruvananthapuram/garam-masala-restaurant-pattom-thiruvananthapuram-719361/reviews",
+   "https://www.quickerala.com/trivandrum/pattom/garam-masala-restaurant/442374",
+   "https://restaurant-guru.in/Garam-Masala-Thiruvananthapuram-4"
+  ]
+ },
+ "A052": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Livestock and stock levels are probably tracked by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Probably no customer list for repeat feed and supply sales.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14384071061"
+  ]
+ },
+ "A053": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Restaurant and sweets, from the map entry. A similarly named shop in the same area, Sree Nandhaas Sweets and Snacks (Chalakuzhy Road, Pattom), sells sweets, chips and snacks; it may be the same business but this is not confirmed.",
+  "digital_footprint": "Nothing found under the exact name. Sree Nandhaas, a possible match, appears on ThreeBestRated and Restaurant Guru.",
+  "limitations": [
+   {
+    "text": "Festival and bulk sweet orders are probably taken by phone and paper.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry. Check the signboard: it may be Sree Nandhaas Sweets and Snacks",
+  "sources": [
+   "way/797349672",
+   "node/7372744585",
+   "https://threebestrated.in/sree-nandhaas-sweets-and-snacks-sweet-shops-thiruvananthapuram-kl-Nz1N4",
+   "https://restaurant-guru.in/Sree-Nandhaas-Thiruvananthapuram"
+  ]
+ },
+ "A054": {
+  "phone": {
+   "value": "+91-471-2555623",
+   "status": "Listed, not verified",
+   "source": "node/3898452810; a search for the number found no other listing"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the service manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Service jobs and repair status are probably tracked on paper or by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/3898452810"
+  ]
+ },
+ "A055": {
+  "phone": {
+   "value": "+91 79071 64329",
+   "status": "Listed, not verified",
+   "source": "yappe.in search-result snippet for the Chalakuzhy Road, Pattom outlet (page not opened)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the outlet manager, and ask whether the owner or a franchise holder decides"
+  },
+  "current_offering": "Burger outlet in Pattom, part of a name used by other outlets in Thiruvananthapuram, Kollam and Kochi.",
+  "digital_footprint": "Listed on Restaurant Guru and in a yappe.in search result. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Orders probably depend on walk-ins and third-party apps.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "way/763017008",
+   "https://restaurant-guru.in/Burger-Lounge-Thiruvananthapuram-2",
+   "https://yappe.in/kerala/thiruvananthapuram/burger-lounge/403445"
+  ]
+ },
+ "A056": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner or the senior beautician"
+  },
+  "current_offering": "Beauty parlour in Pattom; its WedMeGood listing covers bridal makeup, hair styling and extensions.",
+  "digital_footprint": "WedMeGood profile. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Bookings are probably by phone, with no automatic reminders.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Bridal enquiries probably depend on a third-party directory.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/7351390850",
+   "https://www.wedmegood.com/profile/Square-One-Beauty-Parlour-1994213"
+  ]
+ },
+ "A058": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Phone orders are probably missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7351391796"
+  ]
+ },
+ "A059": {
+  "phone": {
+   "value": "(0471) 2534164",
+   "status": "Listed, not verified",
+   "source": "https://targetstudy.com/coaching/ca-cs-icwa-coaching-in-thiruvananthapuram.htm"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the academy director or the office manager"
+  },
+  "current_offering": "Coaching centre; a TargetStudy listing says CA, CS and ICWA coaching at Chand House, Pattom.",
+  "digital_footprint": "TargetStudy directory listing. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Admission enquiries are probably followed up by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Fee and class reminders are probably manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/7351446270",
+   "https://targetstudy.com/coaching/ca-cs-icwa-coaching-in-thiruvananthapuram.htm"
+  ]
+ },
+ "A060": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Fast-food outlet of the Chicking fried-chicken brand, from the map entry.",
+  "digital_footprint": "Two searches found other Chicking outlets in the city but no listing for this one. Delivery apps not checked separately.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7487985307"
+  ]
+ },
+ "A061": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Bata shoe shop.",
+  "digital_footprint": "A yappe.in search result lists a Bata shop at Kailash Nagar, Kesavadasapuram, without a phone. Brand store locator not checked.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/7351389172",
+   "https://yappe.in/kerala/thiruvananthapuram/bata/335628"
+  ]
+ },
+ "A062": {
+  "phone": {
+   "value": "+914714014628",
+   "status": "Verified",
+   "source": "https://stores.levi.in/levi-s-exclusive-store-clothing-shop-kesavadasapuram-thiruvananthapuram-329182/Home"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "https://stores.levi.in/levi-s-exclusive-store-clothing-shop-kesavadasapuram-thiruvananthapuram-329182/Home",
+   "status": "Verified",
+   "source": "Official brand store page; loads"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Levi's exclusive store selling jeans, tops, trousers, footwear and accessories.",
+  "digital_footprint": "Has a working page on the Levi's store locator with phone and hours. No store-specific Instagram on that page.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Local customer follow-up is probably limited to brand campaigns.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live store page on the official Levi's store locator with daily hours)",
+  "sources": [
+   "node/14381710439",
+   "https://stores.levi.in/levi-s-exclusive-store-clothing-shop-kesavadasapuram-thiruvananthapuram-329182/Home"
+  ]
+ },
+ "A063": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "IndiaMART shows a number for a Neo Combines in Kollam; not recorded because the link to this shop is unconfirmed"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the showroom manager"
+  },
+  "current_offering": "Furniture store selling Nilkamal products.",
+  "digital_footprint": "Quickerala category listing. An IndiaMART profile for a Neo Combines exists but gives a Kollam address. No own website found.",
+  "limitations": [
+   {
+    "text": "Walk-in enquiries probably leave without follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Quotes are probably prepared by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/7351450308",
+   "https://www.quickerala.com/trivandrum/kesavadasapuram/furniture-dealers/sbct-8436-lcty-431",
+   "https://m.indiamart.com/neo-combines"
+  ]
+ },
+ "A064": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Crocs footwear outlet, from the map entry.",
+  "digital_footprint": "Search found no listing for this outlet. Brand store locator not checked.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14379783095"
+  ]
+ },
+ "A065": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Titan Eye+ optical outlet, from the map entry.",
+  "digital_footprint": "Two searches found official Titan Eye+ pages for M.G. Road and Sasthamangalam, but none for this outlet.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14379783097"
+  ]
+ },
+ "A066": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Cashews and dry fruit, from the name and map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Gift and bulk orders are probably taken by phone and paper.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14379783096"
+  ]
+ },
+ "A067": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Jockey clothing outlet, from the map entry.",
+  "digital_footprint": "Search found no listing for this outlet. Brand store locator not checked.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14379783093"
+  ]
+ },
+ "A069": {
+  "phone": {
+   "value": "+91 90208 22255",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/mra-bakery-pattom/590845 (search-result snippet)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "www.mrabakery.com",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/mra-bakery-pattom/590845 (search-result snippet). Site loads as a placeholder titled 'MRA Bakery and Restaurant' and does not name this branch"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "@mratrivandrum appears in search results for the Poojappura outlet, not this branch"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the branch manager first; branch staff probably cannot decide: ask for the MRA group owner or head-office contact"
+  },
+  "current_offering": "Bakery, sweets and snacks; one of several MRA outlets in the city.",
+  "digital_footprint": "www.mrabakery.com loads but shows only a 'Launching soon' page. A handle, @mratrivandrum, appears in search results for a different MRA outlet.",
+  "limitations": [
+   {
+    "text": "The website is a 'Launching soon' placeholder with no menu, phone or ordering.",
+    "basis": "observed",
+    "source": "https://www.mrabakery.com/"
+   },
+   {
+    "text": "Advance cake orders are probably taken by phone and paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "https://yappe.in/kerala/thiruvananthapuram/mra-bakery-pattom/590845",
+   "https://www.mrabakery.com/"
+  ]
+ },
+ "A070": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Repair-status calls probably take counter staff time.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Past buyers are probably not contacted.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7351375309"
+  ]
+ },
+ "A071": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No business name recorded, so it could not be searched"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Not checked: the map entry has no business name to search for.",
+  "limitations": [
+   {
+    "text": "Repeat-medicine customers are probably not recorded or reminded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/763019651"
+  ]
+ },
+ "A072": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the person at the desk"
+  },
+  "current_offering": "PAN card application help, from the map entry name.",
+  "digital_footprint": "Search found only general PAN-centre directories, with no listing tied to this office.",
+  "limitations": [
+   {
+    "text": "Application status is probably tracked by hand and answered by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7351386850"
+  ]
+ },
+ "A075": {
+  "phone": {
+   "value": "04712441334",
+   "status": "Listed, not verified",
+   "source": "node/14399008388; the same number appears in a yappe.in search-result snippet"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the librarian on duty"
+  },
+  "current_offering": "Lending library in Kedaram Shopping Complex with fiction and children's books.",
+  "digital_footprint": "Listed on yappe.in as Excel Library. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Loans and due dates are probably tracked by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Members probably cannot check book availability online.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/14399008388",
+   "https://yappe.in/kerala/thiruvananthapuram/excel-library/1750774"
+  ]
+ },
+ "B004": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the store manager, then the owner of DP Tech, the operator named on the map"
+  },
+  "current_offering": "Samsung mobile phone store, from the map entry.",
+  "digital_footprint": "Search found no listing for this store. Samsung store locator not checked.",
+  "limitations": [
+   {
+    "text": "Past buyers are probably not contacted for upgrades.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Samsung may set some of the systems used.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/12645206454"
+  ]
+ },
+ "B005": {
+  "phone": {
+   "value": "04712447183",
+   "status": "Listed, not verified",
+   "source": "https://bajajfinservhealth.in/hospitals/trivandrum/chaithanya-eye-hospital-and-research-institute-kesavadasapuram"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "chaithanyaeye@gmail.com",
+   "status": "Listed, not verified",
+   "source": "https://www.niist.res.in/sites/default/files/CGHS%20Empanelled%20Hospitals%20in%20Kerala.pdf"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the hospital administrator or front-office manager"
+  },
+  "current_offering": "Eye hospital and research institute at Kesavadasapuram, on the CGHS empanelled hospital list.",
+  "digital_footprint": "Listed on Bajaj Finserv Health, the CGHS hospital list and ThreeBestRated. Two searches did not show an own website; social pages not checked separately.",
+  "limitations": [
+   {
+    "text": "Appointment calls and follow-up reminders are probably handled by the front desk.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Purchases probably go through hospital management.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: current listings on health directories and the CGHS hospital list; undated)",
+  "sources": [
+   "way/799761322",
+   "https://www.niist.res.in/sites/default/files/CGHS%20Empanelled%20Hospitals%20in%20Kerala.pdf",
+   "https://bajajfinservhealth.in/hospitals/trivandrum/chaithanya-eye-hospital-and-research-institute-kesavadasapuram",
+   "https://cghshospitals.com/facility/chaithanya-eye-hospital-and-research-institute-2880"
+  ]
+ },
+ "B006": {
+  "phone": {
+   "value": "0471 244 5984",
+   "status": "Listed, not verified",
+   "source": "https://blog.oureducation.in/mentor-ielts-thiruvananthapuram-reviews/; dated 2018"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "http://mentor-ielts.com/",
+   "status": "Listed, not verified",
+   "source": "https://blog.oureducation.in/mentor-ielts-thiruvananthapuram-reviews/; the domain failed to resolve when checked"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the centre director or the owner"
+  },
+  "current_offering": "IELTS coaching.",
+  "digital_footprint": "Listed on Quickerala and an education blog. The website named there, mentor-ielts.com, did not resolve. No Instagram found in search.",
+  "limitations": [
+   {
+    "text": "The listed website domain does not resolve.",
+    "basis": "observed",
+    "source": "http://mentor-ielts.com/"
+   },
+   {
+    "text": "Admission enquiries are probably followed up by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: the listed website is dead and the only dated listing found is from 2018",
+  "sources": [
+   "https://www.quickerala.com/trivandrum/kesavadasapuram/mentor-ielts/413638",
+   "https://blog.oureducation.in/mentor-ielts-thiruvananthapuram-reviews/"
+  ]
+ },
+ "B007": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the centre manager, then the franchise owner"
+  },
+  "current_offering": "CAD software training.",
+  "digital_footprint": "A Coursetakers page for Sree CADD names a Kesavadasapuram location without an address. The CADD Centre brand website was not checked.",
+  "limitations": [
+   {
+    "text": "Course enquiries are probably followed up by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The brand may set some of the systems used.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "way/763019952",
+   "https://coursetakers.com/institute/sree-cadd"
+  ]
+ },
+ "B008": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the gemmologist in charge"
+  },
+  "current_offering": "Gemstone testing, from the map entry name.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Reports and customer records are probably kept by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/763020953"
+  ]
+ },
+ "B009": {
+  "phone": {
+   "value": "080 3750 0099",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/studio-pepperfry/336017 (search-result snippet)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "https://www.pepperfry.com/stores/location/furniture-store-in-kesavadasapuram.html",
+   "status": "Listed, not verified",
+   "source": "Official brand store page seen in search results; returned HTTP 403 when fetched"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Pepperfry furniture studio selling bedroom, kitchen and other home furniture.",
+  "digital_footprint": "Pepperfry's own site has a page for this store (seen in search results; it refused an automated fetch). Store-specific Instagram not found.",
+  "limitations": [
+   {
+    "text": "Brand head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Walk-in enquiries may leave without local follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: store page on the official Pepperfry site, seen in search results)",
+  "sources": [
+   "node/8290404601",
+   "https://www.pepperfry.com/stores/location/furniture-store-in-kesavadasapuram.html",
+   "https://yappe.in/kerala/thiruvananthapuram/studio-pepperfry/336017"
+  ]
+ },
+ "B010": {
+  "phone": {
+   "value": "+91 471 2555551",
+   "status": "Verified",
+   "source": "https://paragonrestaurant.in/ (Trivandrum number). Wanderlog and Restaurant Guru list +91 89439 97755 instead"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "https://paragonrestaurant.in/",
+   "status": "Verified",
+   "source": "Group website; loads"
+  },
+  "instagram": {
+   "value": "@calicutparagon",
+   "status": "Verified",
+   "source": "https://paragonrestaurant.in/ links to it; this is the group account, not the branch"
+  },
+  "owner": {
+   "name": "Sumesh Govind",
+   "role": "CEO and proprietor of the Paragon Group",
+   "status": "Verified",
+   "source": "https://paragonrestaurant.in/",
+   "ask_for": "the restaurant manager; branch staff cannot decide: ask for the Paragon Group head-office contact"
+  },
+  "current_offering": "Trivandrum branch of the Calicut Paragon restaurant group.",
+  "digital_footprint": "Working group website with online ordering, and group Facebook and Instagram pages. Restaurant Guru also lists a branch handle, @tvmparagon.",
+  "limitations": [
+   {
+    "text": "The group homepage gives only a phone number for the Trivandrum branch, with no address or table booking.",
+    "basis": "observed",
+    "source": "https://paragonrestaurant.in/"
+   },
+   {
+    "text": "Bulk and party enquiries are probably handled by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: Trivandrum branch and phone on the group's live website)",
+  "sources": [
+   "https://paragonrestaurant.in/",
+   "https://restaurant-guru.in/Paragon-Restaurant-Trivandrum-Thiruvananthapuram",
+   "https://wanderlog.com/place/details/1186403/paragon-restaurant"
+  ]
+ },
+ "B011": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Curtains and furnishings, inferred from the name only.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Measurements, quotes and orders are probably kept on paper.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/763021662"
+  ]
+ },
+ "B012": {
+  "phone": {
+   "value": "+91-95399-60150",
+   "status": "Verified",
+   "source": "https://chempakakindergarten.in/ (group line, not the branch)"
+  },
+  "whatsapp": {
+   "value": "https://wa.me/919539960150",
+   "status": "Verified",
+   "source": "https://chempakakindergarten.in/ (group line)"
+  },
+  "email": {
+   "value": "kindergarten@chempaka.org",
+   "status": "Verified",
+   "source": "https://chempakakindergarten.in/"
+  },
+  "website": {
+   "value": "https://chempakakindergarten.in/",
+   "status": "Verified",
+   "source": "Group kindergarten website; loads"
+  },
+  "instagram": {
+   "value": "chempaka_kindergarten",
+   "status": "Verified",
+   "source": "https://chempakakindergarten.in/ links to it; group account"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the branch head; branch staff probably cannot decide: ask for the Chempaka management office"
+  },
+  "current_offering": "Kindergarten of the Chempaka group, offering pre-nursery, play group, LKG and UKG.",
+  "digital_footprint": "Working group website with an enquiry form, WhatsApp link and Instagram.",
+  "limitations": [
+   {
+    "text": "The branch choices on the enquiry form do not include Ulloor.",
+    "basis": "observed",
+    "source": "https://chempakakindergarten.in/"
+   },
+   {
+    "text": "Fee and event reminders to parents are probably sent by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: the group's branch choices include Kesavadasapuram but not Ulloor",
+  "sources": [
+   "way/802220369",
+   "https://chempakakindergarten.in/",
+   "https://chempaka.org/"
+  ]
+ },
+ "B013": {
+  "phone": {
+   "value": "9888368887",
+   "status": "Listed, not verified",
+   "source": "https://aasifebiriyani.com/; brand-level detail, and the match to this outlet is inferred from the name"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "admin@aasifebiriyani.com",
+   "status": "Listed, not verified",
+   "source": "https://aasifebiriyani.com/; brand-level detail, and the match to this outlet is inferred from the name"
+  },
+  "website": {
+   "value": "https://aasifebiriyani.com/",
+   "status": "Listed, not verified",
+   "source": "https://aasifebiriyani.com/; brand-level detail, and the match to this outlet is inferred from the name; loads"
+  },
+  "instagram": {
+   "value": "aasife_biriyani_official",
+   "status": "Listed, not verified",
+   "source": "https://aasifebiriyani.com/; brand-level detail, and the match to this outlet is inferred from the name"
+  },
+  "owner": {
+   "name": "C.Y. Aasife",
+   "role": "Founder of the chain",
+   "status": "Listed, not verified",
+   "source": "https://aasifebiriyani.com/; brand-level detail, and the match to this outlet is inferred from the name",
+   "ask_for": "the outlet manager; branch staff cannot decide: ask for the Aasife Biriyani corporate office"
+  },
+  "current_offering": "Biryani restaurant, probably an outlet of the Aasife Biriyani chain (map spelling: Asife).",
+  "digital_footprint": "If it is the Aasife Biriyani chain: working website, app, online ordering and Instagram. EazyDiner lists a Kesavadasapuram branch.",
+  "limitations": [
+   {
+    "text": "Chain head office probably controls ordering systems and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Bulk-order enquiries at the outlet are probably handled by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: EazyDiner lists a Kesavadasapuram branch and the chain's site lists a Thiruvananthapuram outlet; this exact outlet is not confirmed)",
+  "sources": [
+   "node/13446135301",
+   "https://aasifebiriyani.com/",
+   "https://www.eazydiner.com/thiruvananthapuram/aasife-biryani-kesavadasapuram-thiruvananthapuram-700777"
+  ]
+ },
+ "B014": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact"
+  },
+  "current_offering": "Baskin-Robbins ice-cream outlet, from the map entry.",
+  "digital_footprint": "Search found other Baskin-Robbins outlets in the city but no listing for this one.",
+  "limitations": [
+   {
+    "text": "Brand or franchise holder probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7074987283"
+  ]
+ },
+ "B015": {
+  "phone": {
+   "value": "+91 471 403 3333",
+   "status": "Verified",
+   "source": "https://credencehospital.com/contact-us/. The batch entry also has 0471 2554343, which was not on that page"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "info@credencehospital.com",
+   "status": "Verified",
+   "source": "https://credencehospital.com/contact-us/"
+  },
+  "website": {
+   "value": "https://credencehospital.com",
+   "status": "Verified",
+   "source": "Own website; contact page loads"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the hospital administrator or front-office manager"
+  },
+  "current_offering": "Private hospital focused on women and children, including gynaecology, obstetrics and IVF.",
+  "digital_footprint": "Working website with an online appointment page. The contact page shows no Instagram or Facebook links.",
+  "limitations": [
+   {
+    "text": "The contact page shows no WhatsApp or social media links.",
+    "basis": "observed",
+    "source": "https://credencehospital.com/contact-us/"
+   },
+   {
+    "text": "Follow-up reminders are probably handled by the front desk.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live hospital website with appointment booking)",
+  "sources": [
+   "node/6953146308",
+   "https://credencehospital.com/contact-us/",
+   "https://credencehospital.com/?p=198"
+  ]
+ },
+ "B016": {
+  "phone": {
+   "value": "04712449970",
+   "status": "Listed, not verified",
+   "source": "https://in.callinsider.com/in/04712449970"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the branch manager; branch staff cannot decide: ask for the Ahalia group head-office contact"
+  },
+  "current_offering": "Eye hospital branch of the Ahalia Foundation network.",
+  "digital_footprint": "Listed in insurance and government hospital directories. Two searches did not show the group's own website; social pages not checked separately.",
+  "limitations": [
+   {
+    "text": "Group head office probably controls software and spending.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Appointment reminders are probably handled by the front desk.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "node/6819708995",
+   "https://in.callinsider.com/in/04712449970",
+   "https://www.zurichkotak.com/network-locator/cashless-hospitals/thiruvananthapuram/ahalia-foundation-eye-hospital"
+  ]
+ },
+ "B019": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the store manager, then the owner or franchise holder"
+  },
+  "current_offering": "Xiaomi mobile phone store, from the map entry.",
+  "digital_footprint": "Search found Mi stores elsewhere in the city but no listing for this one.",
+  "limitations": [
+   {
+    "text": "Past buyers are probably not contacted for upgrades.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/12645206453"
+  ]
+ },
+ "B020": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the manager on duty, then the owner"
+  },
+  "current_offering": "Bar and restaurant, from the map entry.",
+  "digital_footprint": "Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.",
+  "limitations": [
+   {
+    "text": "Table and party enquiries are probably handled by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/1694289605"
+  ]
+ },
+ "B021": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the doctor's clinic manager or assistant"
+  },
+  "current_offering": "Cardiology clinic near the Medical College, Ulloor, according to two doctor directories.",
+  "digital_footprint": "Listed on DocIndia and myUpchar. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "The two directories give conflicting consultation times.",
+    "basis": "observed",
+    "source": "https://www.docindia.org/doctors/thiruvananthapuram/dr-vv-radhakrishnan-cardiology ; https://myupchar.com/en/doctors/thiruvananthapuram/ulloor/cardiology/dr-vv-radhakrishnan-107671"
+   },
+   {
+    "text": "Tokens are probably booked by phone through one assistant.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "way/763028783",
+   "https://www.docindia.org/doctors/thiruvananthapuram/dr-vv-radhakrishnan-cardiology",
+   "https://myupchar.com/en/doctors/thiruvananthapuram/ulloor/cardiology/dr-vv-radhakrishnan-107671"
+  ]
+ },
+ "B022": {
+  "phone": {
+   "value": "+918071499498",
+   "status": "Listed, not verified",
+   "source": "https://colourideas-dealers-nearme.asianpaints.com/asian-paints-colourideas-thayillam-paints-paint-shop-ulloor-thiruvananthapuram-118941/Home (brand dealer page; may be a call-forwarding number)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the proprietor or the manager on duty"
+  },
+  "current_offering": "Asian Paints Colourideas dealer, listed as Thayillam Paints, selling paints, textures, wallpaper and waterproofing products.",
+  "digital_footprint": "Has a dealer page on the Asian Paints site with a consultation form. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "The dealer page lists no email or WhatsApp contact.",
+    "basis": "observed",
+    "source": "https://colourideas-dealers-nearme.asianpaints.com/asian-paints-colourideas-thayillam-paints-paint-shop-ulloor-thiruvananthapuram-118941/Home"
+   },
+   {
+    "text": "Contractor and repeat-customer follow-up is probably manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live Asian Paints dealer page with opening hours, under the spelling Thayillam Paints)",
+  "sources": [
+   "way/763028357",
+   "https://colourideas-dealers-nearme.asianpaints.com/asian-paints-colourideas-thayillam-paints-paint-shop-ulloor-thiruvananthapuram-118941/Home"
+  ]
+ },
+ "B023": {
+  "phone": {
+   "value": "+91 471 244 2627",
+   "status": "Listed, not verified",
+   "source": "https://momondo.com/hotels/thiruvananthapuram/Hotel-Chanakya.mhd679365.ksp"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "rajadhanihotels.com is the group site but does not list this hotel"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the front-office manager, then the hotel owner or group office"
+  },
+  "current_offering": "Budget hotel near the Medical College, with laundry service and meeting rooms according to Frommer's.",
+  "digital_footprint": "Listed on Momondo, Kayak, Cvent and Frommer's. The Rajadhani group website does not list it. No own website found.",
+  "limitations": [
+   {
+    "text": "The Rajadhani group homepage does not list this hotel.",
+    "basis": "observed",
+    "source": "http://www.rajadhanihotels.com/"
+   },
+   {
+    "text": "Direct enquiries probably depend on phone and travel sites.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: the Rajadhani group homepage does not list it, and Momondo's page address for it reads Hotel Chanakya",
+  "sources": [
+   "node/1694289644",
+   "https://momondo.com/hotels/thiruvananthapuram/Hotel-Chanakya.mhd679365.ksp",
+   "http://www.rajadhanihotels.com/",
+   "https://www.frommers.com/destinations/trivandrum/hotels/park-rajadhani---uloor"
+  ]
+ },
+ "B025": {
+  "phone": {
+   "value": "0471-2443070; 9656030600",
+   "status": "Listed, not verified",
+   "source": "https://www.bikes4sale.in/new-bike-showrooms/dealer/yamaha/kerala/trivandrum/1536/hilton-autos"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the dealership owner or the sales manager"
+  },
+  "current_offering": "Yamaha two-wheeler dealer.",
+  "digital_footprint": "Listed on Bikes4Sale, BikeWale and 91Wheels. No own website or Instagram found in search.",
+  "limitations": [
+   {
+    "text": "Directories give different addresses in Ulloor and Kesavadasapuram.",
+    "basis": "observed",
+    "source": "https://www.bikes4sale.in/new-bike-showrooms/dealer/yamaha/kerala/trivandrum/1536/hilton-autos ; https://bikewale.com/dealer-showrooms/yamaha/thiruvananthapuram"
+   },
+   {
+    "text": "Service-due reminders and test-ride leads are probably followed up by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and undated directory listings",
+  "sources": [
+   "way/799546330",
+   "https://www.bikes4sale.in/new-bike-showrooms/dealer/yamaha/kerala/trivandrum/1536/hilton-autos",
+   "https://bikewale.com/dealer-showrooms/yamaha/thiruvananthapuram",
+   "https://91wheels.com/bike-dealers/yamaha/thiruvananthapuram"
+  ]
+ },
+ "B026": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": ""
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "Nothing found under the exact name. Swiggy lists a Hotel Gauri Shankar in the Ulloor area; a link to this entry is not confirmed.",
+  "limitations": [
+   {
+    "text": "Phone orders are probably missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Repeat customers are probably not recorded.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/737266770",
+   "https://www.swiggy.com/city/thiruvananthapuram/hotel-gauri-shankar-pattom-rest1331355"
+  ]
+ }
+}

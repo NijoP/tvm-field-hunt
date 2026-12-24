@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Angel%20Electronics%20Service%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5226347,76.9406677) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A044 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5226347,76.9406677) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5226347,76.9406677)
+- **What they do now:** Electronics service, by name. A directory lists an Angel Electronics in Pattom without details.
+- **Digital footprint:** One directory entry without contact details. No own website surfaced in two searches; social media not checked.
+- **Trading status:** Unconfirmed: map entry and one directory entry only
+
+**Current limitations:**
+- Repair jobs and status calls may be tracked on paper. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sanker%27s%20Coffee%20%26%20Tea%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4937565,76.9478447) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D046 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4937565,76.9478447) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4937565,76.9478447)
+- **What they do now:** Coffee beans ground to order and loose teas such as Assam and Nilgiri, according to a travel-site page. It looks like a retail coffee and tea seller more than an eatery.
+- **Digital footprint:** A Wanderlog page and a Restaurant Guru listing were found. No own website, phone or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: a map entry and an undated travel-site page
+
+**Current limitations:**
+- Regular customers probably cannot reorder their usual blend online. (hypothesis)
+- Repeat purchases probably depend on the customer remembering. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

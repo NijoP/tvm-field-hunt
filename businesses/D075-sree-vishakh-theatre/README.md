@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sree%20Vishakh%20Theatre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4882268,76.9502015) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2331222 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the theatre manager; ownership sits with a cinema company (a 2018 report names Merryland), so ask for the management office
+- **Riding order:** stop D075 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4882268,76.9502015) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4882268,76.9502015)
+- **What they do now:** Cinema at Thampanoor, listed jointly as Sree Kumar / Sree Visakh.
+- **Digital footprint:** Kerala Tourism lists the pair with one phone. No own website or booking page found in two searches; ticketing apps and Instagram not checked.
+- **Trading status:** Unconfirmed: no recent evidence found; Kerala Tourism listing is undated
+
+**Current limitations:**
+- Group and advertising enquiries are probably not logged (hypothesis)
+- One shared phone line may serve both screens (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time. That is what the Smart Shelf AI Factory is built to do for this business.

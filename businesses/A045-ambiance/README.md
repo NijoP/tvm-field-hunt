@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ambiance%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5234098,76.9406052) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A045 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5234098,76.9406052) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5234098,76.9406052)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- The shop may have no customer list for repeat sales or offers. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

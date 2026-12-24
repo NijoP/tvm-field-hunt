@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Track%20Academy%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 4015510 / 9895375806 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the academy director or the office manager
+- **Riding order:** stop D050 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Track%20Academy%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Track%20Academy%2C%20Thiruvananthapuram)
+- **What they do now:** Civil-service exam coaching, according to one coaching-institute list.
+- **Digital footprint:** Two searches found no own website or Instagram; it appears in the batch data from one coaching list, which was not reopened.
+- **Trading status:** Unconfirmed: one coaching-institute list; two searches found nothing else
+
+**Current limitations:**
+- Enquiries probably arrive in bursts and may not all be followed up. (hypothesis)
+- Fee reminders are probably made by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

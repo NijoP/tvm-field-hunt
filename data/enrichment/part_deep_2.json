@@ -1,0 +1,712 @@
+{
+ "A016": {
+  "phone": {
+   "value": "+91 8281110357",
+   "status": "Verified",
+   "source": "https://www.ayurveda.seasontwo.com/contactus"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "no WhatsApp number or link on its home, about or contact pages"
+  },
+  "email": {
+   "value": "life@seasontwo.com",
+   "status": "Verified",
+   "source": "https://www.ayurveda.seasontwo.com/contactus (shared with the Season Two group)"
+  },
+  "website": {
+   "value": "https://ayurveda.seasontwo.com/",
+   "status": "Verified",
+   "source": "own site, loads"
+  },
+  "instagram": {
+   "value": "seasontwoayurveda",
+   "status": "Verified",
+   "source": "linked from https://ayurveda.seasontwo.com/"
+  },
+  "owner": {
+   "name": "Ms. Shanthamma; Mr. Amal Krishna",
+   "role": "Director; Executive Director (Season Two group)",
+   "status": "Verified",
+   "source": "https://seasontwo.com/about-season-two/ (group leadership page; these are not named as individual owners of the centre)",
+   "ask_for": "the Season Two general manager or the ayurveda centre manager; group decisions sit with the group office on the 6th floor of the same building"
+  },
+  "current_offering": "Ayurveda treatments (abhyanga, udwarthanam, head and neck massage), wellness and beauty services, yoga, post-natal care and stay-in packages of 7, 14 and 21 days.",
+  "digital_footprint": "Own website works, with Book Now links and an enquiry form; Facebook and Instagram pages linked from it. Delivery or booking apps: not checked.",
+  "limitations": [
+   {
+    "text": "The post-natal page, advertised with special rates on the home page, carries no details.",
+    "basis": "observed",
+    "source": "https://www.ayurveda.seasontwo.com/postnatalcare"
+   },
+   {
+    "text": "The packages page shows no prices and sends people to a form.",
+    "basis": "observed",
+    "source": "https://www.ayurveda.seasontwo.com/packages"
+   },
+   {
+    "text": "The toll-free number displayed on the site (1800 102 8313) differs from the number its call link dials (1800 229933).",
+    "basis": "observed",
+    "source": "https://ayurveda.seasontwo.com/"
+   }
+  ],
+  "trading_status": "Appears active (evidence: working centre website, and the group site still lists Ayurveda as a service with images uploaded in October 2026)",
+  "sources": [
+   "https://ayurveda.seasontwo.com/",
+   "https://www.ayurveda.seasontwo.com/contactus",
+   "https://www.ayurveda.seasontwo.com/packages",
+   "https://www.ayurveda.seasontwo.com/postnatalcare",
+   "https://seasontwo.com/",
+   "https://seasontwo.com/about-season-two/"
+  ]
+ },
+ "A057": {
+  "phone": {
+   "value": "+91 949 540 0800",
+   "status": "Verified",
+   "source": "https://squareonetreats.com/contactus (landline +91 471 4010445 on the same page)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "the site gives a WhatsApp number only for its outside delivery partner HUM, not for the shop"
+  },
+  "email": {
+   "value": "mail@squareonetreats.com",
+   "status": "Verified",
+   "source": "https://squareonetreats.com/contactus"
+  },
+  "website": {
+   "value": "https://www.squareonetreats.com/",
+   "status": "Verified",
+   "source": "own site, loads"
+  },
+  "instagram": {
+   "value": "squareonetreats",
+   "status": "Verified",
+   "source": "linked from https://www.squareonetreats.com/"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "own site names nobody; directories mention only a group of women founders",
+   "ask_for": "the proprietor or partners, or the store manager on duty"
+  },
+  "current_offering": "Homemade-style cakes, birthday design cakes, snacks and savouries, takeaway meals, condiments and Christmas/New Year specials.",
+  "digital_footprint": "Own website with online ordering (mobile-number login) and pre-booking; Facebook and Instagram linked from it. Listed on District; other delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "The Pre-book page showed no items available on 24 December 2026.",
+    "basis": "observed",
+    "source": "https://squareonetreats.com/prebook"
+   },
+   {
+    "text": "The daily menu banner leads to a Christmas cakes address that returns page not found.",
+    "basis": "observed",
+    "source": "https://squareonetreats.com/xmas-cakes"
+   },
+   {
+    "text": "Custom cake details are probably taken by phone and need repeat calls.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: own site carries current Christmas/New Year specials and store hours, checked 24 Dec 2026)",
+  "sources": [
+   "https://www.squareonetreats.com/",
+   "https://squareonetreats.com/contactus",
+   "https://squareonetreats.com/prebook",
+   "https://squareonetreats.com/xmas-cakes",
+   "https://squareonetreats.com/xmas-specials",
+   "https://squareonetreats.com/shipping-returns",
+   "https://threebestrated.in/square-one-homemade-treats-cake-shops-thiruvananthapuram-kl-y6nWE",
+   "https://www.district.in/dining/trivandrum/square-one-homemade-treats-kesavadasapuram"
+  ]
+ },
+ "B018": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "none found for Gastopia. The present occupant on the map, Mandi Manzil Ulloor, publishes 08589 022 055 at https://mandimanzil.com/branches/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "none found for Gastopia"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "none found for Gastopia. Present occupant's site: https://mandimanzil.com/"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "none found for Gastopia. Present occupant's handle, linked from its own site: mandimanzil"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "none found for Gastopia. Mandi Manzil's own about page lists several managing partners by first name only: https://mandimanzil.com/about-us/",
+   "ask_for": "the branch manager on duty, then the chain's managing partners: branch staff probably cannot decide"
+  },
+  "current_offering": "Gastopia: only the category (bakery) is known from the map entry. The building is now mapped as Mandi Manzil, Ulloor, a Kerala chain branch selling Arabic mandi and grills.",
+  "digital_footprint": "Gastopia: nothing found in web searches. Mandi Manzil has a working website with a branch list and menu, plus Facebook and Instagram; its Ulloor branch is on District.",
+  "limitations": [
+   {
+    "text": "Gastopia has no findable phone, website or listing, and its map entry was renamed on 1 November 2026.",
+    "basis": "observed",
+    "source": "https://www.openstreetmap.org/way/1016479350/history"
+   },
+   {
+    "text": "Mandi Manzil's website menu shows dishes without prices.",
+    "basis": "observed",
+    "source": "https://mandimanzil.com/menu/"
+   },
+   {
+    "text": "For Mandi Manzil, group bookings and parcel orders probably depend on whichever branch answers the phone.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: the map entry changed from Gastopia (Dec 2021) to Mandi Manzil, Ulloor (1 Nov 2026). Check the signboard.",
+  "sources": [
+   "way/1016479350",
+   "https://www.openstreetmap.org/way/1016479350/history",
+   "https://mandimanzil.com/",
+   "https://mandimanzil.com/branches/",
+   "https://mandimanzil.com/about-us/",
+   "https://mandimanzil.com/menu/",
+   "https://www.district.in/dining/trivandrum/mandi-manzil-ulloor"
+  ]
+ },
+ "B073": {
+  "phone": {
+   "value": "0471 244 1070",
+   "status": "Verified",
+   "source": "https://cghshospitals.com/facility/travancore-scans-pvt-ltd-2930 and the December 2024 archive of its own site: http://web.archive.org/web/20241219071546/https://travancorescans.in/"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "the archived site lists mobile numbers but does not call them WhatsApp numbers"
+  },
+  "email": {
+   "value": "travancorescansadm@gmail.com",
+   "status": "Verified",
+   "source": "December 2024 archive of its own site: http://web.archive.org/web/20241219071546/https://travancorescans.in/ ; also https://www.niist.res.in/sites/default/files/CGHS%20Empanelled%20Hospitals%20in%20Kerala.pdf"
+  },
+  "website": {
+   "value": "https://travancorescans.in/",
+   "status": "Verified",
+   "source": "own domain, but it fails to load: WordPress critical error, HTTP 500, on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "Suku Oommen Charivukalayil",
+   "role": "Managing Director of Travancore Scans Pvt Ltd",
+   "status": "Verified",
+   "source": "https://qorpiq.com/company/travancore-scans-pvt-ltd/U85195KL1994PTC007810 (company registry record; an older listing shows a different board)",
+   "ask_for": "the centre manager or administrator, then the managing director"
+  },
+  "current_offering": "MRI, CT, ultrasound, ECG and laboratory tests, health packages and home sample collection; on the CGHS panel.",
+  "digital_footprint": "Own website is down, so its test-booking, home-collection and online-report pages are unreachable. No Instagram found in search; Facebook and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The website returns a critical error, so online booking and reports are unreachable.",
+    "basis": "observed",
+    "source": "https://travancorescans.in/"
+   },
+   {
+    "text": "Public reviews on its CGHS listing describe long waits for blood collection and MRI.",
+    "basis": "observed",
+    "source": "https://cghshospitals.com/facility/travancore-scans-pvt-ltd-2930"
+   },
+   {
+    "text": "Waiting patients are probably not told about delays in a systematic way.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: current CGHS facility listing with reviews from November 2025 or later, and an active company record)",
+  "sources": [
+   "https://cghshospitals.com/facility/travancore-scans-pvt-ltd-2930",
+   "https://travancorescans.in/",
+   "http://web.archive.org/web/20241219071546/https://travancorescans.in/",
+   "https://www.niist.res.in/sites/default/files/CGHS%20Empanelled%20Hospitals%20in%20Kerala.pdf",
+   "https://qorpiq.com/company/travancore-scans-pvt-ltd/U85195KL1994PTC007810"
+  ]
+ },
+ "C037": {
+  "phone": {
+   "value": "+91 95447 27007",
+   "status": "Listed, not verified",
+   "source": "search-result snippet of a yappe.in listing for Petz Club; page not opened"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not verified",
+   "source": "a directory snippet shows an Instagram link but not the handle; no public page confirmed it"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Pet shop listed with an aquarium, birds, grooming, boarding and dog day care.",
+  "digital_footprint": "No own website found. A directory listing carries an Instagram link, handle not confirmed. Facebook and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No website or online booking page was found in name searches, although grooming and boarding are listed.",
+    "basis": "observed",
+    "source": "web searches by name, 24 Dec 2026"
+   },
+   {
+    "text": "Grooming instructions are probably taken by phone and passed on verbally.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: OpenStreetMap entry with hours updated June 2026). Listed as both Pets club and Petz Club; check the signboard.",
+  "sources": [
+   "node/7467464894",
+   "https://yappe.in/kerala/thiruvananthapuram/pets-club/69601 (search snippet only)"
+  ]
+ },
+ "C105": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, Instagram page or directory listing appeared in web searches by name. Facebook and booking apps not checked directly.",
+  "limitations": [
+   {
+    "text": "Name searches return no phone, website or listing, so new customers cannot easily contact it online.",
+    "basis": "observed",
+    "source": "web searches by name, 24 Dec 2026"
+   },
+   {
+    "text": "Bookings are probably by phone or walk-in with no reminder.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated April 2020",
+  "sources": [
+   "node/7466614287"
+  ]
+ },
+ "D002": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "090373 75112 is listed on QuickerAla for a 'Nilambur Teak Wooden Furniture Shop' in Trivandrum City with no street address; not confirmed as this shop"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "the same QuickerAla entry shows a WhatsApp option, but it may be a different shop"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "none found; nilamburfurniture.com is a separate Kochi and Bangalore brand"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the owner (muthalali)"
+  },
+  "current_offering": "Wooden furniture, per the map entry; range and prices are not known.",
+  "digital_footprint": "No website or Instagram page found in web searches by name. One similarly named QuickerAla listing, not confirmed as the same shop. Facebook not checked.",
+  "limitations": [
+   {
+    "text": "The shop could not be found online beyond its map name.",
+    "basis": "observed",
+    "source": "web searches by name, 24 Dec 2026"
+   },
+   {
+    "text": "Visitors who ask a price and leave to compare are probably not followed up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated 20 May 2021",
+  "sources": [
+   "node/8747960986",
+   "https://www.quickerala.com/trivandrum/furniture-and-fixtures/furniture/sbct-8094-dt-12",
+   "https://shop.nilamburfurniture.com/pages/about-us"
+  ]
+ },
+ "D023": {
+  "phone": {
+   "value": "+91 98099 06090",
+   "status": "Listed, not verified",
+   "source": "search-result snippet of a yappe.in listing; page not opened"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "a directory snippet shows 'sasrepairlab-repair-service.business', apparently cut short; the matching business.site address returned 404"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the owner or the head technician"
+  },
+  "current_offering": "Phone and tablet repair (screen, motherboard, camera and water damage), with a stated focus on Apple devices, plus phone sales and accessories.",
+  "digital_footprint": "No working website found. Facebook page 'I Repair Lab' (facebook.com/soofiiphones) and Justdial listings. No Instagram found; booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No working website or public price guide was found.",
+    "basis": "observed",
+    "source": "web searches by name, 24 Dec 2026"
+   },
+   {
+    "text": "It is listed under two names, iRepairLab and I Repair Lab.",
+    "basis": "observed",
+    "source": "https://www.justdial.com/Thiruvananthapuram/I-Repair-Lab-Opposite-Secretariat-Statue-Statue-Junction/0471PX471-X471-140513104020-J5U5_BZDET"
+   },
+   {
+    "text": "Repair status is probably given by phone, which interrupts technicians.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: current directory listings with opening hours; undated, so confirm by phone)",
+  "sources": [
+   "https://yappe.in/kerala/thiruvananthapuram/irepairlab/335795 (search snippet only)",
+   "https://www.justdial.com/Thiruvananthapuram/I-Repair-Lab-Opposite-Secretariat-Statue-Statue-Junction/0471PX471-X471-140513104020-J5U5_BZDET (search snippet only)",
+   "https://www.facebook.com/soofiiphones/"
+  ]
+ },
+ "D043": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the proprietor or the optometrist on duty"
+  },
+  "current_offering": "Spectacles, frames and lenses; one directory entry names Essilor, Hoya, Seiko and Zeiss lenses. Eye testing and contact lenses are not confirmed.",
+  "digital_footprint": "Two Justdial entries; no website, phone or Instagram found in web searches by name. Facebook and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No website or phone number surfaced in name searches.",
+    "basis": "observed",
+    "source": "web searches by name, 24 Dec 2026"
+   },
+   {
+    "text": "Two Justdial entries exist for what may be one shop.",
+    "basis": "observed",
+    "source": "https://www.justdial.com/Thiruvananthapuram/Selection-Opticals-Near-Goverment-Post-Office-Pulimoodu/0471PX471-X471-000895959571-T7J6_BZDET ; https://www.justdial.com/Thiruvananthapuram/Selection-Opticals-Pulimoodu-Jn-Statue-Tvm-Statue-Junction/0471PX471-X471-140328132942-Y5M1_BZDET"
+   },
+   {
+    "text": "Old prescription records are probably not used to recall customers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry and two undated Justdial listings, with no recent dated evidence",
+  "sources": [
+   "way/1190021801",
+   "https://www.justdial.com/Thiruvananthapuram/Selection-Opticals-Near-Goverment-Post-Office-Pulimoodu/0471PX471-X471-000895959571-T7J6_BZDET (search snippet only)",
+   "https://www.justdial.com/Thiruvananthapuram/Selection-Opticals-Pulimoodu-Jn-Statue-Tvm-Statue-Junction/0471PX471-X471-140328132942-Y5M1_BZDET (search snippet only)"
+  ]
+ },
+ "D076": {
+  "phone": {
+   "value": "+91 90728 63449",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/1483881 and https://restaurant-guru.in/Hotel-Aryaas-Park-Thiruvananthapuram-5 show this number, but both appear to copy Google data; a Trip.com search snippet shows +91 98460 39063 instead. Number is for Aryaas Park"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Restaurant Guru generates a chat link from the phone number; the restaurant itself was not seen publishing a WhatsApp number"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Vegetarian restaurant (Aryaas Park) serving South Indian, North Indian and Chinese-style dishes in AC and non-AC sections.",
+  "digital_footprint": "No own website or Instagram found. Listed on Wanderlog, Restaurant Guru, HappyCow and Trip.com. Delivery apps and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "No own website or menu was found, and directories disagree on the phone number.",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/1483881 ; Trip.com search snippet"
+   },
+   {
+    "text": "Three similar names (Aryaas Park, Aryaas, Hotel Aryaas) are mapped within about 65 m.",
+    "basis": "observed",
+    "source": "way/800040096 and surrounding map data"
+   },
+   {
+    "text": "Travellers short of time probably leave when they see the lunch crowd.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: Aryaas Park has public reviews dated July and October 2026). The link to 'Hotel Aryaas' is not confirmed.",
+  "sources": [
+   "way/800040096",
+   "https://wanderlog.com/place/details/1483881",
+   "https://restaurant-guru.in/Hotel-Aryaas-Park-Thiruvananthapuram-5",
+   "https://happycow.net/reviews/aryass-park-vegetarian-restaurant-thiruvananthapuram-117558",
+   "https://nz.trip.com/restaurant/india/thiruvananthapuram/detail/aryaas-park-veg-restaurant-19957870 (search snippet only)"
+  ]
+ },
+ "D096": {
+  "phone": {
+   "value": "+91 471 2325686",
+   "status": "Verified",
+   "source": "https://safireresidency.com (also +91 8606560333)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "no WhatsApp number or link on its home or rules pages"
+  },
+  "email": {
+   "value": "reservation@safireresidency.com",
+   "status": "Verified",
+   "source": "https://safireresidency.com"
+  },
+  "website": {
+   "value": "https://safireresidency.com",
+   "status": "Verified",
+   "source": "own site, loads"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "its site links only a Facebook page; none found in search"
+  },
+  "owner": {
+   "name": "Ranjit Mathew",
+   "role": "Managing Director",
+   "status": "Verified",
+   "source": "https://safireresidency.com/pdf/msg_from_md.pdf (signed letter on the hotel's own site, dated 2020 by file data; confirm still current)",
+   "ask_for": "the front-office manager, then the managing director's office"
+  },
+  "current_offering": "Rooms-only budget hotel near Aristo Junction and the central railway station, with 24-hour stays counted from check-in.",
+  "digital_footprint": "Own website works, with its own online booking page and a Facebook link. Also sold on Booking.com, Trip.com, Kayak, Momondo and ixigo.",
+  "limitations": [
+   {
+    "text": "Child charges conflict between the home page (ages 8-18, Rs 100) and the rules page (under 15, Rs 99).",
+    "basis": "observed",
+    "source": "https://safireresidency.com ; https://safireresidency.com/rules.html"
+   },
+   {
+    "text": "No WhatsApp contact is shown on the home or rules page.",
+    "basis": "observed",
+    "source": "https://safireresidency.com"
+   },
+   {
+    "text": "Repeat guests probably rebook through travel sites because nobody offers them the direct route.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website and booking page, and current room rates on travel sites, December 2026)",
+  "sources": [
+   "https://safireresidency.com",
+   "https://safireresidency.com/rules.html",
+   "https://safireresidency.com/pdf/msg_from_md.pdf",
+   "https://booking.safireresidency.com/OnlineBooking1.aspx",
+   "https://rockholm.com/faqs/ (search snippet only)",
+   "https://www.kayak.co.in/Thiruvananthapuram-Hotels-Safire-Residency.3725116.ksp"
+  ]
+ },
+ "D108": {
+  "phone": {
+   "value": "+91 95679 02777",
+   "status": "Verified",
+   "source": "https://www.district.in/dining/trivandrum/ajwa-restaurant-thycaud and https://wanderlog.com/place/details/1163700/ajwa-biriyani agree (District also lists 0471 2331410)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "web searches by name, 24 Dec 2026: none found"
+  },
+  "instagram": {
+   "value": "ajwa_dumbiriyani",
+   "status": "Listed, not verified",
+   "source": "linked from https://wanderlog.com/place/details/1163700/ajwa-biriyani"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "no own website or registry record found",
+   "ask_for": "the owner or managing partner, or the manager on duty"
+  },
+  "current_offering": "Malabar-style dum biryani restaurant: chicken, mutton, beef and vegetable biryani, chicken fry and lime tea.",
+  "digital_footprint": "No own website found. Instagram handle shown on Wanderlog; listed on District, and Restaurant Guru mentions Swiggy and Zomato. Facebook not checked.",
+  "limitations": [
+   {
+    "text": "The menu on District was last updated four years ago.",
+    "basis": "observed",
+    "source": "https://www.district.in/dining/trivandrum/ajwa-restaurant-thycaud"
+   },
+   {
+    "text": "Public listings show two addresses: Twinkle Plaza, Panavila Junction, and No. 114 Kalabhavan Mani Road.",
+    "basis": "observed",
+    "source": "https://www.district.in/dining/trivandrum/ajwa-restaurant-thycaud ; https://wanderlog.com/place/details/1163700/ajwa-biriyani"
+   },
+   {
+    "text": "Party orders are probably taken by phone and written down.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: public reviews dated October 2026). Listings now use the name Ajwa Biriyani and disagree on the address; confirm the door.",
+  "sources": [
+   "https://wanderlog.com/place/details/1163700/ajwa-biriyani",
+   "https://restaurant-guru.in/Ajwa-Biriyani-Thiruvananthapuram-3",
+   "https://www.district.in/dining/trivandrum/ajwa-restaurant-thycaud",
+   "https://www.technoparktoday.com/ajwa-the-special-taste-of-malabari-biriyani-in-trivandrum/"
+  ]
+ }
+}

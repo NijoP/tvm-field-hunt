@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Yamaha%20showroom%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519513,76.942143) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the dealer principal or the showroom sales manager
+- **Riding order:** stop A032 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519513,76.942143) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519513,76.942143)
+- **What they do now:** Yamaha two-wheeler showroom. A dealer directory lists Hilton Yamaha at Pattom, probably this showroom, but that is not confirmed.
+- **Digital footprint:** A dealer directory lists Hilton Yamaha, Pattom, without a visible phone number. No own website surfaced in two searches; social media not checked.
+- **Trading status:** Unconfirmed: map entry, plus a dealer-directory listing for Hilton Yamaha at Pattom
+
+**Current limitations:**
+- Walk-in and test-ride enquiries may leave without follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

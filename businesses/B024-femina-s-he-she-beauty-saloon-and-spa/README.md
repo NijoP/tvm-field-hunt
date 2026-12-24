@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 89072 88617 | Verified |
+| WhatsApp | +91 9633928599 | Verified |
+| Email | - | Not verified |
+| Website | https://feminas.in/ | Verified |
+| Instagram | @feminas_family_makeover_studio | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the studio manager
+- **Riding order:** stop B024 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529543499999999,76.9299732) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529543499999999,76.9299732)
+- **What they do now:** Bridal and guest makeup, facials, hair styling, colouring and smoothing, spa, manicure, pedicure and mehendi.
+- **Digital footprint:** Working own website with an appointment page, a WhatsApp button, Instagram and Facebook. Also listed on Wanderlog and WeddingBazaar.
+- **Trading status:** Appears active (evidence: working website with current offers and a map entry edited in November 2026). Renamed: now trades as Feminas Family Makeover Studio; check the signboard
+
+**Current limitations:**
+- The map entry uses the older He & She name while its website trades as Feminas Family Makeover Studio, so customers can meet two names for one salon. (observed)
+- Clients may not be reminded when their next facial or hair colour is due. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Keeping the chairs full on weekdays by bringing facial, hair and spa clients back when they are due, and turning bridal makeup enquiries into bookings.
 - **Revenue leak:** The site's services, offers and contact pages returned a server error in our check on 24 December 2026; retry before mentioning it. Hypothesis: nobody reminds clients when the next facial or hair colour is due, so weekday chairs stay empty.

@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gold%27s%20Gym%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511485,76.965593) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 8086400000 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | goldsgymtvm@gmail.com | Verified |
+| Website | https://goldsgym.in/our-gyms/gold-s-gym-trivandrum-sasthamangalam/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the gym manager, for the franchise owner; branch staff cannot decide
+- **Riding order:** stop C143 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511485,76.965593) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511485,76.965593)
+- **What they do now:** Unisex gym with equipment, trainers, Zumba, aerobics, boxing and yoga; annual memberships are sold online.
+- **Digital footprint:** Branch page on the Gold's Gym India website with a free-trial section and a Buy Now button for annual membership. No branch-specific social links on that page; corporate accounts exist.
+- **Trading status:** Appears active (evidence: branch page on the chain's website with online membership sale)
+
+**Current limitations:**
+- Possible gap: renewals tracked by hand (hypothesis)
+- Possible gap: trial enquiries not followed up (hypothesis)
+- Possible gap: January rush leaks leads (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 2330005 / 9747300005 | Verified |
+| WhatsApp | 918137837801 | Verified |
+| Email | info@goodlandresidency.com | Verified |
+| Website | http://goodlandresidency.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the front-office manager, then the owner
+- **Riding order:** stop D100 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.490431,76.9540647) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.490431,76.9540647)
+- **What they do now:** Budget hotel of about 32 rooms at Aristo Junction, near the railway station, with restaurant, room service, travel desk and pickup.
+- **Digital footprint:** Working website with a reservation request form and a WhatsApp button; it links to a Facebook page. Listed on Booking.com, Hotels.com and Trip.com, often under the Treebo name.
+- **Trading status:** Appears active (evidence: working website and live travel-site listings). The Treebo tie-up may have ended: Treebo's own page title reads "Churned" in a search result (page refused access)
+
+**Current limitations:**
+- The website form only sends a booking request; no live availability or instant payment was seen. (observed)
+- Twitter, Instagram and YouTube icons on the site lead nowhere. (observed)
+- Travel sites still use the Treebo name, while the hotel's own site does not. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Goodland Residency this means filling its 32 Deluxe, Premium and Luxury rooms each night through its own website, WhatsApp and phone, once it is clear who controls bookings.
 

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Meditrina%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5155146,76.9442242) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 3063000 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the hospital administrator or operations head; reception cannot decide
+- **Riding order:** stop A011 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5155146,76.9442242) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5155146,76.9442242)
+- **What they do now:** Hospital in Pattom belonging to the Meditrina group; departments were not confirmed.
+- **Digital footprint:** Listed in insurer and ESI hospital directories. No own website surfaced in two searches; social media not checked.
+- **Trading status:** Appears active (evidence: insurer cashless-hospital listing updated 16/09/2025)
+
+**Current limitations:**
+- Appointments and insurance queries may be handled mainly by phone. (hypothesis)
+- Purchases probably go through group procurement. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ruby%20Arena%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5204182,76.9294659) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hotel's general manager or front-office manager, then the owner
+- **Riding order:** stop B071 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5204182,76.9294659) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5204182,76.9294659)
+- **What they do now:** Hotel on Kumarapuram Road near the Medical College with rooms, a restaurant, a bar and a spa, according to booking sites.
+- **Digital footprint:** Bookable through sites such as Expedia, Hotels.com and Trip.com. No own website or Instagram surfaced in two web searches; Facebook not checked.
+- **Trading status:** Appears active (evidence: listed on several hotel booking sites; live availability not checked)
+
+**Current limitations:**
+- Probably depends on booking sites, with no direct booking page found. (hypothesis)
+- Restaurant and event enquiries are probably handled by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

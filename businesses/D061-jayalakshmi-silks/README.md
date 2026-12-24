@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jayalakshmi%20Silks%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4886768,76.9472124) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 429 9999 | Verified |
+| WhatsApp | 917034119119 | Verified |
+| Email | customercare@jayalakshmi.in | Verified |
+| Website | https://www.jayalakshmisilks.com/ | Verified |
+| Instagram | jayalakshmionline | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the store manager, then the Kochi head-office contact
+- **Riding order:** stop D061 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4886768,76.9472124) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4886768,76.9472124)
+- **What they do now:** Silk, cotton and designer sarees, lehengas, dresses and bridal wear; the MG Road, Overbridge branch of a Kochi-based chain.
+- **Digital footprint:** Own website with cart, video-consultation booking and WhatsApp stylist, plus Instagram, Facebook, YouTube and Pinterest.
+- **Trading status:** Appears active (evidence: branch address, hours and phone on the company website)
+
+**Current limitations:**
+- Chain with head office in Kochi, so the branch probably cannot buy on its own (hypothesis)
+- Walk-in bridal enquiries at the branch may not be logged alongside online consultations (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

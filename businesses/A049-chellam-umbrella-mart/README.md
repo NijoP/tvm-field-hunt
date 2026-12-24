@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94956 89838 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or a partner (a business-data site lists the firm as a partnership)
+- **Riding order:** stop A049 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5238479,76.939873) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5238479,76.939873)
+- **What they do now:** Umbrellas and bags, plus Duroflex mattresses, pillows and beds through a Duroflex Experience Hub in the same shop.
+- **Digital footprint:** No own website or Instagram found; Facebook not checked separately. Its visible page is Duroflex's store page, which has call and schedule-a-visit buttons.
+- **Trading status:** Appears active (evidence: the Duroflex store page for this address shows customer reviews up to 12 December 2026, per the dossier).
+
+**Current limitations:**
+- No website of its own was found; the active online page belongs to Duroflex. (observed)
+- People who try a mattress and leave to think about it are not followed up. (hypothesis)
+- Umbrella buyers are not on a contact list, so each monsoon starts from zero. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning each person who tries a mattress or asks about a bed, pillow, umbrella or bag into a clear price, a visit to the shop and an order.
 - **Revenue leak:** Hypothesis: people who try a mattress and say "we will think about it" are not followed up. The listed mattresses are ₹8,295 and ₹12,585, so each one who does not return is a sizeable lost bill.

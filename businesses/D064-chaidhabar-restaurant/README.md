@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chaidhabar%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4876337,76.9478764) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D064 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4876337,76.9478764) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4876337,76.9478764)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Calls likely missed during the lunch and dinner rush (hypothesis)
+- No customer list to call back (hypothesis)
+- Menu may be outdated online (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

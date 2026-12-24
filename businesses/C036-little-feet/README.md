@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Little%20Feet%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.521291,76.949118) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the principal or the proprietor
+- **Riding order:** stop C036 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.521291,76.949118) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.521291,76.949118)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.
+- **Trading status:** Unconfirmed: only a map entry (entry date not checked)
+
+**Current limitations:**
+- Possible: enquiries not followed up. (hypothesis)
+- Possible: fee reminders manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

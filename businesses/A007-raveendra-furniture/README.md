@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Raveendra%20Furniture%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A007 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Raveendra%20Furniture%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Raveendra%20Furniture%2C%20Thiruvananthapuram)
+- **What they do now:** Furniture, by category; found only as a landmark in the address of the neighbouring Raymond shop.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: named only as a landmark in the neighbouring Raymond shop's address; similarly named Raveendra Furnishing is listed at Sreekariyam, link unknown
+
+**Current limitations:**
+- Walk-in enquiries and quotes may not be followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

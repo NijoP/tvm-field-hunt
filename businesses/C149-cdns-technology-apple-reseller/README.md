@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=CDNS%20Technology%20%28Apple%20reseller%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511514,76.967653) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-4063030 | Verified |
+| WhatsApp | +91 9567 664 455 | Verified |
+| Email | sales@cdns.co.in | Verified |
+| Website | https://cdns.co.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Jayaprakash K. N. (Founder and Managing Director; the site says they led the company until 2022 and now work as a consultant): Verified
+- **Ask for:** the managing director's office at the Sasthamangalam head office; ask who currently leads the company
+- **Riding order:** stop C149 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511514,76.967653) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511514,76.967653)
+- **What they do now:** IT consultancy, system integration, facility management, cloud services and app development. Its website says it no longer deals in Apple or Samsung products (resale until 2021).
+- **Digital footprint:** Working website with a WhatsApp link. Its social icons lead to the platforms' home pages rather than company profiles.
+- **Trading status:** Possibly closed, moved or renamed: the company's website is live, but it says Apple resale ended in 2021, so the 'Apple reseller' map entry looks out of date
+
+**Current limitations:**
+- Social media icons on the website point to the platforms' home pages, not to company profiles (observed)
+- Possible gap: service status calls (hypothesis)
+- Possible gap: no AMC reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

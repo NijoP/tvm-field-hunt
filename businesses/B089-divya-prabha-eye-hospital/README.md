@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Divya%20Prabha%20Eye%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511818,76.925255) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2442050; +91 9388342050 | Verified |
+| WhatsApp | https://wa.me/919388342050 | Verified |
+| Email | info@divyaprabha.in | Verified |
+| Website | https://divyaprabha.in | Verified |
+| Instagram | divya_prabha_eye_hospital | Verified |
+
+- **Owner / decision-maker:** Prof. Dr. Suseela Prabhakaran (Founder): Verified
+- **Ask for:** the hospital administrator, or Dr. Devin Prabhakar's office (cornea and cataract surgeon, the founder's son)
+- **Riding order:** stop B089 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511818,76.925255) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511818,76.925255)
+- **What they do now:** Eye hospital offering cataract, retina, glaucoma, oculoplasty and children's eye care, plus optical and contact lens services.
+- **Digital footprint:** Working website with an appointment form, online consultation, a pharmacy page and WhatsApp chat; also links Facebook, Instagram, YouTube and X.
+- **Trading status:** Appears active (evidence: working website with a 2026 copyright notice, opening hours and booking form)
+
+**Current limitations:**
+- Booking, online consultation and WhatsApp already exist, so a basic website or booking offer adds little. (observed)
+- Recall reminders for yearly checks and post-surgery follow-up may still be manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

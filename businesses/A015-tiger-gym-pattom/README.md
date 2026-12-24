@@ -20,6 +20,31 @@
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Tiger%20Gym%20Pattom%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 96454 55566 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://tigergym.in/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Anil Raj (Founder): Verified
+- **Ask for:** the branch manager first, then the founder; branch staff cannot decide for the group
+- **Riding order:** stop A015 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Tiger%20Gym%20Pattom%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Tiger%20Gym%20Pattom%2C%20Thiruvananthapuram)
+- **What they do now:** Strength and conditioning gym with personal training, nutrition guidance, wellbeing consultation and a body-composition assessment.
+- **Digital footprint:** Own website working, with a visit-booking button and a WhatsApp enquiry form. No Instagram link seen on the site; listed on fitness directories.
+- **Trading status:** Appears active (evidence: own website lists the Pattom branch with hours)
+
+**Current limitations:**
+- Enquiries sent through the site's WhatsApp form are answered only during gym hours. (observed)
+- Renewals and lapsed-member follow-up may be manual across branches. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

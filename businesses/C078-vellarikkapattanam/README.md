@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vellarikkapattanam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.524108,76.953772) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C078 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.524108,76.953772) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.524108,76.953772)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or listing found in search. Instagram, Facebook and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible: manual stock and billing (hypothesis)
+- Possible: no reorder reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

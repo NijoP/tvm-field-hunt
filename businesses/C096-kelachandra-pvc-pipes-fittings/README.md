@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kelachandra%20PVC%20Pipes%20%26%20Fittings%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523931,76.955973) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the outlet manager or dealer; if it is a company depot, branch staff cannot decide: ask for the head-office contact
+- **Riding order:** stop C096 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523931,76.955973) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523931,76.955973)
+- **What they do now:** PVC pipes and fittings, per the map entry. Dial4Trade lists a manufacturer, Kelachandra Pipe Fittings, in Chingavanam, Kottayam; a link to this outlet is not confirmed.
+- **Digital footprint:** No listing for this outlet and no own website found. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible: manual stock and billing (hypothesis)
+- Possible: no reorder reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chempaka%20Kindergarten%20Ulloor%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.528731400000002,76.9330767) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-95399-60150 | Verified |
+| WhatsApp | https://wa.me/919539960150 | Verified |
+| Email | kindergarten@chempaka.org | Verified |
+| Website | https://chempakakindergarten.in/ | Verified |
+| Instagram | chempaka_kindergarten | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch head; branch staff probably cannot decide: ask for the Chempaka management office
+- **Riding order:** stop B012 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.528731400000002,76.9330767) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.528731400000002,76.9330767)
+- **What they do now:** Kindergarten of the Chempaka group, offering pre-nursery, play group, LKG and UKG.
+- **Digital footprint:** Working group website with an enquiry form, WhatsApp link and Instagram.
+- **Trading status:** Possibly closed, moved or renamed: the group's branch choices include Kesavadasapuram but not Ulloor
+
+**Current limitations:**
+- The branch choices on the enquiry form do not include Ulloor. (observed)
+- Fee and event reminders to parents are probably sent by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

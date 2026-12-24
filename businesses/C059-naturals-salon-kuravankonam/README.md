@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Naturals%20Salon%20Kuravankonam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52286,76.95162) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; branch staff cannot decide
+- **Riding order:** stop C059 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52286,76.95162) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52286,76.95162)
+- **What they do now:** Hair and beauty salon of the Naturals chain.
+- **Digital footprint:** An offers directory lists this outlet at Bognor Regis, 2nd floor, without a phone. No outlet page or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: only a map entry and an undated directory entry
+
+**Current limitations:**
+- Possible: phone bookings, no-shows, no rebooking reminder. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

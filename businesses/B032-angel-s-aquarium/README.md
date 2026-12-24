@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Angel%27s%20Aquarium%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.53052895,76.92838735000001) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94472 43702 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop B032 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.53052895,76.92838735000001) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.53052895,76.92838735000001)
+- **What they do now:** Aquarium shop, listed in a directory as Angels Aquarium on Medical College Road, Ulloor.
+- **Digital footprint:** No own website or Instagram surfaced in 2 web searches. Facebook, Google listing and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated directory listing
+
+**Current limitations:**
+- Customer contacts are probably not captured for repeat sales. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time. That is what the Smart Shelf AI Factory is built to do for this business.

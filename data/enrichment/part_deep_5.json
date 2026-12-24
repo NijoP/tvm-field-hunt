@@ -1,0 +1,683 @@
+{
+ "A033": {
+  "phone": {
+   "value": "+91 98471 71222",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/13491482/aashirwaad-multispeciality-dental-clinic (one listing only)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "https://www.aashirwaaddentalclinictrivandrum.co.in/",
+   "status": "Listed, not verified",
+   "source": "Address seen in directory search results only; the domain did not resolve on 24 Dec 2026, so do not use it as a working link"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the dentist in charge, or the clinic manager"
+  },
+  "current_offering": "Multispeciality dental clinic in Pattom, listed as established in September 2019. A directory describes six dental chairs and digital X-rays.",
+  "digital_footprint": "The listed website does not load. No Instagram page or online booking was found in searches; the clinic is on QuickErala, Justdial and Wanderlog.",
+  "limitations": [
+   {
+    "text": "The clinic's listed website address does not resolve, so patients cannot use it.",
+    "basis": "observed",
+    "source": "https://www.aashirwaaddentalclinictrivandrum.co.in/"
+   },
+   {
+    "text": "Opening hours differ between directory listings.",
+    "basis": "observed",
+    "source": "https://www.quickerala.com/trivandrum/pattom/aashirwaad-multispeciality-dental-centre/436243 (search snippet), compared with other listings recorded in the dossier"
+   },
+   {
+    "text": "Six-month recalls may not be followed up systematically.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: current directory listings with hours and no closed label; not confirmed by phone)",
+  "sources": [
+   "https://wanderlog.com/place/details/13491482/aashirwaad-multispeciality-dental-clinic",
+   "https://www.quickerala.com/trivandrum/pattom/aashirwaad-multispeciality-dental-centre/436243",
+   "https://www.aashirwaaddentalclinictrivandrum.co.in/",
+   "node/7245244209"
+  ]
+ },
+ "A074": {
+  "phone": {
+   "value": "+91 94461 09083",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/1164061 (one listing only; a search for the number found no second source)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found; Wanderlog lists none"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Pure vegetarian South Indian restaurant with dosas and a family dining area, listed as open daily 07:00-22:00.",
+  "digital_footprint": "No own website, Instagram page, or Swiggy or Zomato page turned up in searches. It has a Wanderlog listing.",
+  "limitations": [
+   {
+    "text": "The Wanderlog listing gives no website for the restaurant.",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/1164061"
+   },
+   {
+    "text": "Party and parcel orders may be taken by phone during the rush without a written record.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: Wanderlog listing with daily hours and no closed label; not confirmed by phone)",
+  "sources": [
+   "https://wanderlog.com/place/details/1164061",
+   "way/905061762"
+  ]
+ },
+ "B049": {
+  "phone": {
+   "value": "+91 97458 97454",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/1138097 ; https://www.district.in/dining/trivandrum/azad-restaurant-ulloor lists a different number, +91 471 307 0605, so call to confirm"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No branch email found. The Azad group's corporate site publishes food@azadazad.com and azadcorporateoffice@gmail.com (https://azadazad.com/contact-us/), but does not mention this branch on the pages checked"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "No branch website found; Wanderlog links a Facebook page (https://m.facebook.com/pages/Azad/200671273298067). The Azad group's corporate site is https://azadazad.com/ (loads), but the pages checked do not mention this branch"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "The group site names only its late founder, not a current owner. A company press release names group directors, which does not meet the rule for this field",
+   "ask_for": "branch staff probably cannot decide: ask for the Azad group corporate office in Kowdiar, which publishes +91 97458 97457"
+  },
+  "current_offering": "Restaurant known for biriyani, with porotta, pathiri, appam, seafood and Chinese dishes.",
+  "digital_footprint": "No website for the branch was found; listings link a Facebook page, which was not opened. The Azad group has a working corporate site, azadazad.com. It is listed on District, where no booking option was shown.",
+  "limitations": [
+   {
+    "text": "Two listings show two different phone numbers for the branch.",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/1138097 ; https://www.district.in/dining/trivandrum/azad-restaurant-ulloor"
+   },
+   {
+    "text": "The District page shows no booking option.",
+    "basis": "observed",
+    "source": "https://www.district.in/dining/trivandrum/azad-restaurant-ulloor"
+   },
+   {
+    "text": "Bulk orders from nearby departments and hostels may arrive by phone with no written record.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: Wanderlog and District both show opening hours; the link to the Azad group should be confirmed)",
+  "sources": [
+   "https://wanderlog.com/place/details/1138097",
+   "https://www.district.in/dining/trivandrum/azad-restaurant-ulloor",
+   "https://azadazad.com/contact-us/",
+   "https://azadazad.com/",
+   "https://azadazad.com/azad-history-an-india-story/",
+   "https://www.tribuneindia.com/news/business/1940-india-by-azad-indias-first-slow-food-fast-service-ethnic-restaurant-brand-opens-second-outlet-at-lulu-mall-thiruvananthapuram/",
+   "node/4710027277"
+  ]
+ },
+ "B085": {
+  "phone": {
+   "value": "9447343460",
+   "status": "Verified",
+   "source": "node/8948649411 and https://www.lentlo.com/businesses/vidhara-rooms agree"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not verified",
+   "source": "https://www.lentlo.com/businesses/vidhara-rooms has a WhatsApp link to the listed phone number, but it is a directory link; no WhatsApp number published by the business itself was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram page appeared in the web searches run"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Budget rooms rented by the day and by the month near the Medical College, with AC rooms and a 24-hour front desk listed.",
+  "digital_footprint": "No own website found. Listed on Booking.com, EaseMyTrip and Bag2Bag, so online booking runs through travel sites.",
+  "limitations": [
+   {
+    "text": "Online booking was found only on third-party travel sites, not on an own site.",
+    "basis": "observed",
+    "source": "https://bookitbutton.booking.com/hotel/in/vidhara-rooms.en-gb.html"
+   },
+   {
+    "text": "Availability may be tracked by hand, so app bookings and walk-ins can collide.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: Booking.com, EaseMyTrip and Bag2Bag listings; map entry edited November 2023; not confirmed by phone)",
+  "sources": [
+   "https://www.lentlo.com/businesses/vidhara-rooms",
+   "https://bookitbutton.booking.com/hotel/in/vidhara-rooms.en-gb.html",
+   "https://www.easemytrip.com/hotels/vidhara-rooms-2507898/",
+   "https://bag2bag.in/hotels-stay/thiruvananthapuram/kumarapuram/vidhara-rooms",
+   "node/8948649411"
+  ]
+ },
+ "C048": {
+  "phone": {
+   "value": "+91 9809838330 / +91 8089776555",
+   "status": "Verified",
+   "source": "https://phoenixbfit.com/contact.html"
+  },
+  "whatsapp": {
+   "value": "https://wa.me/919809838330",
+   "status": "Verified",
+   "source": "https://phoenixbfit.com/contact.html"
+  },
+  "email": {
+   "value": "phoenixbfit@gmail.com",
+   "status": "Verified",
+   "source": "https://phoenixbfit.com/contact.html"
+  },
+  "website": {
+   "value": "https://phoenixbfit.com",
+   "status": "Verified",
+   "source": "https://phoenixbfit.com/ (loads)"
+  },
+  "instagram": {
+   "value": "phoenixbfit.r",
+   "status": "Verified",
+   "source": "Linked from https://phoenixbfit.com/contact.html"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "The home and contact pages of its own site name no owner or founder",
+   "ask_for": "the owner or the gym manager"
+  },
+  "current_offering": "Gym offering strength and cardio training, personal training, CrossFit, Zumba, functional training, MMA, boxing and taekwondo.",
+  "digital_footprint": "Working own website with a WhatsApp link, and linked Instagram, Facebook, YouTube and Threads accounts. Free-trial and join buttons lead to the contact page; no online slot booking was seen.",
+  "limitations": [
+   {
+    "text": "Free-trial and join buttons lead to a contact page, with no slot booking seen.",
+    "basis": "observed",
+    "source": "https://phoenixbfit.com/"
+   },
+   {
+    "text": "Trial and renewal follow-up may be done by hand over WhatsApp.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with current contact details; map entry dated June 2026)",
+  "sources": [
+   "https://phoenixbfit.com/",
+   "https://phoenixbfit.com/contact.html",
+   "https://phoenix-b-fit.wheree.com/",
+   "node/13926165528"
+  ]
+ },
+ "C147": {
+  "phone": {
+   "value": "+91 90726 99444",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/q-fit-transformation-studio/177410 (search snippet only, page not opened)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner or the gym manager"
+  },
+  "current_offering": "Gym listed with weight training, cardio, a spin bike studio, an MMA pit, Pilates and boxing.",
+  "digital_footprint": "No own website or Instagram page was found in searches. It appears on QuickErala, LyfSkills and Yappe under two names.",
+  "limitations": [
+   {
+    "text": "It is listed under two names, Q Fit Fitness Centre and Q-Fit Transformation Studio, at the same address.",
+    "basis": "observed",
+    "source": "https://www.quickerala.com/trivandrum/vellayambalam/q-fit-fitness-centre/457571 ; https://yappe.in/kerala/thiruvananthapuram/q-fit-transformation-studio/177410 (search snippet only, page not opened)"
+   },
+   {
+    "text": "Sunday hours conflict: the map entry says open daily, a directory says closed on Sunday.",
+    "basis": "observed",
+    "source": "node/7469552635 ; https://yappe.in/kerala/thiruvananthapuram/q-fit-transformation-studio/177410 (search snippet only, page not opened)"
+   },
+   {
+    "text": "Enquiries and renewals may be handled by phone without follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: several directory listings; map entry edited November 2023; confirm the current name)",
+  "sources": [
+   "https://www.quickerala.com/trivandrum/vellayambalam/q-fit-fitness-centre/457571",
+   "https://discover.lyfskills.com/gyms/listing/11729",
+   "https://yappe.in/kerala/thiruvananthapuram/q-fit-transformation-studio/177410 (search snippet only, page not opened)",
+   "node/7469552635"
+  ]
+ },
+ "D007": {
+  "phone": {
+   "value": "+91 96882 82823",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/quilon-mobiles-trivandrum/1704339 (search snippet only, page not opened)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "quilonmobiles.com",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/quilon-mobiles-trivandrum/1704339 (search snippet only, page not opened); the domain did not resolve on 24 Dec 2026, so do not use it as a working link"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner (muthalali) or the technician in charge"
+  },
+  "current_offering": "Phone repair shop known for replacing cracked front glass while keeping the original display.",
+  "digital_footprint": "The listed website does not load. No Instagram or Facebook page was found in searches; it has a Yappe listing.",
+  "limitations": [
+   {
+    "text": "The listed website address does not resolve.",
+    "basis": "observed",
+    "source": "https://quilonmobiles.com/"
+   },
+   {
+    "text": "Technicians may have to stop work to answer price calls for each phone model.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: directory listing with hours and a mention on the Annas Arcade listing; not confirmed by phone)",
+  "sources": [
+   "https://wanderlog.com/place/details/1762161",
+   "https://yappe.in/kerala/thiruvananthapuram/quilon-mobiles-trivandrum/1704339 (search snippet only, page not opened)",
+   "https://quilonmobiles.com/"
+  ]
+ },
+ "D033": {
+  "phone": {
+   "value": "+91 471 2464645",
+   "status": "Verified",
+   "source": "https://www.keralatourism.org/hotels/hotel-pankaj/2439 ; https://wanderlog.com/place/details/1743397 ; node/309629939 agree. Kerala Tourism also lists 2464815"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "hotelpankaj@bsnl.in",
+   "status": "Listed, not verified",
+   "source": "https://www.keralatourism.org/hotels/hotel-pankaj/2439"
+  },
+  "website": {
+   "value": "http://www.pankajhotel.com/",
+   "status": "Listed, not verified",
+   "source": "node/309629939 ; the address now redirects to a generic /lander page with no hotel content, so do not use it as a working link"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram page appeared in the web searches run"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the listings; a company search found no matching registered company",
+   "ask_for": "the general manager or the front-office manager"
+  },
+  "current_offering": "50-room hotel opposite the Secretariat, listed with restaurants, a beer and wine parlour and banquet halls.",
+  "digital_footprint": "The website on its map entry no longer shows hotel content. Listed on Kerala Tourism and on travel booking sites such as Expedia and Hotels.com; whether rooms can be booked now was not confirmed.",
+  "limitations": [
+   {
+    "text": "The listed website address redirects to a generic lander page.",
+    "basis": "observed",
+    "source": "http://www.pankajhotel.com/"
+   },
+   {
+    "text": "One listing labels the hotel Temporarily Closed.",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/1743397"
+   },
+   {
+    "text": "Hall and room enquiries may arrive by phone without being logged.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: Wanderlog labels it Temporarily Closed, with no date or reason. No closure news was found, so phone first",
+  "sources": [
+   "https://www.keralatourism.org/hotels/hotel-pankaj/2439",
+   "https://wanderlog.com/place/details/1743397",
+   "http://www.pankajhotel.com/",
+   "node/309629939"
+  ]
+ },
+ "D057": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram page appeared in the web searches run"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner (muthalali) or the person at the counter"
+  },
+  "current_offering": "Only the category is known from the map entry. The name suggests baked goods and fresh juice.",
+  "digital_footprint": "No website, social page or delivery-app listing appeared in searches; only map and directory name entries exist.",
+  "limitations": [
+   {
+    "text": "No phone number appears on its map entry, and none was found in searches.",
+    "basis": "observed",
+    "source": "way/800941235"
+   },
+   {
+    "text": "Cake or phone orders, if taken, may be written by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated September 2020 and undated directory entries",
+  "sources": [
+   "way/800941235",
+   "https://streets.openalfa.in/thiruvananthapuram/shopping",
+   "https://in.near-place.com/santha-bakery-mg-road-pulimoodu-junction-palayam-thiruvananthapuram"
+  ]
+ },
+ "D087": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026; numbers found nearby belong to other operators"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram page appeared in the web searches run"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Travel agency. A directory entry for Aristo Tours & Travels in Thampanoor, probably the same business, describes round-the-clock taxi service and daily runs to Chennai and Bengaluru.",
+  "digital_footprint": "No website or booking-app listing under this name appeared in searches; it has a QuickErala directory entry.",
+  "limitations": [
+   {
+    "text": "No phone number appears on its map entry, and none was found in searches.",
+    "basis": "observed",
+    "source": "node/4681354930"
+   },
+   {
+    "text": "The map and the directory use different names, Aristo Travels and Aristo Tours & Travels.",
+    "basis": "observed",
+    "source": "node/4681354930 ; https://www.quickerala.com/trivandrum/tours-and-travels/travel-agency/sbct-1376-dt-12 (search snippet)"
+   },
+   {
+    "text": "Seat and taxi enquiries may get a price but no follow-up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated February 2017 and an undated directory entry under a slightly different name",
+  "sources": [
+   "node/4681354930",
+   "https://www.quickerala.com/trivandrum/tours-and-travels/travel-agency/sbct-1376-dt-12"
+  ]
+ },
+ "D101": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number published by the business was found"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own website found"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram page appeared in the web searches run"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on an own website, official page or company record found",
+   "ask_for": "the owner or the front-office manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, booking-site listing or social page under this name appeared in searches.",
+  "limitations": [
+   {
+    "text": "Its map entry carries no phone or website, and no booking listing under this name was found in searches.",
+    "basis": "observed",
+    "source": "node/6203039386"
+   },
+   {
+    "text": "It may depend on walk-in guests and phone calls.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated January 2019",
+  "sources": [
+   "node/6203039386"
+  ]
+ },
+ "D114": {
+  "phone": {
+   "value": "+91 8590 460 600 / +91 471 2339200",
+   "status": "Verified",
+   "source": "https://logtech.in/service ; https://logtech.in/contact"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No WhatsApp number or link on its service or contact page"
+  },
+  "email": {
+   "value": "enquiry@logtechinfoway.com",
+   "status": "Verified",
+   "source": "https://logtech.in/contact (support desk: support@logtechinfoway.com)"
+  },
+  "website": {
+   "value": "https://logtech.in",
+   "status": "Verified",
+   "source": "https://logtech.in/service (loads)"
+  },
+  "instagram": {
+   "value": "logtech.in",
+   "status": "Verified",
+   "source": "Linked from https://logtech.in/contact"
+  },
+  "owner": {
+   "name": "Sreekala Harikumar; Somasekharan Nair Narayana Pillai; Harikumar Kamalamma Somasekharan Nair",
+   "role": "Directors of Logtech Infoway Private Limited (company registry record)",
+   "status": "Verified",
+   "source": "https://www.tofler.in/logtech-infoway-private-limited/company/U52392KL2001PTC014758",
+   "ask_for": "branch counter staff probably cannot decide: ask for an appointment with a director or the sales head"
+  },
+  "current_offering": "Computer and electronics retailer selling laptops, custom PCs, components, phones, cameras, printers and CCTV, with repair, data recovery and networking services.",
+  "digital_footprint": "Working own website and online shop, with linked Instagram, Facebook, YouTube and Discord. The service page has a Book Appointment button.",
+  "limitations": [
+   {
+    "text": "The service page lists no annual maintenance contract.",
+    "basis": "observed",
+    "source": "https://logtech.in/service"
+   },
+   {
+    "text": "Custom PC and office quotes may not be followed up on fixed dates.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with store hours; registry status Active; map entry dated November 2025)",
+  "sources": [
+   "https://logtech.in",
+   "https://logtech.in/service",
+   "https://logtech.in/contact",
+   "https://www.tofler.in/logtech-infoway-private-limited/company/U52392KL2001PTC014758",
+   "node/13298734283"
+  ]
+ }
+}

@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr.%20Vikraman%20%28clinic%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5185162,76.9292336) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager
+- **Riding order:** stop B076 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5185162,76.9292336) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5185162,76.9292336)
+- **What they do now:** Private doctor's clinic; speciality not stated. Searches found doctors of the same name at city hospitals, but nothing links them to this clinic.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Appointments may run on tokens or phone calls, without automatic reminders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

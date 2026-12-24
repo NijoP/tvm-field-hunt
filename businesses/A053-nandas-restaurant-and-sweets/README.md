@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nandas%20%28restaurant%20and%20sweets%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5241549,76.9396951) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A053 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5241549,76.9396951) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5241549,76.9396951)
+- **What they do now:** Restaurant and sweets, from the map entry. A similarly named shop in the same area, Sree Nandhaas Sweets and Snacks (Chalakuzhy Road, Pattom), sells sweets, chips and snacks; it may be the same business but this is not confirmed.
+- **Digital footprint:** Nothing found under the exact name. Sree Nandhaas, a possible match, appears on ThreeBestRated and Restaurant Guru.
+- **Trading status:** Unconfirmed: only a map entry. Check the signboard: it may be Sree Nandhaas Sweets and Snacks
+
+**Current limitations:**
+- Festival and bulk sweet orders are probably taken by phone and paper. (hypothesis)
+- Repeat customers are probably not recorded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

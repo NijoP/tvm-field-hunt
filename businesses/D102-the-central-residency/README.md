@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=The%20Central%20Residency%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4916298,76.9540701) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 4001999 / +91 73564 44300 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@thecentralresidency.com | Verified |
+| Website | https://thecentralresidency.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the general manager or front-office manager
+- **Riding order:** stop D102 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4916298,76.9540701) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4916298,76.9540701)
+- **What they do now:** Suite, deluxe and executive rooms, restaurant, bar, fitness centre, conference and banquet halls.
+- **Digital footprint:** Own website with online booking through Swiftbook. No social links on the home page; no Instagram found in search.
+- **Trading status:** Appears active (evidence: working website with live booking link)
+
+**Current limitations:**
+- Home page has no WhatsApp or social media links (observed)
+- Banquet enquiries are probably handled by phone (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

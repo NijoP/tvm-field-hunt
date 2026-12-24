@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Golden%20Fork%20Fast%20Food%20And%20Take%20Away%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520345,76.946692) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C027 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520345,76.946692) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520345,76.946692)
+- **What they do now:** Small takeaway restaurant; a travel listing names pepper chicken as the speciality.
+- **Digital footprint:** Listed on Wanderlog and MakeMyTrip. No own website or Instagram surfaced in two searches; delivery apps not checked individually.
+- **Trading status:** Appears active (evidence: undated Wanderlog listing under the same name in Trivandrum; it does not confirm the street address)
+
+**Current limitations:**
+- Possible: calls missed at peak hours. (hypothesis)
+- Possible: no customer list. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

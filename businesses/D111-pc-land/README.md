@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 094470 26868 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | service.pcland@gmail.com | Listed, not verified |
+| Website | https://pcland.co.in | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D111 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4989159,76.9539004) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4989159,76.9539004)
+- **What they do now:** Computer repair shop fixing PC hardware and software faults. Product sales and maintenance contracts are not confirmed.
+- **Digital footprint:** The website on its map entry does not load. Listed on magicpin and Justdial. Instagram searched, none found; Facebook not checked.
+- **Trading status:** Appears active (evidence: map entry checked on 2 December 2026)
+
+**Current limitations:**
+- The website on its map entry does not open. (observed)
+- Opening hours differ: 9:00-20:00 Monday to Saturday on the map entry, 10:00-22:00 on magicpin. (observed)
+- Quotes given by phone are probably not followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For PC Land, where public descriptions mention repair only, this means turning every fault or price enquiry into an approved repair job, and bringing office customers back for service.
 

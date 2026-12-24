@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the technician at the counter
+- **Riding order:** stop D071 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4880593,76.9492068) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4880593,76.9492068)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, directory page or Instagram found in searches; Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry dated July 2023.
+
+**Current limitations:**
+- Searches by name found no phone number, hours or listing for this shop. V Phone Fix in East Fort is a different address and is not linked to it. (observed)
+- Job details are kept on paper slips. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Every person who asks the price of a quick repair, such as a battery or screen if the shop does them, should become a job, and every repaired phone should be collected and paid for.
 

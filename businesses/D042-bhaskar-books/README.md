@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bhaskar%20Books%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4944586,76.9480416) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2323618 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | bhaskarbookstvm@gmail.com | Listed, not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D042 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4944586,76.9480416) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4944586,76.9480416)
+- **What they do now:** School and college textbooks, reference and story books, exam guides and stationery.
+- **Digital footprint:** Found on directories including Kerala Tourism and Quickerala (as Bhasker Books). No own website surfaced in two searches; Instagram not separately checked.
+- **Trading status:** Unconfirmed: several undated directory listings
+
+**Current limitations:**
+- Title-availability questions probably come by phone. (hypothesis)
+- School-season demand is probably planned by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

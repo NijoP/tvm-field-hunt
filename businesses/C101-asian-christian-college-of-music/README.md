@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Asian%20Christian%20College%20of%20Music%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523003,76.958524) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the principal or the office administrator
+- **Riding order:** stop C101 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523003,76.958524) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523003,76.958524)
+- **What they do now:** Music college training professional musicians, per a third-party college listing.
+- **Digital footprint:** Only a third-party college listing (Free-Apply) was found. No own website found. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus an undated Free-Apply listing at Kuravankonam Junction
+
+**Current limitations:**
+- Possible: enquiries not followed up (hypothesis)
+- Possible: fee reminders manual (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

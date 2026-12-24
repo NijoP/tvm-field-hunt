@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Vasantha%20Bhavan%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523348,76.953923) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 79026 77777 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager for an introduction only; if this is a chain or franchise outlet, branch staff cannot decide: ask for the franchise owner or head-office contact
+- **Riding order:** stop C080 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523348,76.953923) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523348,76.953923)
+- **What they do now:** South Indian vegetarian restaurant; EazyDiner lists it at Badra Square as 'Namma Veedu Vasanta Bhavan'.
+- **Digital footprint:** EazyDiner listing found. No own website found in search. Instagram and Facebook not checked.
+- **Trading status:** Appears active (evidence: undated EazyDiner listing with opening hours at Badra Square, under the name 'Namma Veedu Vasanta Bhavan')
+
+**Current limitations:**
+- Possible: calls missed at peak hours (hypothesis)
+- Possible: no customer list (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=SP%20Grand%20Days%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4962124,76.9556453) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 4090000 / +91 97454 03344 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@spgranddays.com | Verified |
+| Website | https://spgranddays.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the general manager; group decisions sit with SP Group management
+- **Riding order:** stop D106 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4962124,76.9556453) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4962124,76.9556453)
+- **What they do now:** Rooms and suites, multicuisine and rooftop restaurants, and conference halls for 10 to 1,800 people.
+- **Digital footprint:** Own website with online booking through ResAvenue, plus Facebook. No Instagram link on the site.
+- **Trading status:** Appears active (evidence: site carries a 2026-2027 classification certificate and live booking link)
+
+**Current limitations:**
+- Site links to Google Plus, a closed service, and to generic Twitter and Pinterest home pages (observed)
+- Site shows no WhatsApp number (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

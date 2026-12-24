@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Smart%20Communications%20%28Motorola%20service%20centre%29%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 83048 27018 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the service-centre owner or manager; ask whether the Motorola contract limits which systems they can use
+- **Riding order:** stop D010 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Smart%20Communications%20%28Motorola%20service%20centre%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Smart%20Communications%20%28Motorola%20service%20centre%29%2C%20Thiruvananthapuram)
+- **What they do now:** Phone service centre, listed as handling Motorola and Google devices.
+- **Digital footprint:** One directory listing found. No own website surfaced in one search; Instagram not separately checked.
+- **Trading status:** Unconfirmed: one undated directory listing
+
+**Current limitations:**
+- Customers probably phone or visit to ask for repair status. (hypothesis)
+- Repair status updates are probably sent by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

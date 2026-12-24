@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Travancore%20Surgicals%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5120939,76.9273015) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop B091 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5120939,76.9273015) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5120939,76.9273015)
+- **What they do now:** Surgical supplies, going by its name; range not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Stock and price enquiries may be handled by phone. (hypothesis)
+- Rental or reorder reminders may be manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every regular's monthly refill in this shop. That is what the Refill AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paragon%20Restaurant%20%28Kesavadasapuram%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529282,76.934323) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2555551 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://paragonrestaurant.in/ | Verified |
+| Instagram | @calicutparagon | Verified |
+
+- **Owner / decision-maker:** Sumesh Govind (CEO and proprietor of the Paragon Group): Verified
+- **Ask for:** the restaurant manager; branch staff cannot decide: ask for the Paragon Group head-office contact
+- **Riding order:** stop B010 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529282,76.934323) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529282,76.934323)
+- **What they do now:** Trivandrum branch of the Calicut Paragon restaurant group.
+- **Digital footprint:** Working group website with online ordering, and group Facebook and Instagram pages. Restaurant Guru also lists a branch handle, @tvmparagon.
+- **Trading status:** Appears active (evidence: Trivandrum branch and phone on the group's live website)
+
+**Current limitations:**
+- The group homepage gives only a phone number for the Trivandrum branch, with no address or table booking. (observed)
+- Bulk and party enquiries are probably handled by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

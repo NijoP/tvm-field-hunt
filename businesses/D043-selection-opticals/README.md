@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the optometrist on duty
+- **Riding order:** stop D043 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4945543,76.9474134) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4945543,76.9474134)
+- **What they do now:** Spectacles, frames and lenses; one directory entry names Essilor, Hoya, Seiko and Zeiss lenses. Eye testing and contact lenses are not confirmed.
+- **Digital footprint:** Two Justdial entries; no website, phone or Instagram found in web searches by name. Facebook and booking apps not checked.
+- **Trading status:** Unconfirmed: a map entry and two undated Justdial listings, with no recent dated evidence
+
+**Current limitations:**
+- No website or phone number surfaced in name searches. (observed)
+- Two Justdial entries exist for what may be one shop. (observed)
+- Old prescription records are probably not used to recall customers. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** The right frame should reach the customer when they need it, such as at school reopening, when spectacles break or when a new pair is due, before they go to another optician.
 

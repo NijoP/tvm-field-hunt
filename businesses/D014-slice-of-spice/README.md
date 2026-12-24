@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Slice%20of%20Spice%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5003295,76.9489506) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D014 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5003295,76.9489506) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5003295,76.9489506)
+- **What they do now:** Restaurant inside Anna's Arcade near Spencer Junction, according to a 2017 blog post.
+- **Digital footprint:** A 2017 blog post and Wanderlog pages were found. No own website, phone or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: a map entry and a blog post from October 2017; no recent evidence found
+
+**Current limitations:**
+- Calls may be missed during the lunch and dinner rush. (hypothesis)
+- The menu may not be available or current online. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

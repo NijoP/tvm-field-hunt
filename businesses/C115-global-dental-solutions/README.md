@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Global%20Dental%20Solutions%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 8590459400 | Verified |
+| WhatsApp | +91 9447744470 | Verified |
+| Email | rajeshpillai.u@gmail.com | Verified |
+| Website | https://www.globaldentalsolutions.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Dr. Rajesh Pillai (Dentist named on the clinic's website; ownership not stated): Verified
+- **Ask for:** Dr. Rajesh Pillai, or the clinic manager
+- **Riding order:** stop C115 in segment C, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Global%20Dental%20Solutions%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Global%20Dental%20Solutions%2C%20Thiruvananthapuram)
+- **What they do now:** Multi-speciality dental clinic: general and restorative dentistry, implants, root canal, orthodontics, paediatric, aesthetic and laser dentistry.
+- **Digital footprint:** Own website works, with an online appointment page, enquiry forms and WhatsApp. Links to Facebook; no Instagram link seen. Listed on WhatClinic.
+- **Trading status:** Appears active (evidence: own website loads with the Ali Building, Kowdiar address and appointment page)
+
+**Current limitations:**
+- Possible: no-shows (hypothesis)
+- Possible: reception phone load (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

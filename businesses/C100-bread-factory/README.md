@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bread%20Factory%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523105,76.958073) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | https://wa.me/919919916919 | Verified |
+| Email | - | Not publicly listed |
+| Website | https://breadfactory.in | Verified |
+| Instagram | @breadfactory_india | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the outlet manager for an introduction only; branch staff cannot decide: ask for the Bread Factory (Azad group) head-office contact
+- **Riding order:** stop C100 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523105,76.958073) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523105,76.958073)
+- **What they do now:** Breads, cakes, pastries, cookies, savouries, Indian and Turkish sweets and chocolates, per the brand's website.
+- **Digital footprint:** Brand website works and links to WhatsApp, Instagram and Facebook. It mentions WhatsApp ordering and an app. Delivery apps not checked.
+- **Trading status:** Appears active (evidence: Kowdiar is listed as a location on the brand's website)
+
+**Current limitations:**
+- The website gives no phone number or street address for the Kowdiar outlet in the page text, only a map link (observed)
+- Possible: cake orders taken by phone and paper (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

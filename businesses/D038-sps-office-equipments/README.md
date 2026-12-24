@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=SPS%20Office%20Equipments%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 99955 42653 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D038 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=SPS%20Office%20Equipments%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=SPS%20Office%20Equipments%2C%20Thiruvananthapuram)
+- **What they do now:** Stationery and art materials, according to its directory listing.
+- **Digital footprint:** One directory listing found. No own website or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: one undated directory listing
+
+**Current limitations:**
+- Repeat orders probably depend on the customer remembering. (hypothesis)
+- Office credit accounts are probably chased by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

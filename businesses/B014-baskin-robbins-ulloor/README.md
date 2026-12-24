@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Baskin-Robbins%20%28Ulloor%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529755,76.9312633) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact
+- **Riding order:** stop B014 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529755,76.9312633) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529755,76.9312633)
+- **What they do now:** Baskin-Robbins ice-cream outlet, from the map entry.
+- **Digital footprint:** Search found other Baskin-Robbins outlets in the city but no listing for this one.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Brand or franchise holder probably controls software and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

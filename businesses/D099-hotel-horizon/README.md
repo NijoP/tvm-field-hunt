@@ -20,6 +20,30 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Horizon%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4901997,76.954088) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 232 6888 | Verified |
+| WhatsApp | 9446466665 | Verified |
+| Email | reservations@thehotelhorizon.com | Verified |
+| Website | https://www.thehotelhorizon.com/ | Verified |
+| Instagram | thehotelhorizon | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the general manager or front-office manager; purchases go to the directors of Padmasree Hotels
+- **Riding order:** stop D099 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4901997,76.954088) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4901997,76.954088)
+- **What they do now:** Business hotel with rooms, dining, and meeting and event space.
+- **Digital footprint:** Own website with online booking, WhatsApp link, Instagram, Facebook and LinkedIn.
+- **Trading status:** Appears active (evidence: working website with live booking link)
+
+**Current limitations:**
+- Event and banquet enquiries may be tracked outside the room-booking system (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

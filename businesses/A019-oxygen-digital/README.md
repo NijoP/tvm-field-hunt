@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Oxygen%20Digital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5171706,76.9432659) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90201 00100 | Listed, not verified |
+| WhatsApp | +919745723232 | Verified |
+| Email | - | Not publicly listed |
+| Website | https://oxygendigitalshop.com/ | Verified |
+| Instagram | https://www.instagram.com/oxygenthedigitalexpert/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact (head office in Kottayam)
+- **Riding order:** stop A019 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5171706,76.9432659) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5171706,76.9432659)
+- **What they do now:** Mobile phones, laptops, televisions, air conditioners, kitchen and home appliances, and accessories.
+- **Digital footprint:** Company website working, with online catalogue, store locator, WhatsApp, Instagram, Facebook, X and YouTube links. No branch-level page checked.
+- **Trading status:** Appears active (evidence: live company website; Pattom branch in directory listings)
+
+**Current limitations:**
+- The website's published phone and WhatsApp number is company-wide; no Pattom contact is shown on the home page. (observed)
+- Store walk-in enquiries may not be logged for follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

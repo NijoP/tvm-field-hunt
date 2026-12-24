@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 (471) 2479586 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | prabhusbigbooks@gmail.com | Verified |
+| Website | http://www.prabhusbooks.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** a managing partner, or the outlet manager
+- **Riding order:** stop D058 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4908393,76.9468585) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4908393,76.9468585)
+- **What they do now:** Bookseller with two outlets and an online shop covering Malayalam, religious, ayurveda, medical, exam, school and general books.
+- **Digital footprint:** Working online shop with a cart on http, but the https version shows a security error. No Instagram or WhatsApp found; Facebook not checked.
+- **Trading status:** Appears active (evidence: online shop is live and Wanderlog does not mark it closed; no recent dated activity checked)
+
+**Current limitations:**
+- The https certificate is for example.com and expired in 2022, so browsers warn visitors. (observed)
+- Opening hours differ between its website and Wanderlog. (observed)
+- Stock enquiries by phone may take up staff time. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Prabhus sells books, not courses, so here the link means turning every title request and every school or library quote into a sale; do not talk about admissions or batches.
 

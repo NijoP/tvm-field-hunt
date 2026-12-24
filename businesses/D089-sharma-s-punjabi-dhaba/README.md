@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98951 15187 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D089 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4891359,76.953762) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4891359,76.953762)
+- **What they do now:** North Indian restaurant near the railway station, with dine-in, takeaway and delivery, including group takeaway orders.
+- **Digital footprint:** No own website or Instagram found. Listed on District and Restaurant Guru; Swiggy has a 'Sharma Dhaba Since 1990' that may or may not be the same business. Facebook not checked.
+- **Trading status:** Appears active (evidence: customer reviews dated October and November 2026 on Wanderlog)
+
+**Current limitations:**
+- Reviewers mention slow or inattentive service and occasional order errors. (observed)
+- Opening hours conflict between listings. (observed)
+- Group orders may depend on whoever answers the phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Sharma's this means turning a one-time North Indian vegetarian meal or a group takeaway into the next group order, and filling tables in the quiet hours.
 

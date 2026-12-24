@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Mentor%20IELTS%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 244 5984 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | http://mentor-ielts.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre director or the owner
+- **Riding order:** stop B006 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Mentor%20IELTS%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Mentor%20IELTS%2C%20Thiruvananthapuram)
+- **What they do now:** IELTS coaching.
+- **Digital footprint:** Listed on Quickerala and an education blog. The website named there, mentor-ielts.com, did not resolve. No Instagram found in search.
+- **Trading status:** Possibly closed, moved or renamed: the listed website is dead and the only dated listing found is from 2018
+
+**Current limitations:**
+- The listed website domain does not resolve. (observed)
+- Admission enquiries are probably followed up by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

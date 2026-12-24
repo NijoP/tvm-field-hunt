@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Akshaya%20e-Centre%20%28Kumarapuram%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5143816,76.9274644) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre's entrepreneur (licensee)
+- **Riding order:** stop B081 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5143816,76.9274644) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5143816,76.9274644)
+- **What they do now:** Government-service e-centre under the Akshaya scheme, going by its name; services at this centre not checked.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Customers may have to visit or call to learn the status of an application. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

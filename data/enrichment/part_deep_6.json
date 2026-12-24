@@ -1,0 +1,711 @@
+{
+  "A048": {
+    "phone": {
+      "value": "+91 471 254 5645",
+      "status": "Listed, not verified",
+      "source": "https://wanderlog.com/place/details/1163868/ariya-jyothi-vegetarian-restaurant"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Pure vegetarian South Indian restaurant known for breakfast: rava onion, rava masala and podi masala dosa, and poori. Chilli porotta is served in the evening.",
+    "digital_footprint": "No website or Instagram found. A Swiggy page exists under the name 'Ariya Jyoti', but whether it is this restaurant and taking orders is unconfirmed. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "No own website found, and the name is spelled differently across the map (Arya Jyothi), Swiggy (Ariya Jyoti) and Wanderlog (Ariya Jyothi).",
+        "basis": "observed",
+        "source": "way/1208597980; https://www.swiggy.com/menu/77110; https://wanderlog.com/place/details/1163868/ariya-jyothi-vegetarian-restaurant"
+      },
+      {
+        "text": "Reviewers say roadside parking is hard to get.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/1163868/ariya-jyothi-vegetarian-restaurant"
+      },
+      {
+        "text": "Parcel and party orders by phone at peak time may be missed.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: customer reviews dated June and July 2026 on Wanderlog, not marked closed)",
+    "sources": [
+      "https://wanderlog.com/place/details/1163868/ariya-jyothi-vegetarian-restaurant",
+      "https://www.swiggy.com/menu/77110",
+      "way/1208597980"
+    ]
+  },
+  "A076": {
+    "phone": {
+      "value": "0471 2540018",
+      "status": "Verified",
+      "source": "https://hotelchinnus.in/ (group site lists it as Hotel Chinnus, Kesavadasapuram). The site lists 0471 2540019 as Chinnus Guest House, although Restaurant Guru and OpenStreetMap show that number for the restaurant."
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None published for the restaurant. https://hotelchinnus.in/ links WhatsApp +91 8078745779 for the group's convention centre at Venjarammoodu."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None published for the restaurant. https://hotelchinnus.in/ gives info@hotelchinnus.in for the group's convention centre."
+    },
+    "website": {
+      "value": "https://hotelchinnus.in/",
+      "status": "Verified",
+      "source": "https://hotelchinnus.in/ loads; it is the group's site, centred on the Venjarammoodu convention centre, and lists this restaurant only as a sister concern."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No Instagram link on the group site; web search found none."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner or the restaurant manager; for group decisions, ask who runs the Chinnus group"
+    },
+    "current_offering": "Kerala, Chinese and North Indian restaurant with dine-in, takeaway and delivery. It belongs to a group that also runs a guest house and a convention centre.",
+    "digital_footprint": "The group website works but only lists this restaurant's phone. The restaurant is on Swiggy; Restaurant Guru links a Facebook page, which was not opened. No Instagram found.",
+    "limitations": [
+      {
+        "text": "The group site takes event bookings but has no ordering or table-booking route for this restaurant.",
+        "basis": "observed",
+        "source": "https://hotelchinnus.in/"
+      },
+      {
+        "text": "Directories publish the number that the group site gives for its guest house.",
+        "basis": "observed",
+        "source": "https://restaurant-guru.in/Hotel-Chinnus-Thiruvananthapuram; way/799115976; https://hotelchinnus.in/"
+      },
+      {
+        "text": "Party orders may be missed at rush hour.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: live Restaurant Guru and Swiggy listings and a working group website; not confirmed with the business)",
+    "sources": [
+      "https://hotelchinnus.in/",
+      "https://restaurant-guru.in/Hotel-Chinnus-Thiruvananthapuram",
+      "https://www.swiggy.com/city/thiruvananthapuram/hotel-chinnus-keshavadasapuram-vellayambalam-rest212089",
+      "way/799115976"
+    ]
+  },
+  "B057": {
+    "phone": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No property number found. OYO shows only its central lines, e.g. 0124-6201611 (https://www.oyorooms.com/104305/)."
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search found only OYO and travel-site pages."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner or the front-office manager; ask who controls pricing under the OYO agreement"
+    },
+    "current_offering": "Budget lodge near Medical College sold through OYO, listing AC rooms with Wi-Fi, TV, power backup and parking.",
+    "digital_footprint": "No own website or Instagram found. Bookable through OYO, and also listed on HotelsCombined and Skyscanner. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "No direct phone number or website for the property; the numbers shown are OYO's central lines.",
+        "basis": "observed",
+        "source": "https://www.oyorooms.com/104305/"
+      },
+      {
+        "text": "The lodge appears under several names: OYO Flagship 41694, OYO 10259 and Hotel O Safa Inn.",
+        "basis": "observed",
+        "source": "https://www.oyorooms.com/104305/; https://www.hotelscombined.in/Hotel/OYO_10259_Hotel_Safa_INN.htm"
+      },
+      {
+        "text": "The OYO agreement may restrict direct selling or pricing.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: live OYO page with a price for 24-25 Dec 2026, though the room was marked sold out; confirm the signboard name)",
+    "sources": [
+      "https://www.oyorooms.com/104305/",
+      "https://www.hotelscombined.in/Hotel/OYO_10259_Hotel_Safa_INN.htm",
+      "https://www.skyscanner.ie/hotels/india/thiruvananthapuram-hotels/hotel-o-safa-inn/ht-213569188"
+    ]
+  },
+  "C004": {
+    "phone": {
+      "value": "+91 9961533339",
+      "status": "Verified",
+      "source": "https://theambrosia.com/contact-us/ (Pattom outlet, same address). A directory snippet shows a different number, +91 93870 87066, not confirmed."
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None on the brand's contact or about page."
+    },
+    "email": {
+      "value": "info@theambrosia.com",
+      "status": "Verified",
+      "source": "https://theambrosia.com/contact-us/ (parent brand address, not specific to Atelier)"
+    },
+    "website": {
+      "value": "https://theambrosia.com/",
+      "status": "Verified",
+      "source": "https://theambrosia.com/ (parent brand site; loads)"
+    },
+    "instagram": {
+      "value": "theambrosiabakehouse",
+      "status": "Verified",
+      "source": "https://theambrosia.com/contact-us/ links it (parent brand account; no separate Atelier account found)"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the restaurant manager; then the Ambrosia brand owner or head-office contact"
+    },
+    "current_offering": "Fusion restaurant of the Ambrosia bakery brand, opened in 2019, serving European dishes with local spices and produce.",
+    "digital_footprint": "The parent brand site works, has a cake shop, and links Instagram and Facebook. Table booking is offered on EazyDiner; no Atelier table booking was found on the brand pages checked.",
+    "limitations": [
+      {
+        "text": "Table booking runs through EazyDiner; none was found on the brand's own pages checked.",
+        "basis": "observed",
+        "source": "https://www.eazydiner.com/thiruvananthapuram/atelier-by-ambrosia-pattom-thiruvananthapuram-689694; https://theambrosia.com/"
+      },
+      {
+        "text": "The brand site's page title reads 'amborsia-admin' and its footer phone, 305 8520 103, does not look like an Indian number.",
+        "basis": "observed",
+        "source": "https://theambrosia.com/contact-us/"
+      },
+      {
+        "text": "Birthday and group enquiries by phone may be lost during service.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: bookable on EazyDiner and listed as the Pattom outlet on the brand site)",
+    "sources": [
+      "https://theambrosia.com/contact-us/",
+      "https://theambrosia.com/about-us/",
+      "https://theambrosia.com/",
+      "https://www.eazydiner.com/thiruvananthapuram/atelier-by-ambrosia-pattom-thiruvananthapuram-689694",
+      "node/7003507561"
+    ]
+  },
+  "C081": {
+    "phone": {
+      "value": "+91 89218 04641",
+      "status": "Verified",
+      "source": "https://wanderlog.com/place/details/12333061/estheva-salon-and-spa; https://hair-salon-en.lorealprofessionnel.com/152365-estheva"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None found in listings; own site could not be read."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None found in listings; own site could not be read."
+    },
+    "website": {
+      "value": "https://estheva-salon-and-spa.yolasite.com/",
+      "status": "Listed, not verified",
+      "source": "https://wanderlog.com/place/details/12333061/estheva-salon-and-spa (the site refused our automated request with a 403, so its contents were not checked)"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and two listings showed none; own site could not be read."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner, or the salon manager on duty"
+    },
+    "current_offering": "Unisex salon and spa: haircuts, colour, facials, massage, manicure and pedicure. Its L'Oréal Professionnel listing includes balayage and iNOA colour.",
+    "digital_footprint": "A website on a free builder address is listed, but it blocks automated reading. Listed in L'Oréal Professionnel's salon directory. No Instagram found; Facebook and online booking not checked.",
+    "limitations": [
+      {
+        "text": "The listed website sits on a free builder domain (yolasite.com).",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/12333061/estheva-salon-and-spa"
+      },
+      {
+        "text": "Reviewers say results depend on which stylist serves them.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/12333061/estheva-salon-and-spa"
+      },
+      {
+        "text": "Bookings are probably by phone, without reminders.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: map entry updated June 2026; latest dated reviews seen are from May and June 2025)",
+    "sources": [
+      "https://wanderlog.com/place/details/12333061/estheva-salon-and-spa",
+      "https://hair-salon-en.lorealprofessionnel.com/152365-estheva",
+      "https://www.quickerala.com/trivandrum/kowdiar/estheva-salon-and-spa/442919",
+      "node/13919157228"
+    ]
+  },
+  "C148": {
+    "phone": {
+      "value": "0471 2724243 / +91 96452 29797",
+      "status": "Verified",
+      "source": "https://my-dentist.org/contact.html"
+    },
+    "whatsapp": {
+      "value": "+91 96452 29797",
+      "status": "Verified",
+      "source": "https://my-dentist.org/contact.html (states it takes WhatsApp bookings)"
+    },
+    "email": {
+      "value": "info@my-dentist.org",
+      "status": "Verified",
+      "source": "https://my-dentist.org/contact.html"
+    },
+    "website": {
+      "value": "https://my-dentist.org/",
+      "status": "Verified",
+      "source": "https://my-dentist.org/ (loads)"
+    },
+    "instagram": {
+      "value": "drkashisdentalcentre",
+      "status": "Verified",
+      "source": "https://my-dentist.org/contact.html links it"
+    },
+    "owner": {
+      "name": "Dr. Kashi Vishwanath",
+      "role": "Founder and chief doctor",
+      "status": "Verified",
+      "source": "https://my-dentist.org/about-clinic.html; https://my-dentist.org/our-doctors.html (spelled 'Dr. Kashi Viswanathan P.' there)",
+      "ask_for": "Dr. Kashi's clinic manager"
+    },
+    "current_offering": "Multi-speciality dental centre: implants, orthodontics, root canal, gum, children's, cosmetic and oral surgery care.",
+    "digital_footprint": "Working website with an appointment form that opens WhatsApp, plus links to Instagram, Facebook and YouTube. No live slot booking was seen.",
+    "limitations": [
+      {
+        "text": "The appointment form goes to WhatsApp for staff to confirm a time; no live slots are shown.",
+        "basis": "observed",
+        "source": "https://my-dentist.org/appointment.html"
+      },
+      {
+        "text": "The implant page gives no prices or price ranges.",
+        "basis": "observed",
+        "source": "https://my-dentist.org/dental-implants.html"
+      },
+      {
+        "text": "Six-month recalls and pending treatment plans may depend on staff memory.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website with a 2026 copyright, current hours and WhatsApp booking)",
+    "sources": [
+      "https://my-dentist.org/",
+      "https://my-dentist.org/contact.html",
+      "https://my-dentist.org/about-clinic.html",
+      "https://my-dentist.org/our-doctors.html",
+      "https://my-dentist.org/appointment.html",
+      "https://my-dentist.org/dental-implants.html"
+    ]
+  },
+  "D015": {
+    "phone": {
+      "value": "+91 70124 13245",
+      "status": "Listed, not verified",
+      "source": "https://wanderlog.com/place/details/2271609/salkkaram-idavazhi; also in a search snippet from https://yappe.in/kerala/thiruvananthapuram/salkaram-idavazhi/2194604"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Listings point to Instagram instead of a website."
+    },
+    "instagram": {
+      "value": "salkaram458",
+      "status": "Listed, not verified",
+      "source": "https://wanderlog.com/place/details/2271609/salkkaram-idavazhi (given there as the restaurant's website link; the profile was not opened)"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Lunch-only Kerala meals on banana leaf, with fish, prawns, squid, beef and chicken as extras. Vegetarian meals are available.",
+    "digital_footprint": "No own website; its listing links to an Instagram account. No online ordering found. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "Open only for lunch, listed as 12 to 4:30 pm, which limits sales to a few hours.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/2271609/salkkaram-idavazhi"
+      },
+      {
+        "text": "Fish extras are priced by the day's catch, so the price is not known in advance.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/2271609/salkkaram-idavazhi"
+      },
+      {
+        "text": "Office groups might pre-order parcels if they knew the day's fish in the morning.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: customer reviews dated November and December 2026 on Wanderlog, not marked closed)",
+    "sources": [
+      "https://wanderlog.com/place/details/2271609/salkkaram-idavazhi",
+      "https://yappe.in/kerala/thiruvananthapuram/salkaram-idavazhi/2194604",
+      "node/13993983351"
+    ]
+  },
+  "D039": {
+    "phone": {
+      "value": "+91 96333 73900",
+      "status": "Listed, not verified",
+      "source": "https://yappe.in/kerala/thiruvananthapuram/pulimoodu-textiles/585503 (search-result snippet only; page not opened)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the proprietor or the shop manager"
+    },
+    "current_offering": "Bridal wear and clothing shop, according to one directory. Nothing more is known.",
+    "digital_footprint": "No website or Instagram found in web searches. The only listing found is one directory. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "Only one directory listing was found; no website, catalogue or social page.",
+        "basis": "observed",
+        "source": "https://yappe.in/kerala/thiruvananthapuram/pulimoodu-textiles/585503 (search-result snippet only; page not opened)"
+      },
+      {
+        "text": "Wedding enquiries may not be recorded or followed up.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only one undated directory listing found",
+    "sources": [
+      "https://yappe.in/kerala/thiruvananthapuram/pulimoodu-textiles/585503"
+    ]
+  },
+  "D058": {
+    "phone": {
+      "value": "+91 (471) 2479586",
+      "status": "Verified",
+      "source": "http://www.prabhusbooks.com/Pages/Contactus (Big Books outlet, near Chettikulangara Temple). The Ayurveda College Junction outlet is +91 (471) 2478397."
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None on its contact page; web search found none."
+    },
+    "email": {
+      "value": "prabhusbigbooks@gmail.com",
+      "status": "Verified",
+      "source": "http://www.prabhusbooks.com/Pages/Contactus (Big Books outlet). Also published there: prabhusbooks@gmail.com and salesteam@prabhusbooks.com."
+    },
+    "website": {
+      "value": "http://www.prabhusbooks.com/",
+      "status": "Verified",
+      "source": "http://www.prabhusbooks.com/ (loads on http; https has a certificate error)"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No link on its contact page; web search found none."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "http://www.prabhusbooks.com/Pages/Termsandconditions says it is a partnership firm but the text checked names no partners.",
+      "ask_for": "a managing partner, or the outlet manager"
+    },
+    "current_offering": "Bookseller with two outlets and an online shop covering Malayalam, religious, ayurveda, medical, exam, school and general books.",
+    "digital_footprint": "Working online shop with a cart on http, but the https version shows a security error. No Instagram or WhatsApp found; Facebook not checked.",
+    "limitations": [
+      {
+        "text": "The https certificate is for example.com and expired in 2022, so browsers warn visitors.",
+        "basis": "observed",
+        "source": "https://www.prabhusbooks.com"
+      },
+      {
+        "text": "Opening hours differ between its website and Wanderlog.",
+        "basis": "observed",
+        "source": "http://www.prabhusbooks.com/Pages/Contactus; https://wanderlog.com/place/details/10047212/prabhus-books"
+      },
+      {
+        "text": "Stock enquiries by phone may take up staff time.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: online shop is live and Wanderlog does not mark it closed; no recent dated activity checked)",
+    "sources": [
+      "http://www.prabhusbooks.com/",
+      "http://www.prabhusbooks.com/Pages/Contactus",
+      "http://www.prabhusbooks.com/Pages/Termsandconditions",
+      "https://www.prabhusbooks.com",
+      "https://wanderlog.com/place/details/10047212/prabhus-books",
+      "way/800939607"
+    ]
+  },
+  "D089": {
+    "phone": {
+      "value": "+91 98951 15187",
+      "status": "Verified",
+      "source": "https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam; https://restaurant-guru.in/Sharma-Punjabi-Dhaba-Thiruvananthapuram; https://wanderlog.com/place/details/1164452/sharmas-punjabi-dhaba"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "North Indian restaurant near the railway station, with dine-in, takeaway and delivery, including group takeaway orders.",
+    "digital_footprint": "No own website or Instagram found. Listed on District and Restaurant Guru; Swiggy has a 'Sharma Dhaba Since 1990' that may or may not be the same business. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "Reviewers mention slow or inattentive service and occasional order errors.",
+        "basis": "observed",
+        "source": "https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam"
+      },
+      {
+        "text": "Opening hours conflict between listings.",
+        "basis": "observed",
+        "source": "https://restaurant-guru.in/Sharma-Punjabi-Dhaba-Thiruvananthapuram; https://www.zomato.com/trivandrum/sharmas-punjabi-dhaba-palayam"
+      },
+      {
+        "text": "Group orders may depend on whoever answers the phone.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: customer reviews dated October and November 2026 on Wanderlog)",
+    "sources": [
+      "https://www.district.in/dining/trivandrum/sharmas-punjabi-dhaba-palayam",
+      "https://restaurant-guru.in/Sharma-Punjabi-Dhaba-Thiruvananthapuram",
+      "https://wanderlog.com/place/details/1164452/sharmas-punjabi-dhaba",
+      "https://www.swiggy.com/city/thiruvananthapuram/sharma-dhaba-since-1990-sasthamangalam-rest699603",
+      "https://www.zomato.com/trivandrum/sharmas-punjabi-dhaba-palayam",
+      "node/7057896385"
+    ]
+  },
+  "D104": {
+    "phone": {
+      "value": "+91 7994886660",
+      "status": "Verified",
+      "source": "https://www.sanchibags.com/pages/contact (Trivandrum showroom)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None on its contact or about page."
+    },
+    "email": {
+      "value": "info@sanchibags.com",
+      "status": "Listed, not verified",
+      "source": "node/13985722685 (map entry; not shown on the contact page)"
+    },
+    "website": {
+      "value": "https://www.sanchibags.com/",
+      "status": "Verified",
+      "source": "https://www.sanchibags.com/pages/contact (loads)"
+    },
+    "instagram": {
+      "value": "sanchibags",
+      "status": "Verified",
+      "source": "https://www.sanchibags.com/pages/contact links it"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Its contact and about pages name nobody, and no registry record was found. A press profile exists but does not meet the naming rule.",
+      "ask_for": "the founder, or the showroom manager"
+    },
+    "current_offering": "Maker and seller of cloth, jute and laptop bags, with conference kits, corporate gifts and bulk orders. It has its own factory and a Kochi showroom.",
+    "digital_footprint": "Working Shopify site with a quotation form, plus links to Instagram, Facebook and YouTube. No WhatsApp number on the contact page.",
+    "limitations": [
+      {
+        "text": "The wholesale page shows no price band, minimum quantity or delivery time.",
+        "basis": "observed",
+        "source": "https://www.sanchibags.com/pages/wholesale"
+      },
+      {
+        "text": "The contact page gives two PIN codes for the Panavila showroom (695001 and 695014) and no WhatsApp number.",
+        "basis": "observed",
+        "source": "https://www.sanchibags.com/pages/contact"
+      },
+      {
+        "text": "Bulk quotes may not be followed up.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: live site with a 2026 copyright; map entry added or updated July 2026)",
+    "sources": [
+      "https://www.sanchibags.com/",
+      "https://www.sanchibags.com/pages/contact",
+      "https://www.sanchibags.com/pages/about-us",
+      "https://www.sanchibags.com/pages/wholesale",
+      "node/13985722685"
+    ]
+  },
+  "D116": {
+    "phone": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Web search and listing pages checked; none found."
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "No owner or director named in the sources checked.",
+      "ask_for": "the owner of whichever shop is there now"
+    },
+    "current_offering": "Only the category is known from the map entry.",
+    "digital_footprint": "No website, Instagram or directory listing found in web searches. Facebook not checked.",
+    "limitations": [
+      {
+        "text": "No phone number or online listing was found beyond the map entry.",
+        "basis": "observed",
+        "source": "node/3945245614"
+      },
+      {
+        "text": "The name refers to CDs, so the sign may not describe what the shop sells today.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only a map entry dated January 2016",
+    "sources": [
+      "node/3945245614"
+    ]
+  }
+}

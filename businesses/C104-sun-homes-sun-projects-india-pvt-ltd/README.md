@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sun%20Homes%20%28Sun%20Projects%20India%20Pvt%20Ltd%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52266,76.959045) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 99306 99699 | Verified |
+| WhatsApp | +91 62820 00719 | Verified |
+| Email | mail@sunprojectsindia.com | Verified |
+| Website | https://sunprojectsindia.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Sajeev Vidhyadharan (Chairman): Verified
+- **Ask for:** the sales or marketing head at the Muttada office; site or front-desk staff cannot decide
+- **Riding order:** stop C104 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52266,76.959045) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52266,76.959045)
+- **What they do now:** Apartment and villa developer, with a home care division that maintains buildings and manages tenants for owners abroad.
+- **Digital footprint:** Own website works, with a call-back form, site-visit booking, WhatsApp link and EMI calculator. No company social profiles seen on the homepage; IndiaMART listing exists.
+- **Trading status:** Possibly closed, moved or renamed: the company looks active, but its website gives a Muttada office (opposite Pattom Sub Registrar Office), not the Kowdiar address, which still appears on IndiaMART
+
+**Current limitations:**
+- Possible: slow response to portal leads (hypothesis)
+- Possible: no overnight NRI reply (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

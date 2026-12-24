@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 232 3001 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://shahidurbarrestaurants.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D090 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4891389,76.9540757) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4891389,76.9540757)
+- **What they do now:** Family restaurant serving North Indian, South Indian and Chinese food, including biryani, al faham and porotta.
+- **Digital footprint:** The listed website is dead. A Facebook page exists (title only visible without signing in). No Instagram found; the Swiggy page found earlier returned page not found.
+- **Trading status:** Appears active (evidence: map entry edited July 2026 with the same phone number as the current listing).
+
+**Current limitations:**
+- The listed website does not load. (observed)
+- The Swiggy page found in search returned page not found. (observed)
+- Party-order calls are missed at peak time. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Shahi Durbar this means bringing family diners and party customers back, and filling the quiet hours of a day that runs from 8 am to midnight.
 

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kerala%20Travels%20Interserve%20Ltd%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511649,76.963116) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 4021630 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@ktinterserve.com | Verified |
+| Website | https://keralatravels.in | Verified |
+| Instagram | kerala_travels_interserve | Verified |
+
+- **Owner / decision-maker:** K C Chandrahasan; Jaya Chandrahasan; Geethika Sudeep; Vijayakumar S (Listed under 'Management' on the company website; the managing director is not identified there): Verified
+- **Ask for:** the front-office manager, for an introduction to the management team; counter staff cannot decide
+- **Riding order:** stop C127 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511649,76.963116) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511649,76.963116)
+- **What they do now:** Travel agency offering air ticketing, visa and documentation, MICE, and Kerala, domestic, international, cruise and honeymoon tours.
+- **Digital footprint:** Working website with an enquiry form, package pages and a payment link; links to Instagram, Facebook, X and YouTube. No full online checkout for packages was seen.
+- **Trading status:** Appears active (evidence: working company website with current contact details)
+
+**Current limitations:**
+- Package buttons lead to package or contact pages; no full online checkout was seen on the home page (observed)
+- Possible gap: package and visa enquiries need repeated manual follow-up (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

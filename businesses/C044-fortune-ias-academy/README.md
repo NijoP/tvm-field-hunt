@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Fortune%20IAS%20Academy%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522038,76.949813) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94950 15888 / +91 8138 940 888 | Verified |
+| WhatsApp | https://wa.me/9495015888 | Verified |
+| Email | enquiries@fortuneias.com / fortuneiasacademy@gmail.com | Verified |
+| Website | https://www.fortuneias.com | Verified |
+| Instagram | https://www.instagram.com/fortune.ias/ | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the managing director or the admissions / front-office manager
+- **Riding order:** stop C044 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522038,76.949813) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522038,76.949813)
+- **What they do now:** UPSC and Kerala Administrative Service coaching: prelims-cum-mains, test series, interview mentorship, foundation, junior and online courses.
+- **Digital footprint:** Working website with a WhatsApp link, plus Instagram, Facebook, YouTube, Telegram and LinkedIn links.
+- **Trading status:** Appears active (evidence: working website with a brochure uploaded in May 2026)
+
+**Current limitations:**
+- The contact page links two different Instagram accounts, which can split enquiries. (observed)
+- Possible: enquiries not followed up. (hypothesis)
+- Possible: fee reminders manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

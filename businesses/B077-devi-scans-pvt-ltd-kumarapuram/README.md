@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 407 2786 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | deviscansmail@gmail.com | Verified |
+| Website | https://www.deviscans.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Noushad Abdul Rahuman (Managing Director): Verified
+- **Ask for:** the centre manager; decisions sit with the head-office directors, so ask for the Managing Director's office
+- **Riding order:** stop B077 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.518329,76.92826) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.518329,76.92826)
+- **What they do now:** MRI, CT, ultrasound, DEXA, mammography, X-ray, ECG and other heart tests, a full laboratory and home sample collection. This is the head office of a chain listing about 40 locations.
+- **Digital footprint:** Working own website with Book Now and a results portal. No own Instagram, Facebook or WhatsApp link found on its home page; also listed on Justdial and a CGHS directory.
+- **Trading status:** Appears active (evidence: working own website naming this address as head office; not confirmed by contact)
+
+**Current limitations:**
+- The social icons on its home page open the website builder's (Wix) accounts instead of its own. (observed)
+- The home page has a working-hours heading but no hours under it. (observed)
+- Delays at a machine may not be passed on to waiting patients. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing referred patients back to Devi for the next scan or test they are due, with their consent, and starting with keeping each MRI slot at Kumarapuram used.
 - **Revenue leak:** MRI slots that slip: one patient with a 12 pm slot reports being scanned at 4:45 pm, and another was rescheduled after a machine fault. The machine is a fixed cost, so an empty slot is lost margin; that delays are not passed on to waiting patients is a hypothesis.

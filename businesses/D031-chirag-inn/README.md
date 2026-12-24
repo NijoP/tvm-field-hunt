@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2555556 / 8589994020 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@chiraginn.in | Verified |
+| Website | https://www.chiraginn.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the front-office manager, then the owner or managing director
+- **Riding order:** stop D031 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4962898,76.9480062) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4962898,76.9480062)
+- **What they do now:** Hotel on MG Road opposite the Secretariat; its own site lists 44 rooms, restaurants and an event hall. Check which restaurants are running.
+- **Digital footprint:** Own website is live but unfinished, with an enquiry-style booking form; listed on Booking.com, Expedia, Trip.com and other travel sites. No social links on the site pages checked.
+- **Trading status:** Appears active (evidence: rooms on sale on Kayak for 30-31 Dec 2026)
+
+**Current limitations:**
+- The website still carries "Lorem ipsum" filler text in its service descriptions. (observed)
+- The website booking form shows no price or availability. (observed)
+- Repeat guests probably still book through commission sites. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Each of the hotel's rooms should be sold every night through its own website, phone or front desk where possible, rather than through a booking site.
 

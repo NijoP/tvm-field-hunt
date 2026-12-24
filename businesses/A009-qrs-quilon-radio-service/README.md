@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=QRS%20%28Quilon%20Radio%20Service%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5147106,76.9456724) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 255 4460 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not publicly listed |
+| Website | https://qrs.in | Verified |
+| Instagram | https://www.instagram.com/qrs_retail_ltd | Verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact (registered office: M.G. Road)
+- **Riding order:** stop A009 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5147106,76.9456724) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5147106,76.9456724)
+- **What they do now:** Home appliances and electronics: refrigerators, air conditioners, washing machines, televisions, kitchen appliances, mobiles and laptops.
+- **Digital footprint:** Company website works in part, with Instagram, Facebook, X and YouTube links. Store-level pages not checked.
+- **Trading status:** Appears active (evidence: company website and directory listing; branch itself not confirmed)
+
+**Current limitations:**
+- The website's About page shows a 404 message. (observed)
+- The site header shows what looks like a placeholder phone number, (+01) - 2345 - 6789. (observed)
+- Store walk-in enquiries may not be logged for follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

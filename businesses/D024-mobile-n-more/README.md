@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98953 41051 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D024 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=Mobile%20N%20More%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Mobile%20N%20More%2C%20Thiruvananthapuram)
+- **What they do now:** Mobile phones, accessories and phone repair.
+- **Digital footprint:** No working website; its old Google business page is dead. Listed on Justdial and webindia123. Instagram searched, none found; Facebook not checked.
+- **Trading status:** Unconfirmed: only directory listings, one showing hours last updated in January 2024
+
+**Current limitations:**
+- Its old Google business page no longer opens and no other website was found. (observed)
+- Repair-status calls probably interrupt the technician. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Accessories should sell before they go out of date, and every phone call about a screen or battery price should become a repair job at the counter.
 

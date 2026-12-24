@@ -22,6 +22,31 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 8590 460 600 / +91 471 2339200 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | enquiry@logtechinfoway.com | Verified |
+| Website | https://logtech.in | Verified |
+| Instagram | logtech.in | Verified |
+
+- **Owner / decision-maker:** Sreekala Harikumar; Somasekharan Nair Narayana Pillai; Harikumar Kamalamma Somasekharan Nair (Directors of Logtech Infoway Private Limited (company registry record)): Verified
+- **Ask for:** branch counter staff probably cannot decide: ask for an appointment with a director or the sales head
+- **Riding order:** stop D114 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5030668,76.9530195) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5030668,76.9530195)
+- **What they do now:** Computer and electronics retailer selling laptops, custom PCs, components, phones, cameras, printers and CCTV, with repair, data recovery and networking services.
+- **Digital footprint:** Working own website and online shop, with linked Instagram, Facebook, YouTube and Discord. The service page has a Book Appointment button.
+- **Trading status:** Appears active (evidence: working website with store hours; registry status Active; map entry dated November 2025)
+
+**Current limitations:**
+- The service page lists no annual maintenance contract. (observed)
+- Custom PC and office quotes may not be followed up on fixed dates. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Logtech this means selling laptops, components and phones before they lose value, and turning custom PC and office quotations into orders and repair enquiries into jobs.
 

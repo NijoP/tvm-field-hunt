@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or whoever runs the counter
+- **Riding order:** stop D085 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.488552,76.9536759) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.488552,76.9536759)
+- **What they do now:** Only the category is known from the map entry: it is tagged as a nut shop.
+- **Digital footprint:** No website, Instagram or directory listing turned up in search. Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry dated July 2026
+
+**Current limitations:**
+- No phone number, hours or listing turned up under this name. (observed)
+- Travellers who buy once probably have no way to reorder. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For SR Cashews this means selling each cashew grade and pack size while it is fresh, and turning gift-pack and office buyers into repeat orders.
 

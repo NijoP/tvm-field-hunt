@@ -24,11 +24,11 @@
 | A018 | [Josco Jewellers](A018-josco-jewellers/README.md) | Jewellery, Footwear, Opticians & Accessories | 1 | baseline | chain/corporate  |
 | A019 | [Oxygen Digital](A019-oxygen-digital/README.md) | Mobile, Electronics & Computers | 1 | baseline | chain/corporate  |
 | A020 | [MOCHI](A020-mochi/README.md) | Jewellery, Footwear, Opticians & Accessories | 1 | baseline | chain/corporate  |
-| A021 | [Pattom Royal Hotel](A021-pattom-royal-hotel/README.md) | Hotels, Stays & Travel | 4 | deep |  |
+| A021 | [Pattom Royal Hotel](A021-pattom-royal-hotel/README.md) | Hotels, Stays & Travel | 4 | deep | see note |
 | A022 | [Marvel Sports And Music](A022-marvel-sports-and-music/README.md) | Pet, Kids & Specialty Retail | 3 | baseline |  |
 | A023 | [TrueSelf Aesthetic Makeovers](A023-trueself-aesthetic-makeovers/README.md) | Clinics, Dental & Diagnostics | 3 | baseline |  |
 | A024 | [Bemax Academy](A024-bemax-academy/README.md) | Coaching, Education & Books | 1 | baseline | chain/corporate closure risk  |
-| A025 | [MASTROFONE PATTOM](A025-mastrofone-pattom/README.md) | Mobile, Electronics & Computers | 4 | deep |  |
+| A025 | [MASTROFONE PATTOM](A025-mastrofone-pattom/README.md) | Mobile, Electronics & Computers | 4 | deep | see note |
 | A026 | [Ramraj Cotton](A026-ramraj-cotton/README.md) | Clothing, Textiles & Boutiques | 1 | baseline | chain/corporate  |
 | A027 | [Pattom Cafe](A027-pattom-cafe/README.md) | Restaurants, Cafes & Bakeries | 2 | baseline |  |
 | A028 | [Ideal Bakers](A028-ideal-bakers/README.md) | Restaurants, Cafes & Bakeries | 3 | baseline |  |
@@ -142,7 +142,7 @@
 | B063 | [Newton Computer Centre](B063-newton-computer-centre/README.md) | Offices & Business Services | 2 | baseline |  |
 | B064 | [Essar Bakery](B064-essar-bakery/README.md) | Restaurants, Cafes & Bakeries | 3 | baseline |  |
 | B065 | [Aaryas Vegetarian Hotel](B065-aaryas-vegetarian-hotel/README.md) | Restaurants, Cafes & Bakeries | 2 | baseline |  |
-| B066 | [Guardian Health Care](B066-guardian-health-care/README.md) | Clinics, Dental & Diagnostics | 5 | deep |  |
+| B066 | [Guardian Health Care](B066-guardian-health-care/README.md) | Clinics, Dental & Diagnostics | 5 | deep | see note |
 | B067 | [Juice Empire](B067-juice-empire/README.md) | Restaurants, Cafes & Bakeries | 1 | baseline |  |
 | B068 | [Margin Free Market (Medical College)](B068-margin-free-market-medical-college/README.md) | Grocery, Fresh & Specialty Food | 2 | baseline |  |
 | B069 | [Pantry](B069-pantry/README.md) | Restaurants, Cafes & Bakeries | 2 | baseline |  |

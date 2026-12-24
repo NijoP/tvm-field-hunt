@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chandra%20Books%20Retail%20Store%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4882597,76.9491972) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D070 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4882597,76.9491972) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4882597,76.9491972)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No listing found for this shop. A Chandra Book Stall is listed at Pappanamcode, with no evidence of a link. Social pages not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Stock questions come by phone (hypothesis)
+- Customers leave when a title is not found (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

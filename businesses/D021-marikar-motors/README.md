@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Marikar%20Motors%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4985861,76.9483769) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 88792 82231 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Zulfiquar Marikar (Managing Director, Marikar (Motors) Ltd): Verified
+- **Ask for:** branch staff cannot decide: ask for the group head office of Marikar (Motors) Ltd
+- **Riding order:** stop D021 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4985861,76.9483769) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4985861,76.9483769)
+- **What they do now:** Vehicle dealer group on MG Road, listed as a Royal Enfield dealer and also as a Canon office-equipment dealer.
+- **Digital footprint:** Has pages on the Royal Enfield and Canon dealer locators. No own corporate website surfaced in two searches; Instagram not separately checked.
+- **Trading status:** Appears active (evidence: registry-based record shows the company as active, page updated December 2026)
+
+**Current limitations:**
+- Different brands are listed on separate dealer pages, so customer records may not be shared. (hypothesis)
+- Test rides and service reminders may be followed up by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

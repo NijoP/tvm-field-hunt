@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hercules%20Maruti%20-%20Maruti%20Suzuki%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522291,76.959134) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | herculesmaruti.com | Listed, not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the showroom manager for an introduction only; branch staff cannot decide: ask for the Hercules group head-office contact
+- **Riding order:** stop C107 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522291,76.959134) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522291,76.959134)
+- **What they do now:** Maruti Suzuki car dealership, listed as Hercules Automobiles at Sreedhanya Castle, near Kowdiar Square.
+- **Digital footprint:** Listed on car portals. The website named by a company directory did not resolve. Instagram and Facebook not checked.
+- **Trading status:** Appears active (evidence: undated dealer listings on CarHP and DriveSpark at Sreedhanya Castle, Kowdiar)
+
+**Current limitations:**
+- The website a company directory lists for the dealer, herculesmaruti.com, did not resolve (2026-12-24) (observed)
+- Possible: no service-due reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

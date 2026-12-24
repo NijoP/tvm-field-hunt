@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Spring%20Gardens%20Clinic%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52145,76.9406705) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager
+- **Riding order:** stop A037 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52145,76.9406705) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52145,76.9406705)
+- **What they do now:** Family and specialist clinic, listed as Spring Garden Medical Specialists & Family Clinic, Kulangara Lane, Pattom.
+- **Digital footprint:** Listed on local and doctor directories. No own website surfaced in two searches; social media not checked.
+- **Trading status:** Unconfirmed: map entry and directory listings only, under a slightly different name
+
+**Current limitations:**
+- Appointments may be handled only by phone and in person. (hypothesis)
+- Head office may control systems and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

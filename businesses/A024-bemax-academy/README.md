@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bemax%20Academy%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager; branch staff cannot decide: ask for the head office in Kollam
+- **Riding order:** stop A024 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Bemax%20Academy%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Bemax%20Academy%2C%20Thiruvananthapuram)
+- **What they do now:** Coaching for IELTS and TOEFL at the Pattom branch, according to one directory; other branches list OET and nursing licence exams.
+- **Digital footprint:** Listed on several course directories. No own website address surfaced in two searches; social media not checked.
+- **Trading status:** Unconfirmed: directory listings only
+
+**Current limitations:**
+- Course enquiries may not be followed up quickly or logged. (hypothesis)
+- Head office may control systems and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

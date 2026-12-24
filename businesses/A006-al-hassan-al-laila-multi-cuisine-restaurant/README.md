@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 400 0003 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A006 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5142401,76.9456658) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5142401,76.9456658)
+- **What they do now:** Arabian and multicuisine restaurant with a takeaway counter; listed dishes include Afghani tandoor chicken, chicken biriyani, chicken kurma, oratti and porotta.
+- **Digital footprint:** No own website, Instagram or Facebook page found in searches. A customer review mentions ordering through Zomato; its current Zomato or Swiggy pages were not checked.
+- **Trading status:** Possibly closed, moved or renamed: renamed from Al Hassan to Al Laila at the same Plamoodu spot. The listing under the new name shows customer reviews dated October 2026, so it appears to be trading.
+
+**Current limitations:**
+- Two names (Al Hassan, Al Laila) and two phone numbers are in circulation online. (observed)
+- Party and bulk enquiries by phone are missed at rush hour. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning people who come once for the chicken biriyani or Afghani tandoor chicken, at the counter or through Zomato, into repeat diners and party-order customers, and filling the quieter hours between noon and midnight.
 - **Revenue leak:** Wrong orders: a Zomato customer reported receiving uncooked chicken instead of chilli beef, and the dossier lists refunds on wrong orders as a probable leak. Hypothesis: party and bulk enquiries are also lost at rush hour.

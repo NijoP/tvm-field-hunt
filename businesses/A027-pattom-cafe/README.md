@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pattom%20Cafe%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5186786,76.942662) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A027 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5186786,76.942662) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5186786,76.942662)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- No online ordering or regular-customer list may be in use. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

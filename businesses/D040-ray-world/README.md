@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 75919 10191 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the boutique manager
+- **Riding order:** stop D040 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Ray%20World%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Ray%20World%2C%20Thiruvananthapuram)
+- **What they do now:** Women's boutique with sarees, designer and printed kurtis and jute sarees; also bridal wear, tailoring, alterations and embroidery, according to directories.
+- **Digital footprint:** No own website or Instagram found. One directory snippet points to Facebook without a page name, so no Facebook page could be confirmed. Delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: only undated directory listings were found, no map entry; no sign of closure.
+
+**Current limitations:**
+- No official web or social page turned up in searches. (observed)
+- Calls asking whether an order is ready interrupt the counter and the tailors. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** New sarees and kurtis should sell quickly, slow ones such as jute sarees should be cleared, and stitching orders should be ready on the promised date.
 

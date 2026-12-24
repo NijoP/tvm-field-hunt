@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=PAN%20card%20office%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529045,76.938849) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the person at the desk
+- **Riding order:** stop A072 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529045,76.938849) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529045,76.938849)
+- **What they do now:** PAN card application help, from the map entry name.
+- **Digital footprint:** Search found only general PAN-centre directories, with no listing tied to this office.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Application status is probably tracked by hand and answered by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

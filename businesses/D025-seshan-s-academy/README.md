@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Seshan%27s%20Academy%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 4011291 / 2337702 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the academy director or the office manager
+- **Riding order:** stop D025 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Seshan%27s%20Academy%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Seshan%27s%20Academy%2C%20Thiruvananthapuram)
+- **What they do now:** Coaching for competitive exams, listed for UPSC and bank exams.
+- **Digital footprint:** Found only on coaching directories. No own website surfaced in two searches; Instagram not separately checked.
+- **Trading status:** Unconfirmed: several undated coaching directories list it; no recent evidence found
+
+**Current limitations:**
+- Enquiries probably arrive in bursts and may not all be followed up. (hypothesis)
+- Fee reminders are probably made by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

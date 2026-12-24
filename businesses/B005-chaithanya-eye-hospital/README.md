@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chaithanya%20Eye%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529600349999999,76.9379591) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 04712447183 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | chaithanyaeye@gmail.com | Listed, not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hospital administrator or front-office manager
+- **Riding order:** stop B005 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529600349999999,76.9379591) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529600349999999,76.9379591)
+- **What they do now:** Eye hospital and research institute at Kesavadasapuram, on the CGHS empanelled hospital list.
+- **Digital footprint:** Listed on Bajaj Finserv Health, the CGHS hospital list and ThreeBestRated. Two searches did not show an own website; social pages not checked separately.
+- **Trading status:** Appears active (evidence: current listings on health directories and the CGHS hospital list; undated)
+
+**Current limitations:**
+- Appointment calls and follow-up reminders are probably handled by the front desk. (hypothesis)
+- Purchases probably go through hospital management. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

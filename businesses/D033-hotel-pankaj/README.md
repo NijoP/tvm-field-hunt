@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | High: one listing marks it Temporarily Closed (undated, unconfirmed) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2464645 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | hotelpankaj@bsnl.in | Listed, not verified |
+| Website | http://www.pankajhotel.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the general manager or the front-office manager
+- **Riding order:** stop D033 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4958271,76.9479098) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4958271,76.9479098)
+- **What they do now:** 50-room hotel opposite the Secretariat, listed with restaurants, a beer and wine parlour and banquet halls.
+- **Digital footprint:** The website on its map entry no longer shows hotel content. Listed on Kerala Tourism and on travel booking sites such as Expedia and Hotels.com; whether rooms can be booked now was not confirmed.
+- **Trading status:** Possibly closed, moved or renamed: Wanderlog labels it Temporarily Closed, with no date or reason. No closure news was found, so phone first
+
+**Current limitations:**
+- The listed website address redirects to a generic lander page. (observed)
+- One listing labels the hotel Temporarily Closed. (observed)
+- Hall and room enquiries may arrive by phone without being logged. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 > **WARNING: this hotel may be temporarily closed.** Wanderlog marks it "Temporarily Closed" (undated, unconfirmed). Phone +91 471 2464645 or 2464815 before riding there. Do not sign or collect payment until it is confirmed as trading.
 

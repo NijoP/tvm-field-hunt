@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nilkamal%20Neo%20Combines%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5272597,76.9392181) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the showroom manager
+- **Riding order:** stop A063 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5272597,76.9392181) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5272597,76.9392181)
+- **What they do now:** Furniture store selling Nilkamal products.
+- **Digital footprint:** Quickerala category listing. An IndiaMART profile for a Neo Combines exists but gives a Kollam address. No own website found.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Walk-in enquiries probably leave without follow-up. (hypothesis)
+- Quotes are probably prepared by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

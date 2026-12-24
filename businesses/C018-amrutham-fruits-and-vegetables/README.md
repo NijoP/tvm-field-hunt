@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Amrutham%20Fruits%20and%20vegetables%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520233,76.94505) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C018 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520233,76.94505) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520233,76.94505)
+- **What they do now:** Fruit and vegetables, going by its name; range not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Daily demand may be guessed, leading to wastage. (hypothesis)
+- Regular customers may order only by phone or in person. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

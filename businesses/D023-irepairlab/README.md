@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98099 06090 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the head technician
+- **Riding order:** stop D023 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=iRepairLab%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=iRepairLab%2C%20Thiruvananthapuram)
+- **What they do now:** Phone and tablet repair (screen, motherboard, camera and water damage), with a stated focus on Apple devices, plus phone sales and accessories.
+- **Digital footprint:** No working website found. Facebook page 'I Repair Lab' (facebook.com/soofiiphones) and Justdial listings. No Instagram found; booking apps not checked.
+- **Trading status:** Appears active (evidence: current directory listings with opening hours; undated, so confirm by phone)
+
+**Current limitations:**
+- No working website or public price guide was found. (observed)
+- It is listed under two names, iRepairLab and I Repair Lab. (observed)
+- Repair status is probably given by phone, which interrupts technicians. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Here it is mainly the service half: every price enquiry for a screen, motherboard, camera or water-damage repair should become a job, and every finished phone should be collected.
 

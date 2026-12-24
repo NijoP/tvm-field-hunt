@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kailas%20Dental%20Aesthetic%20%26%20Implant%20Centre%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager
+- **Riding order:** stop B075 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Kailas%20Dental%20Aesthetic%20%26%20Implant%20Centre%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Kailas%20Dental%20Aesthetic%20%26%20Implant%20Centre%2C%20Thiruvananthapuram)
+- **What they do now:** Dental, aesthetic and implant treatment, going by its name and directory listings.
+- **Digital footprint:** Listed on QuickErala and WhatClinic. No own website or Instagram surfaced in two searches; online booking not checked.
+- **Trading status:** Unconfirmed: only undated directory listings
+
+**Current limitations:**
+- Appointments may run on tokens or phone calls, without automatic reminders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

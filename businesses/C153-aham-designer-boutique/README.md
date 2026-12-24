@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aham%20Designer%20Boutique%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511771,76.969516) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-9074742659 | Verified |
+| WhatsApp | https://wa.link/h5yztd | Verified |
+| Email | info@aham.store | Verified |
+| Website | https://aham.store | Verified |
+| Instagram | ahamboutique | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the boutique manager
+- **Riding order:** stop C153 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511771,76.969516) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511771,76.969516)
+- **What they do now:** Designer boutique and retail store selling sarees, salwar sets, kurtas, blouses, kids wear and jewellery, in store and online.
+- **Digital footprint:** Working online store with cart, customer login, a WhatsApp link, and Instagram, Facebook and YouTube links.
+- **Trading status:** Appears active (evidence: working online store showing a 2026 collection)
+
+**Current limitations:**
+- The phone number on its own website differs from the one in the directory listing (observed)
+- Possible gap: stock enquiries answered one by one (hypothesis)
+- Possible gap: order status calls (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

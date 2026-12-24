@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Levi%27s%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5271863,76.9388999) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +914714014628 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://stores.levi.in/levi-s-exclusive-store-clothing-shop-kesavadasapuram-thiruvananthapuram-329182/Home | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact
+- **Riding order:** stop A062 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5271863,76.9388999) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5271863,76.9388999)
+- **What they do now:** Levi's exclusive store selling jeans, tops, trousers, footwear and accessories.
+- **Digital footprint:** Has a working page on the Levi's store locator with phone and hours. No store-specific Instagram on that page.
+- **Trading status:** Appears active (evidence: live store page on the official Levi's store locator with daily hours)
+
+**Current limitations:**
+- Brand head office probably controls software and spending. (hypothesis)
+- Local customer follow-up is probably limited to brand campaigns. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

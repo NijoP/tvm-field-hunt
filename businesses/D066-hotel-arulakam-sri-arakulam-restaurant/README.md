@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Arulakam%20/%20Sri%20Arakulam%20restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4881591,76.9483611) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop D066 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4881591,76.9483611) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4881591,76.9483611)
+- **What they do now:** Vegetarian restaurant near Overbridge junction. No room or lodging listing was found, so it may be a restaurant only.
+- **Digital footprint:** Appears on Wanderlog and Restaurant Guru without a phone number. No own website found; Instagram, Facebook and delivery apps not checked.
+- **Trading status:** Appears active (evidence: restaurant listings with opening hours on two directories; undated)
+
+**Current limitations:**
+- Two restaurant listings show no phone number (observed)
+- Calls and takeaway orders are probably handled at the cash counter in the rush (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

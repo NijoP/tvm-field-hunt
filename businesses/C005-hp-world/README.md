@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=hp%20world%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520257,76.944377) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 86575 68535 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home | Verified |
+| Instagram | hp_india | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner (operator: Tristar Gadget); branch staff cannot decide
+- **Riding order:** stop C005 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520257,76.944377) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520257,76.944377)
+- **What they do now:** HP laptops, desktops, tablets, printers and HyperX gaming accessories.
+- **Digital footprint:** Working store page on HP World's site with a call-back request form. Social accounts belong to the national brand.
+- **Trading status:** Appears active (evidence: live HP World store page). The page showed 'Closed' when fetched, with no hours or reason, so confirm by phone
+
+**Current limitations:**
+- The store page shows no opening hours or WhatsApp number. (observed)
+- Customers may have to call for repair status; service-contract reminders may be manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

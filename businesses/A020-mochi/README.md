@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MOCHI%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5173202,76.9430905) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 409 9888 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office
+- **Riding order:** stop A020 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5173202,76.9430905) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5173202,76.9430905)
+- **What they do now:** Mochi branded footwear outlet, listed at Condor Plaza, Pattom.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: map entry and one directory listing only
+
+**Current limitations:**
+- The shop may have no customer list for repeat sales or offers. (hypothesis)
+- Head office may control systems and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

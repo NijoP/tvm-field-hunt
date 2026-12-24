@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Crocs%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5273994,76.9388859) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact
+- **Riding order:** stop A064 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5273994,76.9388859) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5273994,76.9388859)
+- **What they do now:** Crocs footwear outlet, from the map entry.
+- **Digital footprint:** Search found no listing for this outlet. Brand store locator not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Brand head office probably controls software and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

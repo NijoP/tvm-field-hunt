@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paranoia%20Systems%20International%20Pvt.%20Ltd.%20%28PSI%20Pvt.%20Ltd.%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52029,76.946348) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918044566482,4010 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the managing director or the office manager
+- **Riding order:** stop C026 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52029,76.946348) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52029,76.946348)
+- **What they do now:** Systems integration, system development and web design, with 3D printing, network and security-system services also listed on IndiaMART.
+- **Digital footprint:** IndiaMART seller pages. No own website surfaced in two searches; Instagram not checked.
+- **Trading status:** Unconfirmed: a map entry and an undated IndiaMART listing at Marappalam, Pattom
+
+**Current limitations:**
+- An IT firm may build its own tools, so it may be a weak prospect or a possible partner. (hypothesis)
+- Client enquiries and document follow-ups may be handled by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

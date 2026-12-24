@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Thailam%20Paint%20Shop%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529548949999999,76.93034399999999) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918071499498 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the manager on duty
+- **Riding order:** stop B022 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529548949999999,76.93034399999999) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529548949999999,76.93034399999999)
+- **What they do now:** Asian Paints Colourideas dealer, listed as Thayillam Paints, selling paints, textures, wallpaper and waterproofing products.
+- **Digital footprint:** Has a dealer page on the Asian Paints site with a consultation form. No own website or Instagram found in search.
+- **Trading status:** Appears active (evidence: live Asian Paints dealer page with opening hours, under the spelling Thayillam Paints)
+
+**Current limitations:**
+- The dealer page lists no email or WhatsApp contact. (observed)
+- Contractor and repeat-customer follow-up is probably manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

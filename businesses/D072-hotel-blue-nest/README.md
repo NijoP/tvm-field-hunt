@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Blue%20Nest%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4886752,76.9494335) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 4713012800 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.hotelbluenest.in/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop D072 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4886752,76.9494335) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4886752,76.9494335)
+- **What they do now:** Hotel rooms on Manjalikulam Road, Thampanoor.
+- **Digital footprint:** Website listed on the map entry fails its security check. Listed on Kayak, Momondo and Cvent. Instagram not checked.
+- **Trading status:** Appears active (evidence: current travel-site listings with matching phone number)
+
+**Current limitations:**
+- Website fails to load securely: the certificate does not cover its domain (observed)
+- Likely dependence on travel sites for bookings (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

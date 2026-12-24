@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-9633313130 | Verified |
+| WhatsApp | 919633313130 | Verified |
+| Email | mastrofonekerala@gmail.com | Verified |
+| Website | http://www.mastrofone.in | Verified |
+| Instagram | https://www.instagram.com/mastrofone/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A025 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5181367,76.9425854) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5181367,76.9425854)
+- **What they do now:** Sells smartphones, tablets, smartwatches and accessories at Pattom. A Samsung-listed service centre under the same name operates from a separate Pattom address.
+- **Digital footprint:** Own web store on plain http with cart, order tracking and a WhatsApp button; it links to Instagram and a Facebook page. Social activity and delivery apps: not checked.
+- **Trading status:** Appears active (evidence: web store online with a 2026-2027 copyright line; listed as a Samsung service centre)
+
+**Current limitations:**
+- The secure (https) address fails on an expired certificate and the address without www returns an almost empty page, so some visitors cannot reach the store. (observed)
+- The home page shows five different phone numbers, and the service centre is listed with others, so a caller can reach the wrong counter. (observed)
+- Repair-status and price enquiries probably take counter time and are not followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Selling phones, tablets and accessories before newer models replace them, and turning each price, exchange or repair question at the Pattom counter into a sale or a service job.
 - **Revenue leak:** The shop's website does not open, and the shop and service centre have different addresses and numbers, so callers can reach the wrong counter. Hypothesis: price and exchange enquiries that do not buy the same day are not followed up.

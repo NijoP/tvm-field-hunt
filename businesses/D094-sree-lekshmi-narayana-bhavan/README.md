@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sree%20Lekshmi%20Narayana%20Bhavan%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4892769,76.9539821) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 233 1296 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D094 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4892769,76.9539821) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4892769,76.9539821)
+- **What they do now:** Pure vegetarian South Indian breakfast and meals.
+- **Digital footprint:** Listed on Yappe and Wanderlog. No own website found; Instagram and delivery apps not checked.
+- **Trading status:** Appears active (evidence: two directory listings at the same address; undated)
+
+**Current limitations:**
+- Calls likely missed during the lunch and dinner rush (hypothesis)
+- No customer list to call back (hypothesis)
+- Menu may be outdated online (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

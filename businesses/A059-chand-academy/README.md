@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chand%20Academy%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5261462,76.9393292) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | (0471) 2534164 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the academy director or the office manager
+- **Riding order:** stop A059 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5261462,76.9393292) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5261462,76.9393292)
+- **What they do now:** Coaching centre; a TargetStudy listing says CA, CS and ICWA coaching at Chand House, Pattom.
+- **Digital footprint:** TargetStudy directory listing. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Admission enquiries are probably followed up by hand. (hypothesis)
+- Fee and class reminders are probably manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

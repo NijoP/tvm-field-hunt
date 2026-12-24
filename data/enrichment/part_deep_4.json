@@ -1,0 +1,739 @@
+{
+  "A025": {
+    "phone": {
+      "value": "+91-9633313130",
+      "status": "Verified",
+      "source": "http://www.mastrofone.in ; also node/10588876969"
+    },
+    "whatsapp": {
+      "value": "919633313130",
+      "status": "Verified",
+      "source": "http://www.mastrofone.in (WhatsApp button, api.whatsapp.com link)"
+    },
+    "email": {
+      "value": "mastrofonekerala@gmail.com",
+      "status": "Verified",
+      "source": "http://www.mastrofone.in"
+    },
+    "website": {
+      "value": "http://www.mastrofone.in",
+      "status": "Verified",
+      "source": "Loads over plain http with www on 24 Dec 2026; the https address fails on an expired certificate and http://mastrofone.in without www returns an almost empty page"
+    },
+    "instagram": {
+      "value": "https://www.instagram.com/mastrofone/",
+      "status": "Verified",
+      "source": "Linked from http://www.mastrofone.in"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Own home page and two web searches name no owner",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Sells smartphones, tablets, smartwatches and accessories at Pattom. A Samsung-listed service centre under the same name operates from a separate Pattom address.",
+    "digital_footprint": "Own web store on plain http with cart, order tracking and a WhatsApp button; it links to Instagram and a Facebook page. Social activity and delivery apps: not checked.",
+    "limitations": [
+      {
+        "text": "The secure (https) address fails on an expired certificate and the address without www returns an almost empty page, so some visitors cannot reach the store.",
+        "basis": "observed",
+        "source": "https://www.mastrofone.in"
+      },
+      {
+        "text": "The home page shows five different phone numbers, and the service centre is listed with others, so a caller can reach the wrong counter.",
+        "basis": "observed",
+        "source": "http://www.mastrofone.in ; https://www.gsmspecs.com/service-center/samsung/thiruvananthapuram"
+      },
+      {
+        "text": "Repair-status and price enquiries probably take counter time and are not followed up.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: web store online with a 2026-2027 copyright line; listed as a Samsung service centre)",
+    "sources": [
+      "http://www.mastrofone.in",
+      "node/10588876969",
+      "https://www.gsmspecs.com/service-center/samsung/thiruvananthapuram"
+    ]
+  },
+  "A073": {
+    "phone": {
+      "value": "09446889977",
+      "status": "Listed, not verified",
+      "source": "node/13086399232 (map entry only)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none; Instagram itself was not searched"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches name no owner",
+      "ask_for": "the owner (muthalali) or the senior stylist"
+    },
+    "current_offering": "Hair salon. A directory entry for \"Meduza Hair Style\", very likely the same shop, lists hair colour, spa, straightening, smoothening, keratin, beard styling, waxing and facials.",
+    "digital_footprint": "No own website or social profile turned up in two web searches; it has a magicpin directory page. Online booking: none seen, booking apps not checked individually.",
+    "limitations": [
+      {
+        "text": "The name differs between the map (Hair Salon) and the directory (Hair Style), which makes it harder to find online.",
+        "basis": "observed",
+        "source": "node/13086399232 ; https://magicpin.in/india/Thiruvananthapuram/Kesavadasapuram/Beauty/?feat=MALE"
+      },
+      {
+        "text": "Bookings probably come by phone and walk-in, and calls may be missed while the stylist is working.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only a map entry dated 21 Aug 2025 and an undated directory listing",
+    "sources": [
+      "node/13086399232",
+      "https://magicpin.in/india/Thiruvananthapuram/Kesavadasapuram/Beauty/?feat=MALE"
+    ]
+  },
+  "B045": {
+    "phone": {
+      "value": "0471-2445940 / 7909266601",
+      "status": "Verified",
+      "source": "https://drgopinaths.com/Contact.html (Medical College centre)"
+    },
+    "whatsapp": {
+      "value": "919495817285",
+      "status": "Verified",
+      "source": "https://drgopinaths.com/Contact.html (WhatsApp link; group customer-care number)"
+    },
+    "email": {
+      "value": "dgds91@gmail.com",
+      "status": "Verified",
+      "source": "https://drgopinaths.com/Contact.html"
+    },
+    "website": {
+      "value": "https://drgopinaths.com",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "https://www.instagram.com/drgopinaths91",
+      "status": "Verified",
+      "source": "Linked from https://drgopinaths.com/Contact.html"
+    },
+    "owner": {
+      "name": "Dr. G. Gopinath",
+      "role": "Chief Executive",
+      "status": "Verified",
+      "source": "https://drgopinaths.com/Our-Team.html",
+      "ask_for": "the centre manager or front-office manager, then the Chief Executive's office"
+    },
+    "current_offering": "Ultrasound, Doppler, digital X-ray, ECG, laboratory tests, home collection and corporate health checks, with several city branches.",
+    "digital_footprint": "Working website with a home-collection form, online reports and a WhatsApp link; it links to Facebook, Instagram and Twitter. Social activity: not checked.",
+    "limitations": [
+      {
+        "text": "The website contradicts itself: the number 7909266604 is given for Sreekaryam in one list and Pothencode in another.",
+        "basis": "observed",
+        "source": "https://drgopinaths.com/Contact.html"
+      },
+      {
+        "text": "Public reviews describe scans as first come, first served with a long wait.",
+        "basis": "observed",
+        "source": "https://cghshospitals.com/facility/dr-gopinaths-diagnostic-services-2892"
+      },
+      {
+        "text": "Yearly check-up patients are probably not recalled systematically.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website with current branch phones and online services)",
+    "sources": [
+      "https://drgopinaths.com",
+      "https://drgopinaths.com/Contact.html",
+      "https://drgopinaths.com/Our-Team.html",
+      "https://drgopinaths.com/About.html",
+      "https://drgopinaths.com/Packages.php",
+      "https://drgopinaths.com/Corporate-Services.html",
+      "https://drgopinaths.com/Download.html",
+      "https://cghshospitals.com/facility/dr-gopinaths-diagnostic-services-2892"
+    ]
+  },
+  "B078": {
+    "phone": {
+      "value": "9847043944",
+      "status": "Verified",
+      "source": "https://drramachandranonline.com/contact/ (also lists 9895047985 and 0471-2442465)"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link seen on its own site pages checked (home, contact, about)"
+    },
+    "email": {
+      "value": "mr.diag@yahoo.co.in",
+      "status": "Verified",
+      "source": "https://drramachandranonline.com ; the contact page also shows mr.diag@yahoo.com"
+    },
+    "website": {
+      "value": "https://drramachandranonline.com",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No social links on its own site; no separate search made"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "The site lists three doctors but does not say who owns or runs the centre",
+      "ask_for": "the centre manager, or the doctor in charge"
+    },
+    "current_offering": "Clinical lab, digital X-ray, ultrasound, ECG, lung function test, diabetes clinic, health packages and home sample collection.",
+    "digital_footprint": "Working website with package prices, a booking form and advertised online reports; no social media links on the site. Booking apps: not checked.",
+    "limitations": [
+      {
+        "text": "The packages page shows prices but has no booking step; booking is a separate form.",
+        "basis": "observed",
+        "source": "https://drramachandranonline.com/packages/"
+      },
+      {
+        "text": "Published hours end at 4 pm, Monday to Saturday.",
+        "basis": "observed",
+        "source": "https://drramachandranonline.com/contact/"
+      },
+      {
+        "text": "Enquiries made after 4 pm probably wait until the next morning.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website with prices, hours and phones; no dated recent activity seen)",
+    "sources": [
+      "https://drramachandranonline.com",
+      "https://drramachandranonline.com/contact/",
+      "https://drramachandranonline.com/about-us/",
+      "https://drramachandranonline.com/packages/"
+    ]
+  },
+  "C046": {
+    "phone": {
+      "value": "+91 9072344011",
+      "status": "Verified",
+      "source": "https://www.thereforeim.in/our-locations (Trivandrum clinic). A directory shows +91 90722 42222 instead"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link on the clinic site pages checked; its booking login uses a WhatsApp code"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "None on the clinic site pages checked or the shop home page"
+    },
+    "website": {
+      "value": "https://www.thereforeim.in",
+      "status": "Verified",
+      "source": "Clinic and booking site, loaded 24 Dec 2026; products are sold at https://thereforeim.com"
+    },
+    "instagram": {
+      "value": "https://www.instagram.com/thereforeim.in/",
+      "status": "Verified",
+      "source": "Linked from https://www.thereforeim.in/our-locations"
+    },
+    "owner": {
+      "name": "Fathima Sheriff",
+      "role": "Director of Nilufer Aesthetics Private Limited, the operating company",
+      "status": "Verified",
+      "source": "Company-registry aggregators agree on this name: https://qorpiq.com/company/nilufer-aesthetics-private-limited/U74993KL2018PTC052775 (opened) and https://www.registrationwala.com/company/nilufer-aesthetics-private-limited/U74993KL2018PTC052775 (search extract). They disagree on the other directors, so those are left out",
+      "ask_for": "branch staff cannot decide: ask for the Kochi corporate-office contact"
+    },
+    "current_offering": "Skin, hair, body and wellness treatments, with a Rs 500 consultation registration fee. The company also sells its own skincare and supplements online.",
+    "digital_footprint": "Working clinic website with online consultation booking and payment, plus a separate product shop; the clinic site links to Instagram, Facebook and X. Social activity: not checked.",
+    "limitations": [
+      {
+        "text": "The callback form promises a reply only within one working day.",
+        "basis": "observed",
+        "source": "https://www.thereforeim.in/talk-to-an-expert"
+      },
+      {
+        "text": "The clinic and the product shop run on two separate websites.",
+        "basis": "observed",
+        "source": "https://www.thereforeim.in ; https://thereforeim.com"
+      },
+      {
+        "text": "Patients on multi-session courses may drop out midway without a prompt.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: branch listed on the clinic site with phone and hours, online booking live)",
+    "sources": [
+      "https://www.thereforeim.in",
+      "https://www.thereforeim.in/our-locations",
+      "https://www.thereforeim.in/about-us",
+      "https://www.thereforeim.in/book-a-consultation",
+      "https://www.thereforeim.in/talk-to-an-expert",
+      "https://thereforeim.com",
+      "https://qorpiq.com/company/nilufer-aesthetics-private-limited/U74993KL2018PTC052775",
+      "https://www.registrationwala.com/company/nilufer-aesthetics-private-limited/U74993KL2018PTC052775",
+      "https://www.companydetails.in/company/nilufer-aesthetics-private-limited",
+      "node/13926156489"
+    ]
+  },
+  "C122": {
+    "phone": {
+      "value": "+91-471-2310030 / +91-9497403000 / +91-9497439000",
+      "status": "Verified",
+      "source": "https://avenuekowdiar.com/tariff&contact.htm"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link seen on its own site pages checked"
+    },
+    "email": {
+      "value": "mail@avenuekowdiar.com",
+      "status": "Verified",
+      "source": "https://avenuekowdiar.com/tariff&contact.htm"
+    },
+    "website": {
+      "value": "https://avenuekowdiar.com",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "https://www.instagram.com/avenuekowdiar/",
+      "status": "Verified",
+      "source": "Linked from https://avenuekowdiar.com"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "https://avenuekowdiar.com/about_us.htm says only that a Trivandrum-based family owns it",
+      "ask_for": "the owner family or the caretaker; phone ahead"
+    },
+    "current_offering": "A restored heritage house let as one full air-conditioned villa for up to 16 adults. Its site lists Rs 25,000 excluding breakfast.",
+    "digital_footprint": "Working but dated website linking to Facebook, Instagram and a Google Calendar; also listed on Airbnb. No online booking or payment seen on its own site.",
+    "limitations": [
+      {
+        "text": "No online booking or payment on its own site; guests must phone or email.",
+        "basis": "observed",
+        "source": "https://avenuekowdiar.com/tariff&contact.htm"
+      },
+      {
+        "text": "The home page offers free breakfast while the tariff page excludes it.",
+        "basis": "observed",
+        "source": "https://avenuekowdiar.com ; https://avenuekowdiar.com/tariff&contact.htm"
+      },
+      {
+        "text": "Enquiries from abroad may arrive at night and wait for a reply.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website and an Airbnb listing; no dated recent activity seen)",
+    "sources": [
+      "https://avenuekowdiar.com",
+      "https://avenuekowdiar.com/tariff&contact.htm",
+      "https://avenuekowdiar.com/about_us.htm",
+      "https://www.airbnb.co.uk/rooms/15802934",
+      "node/7472875340"
+    ]
+  },
+  "D006": {
+    "phone": {
+      "value": "+91 471 247 5893",
+      "status": "Verified",
+      "source": "node/3434931894 and https://wanderlog.com/place/details/1186384/hotel-aruna-pure-veg agree"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none; Wanderlog lists no website"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none; Instagram itself was not searched"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches name no owner",
+      "ask_for": "the owner (muthalali) or the manager at the cash counter"
+    },
+    "current_offering": "Pure vegetarian restaurant serving dosa, poori masala and similar meals, 7 am to 10:30 pm daily, with takeaway.",
+    "digital_footprint": "No own website or Instagram turned up in two web searches. A review on a directory mentions Zomato orders; its Zomato page was not opened.",
+    "limitations": [
+      {
+        "text": "No own website or online menu was found in searches.",
+        "basis": "observed",
+        "source": "https://wanderlog.com/place/details/1186384/hotel-aruna-pure-veg (no website listed)"
+      },
+      {
+        "text": "Calls are probably missed during the breakfast and lunch rush.",
+        "basis": "hypothesis",
+        "source": ""
+      },
+      {
+        "text": "Office and party orders probably come only from people who already know the place.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: customer review dated 16 November 2026 and daily hours on Wanderlog)",
+    "sources": [
+      "node/3434931894",
+      "https://wanderlog.com/place/details/1186384/hotel-aruna-pure-veg",
+      "https://restaurant-guru.in/Hotel-Aruna-Thiruvananthapuram"
+    ]
+  },
+  "D031": {
+    "phone": {
+      "value": "0471-2555556 / 8589994020",
+      "status": "Verified",
+      "source": "https://chiraginn.in/contact.php"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link seen on its own site pages checked"
+    },
+    "email": {
+      "value": "info@chiraginn.in",
+      "status": "Verified",
+      "source": "https://chiraginn.in/contact.php"
+    },
+    "website": {
+      "value": "https://www.chiraginn.in",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No social links on its contact or about page; one web search found none"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Own contact and about pages name nobody",
+      "ask_for": "the front-office manager, then the owner or managing director"
+    },
+    "current_offering": "Hotel on MG Road opposite the Secretariat; its own site lists 44 rooms, restaurants and an event hall. Check which restaurants are running.",
+    "digital_footprint": "Own website is live but unfinished, with an enquiry-style booking form; listed on Booking.com, Expedia, Trip.com and other travel sites. No social links on the site pages checked.",
+    "limitations": [
+      {
+        "text": "The website still carries \"Lorem ipsum\" filler text in its service descriptions.",
+        "basis": "observed",
+        "source": "https://chiraginn.in/about.php"
+      },
+      {
+        "text": "The website booking form shows no price or availability.",
+        "basis": "observed",
+        "source": "https://chiraginn.in/booking.php"
+      },
+      {
+        "text": "Repeat guests probably still book through commission sites.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: rooms on sale on Kayak for 30-31 Dec 2026)",
+    "sources": [
+      "https://www.chiraginn.in",
+      "https://chiraginn.in/contact.php",
+      "https://chiraginn.in/about.php",
+      "https://chiraginn.in/booking.php",
+      "https://www.kayak.com/Thiruvananthapuram-Hotels-Chirag-Inn.2383825.ksp",
+      "https://ph.trip.com/hotels/thiruvananthapuram-hotel-detail-9393608/chirag-inn",
+      "node/11047720405"
+    ]
+  },
+  "D053": {
+    "phone": {
+      "value": "0471 2330987",
+      "status": "Listed, not verified",
+      "source": "https://thiruvananthapuram.idbf.in/276663/electronics-super-market and https://yappe.in/kerala/thiruvananthapuram/electronics-super-market/586730 show the same number, but both were seen only as search extracts"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "email": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "website": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches found none; Instagram itself was not searched"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Two web searches name no owner",
+      "ask_for": "the owner (muthalali) or the manager on duty"
+    },
+    "current_offering": "Listed in directories as an electronics and appliances store under the name \"Electronics Super Market\". The exact product range is not confirmed.",
+    "digital_footprint": "Directory listings only; no own website or social profile turned up in two web searches. Delivery or marketplace selling: not checked.",
+    "limitations": [
+      {
+        "text": "No own website or online catalogue was found in searches; only directory entries.",
+        "basis": "observed",
+        "source": "https://thiruvananthapuram.idbf.in/276663/electronics-super-market"
+      },
+      {
+        "text": "Staff probably answer repeated stock and price calls by hand.",
+        "basis": "hypothesis",
+        "source": ""
+      },
+      {
+        "text": "Quotations to colleges and offices may not be followed up.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Unconfirmed: only a map entry dated 1 May 2020 and undated directory listings",
+    "sources": [
+      "way/798760419",
+      "https://thiruvananthapuram.idbf.in/276663/electronics-super-market",
+      "https://yappe.in/kerala/thiruvananthapuram/electronics-super-market/586730",
+      "https://www.iist.ac.in/sites/default/files/2025-06/tender_info.pdf"
+    ]
+  },
+  "D086": {
+    "phone": {
+      "value": "+91 94460 80678",
+      "status": "Verified",
+      "source": "https://www.ariyanivaas.com. HappyCow lists a different landline, +91-4712330789"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link on its one-page site"
+    },
+    "email": {
+      "value": "ariyanivas.tvm@gmail.com",
+      "status": "Verified",
+      "source": "https://www.ariyanivaas.com"
+    },
+    "website": {
+      "value": "https://www.ariyanivaas.com",
+      "status": "Verified",
+      "source": "Loads, but is a \"Website Coming Soon\" page (24 Dec 2026)"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No social links on its own site; one web search found none"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Own site and one web search name no owner",
+      "ask_for": "the owner (muthalali) or the restaurant manager; the front-office manager for rooms"
+    },
+    "current_offering": "Pure vegetarian restaurant (South Indian, North Indian and Indo-Chinese) with a 32-room hotel, near the central railway station.",
+    "digital_footprint": "Own website is only a \"coming soon\" page with phone and email; rooms are listed on ixigo, Booking.com and Trip.com, and the restaurant on District. No social links on its site.",
+    "limitations": [
+      {
+        "text": "The website is still a \"coming soon\" page, so the menu and rooms cannot be seen or booked there.",
+        "basis": "observed",
+        "source": "https://www.ariyanivaas.com"
+      },
+      {
+        "text": "The menu on District was last updated four years ago.",
+        "basis": "observed",
+        "source": "https://www.district.in/dining/trivandrum/ariya-nivaas-palayam"
+      },
+      {
+        "text": "Train passengers might pre-order parcels if there were an easy way to do it.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: rooms priced on ixigo on 24 Dec 2026; customer review from July 2026)",
+    "sources": [
+      "https://www.ariyanivaas.com",
+      "https://www.ixigo.com/hotels/ariya-nivaas-a-vegetarian-hotel-in-thiruvananthapuram-1088258-d",
+      "https://www.district.in/dining/trivandrum/ariya-nivaas-palayam",
+      "https://www.happycow.net/reviews/arya-nivas-thiruvananthapuram-129164",
+      "https://bookitbutton.booking.com/hotel/in/ariya-nivaas.en-gb.html",
+      "https://ph.trip.com/hotels/thiruvananthapuram-hotel-detail-106426845/ariya-nivaas-a-vegetarian-hotel",
+      "https://wanderlog.com/place/details/1138103",
+      "node/354065014"
+    ]
+  },
+  "D100": {
+    "phone": {
+      "value": "0471 2330005 / 9747300005",
+      "status": "Verified",
+      "source": "http://goodlandresidency.com/contacts/index.html"
+    },
+    "whatsapp": {
+      "value": "918137837801",
+      "status": "Verified",
+      "source": "http://goodlandresidency.com/ (WhatsApp button link)"
+    },
+    "email": {
+      "value": "info@goodlandresidency.com",
+      "status": "Verified",
+      "source": "http://goodlandresidency.com/contacts/index.html"
+    },
+    "website": {
+      "value": "http://goodlandresidency.com/",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "The Instagram icon on its own site is an empty placeholder link; one web search found none"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Own home, about and contact pages name nobody",
+      "ask_for": "the front-office manager, then the owner"
+    },
+    "current_offering": "Budget hotel of about 32 rooms at Aristo Junction, near the railway station, with restaurant, room service, travel desk and pickup.",
+    "digital_footprint": "Working website with a reservation request form and a WhatsApp button; it links to a Facebook page. Listed on Booking.com, Hotels.com and Trip.com, often under the Treebo name.",
+    "limitations": [
+      {
+        "text": "The website form only sends a booking request; no live availability or instant payment was seen.",
+        "basis": "observed",
+        "source": "http://goodlandresidency.com/reservation/index.html"
+      },
+      {
+        "text": "Twitter, Instagram and YouTube icons on the site lead nowhere.",
+        "basis": "observed",
+        "source": "http://goodlandresidency.com/"
+      },
+      {
+        "text": "Travel sites still use the Treebo name, while the hotel's own site does not.",
+        "basis": "observed",
+        "source": "https://ae.trip.com/hotels/thiruvananthapuram-hotel-detail-23695613/treebo-goodland-residency"
+      }
+    ],
+    "trading_status": "Appears active (evidence: working website and live travel-site listings). The Treebo tie-up may have ended: Treebo's own page title reads \"Churned\" in a search result (page refused access)",
+    "sources": [
+      "http://goodlandresidency.com/",
+      "http://goodlandresidency.com/contacts/index.html",
+      "http://goodlandresidency.com/about-us/index.html",
+      "http://goodlandresidency.com/reservation/index.html",
+      "http://goodlandresidency.com/rooms/index.html",
+      "http://goodlandresidency.com/our-services/index.html",
+      "https://ae.trip.com/hotels/thiruvananthapuram-hotel-detail-23695613/treebo-goodland-residency",
+      "https://bookitbutton.booking.com/hotel/in/goodland-residency.en-gb.html",
+      "https://www.hotels.com/es/ho3940928608/goodland-residency",
+      "https://www.treebo.com/hotels-in-thiruvananthapuram/treebo-goodland-residency-thampanoor-1028",
+      "node/6585719312"
+    ]
+  },
+  "D112": {
+    "phone": {
+      "value": "+91 471 2332211",
+      "status": "Verified",
+      "source": "https://theambrosia.com/contact-us/ (Bakery Junction outlet); general number 9497442211"
+    },
+    "whatsapp": {
+      "value": "",
+      "status": "Not publicly listed",
+      "source": "No WhatsApp number or link seen on its own site pages checked (home, contact, about)"
+    },
+    "email": {
+      "value": "",
+      "status": "Not verified",
+      "source": "An address is published at https://theambrosia.com/contact-us/ but hidden from automated readers; view it in a browser"
+    },
+    "website": {
+      "value": "https://theambrosia.com",
+      "status": "Verified",
+      "source": "Loaded 24 Dec 2026"
+    },
+    "instagram": {
+      "value": "https://www.instagram.com/theambrosiabakehouse/",
+      "status": "Verified",
+      "source": "Linked from https://theambrosia.com/about-us/"
+    },
+    "owner": {
+      "name": "",
+      "role": "",
+      "status": "Not publicly listed",
+      "source": "Own site names no owner; press coverage does not meet the rule for recording a name",
+      "ask_for": "the owners or the operations manager; the outlet manager can direct you"
+    },
+    "current_offering": "Bakery, cafe and restaurant with several outlets supplied by one central kitchen; sells cakes, desserts and snacks at the counter and through its web shop.",
+    "digital_footprint": "Working website with an online shop and cart; it links to Instagram, Facebook and LinkedIn. A review mentions Zomato orders; delivery-app pages were not opened.",
+    "limitations": [
+      {
+        "text": "The site footer shows \"305 8520 103\" as the call number, which matches none of its outlet numbers.",
+        "basis": "observed",
+        "source": "https://theambrosia.com/contact-us/"
+      },
+      {
+        "text": "The home page says 3 outlets and 2 pickup counters, while the contact page lists four locations.",
+        "basis": "observed",
+        "source": "https://theambrosia.com ; https://theambrosia.com/contact-us/"
+      },
+      {
+        "text": "Cake orders probably arrive by phone, counter, web shop and apps, and are passed to the kitchen by hand.",
+        "basis": "hypothesis",
+        "source": ""
+      }
+    ],
+    "trading_status": "Appears active (evidence: working web shop and a customer review from October 2025)",
+    "sources": [
+      "https://theambrosia.com",
+      "https://theambrosia.com/contact-us/",
+      "https://theambrosia.com/about-us/",
+      "https://www.eazydiner.com/thiruvananthapuram/ambrosia-the-classic-bakehouse-palayam-thiruvananthapuram-689766/reviews",
+      "node/7000182394"
+    ]
+  }
+}

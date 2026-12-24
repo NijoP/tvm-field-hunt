@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Maha%20Chips%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512031,76.963207) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2722575 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@mahachips.in | Verified |
+| Website | https://mahachips.co.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** V Sivakumar (Runs Maha Chips, as worded in a press headline shown on the business's own website; formal title not stated): Verified
+- **Ask for:** the owner or the showroom manager
+- **Riding order:** stop C130 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512031,76.963207) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512031,76.963207)
+- **What they do now:** Chips, ready-to-eat boli, Indian sweets and snacks. The business also lists East Fort and Thampanoor outlets.
+- **Digital footprint:** Working website with a cart that still shows template items. The site links to YouTube; no Instagram link was found on it.
+- **Trading status:** Appears active (evidence: own website loads and lists this outlet; undated)
+
+**Current limitations:**
+- The website cart shows placeholder items priced in dollars (Cheery, Asparagus) and the footer 'Online shopping' link goes nowhere (observed)
+- Possible gap: cake orders taken by phone and paper (hypothesis)
+- Possible gap: date/design mistakes (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

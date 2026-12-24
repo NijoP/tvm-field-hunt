@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paithrika%20Homes%20%26%20Estates%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the managing director or the sales manager
+- **Riding order:** stop C068 in segment C, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Paithrika%20Homes%20%26%20Estates%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Paithrika%20Homes%20%26%20Estates%2C%20Thiruvananthapuram)
+- **What they do now:** Small property developer; a listing shows Paithrika - Paarijaatham, a RERA-registered plot layout at Vilappil, Kattakkada.
+- **Digital footprint:** Appears on CommonFloor and 1acre. No own website, phone or Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: 1acre lists a plot layout with a 2026 Kerala RERA number)
+
+**Current limitations:**
+- Possible: slow response to portal leads. (hypothesis)
+- Possible: no overnight NRI reply. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

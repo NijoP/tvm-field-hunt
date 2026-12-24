@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Just%20Buy%20Cycles%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5224705,76.9407117) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 08071639311 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://cycleshop.justbuycycles.com/just-buy-cycles/thiruvananthapuram/Pattom/just-buy-cycles-the-cycle-store--05ce645a-2cb8-4985-9b8e-c1ee017ee73e/home | Verified |
+| Instagram | https://www.instagram.com/justbuycycles/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the store manager, then the franchise owner or brand office; branch staff may not decide
+- **Riding order:** stop A043 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5224705,76.9407117) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5224705,76.9407117)
+- **What they do now:** Bicycles for children and adults, e-bikes and accessories, with test rides and bike rental.
+- **Digital footprint:** Store page on the brand's site works, with call-back form, WhatsApp button, Instagram, Facebook and YouTube links.
+- **Trading status:** Appears active (evidence: live store page with products and prices)
+
+**Current limitations:**
+- Call-back requests and walk-in enquiries may be followed up by hand. (hypothesis)
+- Service reminders for sold cycles may not be sent. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time. That is what the Smart Shelf AI Factory is built to do for this business.

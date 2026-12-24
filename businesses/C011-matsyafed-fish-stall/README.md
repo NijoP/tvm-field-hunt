@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Matsyafed%20Fish%20Stall%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.51961,76.944825) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 - 471 - 2458606 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | matsyafed@matsyafed.in | Verified |
+| Website | https://matsyafed.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the Matsyafed head-office contact
+- **Riding order:** stop C011 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.51961,76.944825) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.51961,76.944825)
+- **What they do now:** Fish, sold under the Matsyafed name; range at this stall not known.
+- **Digital footprint:** The parent body has a working website; it mentions no online ordering and does not list this stall.
+- **Trading status:** Unconfirmed: a map entry; a neighbouring shop's directory address says 'Opposite Matsyafed'
+
+**Current limitations:**
+- The parent website's home page does not list this stall or offer online ordering. (observed)
+- Daily demand may be guessed, leading to wastage. (hypothesis)
+- Regular customers may order only by phone or in person. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sukumar%20Book%20Stall%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4885437,76.9477197) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2333320 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | sukumarbooks@gmail.com | Listed, not verified |
+| Website | https://www.sukumarbookstall.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D062 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4885437,76.9477197) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4885437,76.9477197)
+- **What they do now:** Law books and bare acts, Kerala government publications, PSC, departmental and bar exam books, forms and registers.
+- **Digital footprint:** Own website with cart and checkout. No phone, email or social links seen on its home page.
+- **Trading status:** Appears active (evidence: working online shop with current titles)
+
+**Current limitations:**
+- Home page shows no phone, WhatsApp or email for stock questions (observed)
+- Counter stock and website stock may be tracked separately (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 949 540 0800 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | mail@squareonetreats.com | Verified |
+| Website | https://www.squareonetreats.com/ | Verified |
+| Instagram | squareonetreats | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or partners, or the store manager on duty
+- **Riding order:** stop A057 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5253244,76.9391254) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5253244,76.9391254)
+- **What they do now:** Homemade-style cakes, birthday design cakes, snacks and savouries, takeaway meals, condiments and Christmas/New Year specials.
+- **Digital footprint:** Own website with online ordering (mobile-number login) and pre-booking; Facebook and Instagram linked from it. Listed on District; other delivery apps not checked.
+- **Trading status:** Appears active (evidence: own site carries current Christmas/New Year specials and store hours, checked 24 Dec 2026)
+
+**Current limitations:**
+- The Pre-book page showed no items available on 24 December 2026. (observed)
+- The daily menu banner leads to a Christmas cakes address that returns page not found. (observed)
+- Custom cake details are probably taken by phone and need repeat calls. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning a one-time cake or snack buyer into a customer who orders again for the next birthday, Onam or Christmas, and filling the slower days between those peaks.
 - **Revenue leak:** On 24 December, in the busiest cake week, the site's Pre-book page showed "No Items available!" and the daily menu banner led to a "Page not found" Christmas cake address. Customers ready to order online could stop there.

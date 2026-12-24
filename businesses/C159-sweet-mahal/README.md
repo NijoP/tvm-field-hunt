@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sweet%20Mahal%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.513084,76.971158) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94960 17775 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C159 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.513084,76.971158) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.513084,76.971158)
+- **What they do now:** Sweets and bakery shop; a second Sweet Mahal is listed at Bakery Junction.
+- **Digital footprint:** Directory entries only. No own website or Instagram surfaced in one search; Facebook and delivery apps not checked directly.
+- **Trading status:** Unconfirmed: a map entry and one undated directory listing
+
+**Current limitations:**
+- Possible gap: cake orders taken by phone and paper (hypothesis)
+- Possible gap: date/design mistakes (hypothesis)
+- Possible gap: counter overloaded in season (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

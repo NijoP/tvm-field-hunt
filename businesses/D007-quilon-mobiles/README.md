@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 96882 82823 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | quilonmobiles.com | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the technician in charge
+- **Riding order:** stop D007 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Quilon%20Mobiles%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Quilon%20Mobiles%2C%20Thiruvananthapuram)
+- **What they do now:** Phone repair shop known for replacing cracked front glass while keeping the original display.
+- **Digital footprint:** The listed website does not load. No Instagram or Facebook page was found in searches; it has a Yappe listing.
+- **Trading status:** Appears active (evidence: directory listing with hours and a mention on the Annas Arcade listing; not confirmed by phone)
+
+**Current limitations:**
+- The listed website address does not resolve. (observed)
+- Technicians may have to stop work to answer price calls for each phone model. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Every call about a cracked screen should become a clear glass-only quote for that model, and then a booked repair job.
 

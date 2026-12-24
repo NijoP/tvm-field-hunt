@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Geojit%20Private%20Wealth%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522003,76.949611) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 1800 571 5501 / 1800 103 5501 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | customercare@geojit.com | Listed, not verified |
+| Website | https://branch.geojit.com/geojit-financial-services-ltd-stock-broker-kuravankonam-thiruvananthapuram-287227/Map | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the branch manager, then the regional or head-office contact
+- **Riding order:** stop C040 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522003,76.949611) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522003,76.949611)
+- **What they do now:** Investment services. Geojit's branch directory lists a Geojit Financial Services branch at Kuravankonam; whether the Private Wealth office is the same premises is not confirmed.
+- **Digital footprint:** The parent company runs branch pages, including one for Kuravankonam. Social pages not checked.
+- **Trading status:** Appears active (evidence: Geojit's own branch directory lists a Kuravankonam branch, though not under the Private Wealth name)
+
+**Current limitations:**
+- Possible: repeated client queries. (hypothesis)
+- Possible: manual document chasing. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

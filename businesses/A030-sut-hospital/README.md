@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=SUT%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5183825,76.9418834) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 4714077777 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | https://sutpattom.com/ | Verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hospital administrator or front-office manager; purchases need management approval
+- **Riding order:** stop A030 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5183825,76.9418834) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5183825,76.9418834)
+- **What they do now:** Multi-speciality hospital in Pattom, also listed as Sree Uthradom Thirunal (SUT) Hospital.
+- **Digital footprint:** Own website loads, but its text could not be read by our fetch, so booking and social links were not checked. Listed on several hospital directories.
+- **Trading status:** Appears active (evidence: own website loads; several hospital directories list it)
+
+**Current limitations:**
+- Appointment and report queries may still load the phone desk. (hypothesis)
+- Large-hospital procurement will be slow. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

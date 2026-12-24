@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 2325686 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | reservation@safireresidency.com | Verified |
+| Website | https://safireresidency.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Ranjit Mathew (Managing Director): Verified
+- **Ask for:** the front-office manager, then the managing director's office
+- **Riding order:** stop D096 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Safire%20Residency%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Safire%20Residency%2C%20Thiruvananthapuram)
+- **What they do now:** Rooms-only budget hotel near Aristo Junction and the central railway station, with 24-hour stays counted from check-in.
+- **Digital footprint:** Own website works, with its own online booking page and a Facebook link. Also sold on Booking.com, Trip.com, Kayak, Momondo and ixigo.
+- **Trading status:** Appears active (evidence: working website and booking page, and current room rates on travel sites, December 2026)
+
+**Current limitations:**
+- Child charges conflict between the home page (ages 8-18, Rs 100) and the rules page (under 15, Rs 99). (observed)
+- No WhatsApp contact is shown on the home or rules page. (observed)
+- Repeat guests probably rebook through travel sites because nobody offers them the direct route. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Safire Residency this means filling its 19 rooms each night, with returning guests booking through its own page or front desk instead of an app.
 

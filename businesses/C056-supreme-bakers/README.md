@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Supreme%20Bakers%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522799,76.951341) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 272 3322 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@supreme-group.in | Verified |
+| Website | http://supremebakers.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the outlet manager, then the Supreme group office contact
+- **Riding order:** stop C056 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522799,76.951341) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522799,76.951341)
+- **What they do now:** Cakes, pastries, breads, halwa, biscuits, Indian sweets, traditional snacks and gift hampers.
+- **Digital footprint:** Working group website with no ordering function described; its social icons link nowhere. Has a Swiggy listing for Pattom-Kowdiar Road.
+- **Trading status:** Appears active (evidence: working group website and a Swiggy listing for this road)
+
+**Current limitations:**
+- The group site's four social icons link nowhere. (observed)
+- No online cake ordering is described on the site's home page. (observed)
+- Possible: cake orders taken by phone and paper. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

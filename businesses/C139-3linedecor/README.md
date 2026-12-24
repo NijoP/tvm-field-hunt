@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=3Linedecor%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511544,76.964113) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C139 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511544,76.964113) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511544,76.964113)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, social page or directory entry surfaced in one web search. Facebook, Instagram and delivery or booking apps not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible gap: quotes followed up irregularly (hypothesis)
+- Possible gap: portfolio not searchable (hypothesis)
+- Possible gap: enquiries lost between site visits (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Metro%20Scans%20%26%20Laboratory%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2785400 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | http://www.metroscans.in/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop B053 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Metro%20Scans%20%26%20Laboratory%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Metro%20Scans%20%26%20Laboratory%2C%20Thiruvananthapuram)
+- **What they do now:** Medical scans and laboratory tests; a directory describes it as a chain of diagnostic centres in Kerala.
+- **Digital footprint:** The website given in a 2018 blog post did not load on 2026-12-24. No Instagram surfaced in two web searches; Facebook and online booking not checked.
+- **Trading status:** Unconfirmed: undated directory listings place a branch at Medi Plaza
+
+**Current limitations:**
+- The website address given for the company did not resolve when tried on 2026-12-24. (observed)
+- Front desk probably handles calls, reminders and follow-ups by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

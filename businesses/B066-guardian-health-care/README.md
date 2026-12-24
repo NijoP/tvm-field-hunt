@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 7025 69 6411; +91 9747 42 4193 | Verified |
+| WhatsApp | +91 7025 69 6411 | Verified |
+| Email | deepagopan198@gmail.com | Verified |
+| Website | https://guardianhealthcare.in/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the care coordinator
+- **Riding order:** stop B066 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Guardian%20Health%20Care%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Guardian%20Health%20Care%2C%20Thiruvananthapuram)
+- **What they do now:** Home nursing, 24/7 patient care, palliative and elderly care, wheelchair and surgical equipment rental, medicine delivery and a 24-hour patient taxi. Its directory page also lists maternity and baby care, physiotherapy and blood-sample collection at home.
+- **Digital footprint:** Own website works, with a WhatsApp link, a contact form (not tested) and a linked Facebook page. No Instagram found; no online slot booking seen on the pages checked.
+- **Trading status:** Appears active (evidence: working website with a 2025 copyright notice and current-looking contact details; not confirmed by call).
+
+**Current limitations:**
+- Its website still carries unfinished template content: placeholder About text, a New York address and info@example.com. (observed)
+- Care, rental and taxi enquiries are spread over four phone numbers. (observed)
+- Night enquiries wait until morning and go to whoever replies first. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Staying with each family after the first call, so the next care shift, home physiotherapy visit, sample collection or rental renewal they need also comes to Guardian, with reminders only where they agreed.
 - **Revenue leak:** The only page found sits on a shared directory, with nine services, four phone numbers, no prices and no enquiry form noted. Hypothesis: night enquiries wait until morning and go to whoever replies first, and some rentals run past their due date unpaid.

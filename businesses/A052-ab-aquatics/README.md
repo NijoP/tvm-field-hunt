@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=AB%20Aquatics%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5241002,76.9396814) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A052 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5241002,76.9396814) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5241002,76.9396814)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Livestock and stock levels are probably tracked by hand. (hypothesis)
+- Probably no customer list for repeat feed and supply sales. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Moving the shelf: knowing what sells and what sits, and bringing repeat buyers back on time. That is what the Smart Shelf AI Factory is built to do for this business.

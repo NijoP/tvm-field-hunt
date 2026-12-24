@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 89218 04641 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://estheva-salon-and-spa.yolasite.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner, or the salon manager on duty
+- **Riding order:** stop C081 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523332,76.954404) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523332,76.954404)
+- **What they do now:** Unisex salon and spa: haircuts, colour, facials, massage, manicure and pedicure. Its L'Oréal Professionnel listing includes balayage and iNOA colour.
+- **Digital footprint:** A website on a free builder address is listed, but it blocks automated reading. Listed in L'Oréal Professionnel's salon directory. No Instagram found; Facebook and online booking not checked.
+- **Trading status:** Appears active (evidence: map entry updated June 2026; latest dated reviews seen are from May and June 2025)
+
+**Current limitations:**
+- The listed website sits on a free builder domain (yolasite.com). (observed)
+- Reviewers say results depend on which stylist serves them. (observed)
+- Bookings are probably by phone, without reminders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Estheva it means keeping each stylist's chair and the spa's treatment slots booked through the weekday hours, and bringing clients back when a cut or colour is due.
 

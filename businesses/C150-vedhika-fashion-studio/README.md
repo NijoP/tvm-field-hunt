@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9847750010 | Verified |
+| WhatsApp | +91 471 4069940 | Verified |
+| Email | info@vedhika.in | Verified |
+| Website | https://vedhika.in | Verified |
+| Instagram | vedhikafashion | Verified |
+
+- **Owner / decision-maker:** Maithri; Anupama (Founders (first names only, as given on the site)): Verified
+- **Ask for:** either founder, or the store manager
+- **Riding order:** stop C150 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511512,76.968335) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511512,76.968335)
+- **What they do now:** Designer and bridal sarees, including Kanchipuram silk, plus Ajrakh pieces, designer blouses and kurtis, from one showroom and an online store.
+- **Digital footprint:** Own online store works, with checkout, WhatsApp chat support, Instagram and Facebook links.
+- **Trading status:** Appears active (evidence: working online store with published daily store hours on 24 Dec 2026).
+
+**Current limitations:**
+- The contact page says it tries to answer within 24 hours, which is slow for a bride comparing shops. (observed)
+- High-value silk and bridal enquiries are answered by hand and go cold. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Vedhika it means selling new silk, bridal and Ajrakh pieces to the right buyer before the event date, and clearing the silks that have been sitting.
 

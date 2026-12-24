@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Teekay%20Palace%20%28listed%20as%20Collection%20O%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4894416,76.953819) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 233 4006 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the property owner or manager; OYO may control pricing and booking tools
+- **Riding order:** stop D098 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4894416,76.953819) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4894416,76.953819)
+- **What they do now:** Hotel rooms sold as Collection O through OYO.
+- **Digital footprint:** Listed on OYO, Booking.com and Kayak. No own website found; Instagram not checked.
+- **Trading status:** Possibly closed, moved or renamed: renamed, OYO describes it as Collection O, formerly Hotel Teekay Palace; still listed for booking
+
+**Current limitations:**
+- OYO page shows a central booking line instead of a hotel number (observed)
+- Repeat guests probably belong to the platform rather than the hotel (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

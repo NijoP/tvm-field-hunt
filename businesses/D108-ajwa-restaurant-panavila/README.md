@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 95679 02777 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | ajwa_dumbiriyani | Listed, not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or managing partner, or the manager on duty
+- **Riding order:** stop D108 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Ajwa%20Restaurant%20%28Panavila%29%2C%20Thiruvananthapuram)
+- **What they do now:** Malabar-style dum biryani restaurant: chicken, mutton, beef and vegetable biryani, chicken fry and lime tea.
+- **Digital footprint:** No own website found. Instagram handle shown on Wanderlog; listed on District, and Restaurant Guru mentions Swiggy and Zomato. Facebook not checked.
+- **Trading status:** Appears active (evidence: public reviews dated October 2026). Listings now use the name Ajwa Biriyani and disagree on the address; confirm the door.
+
+**Current limitations:**
+- The menu on District was last updated four years ago. (observed)
+- Public listings show two addresses: Twinkle Plaza, Panavila Junction, and No. 114 Kalabhavan Mani Road. (observed)
+- Party orders are probably taken by phone and written down. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Ajwa this means turning a one-time biryani parcel into repeat and party orders, and selling the slower biryani types on quiet days.
 

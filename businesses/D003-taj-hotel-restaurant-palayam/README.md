@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Taj%20Hotel%20%28restaurant%2C%20Palayam%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5035964,76.9511568) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 232 1790 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D003 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5035964,76.9511568) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5035964,76.9511568)
+- **What they do now:** Non-vegetarian Indian restaurant, listed for biryani and fast food; it is not connected in any source to the Taj hotel group.
+- **Digital footprint:** Has a Swiggy listing. No own website or Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: Swiggy, Restaurant Guru and directory listings; all undated, so confirm on site)
+
+**Current limitations:**
+- Calls may be missed during the lunch and dinner rush. (hypothesis)
+- Delivery-app customers are probably not captured in the restaurant's own list. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

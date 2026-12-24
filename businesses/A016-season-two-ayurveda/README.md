@@ -22,6 +22,32 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 8281110357 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | life@seasontwo.com | Verified |
+| Website | https://ayurveda.seasontwo.com/ | Verified |
+| Instagram | seasontwoayurveda | Verified |
+
+- **Owner / decision-maker:** Ms. Shanthamma; Mr. Amal Krishna (Director; Executive Director (Season Two group)): Verified
+- **Ask for:** the Season Two general manager or the ayurveda centre manager; group decisions sit with the group office on the 6th floor of the same building
+- **Riding order:** stop A016 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Season%20Two%20Ayurveda%2C%20Thiruvananthapuram)
+- **What they do now:** Ayurveda treatments (abhyanga, udwarthanam, head and neck massage), wellness and beauty services, yoga, post-natal care and stay-in packages of 7, 14 and 21 days.
+- **Digital footprint:** Own website works, with Book Now links and an enquiry form; Facebook and Instagram pages linked from it. Delivery or booking apps: not checked.
+- **Trading status:** Appears active (evidence: working centre website, and the group site still lists Ayurveda as a service with images uploaded in October 2026)
+
+**Current limitations:**
+- The post-natal page, advertised with special rates on the home page, carries no details. (observed)
+- The packages page shows no prices and sends people to a form. (observed)
+- The toll-free number displayed on the site (1800 102 8313) differs from the number its call link dials (1800 229933). (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing each wellness client back for the next therapy session, and turning post-natal and 7, 14 or 21-day package enquiries into booked stays, with reminders only where the client agreed.
 - **Revenue leak:** The home page advertises special post-natal rates, but that page has no details, and the package pages show no price and send people to a form. Hypothesis: those form enquiries get slow replies, and clients who finish one session are not invited back.

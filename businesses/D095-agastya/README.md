@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Agastya%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4893627,76.9537877) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D095 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4893627,76.9537877) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4893627,76.9537877)
+- **What they do now:** Pure vegetarian food using farm products, if this is the Agastya listed at Thampanoor.
+- **Digital footprint:** Listed on Wanderlog and Quickerala without a phone in the results. No own website found; Instagram not checked.
+- **Trading status:** Possibly closed, moved or renamed: a directory places Agastya in the Thampanoor Bus Terminal basement, while the map entry is at Aristo Junction; may also be a second outlet
+
+**Current limitations:**
+- Directory address (bus terminal basement) differs from the map position (Aristo Junction) (observed)
+- Calls are likely missed during the lunch and dinner rush (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

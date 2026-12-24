@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Square%20one%20beauty%20parlour%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5253102,76.9391463) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the senior beautician
+- **Riding order:** stop A056 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5253102,76.9391463) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5253102,76.9391463)
+- **What they do now:** Beauty parlour in Pattom; its WedMeGood listing covers bridal makeup, hair styling and extensions.
+- **Digital footprint:** WedMeGood profile. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Bookings are probably by phone, with no automatic reminders. (hypothesis)
+- Bridal enquiries probably depend on a third-party directory. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

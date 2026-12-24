@@ -20,6 +20,30 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nakshathra%20Takeaway%20%26%20Fast%20Food%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52914535,76.92831620000001) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop B039 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52914535,76.92831620000001) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52914535,76.92831620000001)
+- **What they do now:** Takeaway and fast food near Ulloor Junction; dishes mentioned on a travel listing include fish curry meals and chicken perattu with appam.
+- **Digital footprint:** Has a Wanderlog page. No own website or Instagram surfaced in one web search; Facebook and delivery apps not checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated travel listing
+
+**Current limitations:**
+- Owner is probably busy at the counter, so enquiries may go unanswered at rush time. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

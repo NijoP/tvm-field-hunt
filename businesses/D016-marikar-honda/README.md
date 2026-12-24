@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Marikar%20Honda%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4989486,76.9484406) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2465878 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | sales.tvm@marikarhonda.in | Listed, not verified |
+| Website | https://sites.google.com/view/marikar-honda/about-us | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Zulfiquar Marikar (Managing Director, Marikar (Motors) Ltd): Verified
+- **Ask for:** branch staff cannot decide: ask for the group head office of Marikar (Motors) Ltd
+- **Riding order:** stop D016 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4989486,76.9484406) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4989486,76.9484406)
+- **What they do now:** Honda two-wheeler sales and service, part of the Marikar Motors group.
+- **Digital footprint:** A Google Sites page titled Marikar Honda loads but its About page shows no phone, email or social links. Listed on several two-wheeler dealer directories. Instagram not separately checked.
+- **Trading status:** Appears active (evidence: current dealer-directory listings and an active parent company record)
+
+**Current limitations:**
+- The About page of its Google Sites page gives no phone, email or enquiry route. (observed)
+- Test rides and service reminders may be followed up by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

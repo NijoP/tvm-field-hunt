@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sastha%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4968105,76.9482632) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D027 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4968105,76.9482632) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4968105,76.9482632)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** One web search found no website, social page or directory listing for this business. Delivery apps and Instagram not separately checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Repeat orders probably depend on the customer remembering. (hypothesis)
+- Credit is probably chased by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

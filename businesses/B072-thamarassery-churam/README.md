@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Thamarassery%20Churam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520156,76.9296367) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 85906 16161 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop B072 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520156,76.9296367) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520156,76.9296367)
+- **What they do now:** Kerala and Indian restaurant off Medical College-Kumarapuram Road, opposite the men's hostel.
+- **Digital footprint:** A directory links to a Facebook page (not opened). No own website or Instagram surfaced in two web searches; delivery apps not checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated directory listing
+
+**Current limitations:**
+- Phone orders may be missed at peak hours. (hypothesis)
+- Probably keeps no list of regular customers for repeat or bulk orders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

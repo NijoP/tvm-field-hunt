@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 7994886660 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@sanchibags.com | Listed, not verified |
+| Website | https://www.sanchibags.com/ | Verified |
+| Instagram | sanchibags | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the founder, or the showroom manager
+- **Riding order:** stop D104 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4959563,76.9550973) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4959563,76.9550973)
+- **What they do now:** Maker and seller of cloth, jute and laptop bags, with conference kits, corporate gifts and bulk orders. It has its own factory and a Kochi showroom.
+- **Digital footprint:** Working Shopify site with a quotation form, plus links to Instagram, Facebook and YouTube. No WhatsApp number on the contact page.
+- **Trading status:** Appears active (evidence: live site with a 2026 copyright; map entry added or updated July 2026)
+
+**Current limitations:**
+- The wholesale page shows no price band, minimum quantity or delivery time. (observed)
+- The contact page gives two PIN codes for the Panavila showroom (695001 and 695014) and no WhatsApp number. (observed)
+- Bulk quotes may not be followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Sanchi Bags this means matching the right bag, kit or gift box to each conference, wedding or year-end order before the organiser goes to another supplier.
 

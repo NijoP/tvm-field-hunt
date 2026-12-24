@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 400 0040 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | @coficlubtvm | Listed, not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A068 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5275555,76.9388504) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5275555,76.9388504)
+- **What they do now:** First-floor cafe serving coffee, mojitos, burgers, pasta, steaks and fish and chips. The map entry also tags billiards, snooker and foosball, which review pages do not mention.
+- **Digital footprint:** No own website found. Restaurant Guru lists an Instagram handle and shows a Facebook rating; also listed on EazyDiner and Wanderlog. No online booking link seen on the pages opened.
+- **Trading status:** Appears active (evidence: Restaurant Guru and Wanderlog show daily opening hours and no permanent-closure notice; not confirmed by contact)
+
+**Current limitations:**
+- Opening hours differ between listings: 12:00-22:30 on Wanderlog and Restaurant Guru, 11:00-22:00 on EazyDiner. (observed)
+- Birthday and group bookings probably depend on someone answering the phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning first-time coffee, burger and Chicken Escalope customers into repeat groups and birthday bookings, and filling the light weekday evenings.
 - **Revenue leak:** Empty weekday tables: one reviewer notes that weekday dinners are light, while rent and wages keep running. Hypothesis: birthday and group bookings that could fill them depend on someone answering the phone.

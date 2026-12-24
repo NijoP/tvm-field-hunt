@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D087 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4887852,76.9539767) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4887852,76.9539767)
+- **What they do now:** Travel agency. A directory entry for Aristo Tours & Travels in Thampanoor, probably the same business, describes round-the-clock taxi service and daily runs to Chennai and Bengaluru.
+- **Digital footprint:** No website or booking-app listing under this name appeared in searches; it has a QuickErala directory entry.
+- **Trading status:** Unconfirmed: only a map entry dated February 2017 and an undated directory entry under a slightly different name
+
+**Current limitations:**
+- No phone number appears on its map entry, and none was found in searches. (observed)
+- The map and the directory use different names, Aristo Travels and Aristo Tours & Travels. (observed)
+- Seat and taxi enquiries may get a price but no follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Aristo Travels is listed for trips, not rooms, so here the link means filling taxis, tours and bus seats through direct enquiries to its own counter and WhatsApp.
 

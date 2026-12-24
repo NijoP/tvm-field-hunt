@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 244 1070 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | travancorescansadm@gmail.com | Verified |
+| Website | https://travancorescans.in/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Suku Oommen Charivukalayil (Managing Director of Travancore Scans Pvt Ltd): Verified
+- **Ask for:** the centre manager or administrator, then the managing director
+- **Riding order:** stop B073 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519252,76.93149) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519252,76.93149)
+- **What they do now:** MRI, CT, ultrasound, ECG and laboratory tests, health packages and home sample collection; on the CGHS panel.
+- **Digital footprint:** Own website is down, so its test-booking, home-collection and online-report pages are unreachable. No Instagram found in search; Facebook and booking apps not checked.
+- **Trading status:** Appears active (evidence: current CGHS facility listing with reviews from November 2025 or later, and an active company record)
+
+**Current limitations:**
+- The website returns a critical error, so online booking and reports are unreachable. (observed)
+- Public reviews on its CGHS listing describe long waits for blood collection and MRI. (observed)
+- Waiting patients are probably not told about delays in a systematic way. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing each patient back for the next lab test, scan or health checkup they are due, with their consent, and keeping the MRI and CT slots used.
 - **Revenue leak:** The website fails, so its booking, home-collection and report pages cannot be reached. Reviews also describe waits of over 2 hours, and the dossier names idle scanner slots, no-shows and queues that send patients elsewhere as its margin leaks.

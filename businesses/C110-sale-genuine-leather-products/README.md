@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sale%20Genuine%20Leather%20Products%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522199,76.960234) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C110 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522199,76.960234) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522199,76.960234)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or listing found in search. Instagram, Facebook and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible: manual stock and billing (hypothesis)
+- Possible: no reorder reminders (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

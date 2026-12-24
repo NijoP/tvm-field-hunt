@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 963 395 4888 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | reservations@pattomroyal.com | Verified |
+| Website | https://www.pattomroyal.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the general manager or front-office manager, then the owner
+- **Riding order:** stop A021 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5177832,76.9436289) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5177832,76.9436289)
+- **What they do now:** Hotel with 45 rooms (Kayak) in Standard, Superior, Deluxe and Suite categories, a restaurant, and banquet and meeting halls.
+- **Digital footprint:** Working own website with a "Book Online" link to a Swiftbook booking engine, plus a Facebook page. Also sold on Booking.com, Agoda, Trip.com, ixigo, Expedia and Hotels.com.
+- **Trading status:** Appears active (evidence: own website with a booking link, and current listings on several booking sites; not confirmed by contact)
+
+**Current limitations:**
+- The other social icons on its website (everything except Facebook) lead nowhere. (observed)
+- The website shows the Standard room from Rs 3,000 plus tax, while ixigo showed it at Rs 2,126 plus taxes, so a guest comparing prices may choose the booking site. The dates compared may differ. (observed)
+- Repeat guests may still book through booking sites although a direct route exists. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Filling the 45 rooms every night, with more of those nights booked directly with the hotel instead of through Booking.com, Agoda, ixigo and the other booking sites.
 - **Revenue leak:** No official website was found and every online route leads to a booking site, so the hotel pays commission on those nights. The dossier's estimate is roughly ₹12 lakh to ₹56 lakh a year, based on an assumed booking-site share and commission rate.

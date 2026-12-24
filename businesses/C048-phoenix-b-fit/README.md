@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9809838330 / +91 8089776555 | Verified |
+| WhatsApp | https://wa.me/919809838330 | Verified |
+| Email | phoenixbfit@gmail.com | Verified |
+| Website | https://phoenixbfit.com | Verified |
+| Instagram | phoenixbfit.r | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the gym manager
+- **Riding order:** stop C048 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522756,76.950405) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522756,76.950405)
+- **What they do now:** Gym offering strength and cardio training, personal training, CrossFit, Zumba, functional training, MMA, boxing and taekwondo.
+- **Digital footprint:** Working own website with a WhatsApp link, and linked Instagram, Facebook, YouTube and Threads accounts. Free-trial and join buttons lead to the contact page; no online slot booking was seen.
+- **Trading status:** Appears active (evidence: working website with current contact details; map entry dated June 2026)
+
+**Current limitations:**
+- Free-trial and join buttons lead to a contact page, with no slot booking seen. (observed)
+- Trial and renewal follow-up may be done by hand over WhatsApp. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Phoenix B Fit it means filling the CrossFit, Zumba, MMA, boxing and taekwondo classes, turning free trials into members, and keeping those members past renewal.
 

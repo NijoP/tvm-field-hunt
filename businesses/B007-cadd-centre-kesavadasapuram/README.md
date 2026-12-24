@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=CADD%20Centre%20%28Kesavadasapuram%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.53011575,76.93684185000001) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre manager, then the franchise owner
+- **Riding order:** stop B007 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.53011575,76.93684185000001) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.53011575,76.93684185000001)
+- **What they do now:** CAD software training.
+- **Digital footprint:** A Coursetakers page for Sree CADD names a Kesavadasapuram location without an address. The CADD Centre brand website was not checked.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Course enquiries are probably followed up by hand. (hypothesis)
+- The brand may set some of the systems used. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

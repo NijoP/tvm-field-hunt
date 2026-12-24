@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Credence%20Hospital%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5289778,76.9312611) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 403 3333 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@credencehospital.com | Verified |
+| Website | https://credencehospital.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hospital administrator or front-office manager
+- **Riding order:** stop B015 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5289778,76.9312611) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5289778,76.9312611)
+- **What they do now:** Private hospital focused on women and children, including gynaecology, obstetrics and IVF.
+- **Digital footprint:** Working website with an online appointment page. The contact page shows no Instagram or Facebook links.
+- **Trading status:** Appears active (evidence: live hospital website with appointment booking)
+
+**Current limitations:**
+- The contact page shows no WhatsApp or social media links. (observed)
+- Follow-up reminders are probably handled by the front desk. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

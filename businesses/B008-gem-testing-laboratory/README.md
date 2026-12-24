@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gem%20Testing%20Laboratory%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52844095,76.93569875) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the gemmologist in charge
+- **Riding order:** stop B008 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52844095,76.93569875) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52844095,76.93569875)
+- **What they do now:** Gemstone testing, from the map entry name.
+- **Digital footprint:** Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Reports and customer records are probably kept by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

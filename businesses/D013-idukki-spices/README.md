@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Idukki%20Spices%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5006786,76.9488646) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D013 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5006786,76.9488646) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5006786,76.9488646)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** One web search found no website, social page or directory listing for this business. Delivery apps and Instagram not separately checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Visitors passing by probably cannot reorder online after their trip. (hypothesis)
+- Stock is probably tracked by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

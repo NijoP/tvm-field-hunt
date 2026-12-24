@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Maniputtu%20%28%E0%B4%AE%E0%B4%A3%E0%B4%BF%E0%B4%AA%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4882032,76.9483068) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali)
+- **Riding order:** stop D065 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4882032,76.9483068) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4882032,76.9483068)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No matching listing or own website found in one web search. Instagram, Facebook and delivery or booking apps not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Low ticket size and thin margin (hypothesis)
+- Little appetite for software (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

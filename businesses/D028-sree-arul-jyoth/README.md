@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sree%20Arul%20Jyoth%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.496648,76.9481692) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 247 0240 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D028 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.496648,76.9481692) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.496648,76.9481692)
+- **What they do now:** Vegetarian South Indian restaurant opposite the Secretariat, known in listings as Sree Arul Jyothi.
+- **Digital footprint:** Directory and travel-guide listings found. No own website or Instagram surfaced in two searches; delivery apps not separately checked.
+- **Trading status:** Appears active (evidence: directory and travel-guide listings; undated)
+
+**Current limitations:**
+- Calls may be missed during the breakfast and lunch rush. (hypothesis)
+- Bulk and office orders are probably taken by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

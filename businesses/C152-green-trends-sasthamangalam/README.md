@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Green%20Trends%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512035,76.969184) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; branch staff cannot decide
+- **Riding order:** stop C152 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512035,76.969184) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512035,76.969184)
+- **What they do now:** Unisex hair and beauty salon of the Green Trends chain: hair styling, grooming and bridal makeup.
+- **Digital footprint:** Listed on ThreeBestRated and WeddingWire. The chain runs a salon-locator site, but no Sasthamangalam page surfaced in two searches. Chain social accounts not checked.
+- **Trading status:** Unconfirmed: a map entry plus undated third-party listings
+
+**Current limitations:**
+- Possible gap: phone bookings, no-shows, no rebooking reminder (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

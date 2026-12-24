@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=My%20Gym%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523288,76.95578) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the gym owner or head trainer
+- **Riding order:** stop C090 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523288,76.95578) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523288,76.95578)
+- **What they do now:** CrossFit and functional training gym with group and one-to-one training, per a LyfSkills listing.
+- **Digital footprint:** LyfSkills listing found. No own website or Instagram found in search; Facebook not checked.
+- **Trading status:** Appears active (evidence: undated LyfSkills listing at Kuravankonam YMR Road)
+
+**Current limitations:**
+- Possible: renewals tracked by hand (hypothesis)
+- Possible: trial enquiries not followed up (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

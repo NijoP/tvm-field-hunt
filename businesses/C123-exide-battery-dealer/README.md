@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Exide%20battery%20dealer%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512754,76.961748) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C123 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512754,76.961748) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512754,76.961748)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** One web search found no listing at this location. A differently located Exide Care dealer appears in a directory. Social pages not checked directly.
+- **Trading status:** Unconfirmed: only a map entry. A directory lists 'Exide Care - Vinayaka Battery Centre' at Thompil Building, Vellayambalam-Sasthamangalam Road; not confirmed to be the same shop
+
+**Current limitations:**
+- Possible gap: no service-due reminders (hypothesis)
+- Possible gap: job status calls (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

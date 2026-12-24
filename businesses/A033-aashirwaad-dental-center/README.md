@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | High: one listing marks Fridays closed, and 25 Dec 2026 is a Friday |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98471 71222 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.aashirwaaddentalclinictrivandrum.co.in/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the dentist in charge, or the clinic manager
+- **Riding order:** stop A033 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520904,76.9417717) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520904,76.9417717)
+- **What they do now:** Multispeciality dental clinic in Pattom, listed as established in September 2019. A directory describes six dental chairs and digital X-rays.
+- **Digital footprint:** The listed website does not load. No Instagram page or online booking was found in searches; the clinic is on QuickErala, Justdial and Wanderlog.
+- **Trading status:** Appears active (evidence: current directory listings with hours and no closed label; not confirmed by phone)
+
+**Current limitations:**
+- The clinic's listed website address does not resolve, so patients cannot use it. (observed)
+- Opening hours differ between directory listings. (observed)
+- Six-month recalls may not be followed up systematically. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing each dental patient back for the six-month check-up, the next orthodontic visit or the root canal they were advised, with reminders only where the patient agreed.
 - **Revenue leak:** The listed website does not open and opening hours differ across three listings, so a patient can arrive to a closed door. Hypothesis: quoted treatments such as root canals and braces are not followed up, and six-month recalls are not chased.

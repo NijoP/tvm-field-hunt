@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=desi%20cuppa%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4908759,76.9467085) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner; counter staff of a franchise outlet cannot decide
+- **Riding order:** stop D056 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4908759,76.9467085) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4908759,76.9467085)
+- **What they do now:** Tea, coffee, juice and snacks cafe; the name matches the Dessi Cuppa franchise brand, though no listing for this MG Road outlet was found.
+- **Digital footprint:** No listing for the MG Road outlet found. Dessi Cuppa outlets elsewhere in the city (Nalanchira, Kulathoor) appear in directories and on Swiggy. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry; directories show Dessi Cuppa outlets elsewhere in the city but none on MG Road
+
+**Current limitations:**
+- Low ticket size and thin margin (hypothesis)
+- Little appetite for software (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

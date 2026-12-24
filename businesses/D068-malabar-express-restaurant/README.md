@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Malabar%20Express%20%28restaurant%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.48808,76.9489898) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 99953 67729 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D068 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.48808,76.9489898) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.48808,76.9489898)
+- **What they do now:** Kerala and Indian non-vegetarian meals at Thampanoor junction.
+- **Digital footprint:** Directory pages on Yappe and Wanderlog. No own website or Instagram found in two searches; delivery apps not checked.
+- **Trading status:** Appears active (evidence: two directory listings near the station; undated)
+
+**Current limitations:**
+- Calls likely missed during the lunch and dinner rush (hypothesis)
+- No customer list to call back (hypothesis)
+- Menu may be outdated online (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

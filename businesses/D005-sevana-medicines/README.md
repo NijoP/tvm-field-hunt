@@ -22,6 +22,31 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 92872 00843 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the pharmacist or manager on duty: ask whether this is a chain branch, and for the regional or head-office contact
+- **Riding order:** stop D005 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5031544,76.9505207) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5031544,76.9505207)
+- **What they do now:** Pharmacy selling medicines, listed as open 9:00 AM to 8:30 PM daily.
+- **Digital footprint:** Listed on Mappls and Justdial. No website of its own confirmed; the Sevana chain site does not list this shop. Instagram searched, none found; delivery apps not checked.
+- **Trading status:** Unconfirmed: Mappls lists daily hours with no date; the map entry is dated April 2020
+
+**Current limitations:**
+- The Sevana chain's store page lists only Ernakulam, Kottayam and Thrissur shops, so a customer cannot find this one there. (observed)
+- Regular patients may get no reminder before their medicines run out. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Long-term patients who buy repeat medicines, such as for blood pressure and diabetes, should collect every month's supply from this Palayam counter.
 

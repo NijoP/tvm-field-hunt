@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Denz%20Motors%20%28Yamaha%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522351,76.96036) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the showroom manager, then the dealership owner; branch staff may not be able to decide
+- **Riding order:** stop C111 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522351,76.96036) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522351,76.96036)
+- **What they do now:** Yamaha two-wheeler dealership; BikeWale lists several Denz outlets in the district.
+- **Digital footprint:** BikeWale listing found with no phone number. No own website found. Instagram and Facebook not checked.
+- **Trading status:** Possibly closed, moved or renamed: BikeWale puts 'Denz Motors - Kowdiar' on Kawdiar-Ambalamukku Road, Peroorkada, not Kowdiar Avenue
+
+**Current limitations:**
+- Possible: no service-due reminders (hypothesis)
+- Possible: job status calls (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 2540018 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://hotelchinnus.in/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the restaurant manager; for group decisions, ask who runs the Chinnus group
+- **Riding order:** stop A076 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5302121,76.9390737) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5302121,76.9390737)
+- **What they do now:** Kerala, Chinese and North Indian restaurant with dine-in, takeaway and delivery. It belongs to a group that also runs a guest house and a convention centre.
+- **Digital footprint:** The group website works but only lists this restaurant's phone. The restaurant is on Swiggy; Restaurant Guru links a Facebook page, which was not opened. No Instagram found.
+- **Trading status:** Appears active (evidence: live Restaurant Guru and Swiggy listings and a working group website; not confirmed with the business)
+
+**Current limitations:**
+- The group site takes event bookings but has no ordering or table-booking route for this restaurant. (observed)
+- Directories publish the number that the group site gives for its guest house. (observed)
+- Party orders may be missed at rush hour. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning walk-in and Swiggy customers into people who order meals and party food again from the restaurant directly, and filling the slower hours between breakfast and closing.
 - **Revenue leak:** Directories publish the guest-house number for the restaurant, and the group site has no ordering route for it, so direct orders can go astray. Hypothesis: party orders are also missed at rush hour.

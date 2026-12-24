@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=AJ%20Hall%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5122951,76.9277571) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hall manager or the owner
+- **Riding order:** stop B096 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5122951,76.9277571) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5122951,76.9277571)
+- **What they do now:** Function hall, going by the map entry; capacity and facilities not known. Not to be confused with AJ Hall in Kaloor, Kochi, which dominates search results.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: a map entry; other shops' directory addresses use the hall as a landmark
+
+**Current limitations:**
+- Date enquiries may be handled by phone, with no public availability calendar. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

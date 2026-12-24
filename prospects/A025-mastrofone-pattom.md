@@ -20,7 +20,7 @@ The dossier has a question written for this business. Use that one if you have r
 Mobile phone sales and/or service
 
 ## Audit note
-None recorded. Still confirm the name on the signboard and that the owner is in.
+Its website works at the http www address, with a store and a WhatsApp button. Do not say it has no working website.
 
 ## Starting offer
 Day-7 Pilot at **₹10,000** for 12 months. Caps: 300 AI replies, no paid messages; credited against any tier within 14 days. Ad spend is paid by the client directly. Or the ₹10,000 Day-7 Pilot.

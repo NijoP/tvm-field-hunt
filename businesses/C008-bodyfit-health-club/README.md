@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Bodyfit%20health%20club%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520483,76.944732) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the gym manager
+- **Riding order:** stop C008 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520483,76.944732) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520483,76.944732)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Membership renewals may be tracked by hand and trial enquiries not followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every chair, slot and membership full. That is what the Full Chair AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Love%20Dale%20Ladies%20Hostel%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520813,76.947932) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hostel owner or the warden
+- **Riding order:** stop C032 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520813,76.947932) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520813,76.947932)
+- **What they do now:** Women's hostel accommodation.
+- **Digital footprint:** One QuickerAla directory entry at Marappalam with a generic description. No own website or Instagram surfaced in one search.
+- **Trading status:** Unconfirmed: only a map entry and an undated directory entry
+
+**Current limitations:**
+- Possible: enquiries by phone. (hypothesis)
+- Possible: vacancy not visible. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

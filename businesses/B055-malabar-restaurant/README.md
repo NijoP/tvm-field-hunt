@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Malabar%20Restaurant%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5238232,76.9296414) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop B055 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5238232,76.9296414) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5238232,76.9296414)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or Instagram surfaced in 1 web search. Facebook, Google listing and delivery or booking apps not checked.
+- **Trading status:** Possibly closed, moved or renamed: no listing under this name, but a directory shows a Malabar Bites Restaurant at Medical College Junction, which may be the same place
+
+**Current limitations:**
+- Phone orders may be missed at peak hours. (hypothesis)
+- Probably keeps no list of regular customers for repeat or bulk orders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

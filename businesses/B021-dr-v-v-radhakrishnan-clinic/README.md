@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Dr%20V.V.%20Radhakrishnan%20Clinic%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5290409,76.9303332) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager or assistant
+- **Riding order:** stop B021 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5290409,76.9303332) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5290409,76.9303332)
+- **What they do now:** Cardiology clinic near the Medical College, Ulloor, according to two doctor directories.
+- **Digital footprint:** Listed on DocIndia and myUpchar. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- The two directories give conflicting consultation times. (observed)
+- Tokens are probably booked by phone through one assistant. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

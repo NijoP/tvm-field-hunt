@@ -4,8 +4,8 @@ One short card per business, in riding order. The full dossier is in the linked 
 
 - [A006 Al Laila (formerly Al Hassan) Multi Cuisine Restaurant](A006-al-laila-formerly-al-hassan-multi-cuisine-restaurant.md): Restaurants, Cafes & Bakeries, left side, priority 4 (see note)
 - [A016 Season Two Ayurveda](A016-season-two-ayurveda.md): Clinics, Dental & Diagnostics, unknown side, priority 4 (chain/corporate; see note)
-- [A021 Pattom Royal Hotel](A021-pattom-royal-hotel.md): Hotels, Stays & Travel, right side, priority 4
-- [A025 MASTROFONE PATTOM](A025-mastrofone-pattom.md): Mobile, Electronics & Computers, left side, priority 4
+- [A021 Pattom Royal Hotel](A021-pattom-royal-hotel.md): Hotels, Stays & Travel, right side, priority 4 (see note)
+- [A025 MASTROFONE PATTOM](A025-mastrofone-pattom.md): Mobile, Electronics & Computers, left side, priority 4 (see note)
 - [A033 Aashirwaad Dental Center](A033-aashirwaad-dental-center.md): Clinics, Dental & Diagnostics, right side, priority 4 (closure risk; see note)
 - [A048 Ariya Jyothi Vegetarian Restaurant](A048-ariya-jyothi-vegetarian-restaurant.md): Restaurants, Cafes & Bakeries, right side, priority 4
 - [A049 Chellam Umbrella Mart](A049-chellam-umbrella-mart.md): Home, Furniture & Interiors, left side, priority 4 (see note)
@@ -20,7 +20,7 @@ One short card per business, in riding order. The full dossier is in the linked 
 - [B045 Dr. Gopinath's Diagnostic Services](B045-dr-gopinath-s-diagnostic-services.md): Clinics, Dental & Diagnostics, unknown side, priority 4
 - [B049 Azad Restaurant (Medical College)](B049-azad-restaurant-medical-college.md): Restaurants, Cafes & Bakeries, right side, priority 4 (chain/corporate; see note)
 - [B057 Hotel Safa Inn (OYO)](B057-hotel-safa-inn-oyo.md): Hotels, Stays & Travel, unknown side, priority 4 (see note)
-- [B066 Guardian Health Care](B066-guardian-health-care.md): Clinics, Dental & Diagnostics, unknown side, priority 5
+- [B066 Guardian Health Care](B066-guardian-health-care.md): Clinics, Dental & Diagnostics, unknown side, priority 5 (see note)
 - [B073 Travancore Scans Pvt Ltd](B073-travancore-scans-pvt-ltd.md): Clinics, Dental & Diagnostics, left side, priority 4
 - [B077 Devi Scans Pvt Ltd (Kumarapuram)](B077-devi-scans-pvt-ltd-kumarapuram.md): Clinics, Dental & Diagnostics, right side, priority 4 (see note)
 - [B078 Dr. Ramachandran's Diagnostic Services](B078-dr-ramachandran-s-diagnostic-services.md): Clinics, Dental & Diagnostics, unknown side, priority 4

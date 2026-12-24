@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C105 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522374,76.959022) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522374,76.959022)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, Instagram page or directory listing appeared in web searches by name. Facebook and booking apps not checked directly.
+- **Trading status:** Unconfirmed: only a map entry dated April 2020
+
+**Current limitations:**
+- Name searches return no phone, website or listing, so new customers cannot easily contact it online. (observed)
+- Bookings are probably by phone or walk-in with no reminder. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** If the salon is confirmed to be trading, it means helping new clients in Kowdiar, Kuravankonam and Pattom find it, filling the quiet weekday slots, and bringing regulars back.
 

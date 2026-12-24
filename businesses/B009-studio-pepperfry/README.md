@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Studio%20Pepperfry%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5288441,76.9346039) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 080 3750 0099 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.pepperfry.com/stores/location/furniture-store-in-kesavadasapuram.html | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask the store manager whether the outlet is a franchise, then for the franchise owner or the regional or head-office contact
+- **Riding order:** stop B009 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5288441,76.9346039) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5288441,76.9346039)
+- **What they do now:** Pepperfry furniture studio selling bedroom, kitchen and other home furniture.
+- **Digital footprint:** Pepperfry's own site has a page for this store (seen in search results; it refused an automated fetch). Store-specific Instagram not found.
+- **Trading status:** Appears active (evidence: store page on the official Pepperfry site, seen in search results)
+
+**Current limitations:**
+- Brand head office probably controls software and spending. (hypothesis)
+- Walk-in enquiries may leave without local follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

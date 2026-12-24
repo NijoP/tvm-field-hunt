@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Alibaba%20and%2041%20dishes%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511781,76.965963) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | alibaba41dishes | Listed, not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the manager on duty; the brand also has a Thrissur listing, so ask who decides across branches
+- **Riding order:** stop C145 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511781,76.965963) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511781,76.965963)
+- **What they do now:** Multicuisine restaurant opposite Indira Bhavan, with Chinese, seafood and vegetarian options.
+- **Digital footprint:** Listed on Swiggy, EazyDiner and Restaurant Guru, which shows an Instagram handle. No own website surfaced in two searches; Facebook not checked.
+- **Trading status:** Appears active (evidence: Swiggy and EazyDiner outlet pages)
+
+**Current limitations:**
+- Possible gap: calls missed at peak hours (hypothesis)
+- Possible gap: no customer list (hypothesis)
+- Possible gap: aggregator commission (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

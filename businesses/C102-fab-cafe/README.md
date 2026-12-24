@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Fab%20Cafe%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522557,76.958606) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 231 7677 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the cafe or store manager for an introduction only; branch staff cannot decide: ask for the Fabindia regional or head-office contact
+- **Riding order:** stop C102 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522557,76.958606) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522557,76.958606)
+- **What they do now:** FabCafe, the Fabindia group's cafe, reported to be inside the Fabindia Experience Centre at Kowdiar.
+- **Digital footprint:** Trade press covered the opening. The host store has a Fabindia store page. No page for this cafe was found. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus press coverage of the 2019 opening; no recent mention of the cafe found
+
+**Current limitations:**
+- Possible: no loyalty record (hypothesis)
+- Possible: Instagram enquiries answered late (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

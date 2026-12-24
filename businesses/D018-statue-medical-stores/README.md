@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the pharmacist in charge
+- **Riding order:** stop D018 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4979619,76.9482885) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4979619,76.9482885)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, directory page or Instagram found in searches; Facebook and delivery apps not checked.
+- **Trading status:** Unconfirmed: only a map entry dated May 2020.
+
+**Current limitations:**
+- Searches by name found no phone number, hours or listing beyond one map entry. (observed)
+- Refills depend on the customer remembering. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** If the shop does sell monthly medicines (not confirmed; it may be a medical supply shop), each regular should collect every refill here.
 

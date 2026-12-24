@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager; ask who controls pricing under the OYO agreement
+- **Riding order:** stop B057 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Hotel%20Safa%20Inn%20%28OYO%29%2C%20Thiruvananthapuram)
+- **What they do now:** Budget lodge near Medical College sold through OYO, listing AC rooms with Wi-Fi, TV, power backup and parking.
+- **Digital footprint:** No own website or Instagram found. Bookable through OYO, and also listed on HotelsCombined and Skyscanner. Facebook not checked.
+- **Trading status:** Appears active (evidence: live OYO page with a price for 24-25 Dec 2026, though the room was marked sold out; confirm the signboard name)
+
+**Current limitations:**
+- No direct phone number or website for the property; the numbers shown are OYO's central lines. (observed)
+- The lodge appears under several names: OYO Flagship 41694, OYO 10259 and Hotel O Safa Inn. (observed)
+- The OYO agreement may restrict direct selling or pricing. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Filling every AC room each night with hospital families, scan visitors and exam candidates, booked directly with the lodge where the OYO agreement allows it.
 - **Revenue leak:** No own website or direct number is visible online, so bookings found online go through OYO or other travel sites; published secondary sources put platform commission at 20-30%, though this hotel's own terms are unknown. Hypothesis: returning hospital families book through OYO again because they have no direct contact.

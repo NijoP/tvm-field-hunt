@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Supreme%20Gourmet%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522576,76.95928) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | info@supreme-group.in | Verified |
+| Website | http://supremebakers.in | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the outlet manager for an introduction only; branch staff cannot decide: ask for the Supreme group head office in Kollam
+- **Riding order:** stop C106 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522576,76.95928) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522576,76.95928)
+- **What they do now:** Group range covers cakes, breads, pastries, halwa, sweets, savouries and gift hampers; a directory describes the Kowdiar outlet as a grocery store.
+- **Digital footprint:** Group bakery website works. The other site listed for this outlet, supremefoodco.com, failed on an expired certificate. No Instagram found in search; Facebook not checked.
+- **Trading status:** Appears active (evidence: Supreme Gourmet is in the Trivandrum location menu of the group's website)
+
+**Current limitations:**
+- supremefoodco.com, the site a directory lists for this outlet, failed to load because of an expired certificate (2026-12-24) (observed)
+- Social media icons on the bakery website have no working links (observed)
+- Possible: cake orders taken by phone and paper (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

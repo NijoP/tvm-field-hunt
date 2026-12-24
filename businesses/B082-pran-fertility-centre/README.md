@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pran%20Fertility%20Centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.514058649999999,76.926954) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 90373 77477 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the hospital administrator or the managing director's office
+- **Riding order:** stop B082 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.514058649999999,76.926954) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.514058649999999,76.926954)
+- **What they do now:** Fertility treatment including IVF, ICSI, IUI and egg and embryo freezing, according to a hospital guide.
+- **Digital footprint:** Directory listings only; no own website surfaced in two searches. Instagram and online booking not checked.
+- **Trading status:** Possibly closed, moved or renamed: directory and clinic-registry listings place the centre at Pran Hospital, Oruvathilkotta, Anayara, not Kumarapuram
+
+**Current limitations:**
+- Appointment calls, reminders and follow-ups may be handled by hand at the front desk. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 2330987 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D053 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4914365,76.9474508) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4914365,76.9474508)
+- **What they do now:** Listed in directories as an electronics and appliances store under the name "Electronics Super Market". The exact product range is not confirmed.
+- **Digital footprint:** Directory listings only; no own website or social profile turned up in two web searches. Delivery or marketplace selling: not checked.
+- **Trading status:** Unconfirmed: only a map entry dated 1 May 2020 and undated directory listings
+
+**Current limitations:**
+- No own website or online catalogue was found in searches; only directory entries. (observed)
+- Staff probably answer repeated stock and price calls by hand. (hypothesis)
+- Quotations to colleges and offices may not be followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Items on the shelf should sell before they become dead stock, and every "do you have this?" call or institution's quotation request should get an answer and a follow-up; the product range must be confirmed first.
 

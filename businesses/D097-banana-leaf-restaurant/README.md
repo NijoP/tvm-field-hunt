@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 79092 33400 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D097 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Banana%20Leaf%20Restaurant%2C%20Thiruvananthapuram)
+- **What they do now:** Dine-in, takeaway and delivery restaurant serving Kerala, South Indian, North Indian and Mughlai dishes, including biriyani, porotta and fish curry.
+- **Digital footprint:** Old Google business page is dead. Listed on Zomato (with delivery) and District; HungryFoody links a Facebook page (facebook.com/bananaleaftvm, not opened). No Instagram found in search.
+- **Trading status:** Appears active (evidence: District shows daily opening from 9:30 AM; not confirmed by contact). Another listing gives a different door number at the same junction, so check the shopfront
+
+**Current limitations:**
+- The website linked from its HungryFoody listing no longer opens. (observed)
+- Different phone numbers appear on different listings. (observed)
+- Calls are probably missed during the lunch rush. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Banana Leaf this means turning a traveller's one-time biriyani or parcel into repeat and party orders, and selling more on slow days.
 

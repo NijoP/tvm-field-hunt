@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Chapathi%20parcel%20centre%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52014,76.945081) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C019 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52014,76.945081) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52014,76.945081)
+- **What they do now:** Chapathi parcels, going by its name; range not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry. Its coordinates almost match C015, so the two may be the same shop mapped twice
+
+**Current limitations:**
+- Mostly walk-in trade with small bills; the owner may have little time for software. (hypothesis)
+- Customers may have no way to pre-order parcels except by phone or in person. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Precise%20Speciality%20Eye%20Care%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5100331,76.9488596) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-3566666 | Verified |
+| WhatsApp | 9400004417 | Verified |
+| Email | mail@preciseeye.in | Verified |
+| Website | https://www.preciseeye.in/ | Verified |
+| Instagram | https://www.instagram.com/precieseye/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the hospital administrator or front-office manager; reception cannot decide for a multi-location group
+- **Riding order:** stop A001 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5100331,76.9488596) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5100331,76.9488596)
+- **What they do now:** Eye hospital: cataract, cornea and LASIK, glaucoma, retina, paediatric and squint, oculoplasty and diabetic eye care, with other centres in southern Kerala.
+- **Digital footprint:** Own website working, with an online appointment form, WhatsApp link, Instagram, Facebook, X and YouTube links. Booking apps not checked.
+- **Trading status:** Appears active (evidence: own website is live with an appointment form)
+
+**Current limitations:**
+- Appointment form, WhatsApp and phone enquiries may be handled separately, with manual confirmation by the front office. (hypothesis)
+- Follow-up and review reminders may depend on staff phone calls. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

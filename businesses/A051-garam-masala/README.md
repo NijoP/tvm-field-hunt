@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Garam%20masala%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5242417,76.9400529) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 401 2333 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A051 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5242417,76.9400529) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5242417,76.9400529)
+- **What they do now:** Restaurant in Pattom; EazyDiner lists Chinese, South Indian and Arabic food.
+- **Digital footprint:** Listed on EazyDiner, Restaurant Guru, Quickerala and Swiggy. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- No own website turned up, so orders probably depend on phone and third-party apps. (hypothesis)
+- Repeat customers are probably not recorded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Gloria%20Systems%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5242488,76.939614) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-471-2555623 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the service manager
+- **Riding order:** stop A054 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5242488,76.939614) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5242488,76.939614)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Service jobs and repair status are probably tracked on paper or by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

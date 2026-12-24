@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Santha%20Paint%20House%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4947543,76.9481243) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 1800 120 1960 / +91 9745330552 | Verified |
+| WhatsApp | +919745330552 | Verified |
+| Email | sph1960@sphindia.com | Verified |
+| Website | https://www.sphindia.com/ | Verified |
+| Instagram | sph_santhapainthouse | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the managing partner or the store manager
+- **Riding order:** stop D036 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4947543,76.9481243) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4947543,76.9481243)
+- **What they do now:** Multi-brand paint retailer with computerised colour dispensing, colour scanning and consultants, plus single-brand stores.
+- **Digital footprint:** Own website works, with WhatsApp ordering, online order and scan-and-upload order pages. It links Instagram, Facebook and YouTube.
+- **Trading status:** Appears active (evidence: own website loads and carries a 2027 calendar)
+
+**Current limitations:**
+- Orders arrive through several separate routes: WhatsApp, an order page, a scan upload and an enquiry form. (observed)
+- Orders from those routes may be re-entered by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

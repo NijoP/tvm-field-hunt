@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kashuvandi%2C%20SR%20Cashews%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5275778,76.9392166) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A066 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5275778,76.9392166) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5275778,76.9392166)
+- **What they do now:** Cashews and dry fruit, from the name and map entry.
+- **Digital footprint:** Name search found no website, social page or directory listing. Delivery apps, booking apps and social platforms were not checked separately.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Gift and bulk orders are probably taken by phone and paper. (hypothesis)
+- Repeat customers are probably not recorded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

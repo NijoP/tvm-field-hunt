@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Advanced%20Clinical%20%26%20Research%20Lab%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 252 8543 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the lab owner or the lab manager
+- **Riding order:** stop B054 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Advanced%20Clinical%20%26%20Research%20Lab%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Advanced%20Clinical%20%26%20Research%20Lab%2C%20Thiruvananthapuram)
+- **What they do now:** Clinical laboratory; a directory lists it as open 24 hours.
+- **Digital footprint:** No own website or Instagram surfaced in 2 web searches. Facebook, Google listing and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: one undated directory listing
+
+**Current limitations:**
+- Bookings and report-ready messages are probably handled by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

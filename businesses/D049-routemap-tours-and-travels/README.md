@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=RouteMap%20Tours%20and%20Travels%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 8891888001 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | routemaptoursandtravels@gmail.com | Verified |
+| Website | http://www.routemaptoursandtravels.com | Verified |
+| Instagram | routemap_toursandtravels | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the office manager
+- **Riding order:** stop D049 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=RouteMap%20Tours%20and%20Travels%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=RouteMap%20Tours%20and%20Travels%2C%20Thiruvananthapuram)
+- **What they do now:** Airport taxi, car, van and bus hire, tour packages, air and rail ticketing, visa help and hotel booking.
+- **Digital footprint:** Own website works and links Instagram, Facebook, YouTube and LinkedIn.
+- **Trading status:** Appears active (evidence: own website loads with matching address and phone)
+
+**Current limitations:**
+- The website invites WhatsApp bookings, but no WhatsApp number was found on its homepage. (observed)
+- The contact section shows a placeholder email, info@website.com. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

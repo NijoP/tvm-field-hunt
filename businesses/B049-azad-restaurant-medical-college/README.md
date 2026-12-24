@@ -22,6 +22,32 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 97458 97454 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff probably cannot decide: ask for the Azad group corporate office in Kowdiar, which publishes +91 97458 97457
+- **Riding order:** stop B049 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5254454,76.9285466) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5254454,76.9285466)
+- **What they do now:** Restaurant known for biriyani, with porotta, pathiri, appam, seafood and Chinese dishes.
+- **Digital footprint:** No website for the branch was found; listings link a Facebook page, which was not opened. The Azad group has a working corporate site, azadazad.com. It is listed on District, where no booking option was shown.
+- **Trading status:** Appears active (evidence: Wanderlog and District both show opening hours; the link to the Azad group should be confirmed)
+
+**Current limitations:**
+- Two listings show two different phone numbers for the branch. (observed)
+- The District page shows no booking option. (observed)
+- Bulk orders from nearby departments and hostels may arrive by phone with no written record. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning hospital and college diners into repeat biriyani customers and bulk orders, and filling the slow days.
 - **Revenue leak:** Hypothesis: biriyani batch size is set by habit, not by pre-orders, so margin is lost to leftovers on slow days and sell-outs on busy ones. Department and hostel bulk orders may also be lost, because they come by phone with no written record (also a hypothesis).

@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Xiaomi%20store%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5295397,76.9304482) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the store manager, then the owner or franchise holder
+- **Riding order:** stop B019 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5295397,76.9304482) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5295397,76.9304482)
+- **What they do now:** Xiaomi mobile phone store, from the map entry.
+- **Digital footprint:** Search found Mi stores elsewhere in the city but no listing for this one.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Past buyers are probably not contacted for upgrades. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Falooda%20Nation%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52304,76.952306) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner or outlet manager; branch staff cannot decide
+- **Riding order:** stop C061 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52304,76.952306) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52304,76.952306)
+- **What they do now:** Outlet of the Falooda Nation dessert chain: faloodas, ice cream, shakes and other desserts.
+- **Digital footprint:** Listed on EazyDiner. No official website or Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: undated EazyDiner listing at Kuravankonam)
+
+**Current limitations:**
+- Possible: no loyalty record. (hypothesis)
+- Possible: Instagram enquiries answered late. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90728 63449 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D076 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4882562,76.9503367) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4882562,76.9503367)
+- **What they do now:** Vegetarian restaurant (Aryaas Park) serving South Indian, North Indian and Chinese-style dishes in AC and non-AC sections.
+- **Digital footprint:** No own website or Instagram found. Listed on Wanderlog, Restaurant Guru, HappyCow and Trip.com. Delivery apps and Facebook not checked.
+- **Trading status:** Appears active (evidence: Aryaas Park has public reviews dated July and October 2026). The link to 'Hotel Aryaas' is not confirmed.
+
+**Current limitations:**
+- No own website or menu was found, and directories disagree on the phone number. (observed)
+- Three similar names (Aryaas Park, Aryaas, Hotel Aryaas) are mapped within about 65 m. (observed)
+- Travellers short of time probably leave when they see the lunch crowd. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Aryaas Park this means turning rushed train and bus passengers, and tour or pilgrim groups, into parcel orders, planned group meals and return visits, including outside the lunch rush.
 

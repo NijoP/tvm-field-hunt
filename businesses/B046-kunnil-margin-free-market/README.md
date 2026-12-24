@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kunnil%20Margin%20Free%20Market%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5262208,76.9282843) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the store manager first; if this is a Kunnil group store, branch staff cannot decide: ask for the head-office contact
+- **Riding order:** stop B046 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5262208,76.9282843) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5262208,76.9282843)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** The batch records a Kunnil Online app on the App Store (not rechecked). The website directories give for other Kunnil stores redirected to an unrelated site. Instagram: none surfaced; Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry; two searches found other Kunnil stores but none at Ulloor or Medical College
+
+**Current limitations:**
+- The website listed for other Kunnil stores redirects to an unrelated site; whether this store belongs to the same group is not confirmed. (observed)
+- Orders probably come by phone or walk-in only. (hypothesis)
+- Stock and expiry are probably checked by eye. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

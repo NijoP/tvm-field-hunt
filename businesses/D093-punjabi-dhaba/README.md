@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Punjabi%20Dhaba%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4891495,76.9542521) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D093 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4891495,76.9542521) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4891495,76.9542521)
+- **What they do now:** North Indian and Indo-Chinese food, if this is the Sharma's Punjabi Dhaba listed at Aristo Junction.
+- **Digital footprint:** Probable match on District (Sharma's Punjabi Dhaba) and Swiggy (Sharma Dhaba Since 1990, Aristo Junction). No phone or own website found; Instagram not checked.
+- **Trading status:** Appears active (evidence: District lists Sharma's Punjabi Dhaba at Aristo Junction as open; match is probable, not confirmed)
+
+**Current limitations:**
+- Trades under differing names across listings, which makes it harder to find (observed)
+- Calls are likely missed during the lunch and dinner rush (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

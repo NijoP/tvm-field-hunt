@@ -22,6 +22,32 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager on duty, then the chain's managing partners: branch staff probably cannot decide
+- **Riding order:** stop B018 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5294934,76.93061535) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5294934,76.93061535)
+- **What they do now:** Gastopia: only the category (bakery) is known from the map entry. The building is now mapped as Mandi Manzil, Ulloor, a Kerala chain branch selling Arabic mandi and grills.
+- **Digital footprint:** Gastopia: nothing found in web searches. Mandi Manzil has a working website with a branch list and menu, plus Facebook and Instagram; its Ulloor branch is on District.
+- **Trading status:** Possibly closed, moved or renamed: the map entry changed from Gastopia (Dec 2021) to Mandi Manzil, Ulloor (1 Nov 2026). Check the signboard.
+
+**Current limitations:**
+- Gastopia has no findable phone, website or listing, and its map entry was renamed on 1 November 2026. (observed)
+- Mandi Manzil's website menu shows dishes without prices. (observed)
+- For Mandi Manzil, group bookings and parcel orders probably depend on whichever branch answers the phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** If Mandi Manzil is confirmed at this address, turning groups who share one full mandi into repeat diners and party-pack orders, and filling the slow hours.
 - **Revenue leak:** Wrong parcels: one reviewer waited over 35 minutes and was handed someone else's order, and another ordered a chest piece and received a leg piece. Each remade or refunded parcel costs margin.

@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=St%20Joseph%27s%20Fish%20And%20Poultry%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520085,76.94531) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C021 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520085,76.94531) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520085,76.94531)
+- **What they do now:** Fish and poultry, going by its name; range not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Daily demand may be guessed, leading to wastage. (hypothesis)
+- Regular customers may order only by phone or in person. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

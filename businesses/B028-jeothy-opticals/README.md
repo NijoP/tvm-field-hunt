@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Jeothy%20Opticals%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5306795,76.9286332) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop B028 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5306795,76.9286332) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5306795,76.9286332)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or Instagram surfaced in 2 web searches. Facebook, Google listing and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated opticians dataset
+
+**Current limitations:**
+- Customer contacts are probably not captured for repeat sales. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

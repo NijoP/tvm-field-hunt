@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hotel%20Krishna%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4913282,76.9472961) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D054 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4913282,76.9472961) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4913282,76.9472961)
+- **What they do now:** Vegetarian South Indian restaurant, listed as Hotel Krishna Vegetarian.
+- **Digital footprint:** One directory listing found, with no phone shown. No own website or Instagram surfaced in two searches; delivery apps not separately checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated directory listing
+
+**Current limitations:**
+- Calls may be missed during the breakfast and lunch rush. (hypothesis)
+- The menu may not be available or current online. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

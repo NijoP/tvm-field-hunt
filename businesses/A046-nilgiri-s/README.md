@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Nilgiri%27s%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5235157,76.940518) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 96051 22020 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office
+- **Riding order:** stop A046 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5235157,76.940518) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5235157,76.940518)
+- **What they do now:** Supermarket selling groceries, fruit and vegetables.
+- **Digital footprint:** Listed in a local directory. Brand website, delivery apps and social media not checked.
+- **Trading status:** Unconfirmed: map entry and one directory listing only
+
+**Current limitations:**
+- Home-delivery orders may be taken by phone without a customer list. (hypothesis)
+- Head office may control systems and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

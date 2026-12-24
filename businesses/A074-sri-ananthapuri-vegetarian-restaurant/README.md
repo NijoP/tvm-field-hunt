@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94461 09083 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A074 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5294286,76.9387317) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5294286,76.9387317)
+- **What they do now:** Pure vegetarian South Indian restaurant with dosas and a family dining area, listed as open daily 07:00-22:00.
+- **Digital footprint:** No own website, Instagram page, or Swiggy or Zomato page turned up in searches. It has a Wanderlog listing.
+- **Trading status:** Appears active (evidence: Wanderlog listing with daily hours and no closed label; not confirmed by phone)
+
+**Current limitations:**
+- The Wanderlog listing gives no website for the restaurant. (observed)
+- Party and parcel orders may be taken by phone during the rush without a written record. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Turning the breakfast dosa customer into a regular who also orders parcels, family meals and party food, and filling the hours after the morning peak.
 - **Revenue leak:** Reviews report slow service on early-morning visits. Hypothesis: party and office orders phoned in during the rush are lost or written down wrongly.

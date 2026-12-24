@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Healing%20Touch%20Clinic%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523938,76.953304) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager
+- **Riding order:** stop C074 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523938,76.953304) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523938,76.953304)
+- **What they do now:** Possibly the Healing Touch Physiotherapy and Wellness Centre listed on Market Road, Kuravankonam, which offers physiotherapy and exercise therapy. That this is the same business as the map entry is not confirmed.
+- **Digital footprint:** A WhatClinic profile exists for the similarly named physiotherapy centre, with the phone number hidden behind a button. No own website found. Instagram and Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry plus an undated WhatClinic listing for a similarly named centre in Kuravankonam
+
+**Current limitations:**
+- Possible: no-shows (hypothesis)
+- Possible: reception phone load (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

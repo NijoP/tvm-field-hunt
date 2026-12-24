@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Style%20Check%2C%20Sasthamangalam%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.513214,76.971964) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 97476 66800 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C167 in segment C, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.513214,76.971964) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.513214,76.971964)
+- **What they do now:** Clothing store for men and women at Sasthamangalam Junction.
+- **Digital footprint:** One directory listing found. No own website or Instagram surfaced in two searches; delivery and marketplace listings not checked.
+- **Trading status:** Unconfirmed: a map entry plus one undated directory listing
+
+**Current limitations:**
+- Stock and size enquiries are probably answered one by one by phone. (hypothesis)
+- Past customers are probably not kept in a contact list for new-stock messages. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

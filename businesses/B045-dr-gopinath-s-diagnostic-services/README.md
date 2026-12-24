@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2445940 / 7909266601 | Verified |
+| WhatsApp | 919495817285 | Verified |
+| Email | dgds91@gmail.com | Verified |
+| Website | https://drgopinaths.com | Verified |
+| Instagram | https://www.instagram.com/drgopinaths91 | Verified |
+
+- **Owner / decision-maker:** Dr. G. Gopinath (Chief Executive): Verified
+- **Ask for:** the centre manager or front-office manager, then the Chief Executive's office
+- **Riding order:** stop B045 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Dr.%20Gopinath%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Dr.%20Gopinath%27s%20Diagnostic%20Services%2C%20Thiruvananthapuram)
+- **What they do now:** Ultrasound, Doppler, digital X-ray, ECG, laboratory tests, home collection and corporate health checks, with several city branches.
+- **Digital footprint:** Working website with a home-collection form, online reports and a WhatsApp link; it links to Facebook, Instagram and Twitter. Social activity: not checked.
+- **Trading status:** Appears active (evidence: working website with current branch phones and online services)
+
+**Current limitations:**
+- The website contradicts itself: the number 7909266604 is given for Sreekaryam in one list and Pothencode in another. (observed)
+- Public reviews describe scans as first come, first served with a long wait. (observed)
+- Yearly check-up patients are probably not recalled systematically. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Bringing patients back for the yearly checkup or next test they are due, with their consent, and getting each scan patient who walks in through the queue.
 - **Revenue leak:** Two separate Google reviews describe a long wait for scans, and one says the waiting space is small. Hypothesis: some scan patients leave without being scanned, while afternoon slots sit idle.

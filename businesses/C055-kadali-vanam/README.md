@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kadali%20Vanam%20%28%E0%B4%95%E0%B4%A6%E0%B4%B3%E0%B4%BF%20%E0%B4%B5%E0%B4%A8%E0%B4%82%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52301,76.951106) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C055 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52301,76.951106) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52301,76.951106)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.
+- **Trading status:** Unconfirmed: only a map entry (entry date not checked)
+
+**Current limitations:**
+- Possible: demand guessed each morning. (hypothesis)
+- Possible: wastage. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling today's stock today, and locking in the weekly basket. That is what the Daily Basket AI Factory is built to do for this business.

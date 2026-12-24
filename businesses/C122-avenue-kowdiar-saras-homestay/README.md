@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-471-2310030 / +91-9497403000 / +91-9497439000 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | mail@avenuekowdiar.com | Verified |
+| Website | https://avenuekowdiar.com | Verified |
+| Instagram | https://www.instagram.com/avenuekowdiar/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner family or the caretaker; phone ahead
+- **Riding order:** stop C122 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.514714,76.960819) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.514714,76.960819)
+- **What they do now:** A restored heritage house let as one full air-conditioned villa for up to 16 adults. Its site lists Rs 25,000 excluding breakfast.
+- **Digital footprint:** Working but dated website linking to Facebook, Instagram and a Google Calendar; also listed on Airbnb. No online booking or payment seen on its own site.
+- **Trading status:** Appears active (evidence: working website and an Airbnb listing; no dated recent activity seen)
+
+**Current limitations:**
+- No online booking or payment on its own site; guests must phone or email. (observed)
+- The home page offers free breakfast while the tariff page excludes it. (observed)
+- Enquiries from abroad may arrive at night and wait for a reply. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Avenue Kowdiar it means filling more nights of the whole eight-bedroom villa with families and groups who book with the owner directly instead of through Airbnb.
 

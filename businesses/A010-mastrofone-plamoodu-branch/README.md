@@ -20,6 +20,30 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MASTROFONE%20PLAMOODU%20BRANCH%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5149612,76.9451585) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 7902313130 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager, then the owner of Mastrofone; branch staff may not decide
+- **Riding order:** stop A010 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5149612,76.9451585) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5149612,76.9451585)
+- **What they do now:** Mobile phones, by category. A Mastrofone at Sophiya Building, Pattom is listed as a Samsung service centre; its link to this branch is not confirmed.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: map entry only for this branch; a Mastrofone Samsung service centre is listed elsewhere in Pattom
+
+**Current limitations:**
+- Repair status calls may take staff time, with no enquiry follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

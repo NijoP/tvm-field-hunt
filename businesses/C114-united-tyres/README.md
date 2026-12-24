@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=United%20Tyres%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519577,76.960567) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C114 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519577,76.960567) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519577,76.960567)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or listing found in search. Instagram, Facebook and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible: no service-due reminders (hypothesis)
+- Possible: job status calls (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Navomi%20Fashion%20Lounge%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523562,76.955514) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop C086 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523562,76.955514) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523562,76.955514)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or Instagram found in search; Facebook and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Possible: stock enquiries answered one by one (hypothesis)
+- Possible: order status calls (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

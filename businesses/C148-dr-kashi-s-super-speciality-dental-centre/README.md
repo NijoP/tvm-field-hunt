@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 2724243 / +91 96452 29797 | Verified |
+| WhatsApp | +91 96452 29797 | Verified |
+| Email | info@my-dentist.org | Verified |
+| Website | https://my-dentist.org/ | Verified |
+| Instagram | drkashisdentalcentre | Verified |
+
+- **Owner / decision-maker:** Dr. Kashi Vishwanath (Founder and chief doctor): Verified
+- **Ask for:** Dr. Kashi's clinic manager
+- **Riding order:** stop C148 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511446,76.967554) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511446,76.967554)
+- **What they do now:** Multi-speciality dental centre: implants, orthodontics, root canal, gum, children's, cosmetic and oral surgery care.
+- **Digital footprint:** Working website with an appointment form that opens WhatsApp, plus links to Instagram, Facebook and YouTube. No live slot booking was seen.
+- **Trading status:** Appears active (evidence: working website with a 2026 copyright, current hours and WhatsApp booking)
+
+**Current limitations:**
+- The appointment form goes to WhatsApp for staff to confirm a time; no live slots are shown. (observed)
+- The implant page gives no prices or price ranges. (observed)
+- Six-month recalls and pending treatment plans may depend on staff memory. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Dr. Kashi's it means bringing consenting patients back for the recall the dentist sets, and for a decision on an implant or aligner plan already given.
 

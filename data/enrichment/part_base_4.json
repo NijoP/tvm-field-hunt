@@ -1,0 +1,2135 @@
+{
+ "B074": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Cake orders may be taken by phone or on paper, with no reminder to repeat birthday customers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7489821708"
+  ]
+ },
+ "B075": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "WhatClinic listing has a phone number behind a 'Show Phone Number' button; not opened: https://www.whatclinic.com/dentists/india/trivandrum/kailas-dental-implant-clinic"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the doctor's clinic manager"
+  },
+  "current_offering": "Dental, aesthetic and implant treatment, going by its name and directory listings.",
+  "digital_footprint": "Listed on QuickErala and WhatClinic. No own website or Instagram surfaced in two searches; online booking not checked.",
+  "limitations": [
+   {
+    "text": "Appointments may run on tokens or phone calls, without automatic reminders.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only undated directory listings",
+  "sources": [
+   "https://www.whatclinic.com/dentists/india/trivandrum/kailas-dental-implant-clinic",
+   "https://www.quickerala.com/trivandrum/medical-college/kailas-dental-aesthetic-and-implant-centre/463516"
+  ]
+ },
+ "B076": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the doctor's clinic manager"
+  },
+  "current_offering": "Private doctor's clinic; speciality not stated. Searches found doctors of the same name at city hospitals, but nothing links them to this clinic.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Appointments may run on tokens or phone calls, without automatic reminders.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7730027695"
+  ]
+ },
+ "B079": {
+  "phone": {
+   "value": "+918071889479",
+   "status": "Verified",
+   "source": "Chain's own page for this centre: https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Centre page shows only a share icon"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on the centre page"
+  },
+  "website": {
+   "value": "https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home",
+   "status": "Verified",
+   "source": "Chain's own page for this centre; loads"
+  },
+  "instagram": {
+   "value": "lalpathlabs_",
+   "status": "Verified",
+   "source": "National brand account, not the branch's; linked from https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Centre page names no one",
+   "ask_for": "branch staff cannot decide: ask for the franchise owner, or the regional or head-office contact"
+  },
+  "current_offering": "Sample collection for blood tests and health-check packages (thyroid, lipid, liver, kidney, diabetes and others).",
+  "digital_footprint": "Working page on the chain's site with a 'Book Your Test' call-back form. Social accounts belong to the national brand.",
+  "limitations": [
+   {
+    "text": "The booking form collects a name and mobile number for a call back; the page shows no WhatsApp number.",
+    "basis": "observed",
+    "source": "https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home"
+   },
+   {
+    "text": "Local follow-up for repeat tests may depend on the chain's central system.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live centre page with opening hours and test booking)",
+  "sources": [
+   "https://labs.lalpathlabs.com/dr-lal-pathlabs-patient-service-centre-diagnostic-centre-kumarapuram-road-thiruvananthapuram-289055/Home"
+  ]
+ },
+ "B080": {
+  "phone": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Listings conflict: Trip.com +91-9618336777; Travel Weekly 91 932-280-0100 (may be a booking line)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "The Treebo chain page did not surface in two searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the front-office manager, then the property owner; branch staff cannot decide on chain systems (Treebo head office)"
+  },
+  "current_offering": "3-star hotel with 33 rooms, a restaurant, a business centre and free parking, according to travel-site listings.",
+  "digital_footprint": "Bookable-hotel listings on Hotels.com, Expedia and Trip.com. Treebo's own site and Instagram were not checked.",
+  "limitations": [
+   {
+    "text": "Late-night enquiries may go unanswered, and bookings may depend on travel sites and walk-ins.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: listed on several travel sites, but no dated evidence was checked",
+  "sources": [
+   "way/763038460",
+   "https://in.hotels.com/ho627206/treebo-trend-adrak-thiruvananthapuram-india",
+   "https://nz.trip.com/hotels/thiruvananthapuram-hotel-detail-6138647/treebo-trend-adrak",
+   "https://www.travelweekly.com/Hotels/Thiruvananthapuram-India/Treebo-Adrak-p51456212"
+  ]
+ },
+ "B081": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the centre's entrepreneur (licensee)"
+  },
+  "current_offering": "Government-service e-centre under the Akshaya scheme, going by its name; services at this centre not checked.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customers may have to visit or call to learn the status of an application.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/8396312706"
+  ]
+ },
+ "B082": {
+  "phone": {
+   "value": "90373 77477",
+   "status": "Listed, not verified",
+   "source": "https://threebestrated.in/pran-fertility-and-well-woman-centre-fertility-clinics-thiruvananthapuram-kl-ohHmj (listing gives the Anayara address)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "A directory names a managing director, but no own website or registry record was found to confirm it",
+   "ask_for": "the hospital administrator or the managing director's office"
+  },
+  "current_offering": "Fertility treatment including IVF, ICSI, IUI and egg and embryo freezing, according to a hospital guide.",
+  "digital_footprint": "Directory listings only; no own website surfaced in two searches. Instagram and online booking not checked.",
+  "limitations": [
+   {
+    "text": "Appointment calls, reminders and follow-ups may be handled by hand at the front desk.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: directory and clinic-registry listings place the centre at Pran Hospital, Oruvathilkotta, Anayara, not Kumarapuram",
+  "sources": [
+   "way/1209856174",
+   "https://threebestrated.in/pran-fertility-and-well-woman-centre-fertility-clinics-thiruvananthapuram-kl-ohHmj",
+   "https://www.lifelinkr.com/art-clinics/kerala/thiruvananthapuram/",
+   "https://keralahospitals.digital/?p=4765"
+  ]
+ },
+ "B083": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Hardware shop, going by its name and map entry; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customer contacts may not be captured for repeat sales.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The shop may be hard to find online; two or fewer searches found no listing of its own.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7489729794"
+  ]
+ },
+ "B084": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Tea and snacks (kadi), according to a local blog that mentions a 'Ganesh Tea Stall' at Kumarapuram.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and an undated blog mention",
+  "sources": [
+   "node/7489707202",
+   "https://epiphanyofthings.design.blog/tag/kumarapuram-trivandrum"
+  ]
+ },
+ "B086": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the proprietor or the pharmacist in charge"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Refills may depend on the patient remembering; no reminder system is known.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Expiry checks may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7487835025"
+  ]
+ },
+ "B087": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the proprietor or the pharmacist in charge"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Refills may depend on the patient remembering; no reminder system is known.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Expiry checks may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry. A directory lists 'Viswas Community Fair Price Medical Store' at Kumarapuram Junction near AJ Hall; whether it is the same shop is unknown, so check the signboard",
+  "sources": [
+   "way/800608030",
+   "https://www.dnb.com/business-directory/company-profiles.viswas_community_fair_price_medical_store.07572930f4227bbb179961fd4c83a7b2.html"
+  ]
+ },
+ "B088": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Tailoring, going by its name and map entry; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Order status and ready-for-pickup messages may be handled by phone calls.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7489729795"
+  ]
+ },
+ "B089": {
+  "phone": {
+   "value": "+91 471 2442050; +91 9388342050",
+   "status": "Verified",
+   "source": "https://divyaprabha.in"
+  },
+  "whatsapp": {
+   "value": "https://wa.me/919388342050",
+   "status": "Verified",
+   "source": "https://divyaprabha.in"
+  },
+  "email": {
+   "value": "info@divyaprabha.in",
+   "status": "Verified",
+   "source": "https://divyaprabha.in"
+  },
+  "website": {
+   "value": "https://divyaprabha.in",
+   "status": "Verified",
+   "source": "Own site; loads"
+  },
+  "instagram": {
+   "value": "divya_prabha_eye_hospital",
+   "status": "Verified",
+   "source": "Linked from https://divyaprabha.in"
+  },
+  "owner": {
+   "name": "Prof. Dr. Suseela Prabhakaran",
+   "role": "Founder",
+   "status": "Verified",
+   "source": "https://divyaprabha.in",
+   "ask_for": "the hospital administrator, or Dr. Devin Prabhakar's office (cornea and cataract surgeon, the founder's son)"
+  },
+  "current_offering": "Eye hospital offering cataract, retina, glaucoma, oculoplasty and children's eye care, plus optical and contact lens services.",
+  "digital_footprint": "Working website with an appointment form, online consultation, a pharmacy page and WhatsApp chat; also links Facebook, Instagram, YouTube and X.",
+  "limitations": [
+   {
+    "text": "Booking, online consultation and WhatsApp already exist, so a basic website or booking offer adds little.",
+    "basis": "observed",
+    "source": "https://divyaprabha.in"
+   },
+   {
+    "text": "Recall reminders for yearly checks and post-surgery follow-up may still be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with a 2026 copyright notice, opening hours and booking form)",
+  "sources": [
+   "https://divyaprabha.in"
+  ]
+ },
+ "B090": {
+  "phone": {
+   "value": "+91 89432 06777",
+   "status": "Listed, not verified",
+   "source": "Search-result snippet only: https://yappe.in/kerala/thiruvananthapuram/cookies-n-bites/1740287"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Bakery and sweets shop selling snacks and bakery items, homemade and packaged, according to a directory snippet.",
+  "digital_footprint": "One directory listing. No own website, Instagram or delivery listing surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Cake orders may be taken by phone or on paper, with no reminder to repeat birthday customers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry and one directory listing whose hours were updated in January 2026",
+  "sources": [
+   "node/7130308087",
+   "https://yappe.in/kerala/thiruvananthapuram/cookies-n-bites/1740287"
+  ]
+ },
+ "B091": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Surgical supplies, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Stock and price enquiries may be handled by phone.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Rental or reorder reminders may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7130124308"
+  ]
+ },
+ "B092": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "General store / grocery; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Orders may come by phone; stock and expiry may be checked by eye.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry and an undated directory mention",
+  "sources": [
+   "node/7130125157",
+   "https://in.worldorgs.com/catalog/thiruvananthapuram/general-store"
+  ]
+ },
+ "B093": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customer contacts may not be captured for repeat sales.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The shop may be hard to find online; two or fewer searches found no listing of its own.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7489709606"
+  ]
+ },
+ "B094": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customer contacts may not be captured for repeat sales.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The shop may be hard to find online; two or fewer searches found no listing of its own.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7128219754"
+  ]
+ },
+ "B095": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customer contacts may not be captured for repeat sales.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The shop may be hard to find online; two or fewer searches found no listing of its own.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7128219753"
+  ]
+ },
+ "B096": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the hall manager or the owner"
+  },
+  "current_offering": "Function hall, going by the map entry; capacity and facilities not known. Not to be confused with AJ Hall in Kaloor, Kochi, which dominates search results.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Date enquiries may be handled by phone, with no public availability calendar.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry; other shops' directory addresses use the hall as a landmark",
+  "sources": [
+   "node/7130302724",
+   "https://www.dnb.com/business-directory/company-profiles.viswas_community_fair_price_medical_store.07572930f4227bbb179961fd4c83a7b2.html"
+  ]
+ },
+ "C002": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the director or the office administrator"
+  },
+  "current_offering": "Traditional arts training, going by its name; courses not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Enquiries may not be followed up and fee reminders may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/14390257144"
+  ]
+ },
+ "C003": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Calls for parcels or tables may be missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "There may be no customer list for repeat offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464930"
+  ]
+ },
+ "C005": {
+  "phone": {
+   "value": "+91 86575 68535",
+   "status": "Verified",
+   "source": "HP World's own page for this store; same number in a directory snippet: https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on the store page"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on the store page"
+  },
+  "website": {
+   "value": "https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home",
+   "status": "Verified",
+   "source": "HP World's own page for this store; loads"
+  },
+  "instagram": {
+   "value": "hp_india",
+   "status": "Verified",
+   "source": "National brand account, not the store's; linked from https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Store page names the operator as Tristar Gadget, but no person",
+   "ask_for": "the franchise owner (operator: Tristar Gadget); branch staff cannot decide"
+  },
+  "current_offering": "HP laptops, desktops, tablets, printers and HyperX gaming accessories.",
+  "digital_footprint": "Working store page on HP World's site with a call-back request form. Social accounts belong to the national brand.",
+  "limitations": [
+   {
+    "text": "The store page shows no opening hours or WhatsApp number.",
+    "basis": "observed",
+    "source": "https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home"
+   },
+   {
+    "text": "Customers may have to call for repair status; service-contract reminders may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: live HP World store page). The page showed 'Closed' when fetched, with no hours or reason, so confirm by phone",
+  "sources": [
+   "node/14388647986",
+   "https://www.hpworldstores.in/hp-world-tri-star-gadgets-laptop-store-marapalam-thiruvananthapuram-620/Home",
+   "https://yappe.in/kerala/thiruvananthapuram/hp-world/336351"
+  ]
+ },
+ "C006": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the proprietor or the store manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customers may have to call for repair status; service-contract reminders may be manual.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/1580836136"
+  ]
+ },
+ "C007": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner or the senior beautician"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Bookings may be by phone, with no reminder to reduce no-shows or prompt rebooking.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464928"
+  ]
+ },
+ "C008": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner or the gym manager"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Membership renewals may be tracked by hand and trial enquiries not followed up.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7019712116"
+  ]
+ },
+ "C009": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner-mechanic"
+  },
+  "current_offering": "Vehicle electrical repair, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "There may be no service-due reminders, and customers may have to call for job status.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7019725301"
+  ]
+ },
+ "C010": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7019622969"
+  ]
+ },
+ "C011": {
+  "phone": {
+   "value": "+91 - 471 - 2458606",
+   "status": "Verified",
+   "source": "Head-office number, not the stall's: https://matsyafed.in"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on https://matsyafed.in"
+  },
+  "email": {
+   "value": "matsyafed@matsyafed.in",
+   "status": "Verified",
+   "source": "Head-office address: https://matsyafed.in"
+  },
+  "website": {
+   "value": "https://matsyafed.in",
+   "status": "Verified",
+   "source": "Parent body's own site; loads; does not list this stall"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None linked from https://matsyafed.in"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "Run under Matsyafed; its site states no name with a role",
+   "ask_for": "branch staff cannot decide: ask for the Matsyafed head-office contact"
+  },
+  "current_offering": "Fish, sold under the Matsyafed name; range at this stall not known.",
+  "digital_footprint": "The parent body has a working website; it mentions no online ordering and does not list this stall.",
+  "limitations": [
+   {
+    "text": "The parent website's home page does not list this stall or offer online ordering.",
+    "basis": "observed",
+    "source": "https://matsyafed.in"
+   },
+   {
+    "text": "Daily demand may be guessed, leading to wastage.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Regular customers may order only by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry; a neighbouring shop's directory address says 'Opposite Matsyafed'",
+  "sources": [
+   "node/2552582366",
+   "https://matsyafed.in",
+   "https://yappe.in/kerala/thiruvananthapuram/rinshez-technologies/1717534"
+  ]
+ },
+ "C012": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Vegetables, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Daily demand may be guessed, leading to wastage.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Regular customers may order only by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/2552582371"
+  ]
+ },
+ "C013": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "way/1208447667"
+  ]
+ },
+ "C014": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Calls for parcels or tables may be missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "There may be no customer list for repeat offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7019712115"
+  ]
+ },
+ "C015": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Chapathis, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry. Its coordinates almost match C019, so the two may be the same shop mapped twice",
+  "sources": [
+   "node/7008354996"
+  ]
+ },
+ "C016": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/13994351042"
+  ]
+ },
+ "C017": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Flowers, going by its map entry; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Customer contacts may not be captured for repeat sales.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "The shop may be hard to find online; two or fewer searches found no listing of its own.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/13984591446"
+  ]
+ },
+ "C018": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Fruit and vegetables, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Daily demand may be guessed, leading to wastage.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Regular customers may order only by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7008308796"
+  ]
+ },
+ "C019": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Chapathi parcels, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Mostly walk-in trade with small bills; the owner may have little time for software.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Customers may have no way to pre-order parcels except by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry. Its coordinates almost match C015, so the two may be the same shop mapped twice",
+  "sources": [
+   "way/1536100953"
+  ]
+ },
+ "C021": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Fish and poultry, going by its name; range not known.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Daily demand may be guessed, leading to wastage.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Regular customers may order only by phone or in person.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464923"
+  ]
+ },
+ "C022": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No listing could be tied to this address; a Wanderlog page for an 'Aachis Restaurant' gives no matching location. Instagram and Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Calls for parcels or tables may be missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "There may be no customer list for repeat offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464921"
+  ]
+ },
+ "C023": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.",
+  "limitations": [
+   {
+    "text": "Calls for parcels or tables may be missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "There may be no customer list for repeat offers.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry",
+  "sources": [
+   "node/7467464922"
+  ]
+ },
+ "C025": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Kerala food and other dishes; a Swiggy listing for 'Thakazhi Pedika', Pattom, mentions parotta, butter chicken and egg biryani.",
+  "digital_footprint": "Swiggy listing under the spelling 'Thakazhi Pedika'. No own website or Instagram surfaced in two searches.",
+  "limitations": [
+   {
+    "text": "Delivery orders may depend on an aggregator that charges commission.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Calls for parcels or tables may be missed at peak hours.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry and a Swiggy listing that showed the outlet closed for delivery when captured",
+  "sources": [
+   "way/1582000681",
+   "https://www.swiggy.com/menu/946571"
+  ]
+ },
+ "C026": {
+  "phone": {
+   "value": "+918044566482,4010",
+   "status": "Listed, not verified",
+   "source": "IndiaMART listing, probably a forwarding number: https://m.indiamart.com/paranoia-systems/aboutus.html"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "email": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Hidden behind a button on IndiaMART"
+  },
+  "website": {
+   "value": "",
+   "status": "Not verified",
+   "source": "Website field hidden behind a button on IndiaMART"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No own page found in up to two web searches"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not verified",
+   "source": "IndiaMART names a chairman and managing director, but no own website or registry record was found to confirm it",
+   "ask_for": "the managing director or the office manager"
+  },
+  "current_offering": "Systems integration, system development and web design, with 3D printing, network and security-system services also listed on IndiaMART.",
+  "digital_footprint": "IndiaMART seller pages. No own website surfaced in two searches; Instagram not checked.",
+  "limitations": [
+   {
+    "text": "An IT firm may build its own tools, so it may be a weak prospect or a possible partner.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Client enquiries and document follow-ups may be handled by hand.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: a map entry and an undated IndiaMART listing at Marappalam, Pattom",
+  "sources": [
+   "node/7467464918",
+   "https://m.indiamart.com/paranoia-systems/aboutus.html",
+   "https://m.indiamart.com/paranoia-systems/computers.html"
+  ]
+ }
+}

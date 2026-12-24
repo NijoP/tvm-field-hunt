@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=My%20Yathra%20%28Trivandrum%29%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9539771777 | Verified |
+| WhatsApp | +91 8589992999 | Verified |
+| Email | - | Not publicly listed |
+| Website | https://myyathra.in/ | Verified |
+| Instagram | myyathra.in | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact (the website shows a Kochi office)
+- **Riding order:** stop D009 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=My%20Yathra%20%28Trivandrum%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=My%20Yathra%20%28Trivandrum%29%2C%20Thiruvananthapuram)
+- **What they do now:** Domestic and international tour packages, including honeymoon, island and trekking trips.
+- **Digital footprint:** Own website works, with a WhatsApp support link and Facebook, Instagram and YouTube links. Its booking buttons lead to a contact page.
+- **Trading status:** Unconfirmed: the company website works, but its homepage shows only a Kochi office; the Thiruvananthapuram office rests on one directory listing
+
+**Current limitations:**
+- The homepage shows only a Kochi address, so the Thiruvananthapuram office is not visible to local customers there. (observed)
+- The Booking button leads to a contact page, not to online booking. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

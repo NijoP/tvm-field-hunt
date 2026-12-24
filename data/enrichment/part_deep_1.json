@@ -1,0 +1,685 @@
+{
+ "A006": {
+  "phone": {
+   "value": "+91 471 400 0003",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/1164450 (single listing under the new name; the 2023 map entry node/7044636297 shows a different number, +91-9946033833, under the old name)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Arabian and multicuisine restaurant with a takeaway counter; listed dishes include Afghani tandoor chicken, chicken biriyani, chicken kurma, oratti and porotta.",
+  "digital_footprint": "No own website, Instagram or Facebook page found in searches. A customer review mentions ordering through Zomato; its current Zomato or Swiggy pages were not checked.",
+  "limitations": [
+   {
+    "text": "Two names (Al Hassan, Al Laila) and two phone numbers are in circulation online.",
+    "basis": "observed",
+    "source": "https://wanderlog.com/place/details/1164450 ; node/7044636297"
+   },
+   {
+    "text": "Party and bulk enquiries by phone are missed at rush hour.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: renamed from Al Hassan to Al Laila at the same Plamoodu spot. The listing under the new name shows customer reviews dated October 2026, so it appears to be trading.",
+  "sources": [
+   "https://wanderlog.com/place/details/1164450",
+   "node/7044636297"
+  ]
+ },
+ "A049": {
+  "phone": {
+   "value": "+91 94956 89838",
+   "status": "Verified",
+   "source": "https://magicpin.in/Thiruvananthapuram/Kesavadasapuram/Other/Chellam-Umbrella-Mart/store/360414 ; https://o2osell.com/shops/chellam-umbrella-mart (two listings agree; the Duroflex hub at the same shop has its own line, 080 7182 0262)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Directory pages attach WhatsApp buttons to the listed mobile, but the shop itself was not found publishing a WhatsApp number"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026; the Duroflex store page belongs to Duroflex, not to the shop"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "https://www.thecompanycheck.com/org/chellam-umbrella-mart-pattom/1befb3bbaa lists a partnership (per dossier; page refused access on recheck, partner names not seen)",
+   "ask_for": "the proprietor or a partner (a business-data site lists the firm as a partnership)"
+  },
+  "current_offering": "Umbrellas and bags, plus Duroflex mattresses, pillows and beds through a Duroflex Experience Hub in the same shop.",
+  "digital_footprint": "No own website or Instagram found; Facebook not checked separately. Its visible page is Duroflex's store page, which has call and schedule-a-visit buttons.",
+  "limitations": [
+   {
+    "text": "No website of its own was found; the active online page belongs to Duroflex.",
+    "basis": "observed",
+    "source": "https://stores.duroflexworld.com/mattress-shop/thiruvananthapuram/pattom/duroflex-experience-hub-in-pattom-thiruvananthapuram--7RAZio/home"
+   },
+   {
+    "text": "People who try a mattress and leave to think about it are not followed up.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "Umbrella buyers are not on a contact list, so each monsoon starts from zero.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: the Duroflex store page for this address shows customer reviews up to 12 December 2026, per the dossier).",
+  "sources": [
+   "https://stores.duroflexworld.com/mattress-shop/thiruvananthapuram/pattom/duroflex-experience-hub-in-pattom-thiruvananthapuram--7RAZio/home",
+   "https://stores.duroflexworld.com/mattress-shop/thiruvananthapuram/pattom/duroflex-experience-hub-in-pattom-thiruvananthapuram--7RAZio/reviews",
+   "https://magicpin.in/Thiruvananthapuram/Kesavadasapuram/Other/Chellam-Umbrella-Mart/store/360414",
+   "https://o2osell.com/shops/chellam-umbrella-mart",
+   "https://www.thecompanycheck.com/org/chellam-umbrella-mart-pattom/1befb3bbaa",
+   "node/3898452807"
+  ]
+ },
+ "B017": {
+  "phone": {
+   "value": "+91-9207551777",
+   "status": "Listed, not verified",
+   "source": "https://www.joonsquare.com/gym-and-fitness-centre/power-gym-thiruvananthapuram (a yappe.in search snippet shows the same number, but snippets do not count as verification)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "info@powergymtrivandrum.com",
+   "status": "Listed, not verified",
+   "source": "https://www.joonsquare.com/gym-and-fitness-centre/power-gym-thiruvananthapuram (its domain does not respond, so mail may not arrive)"
+  },
+  "website": {
+   "value": "http://www.powergymtrivandrum.com/",
+   "status": "Listed, not verified",
+   "source": "https://www.joonsquare.com/gym-and-fitness-centre/power-gym-thiruvananthapuram (failed to load on 24 Dec 2026)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the owner or the head trainer on duty"
+  },
+  "current_offering": "Gym offering fitness classes and personal training in the Vazhveli Building, according to directories.",
+  "digital_footprint": "The listed website does not load. No Instagram found; Facebook and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "The listed website does not respond.",
+    "basis": "observed",
+    "source": "http://www.powergymtrivandrum.com/"
+   },
+   {
+    "text": "Renewals and lapsed members are followed up by hand, if at all.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Possibly closed, moved or renamed: another gym, Zero Fitness Performance Studio, is listed in the same Vazhveli Building and the website is dead. No source confirms a closure or rename; phone first.",
+  "sources": [
+   "https://www.joonsquare.com/gym-and-fitness-centre/power-gym-thiruvananthapuram",
+   "http://www.powergymtrivandrum.com/",
+   "https://www.justdial.com/Thiruvananthapuram/Zero-Fitness-Performance-Studio-Vazhveli-Building-Kesavadasapuram/0471PX471-X471-230118143725-C1U5_BZDET (search result only)",
+   "https://yappe.in/kerala/thiruvananthapuram/power-gym/177121 (search snippet only)"
+  ]
+ },
+ "B066": {
+  "phone": {
+   "value": "+91 7025 69 6411; +91 9747 42 4193",
+   "status": "Verified",
+   "source": "https://guardianhealthcare.in/contact.html"
+  },
+  "whatsapp": {
+   "value": "+91 7025 69 6411",
+   "status": "Verified",
+   "source": "https://guardianhealthcare.in/ (WhatsApp link to this number; the taxi service shows a separate WhatsApp number, +91 9447 22 0651)"
+  },
+  "email": {
+   "value": "deepagopan198@gmail.com",
+   "status": "Verified",
+   "source": "https://guardianhealthcare.in/contact.html (published as the business contact address)"
+  },
+  "website": {
+   "value": "https://guardianhealthcare.in/",
+   "status": "Verified",
+   "source": "https://guardianhealthcare.in/ (loads)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "No Instagram link on its own site; not found in web searches on 24 dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on the home, about or contact pages of https://guardianhealthcare.in/",
+   "ask_for": "the owner or the care coordinator"
+  },
+  "current_offering": "Home nursing, 24/7 patient care, palliative and elderly care, wheelchair and surgical equipment rental, medicine delivery and a 24-hour patient taxi. Its directory page also lists maternity and baby care, physiotherapy and blood-sample collection at home.",
+  "digital_footprint": "Own website works, with a WhatsApp link, a contact form (not tested) and a linked Facebook page. No Instagram found; no online slot booking seen on the pages checked.",
+  "limitations": [
+   {
+    "text": "Its website still carries unfinished template content: placeholder About text, a New York address and info@example.com.",
+    "basis": "observed",
+    "source": "https://guardianhealthcare.in/"
+   },
+   {
+    "text": "Care, rental and taxi enquiries are spread over four phone numbers.",
+    "basis": "observed",
+    "source": "https://guardianhealthcare.in/"
+   },
+   {
+    "text": "Night enquiries wait until morning and go to whoever replies first.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working website with a 2025 copyright notice and current-looking contact details; not confirmed by call).",
+  "sources": [
+   "https://guardianhealthcare.in/",
+   "https://guardianhealthcare.in/contact.html",
+   "https://guardianhealthcare.in/about.html",
+   "https://hitvm.in/business/guardianhealthcare.html"
+  ]
+ },
+ "C024": {
+  "phone": {
+   "value": "0471 401 0200",
+   "status": "Verified",
+   "source": "https://www.barkode.in/contact (Pattom store; the Karyavattom outlet is +91 96332 22085)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on its home, contact, terms or privacy pages"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "None on its home, contact, terms or privacy pages; it offers a contact form"
+  },
+  "website": {
+   "value": "https://www.barkode.in",
+   "status": "Verified",
+   "source": "https://www.barkode.in (loads)"
+  },
+  "instagram": {
+   "value": "barkode_official",
+   "status": "Verified",
+   "source": "https://www.barkode.in/contact (links to instagram.com/barkode_official)"
+  },
+  "owner": {
+   "name": "Satheeshkumar Haridasapanicker; Satheesh Prabhakara Panicker; Ashwin Satheesh Panicker",
+   "role": "Directors of Pet Matters India Private Limited, the company named in the site's terms",
+   "status": "Verified",
+   "source": "https://www.tofler.in/pet-matters-india-private-limited/company/U52100KL2021PTC073090 ; https://www.barkode.in/terms-conditions",
+   "ask_for": "branch staff cannot decide: ask the store manager for the head-office or director's contact at Pet Matters India Private Limited"
+  },
+  "current_offering": "Pet food, medicines and accessories, dog and cat grooming, boarding, pick-up and drop-off, and hosted pet birthday parties; its terms also cover the sale of pets.",
+  "digital_footprint": "Own website works, with a contact form and links to Instagram, Facebook and YouTube. No online slot booking was seen; delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Grooming and boarding have no online booking; the site directs people to call.",
+    "basis": "observed",
+    "source": "https://www.barkode.in"
+   },
+   {
+    "text": "No grooming or boarding prices are published.",
+    "basis": "observed",
+    "source": "https://www.barkode.in/services-4"
+   },
+   {
+    "text": "Nobody reminds customers when the next groom or food bag is due.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: site terms updated January 2026, map entry edited November 2026, company shown as active on Tofler).",
+  "sources": [
+   "https://www.barkode.in",
+   "https://www.barkode.in/contact",
+   "https://www.barkode.in/services-4",
+   "https://www.barkode.in/terms-conditions",
+   "https://www.barkode.in/privacy-policy",
+   "https://www.tofler.in/pet-matters-india-private-limited/company/U52100KL2021PTC073090",
+   "node/14063082055"
+  ]
+ },
+ "C085": {
+  "phone": {
+   "value": "+918138077377",
+   "status": "Verified",
+   "source": "https://southloom.com/pages/contact-us"
+  },
+  "whatsapp": {
+   "value": "+918138077377",
+   "status": "Verified",
+   "source": "https://southloom.com/pages/contact-us (labelled Call / Whatsapp Us)"
+  },
+  "email": {
+   "value": "southloom@gmail.com",
+   "status": "Verified",
+   "source": "https://southloom.com/pages/contact-us"
+  },
+  "website": {
+   "value": "https://southloom.com",
+   "status": "Verified",
+   "source": "https://southloom.com/pages/contact-us (loads)"
+  },
+  "instagram": {
+   "value": "southloom",
+   "status": "Verified",
+   "source": "https://southloom.com/pages/contact-us (links to instagram.com/southloom)"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named on the site pages checked; third-party sources disagree on the founder, per the dossier",
+   "ask_for": "the showroom manager, then the owner or the online-sales head"
+  },
+  "current_offering": "Kerala handloom and ethnic wear: sarees, set mundu, mundu, men's and kids' wear and jewellery, plus bulk and uniform orders, sold online and from its showrooms.",
+  "digital_footprint": "Own online store works, with links to Instagram, Facebook and YouTube, and one number for calls and WhatsApp.",
+  "limitations": [
+   {
+    "text": "The returns policy sends defect photos to the same WhatsApp number used for sales, with a reply promised within 2 business days.",
+    "basis": "observed",
+    "source": "https://southloom.com/policies/refund-policy"
+   },
+   {
+    "text": "Wedding, bulk and uniform enquiries get buried among retail and returns messages.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working online store and contact page on 24 Dec 2026).",
+  "sources": [
+   "https://southloom.com/pages/contact-us",
+   "https://southloom.com",
+   "https://southloom.com/policies/refund-policy",
+   "https://southloom.com/blogs/news/southloom-fashion-and-empowerment-hand-in-hand",
+   "way/1208319728"
+  ]
+ },
+ "C150": {
+  "phone": {
+   "value": "+91 9847750010",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/contact-us"
+  },
+  "whatsapp": {
+   "value": "+91 471 4069940",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/contact-us (labelled WhatsApp Chat Support)"
+  },
+  "email": {
+   "value": "info@vedhika.in",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/contact-us"
+  },
+  "website": {
+   "value": "https://vedhika.in",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/contact-us (loads)"
+  },
+  "instagram": {
+   "value": "vedhikafashion",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/contact-us (links to instagram.com/vedhikafashion)"
+  },
+  "owner": {
+   "name": "Maithri; Anupama",
+   "role": "Founders (first names only, as given on the site)",
+   "status": "Verified",
+   "source": "https://vedhika.in/pages/about-us",
+   "ask_for": "either founder, or the store manager"
+  },
+  "current_offering": "Designer and bridal sarees, including Kanchipuram silk, plus Ajrakh pieces, designer blouses and kurtis, from one showroom and an online store.",
+  "digital_footprint": "Own online store works, with checkout, WhatsApp chat support, Instagram and Facebook links.",
+  "limitations": [
+   {
+    "text": "The contact page says it tries to answer within 24 hours, which is slow for a bride comparing shops.",
+    "basis": "observed",
+    "source": "https://vedhika.in/pages/contact-us"
+   },
+   {
+    "text": "High-value silk and bridal enquiries are answered by hand and go cold.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: working online store with published daily store hours on 24 Dec 2026).",
+  "sources": [
+   "https://vedhika.in/pages/contact-us",
+   "https://vedhika.in/pages/about-us",
+   "https://vedhika.in/pages/vedhika-store",
+   "https://vedhika.in/",
+   "node/6564256038"
+  ]
+ },
+ "D018": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the proprietor or the pharmacist in charge"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, directory page or Instagram found in searches; Facebook and delivery apps not checked.",
+  "limitations": [
+   {
+    "text": "Searches by name found no phone number, hours or listing beyond one map entry.",
+    "basis": "observed",
+    "source": "way/800224805"
+   },
+   {
+    "text": "Refills depend on the customer remembering.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated May 2020.",
+  "sources": [
+   "way/800224805"
+  ]
+ },
+ "D040": {
+  "phone": {
+   "value": "+91 75919 10191",
+   "status": "Listed, not verified",
+   "source": "https://yappe.in/kerala/thiruvananthapuram/ray-world/1759016 (search snippet only)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the owner or the boutique manager"
+  },
+  "current_offering": "Women's boutique with sarees, designer and printed kurtis and jute sarees; also bridal wear, tailoring, alterations and embroidery, according to directories.",
+  "digital_footprint": "No own website or Instagram found. One directory snippet points to Facebook without a page name, so no Facebook page could be confirmed. Delivery and booking apps not checked.",
+  "limitations": [
+   {
+    "text": "No official web or social page turned up in searches.",
+    "basis": "observed",
+    "source": "https://yappe.in/kerala/thiruvananthapuram/ray-world/1759016 (search snippet only)"
+   },
+   {
+    "text": "Calls asking whether an order is ready interrupt the counter and the tailors.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only undated directory listings were found, no map entry; no sign of closure.",
+  "sources": [
+   "https://yappe.in/kerala/thiruvananthapuram/ray-world/1759016 (search snippet only)",
+   "https://www.quickerala.com/trivandrum/dress-apparel/dst-12-ct-622 (search result only)"
+  ]
+ },
+ "D071": {
+  "phone": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the owner or the technician at the counter"
+  },
+  "current_offering": "Only the category is known from the map entry.",
+  "digital_footprint": "No website, directory page or Instagram found in searches; Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Searches by name found no phone number, hours or listing for this shop. V Phone Fix in East Fort is a different address and is not linked to it.",
+    "basis": "observed",
+    "source": "node/11044461706"
+   },
+   {
+    "text": "Job details are kept on paper slips.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Unconfirmed: only a map entry dated July 2023.",
+  "sources": [
+   "node/11044461706"
+  ]
+ },
+ "D090": {
+  "phone": {
+   "value": "+91 471 232 3001",
+   "status": "Verified",
+   "source": "https://wanderlog.com/place/details/3055414 ; node/13985177463 (two listings agree)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "https://shahidurbarrestaurants.com/",
+   "status": "Listed, not verified",
+   "source": "https://wanderlog.com/place/details/3055414 (failed to load on 24 Dec 2026)"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No owner named in the sources checked",
+   "ask_for": "the owner (muthalali) or the manager on duty"
+  },
+  "current_offering": "Family restaurant serving North Indian, South Indian and Chinese food, including biryani, al faham and porotta.",
+  "digital_footprint": "The listed website is dead. A Facebook page exists (title only visible without signing in). No Instagram found; the Swiggy page found earlier returned page not found.",
+  "limitations": [
+   {
+    "text": "The listed website does not load.",
+    "basis": "observed",
+    "source": "https://shahidurbarrestaurants.com/"
+   },
+   {
+    "text": "The Swiggy page found in search returned page not found.",
+    "basis": "observed",
+    "source": "https://www.swiggy.com/restaurants/shahi-durbar-thampanoor-thiruvananthapuram-313196"
+   },
+   {
+    "text": "Party-order calls are missed at peak time.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: map entry edited July 2026 with the same phone number as the current listing).",
+  "sources": [
+   "https://wanderlog.com/place/details/3055414",
+   "node/13985177463",
+   "https://www.facebook.com/shahidurbarrestaurant/",
+   "https://www.district.in/dining/trivandrum/shahi-durbar-thycaud"
+  ]
+ },
+ "D105": {
+  "phone": {
+   "value": "+91-94472-42113",
+   "status": "Listed, not verified",
+   "source": "node/13985736020 (a yappe.in search snippet shows the same number, but snippets do not count as verification; IndiaMART shows only call-routing numbers)"
+  },
+  "whatsapp": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "email": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "website": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "instagram": {
+   "value": "",
+   "status": "Not publicly listed",
+   "source": "Not found in web searches on 24 Dec 2026"
+  },
+  "owner": {
+   "name": "",
+   "role": "",
+   "status": "Not publicly listed",
+   "source": "No own website found, so no owner name recorded",
+   "ask_for": "the proprietor"
+  },
+  "current_offering": "Computer parts and accessories such as routers, UPS units, graphics cards, keyboards, webcams and adapters; directory reviews also mention laptop sales and repair.",
+  "digital_footprint": "No own website or Instagram found. It has an IndiaMART seller page that takes enquiries; Facebook not checked.",
+  "limitations": [
+   {
+    "text": "Published addresses conflict: opposite SP Grand Days hotel at Panavila, and the CSI Building at Pulimoodu.",
+    "basis": "observed",
+    "source": "https://m.indiamart.com/futuretech-computer ; https://in.worldorgs.com/catalog/thiruvananthapuram/computer-store/futuretech"
+   },
+   {
+    "text": "Quotations go out and nobody follows up.",
+    "basis": "hypothesis",
+    "source": ""
+   },
+   {
+    "text": "AMC and warranty dates are remembered, not tracked.",
+    "basis": "hypothesis",
+    "source": ""
+   }
+  ],
+  "trading_status": "Appears active (evidence: map entry edited July 2026 with shop floor, brands and mobile number); confirm which address is current.",
+  "sources": [
+   "node/13985736020",
+   "https://m.indiamart.com/futuretech-computer",
+   "https://in.worldorgs.com/catalog/thiruvananthapuram/computer-consultant/futuretech (search result only)",
+   "https://in.worldorgs.com/catalog/thiruvananthapuram/computer-store/futuretech (search result only)",
+   "https://yappe.in/kerala/thiruvananthapuram/futuretech/1717579 (search snippet only)"
+  ]
+ }
+}

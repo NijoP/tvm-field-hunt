@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 94460 80678 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | ariyanivas.tvm@gmail.com | Verified |
+| Website | https://www.ariyanivaas.com | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the restaurant manager; the front-office manager for rooms
+- **Riding order:** stop D086 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4887673,76.9538387) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4887673,76.9538387)
+- **What they do now:** Pure vegetarian restaurant (South Indian, North Indian and Indo-Chinese) with a 32-room hotel, near the central railway station.
+- **Digital footprint:** Own website is only a "coming soon" page with phone and email; rooms are listed on ixigo, Booking.com and Trip.com, and the restaurant on District. No social links on its site.
+- **Trading status:** Appears active (evidence: rooms priced on ixigo on 24 Dec 2026; customer review from July 2026)
+
+**Current limitations:**
+- The website is still a "coming soon" page, so the menu and rooms cannot be seen or booked there. (observed)
+- The menu on District was last updated four years ago. (observed)
+- Train passengers might pre-order parcels if there were an easy way to do it. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Ariya Nivaas this means bringing diners and train passengers back for meals and pre-ordered parcels, and bringing guests of its 32 rooms back through direct booking.
 

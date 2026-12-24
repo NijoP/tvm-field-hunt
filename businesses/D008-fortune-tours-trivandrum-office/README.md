@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Fortune%20Tours%20%28Trivandrum%20office%29%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 7558 887 711 | Verified |
+| WhatsApp | +91 9656211888 | Verified |
+| Email | info@fortunetours.com | Verified |
+| Website | https://www.fortunetours.in/ | Verified |
+| Instagram | fortunetours | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact (corporate office, Ernakulam North, Cochin)
+- **Riding order:** stop D008 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Fortune%20Tours%20%28Trivandrum%20office%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Fortune%20Tours%20%28Trivandrum%20office%29%2C%20Thiruvananthapuram)
+- **What they do now:** Custom and fixed-date group tours in India and abroad, cruises and spiritual trips. The Thiruvananthapuram office is a branch of a Cochin-based company.
+- **Digital footprint:** Own website works, with a WhatsApp chat link and a trip-planning page. It links Instagram, Facebook and YouTube.
+- **Trading status:** Appears active (evidence: own website loads and lists this office)
+
+**Current limitations:**
+- The website gives one WhatsApp number for the company and none specific to the Thiruvananthapuram office. (observed)
+- Branch enquiries may be followed up by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

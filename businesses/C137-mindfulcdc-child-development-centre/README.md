@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MindfulCDC%20%28child%20development%20centre%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.512379,76.963537) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre director or the clinic manager
+- **Riding order:** stop C137 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.512379,76.963537) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.512379,76.963537)
+- **What they do now:** Child development centre offering speech therapy, behaviour therapy and counselling for learning disorders.
+- **Digital footprint:** Directory listing only, with a second centre listed at Karyavattom. No own website or Instagram surfaced in two searches; Facebook not checked.
+- **Trading status:** Unconfirmed: a map entry and one undated directory listing
+
+**Current limitations:**
+- Possible gap: no-shows (hypothesis)
+- Possible gap: reception phone load (hypothesis)
+- Possible gap: no recall system (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

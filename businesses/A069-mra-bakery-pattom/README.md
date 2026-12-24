@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=MRA%20Bakery%20%28Pattom%29%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90208 22255 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | www.mrabakery.com | Listed, not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager first; branch staff probably cannot decide: ask for the MRA group owner or head-office contact
+- **Riding order:** stop A069 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=MRA%20Bakery%20%28Pattom%29%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=MRA%20Bakery%20%28Pattom%29%2C%20Thiruvananthapuram)
+- **What they do now:** Bakery, sweets and snacks; one of several MRA outlets in the city.
+- **Digital footprint:** www.mrabakery.com loads but shows only a 'Launching soon' page. A handle, @mratrivandrum, appears in search results for a different MRA outlet.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- The website is a 'Launching soon' placeholder with no menu, phone or ordering. (observed)
+- Advance cake orders are probably taken by phone and paper. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

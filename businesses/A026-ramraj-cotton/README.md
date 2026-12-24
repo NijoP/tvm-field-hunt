@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ramraj%20Cotton%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5185616,76.942777) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask whether the outlet is a franchise, then for the franchise owner or the brand's regional office
+- **Riding order:** stop A026 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5185616,76.942777) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5185616,76.942777)
+- **What they do now:** Ramraj Cotton branded clothing outlet; range at this store not confirmed.
+- **Digital footprint:** No own website surfaced in web search. Instagram, Facebook, delivery and booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- The shop may have no customer list for repeat sales or offers. (hypothesis)
+- Head office may control systems and spending. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling garments intelligently: moving new arrivals fast and clearing dead stock. That is what the Garment Flow AI Factory is built to do for this business.

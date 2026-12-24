@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sri%20Gavuri%20Nivas%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5231268,76.9297678) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 255 5567 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop B058 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5231268,76.9297678) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5231268,76.9297678)
+- **What they do now:** Vegetarian South Indian restaurant opposite the Medical College, with dosa, idli and vada, AC and non-AC seating and parcel service. The map entry also tags rooms.
+- **Digital footprint:** Listed on Wanderlog and Skyscanner. No own website or Instagram surfaced in two web searches; Facebook and delivery apps not checked.
+- **Trading status:** Appears active (evidence: directory and travel listings with menu details; undated)
+
+**Current limitations:**
+- Phone orders may be missed at peak hours. (hypothesis)
+- Probably keeps no list of regular customers for repeat or bulk orders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

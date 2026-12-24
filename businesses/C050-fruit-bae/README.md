@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=fruit%20bae%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522535,76.950741) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90611 33214 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@fruitbae.com | Verified |
+| Website | https://www.fruitbae.com | Verified |
+| Instagram | https://www.instagram.com/fruit_bae/ | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner of this outlet; counter staff cannot decide, and brand-level choices sit with the FruitBae head office
+- **Riding order:** stop C050 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522535,76.950741) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522535,76.950741)
+- **What they do now:** Fruit juices and shakes, sold as free of added essence, colour or syrups.
+- **Digital footprint:** Working brand website that lists this outlet, with Instagram, Facebook, YouTube and Pinterest links.
+- **Trading status:** Appears active (evidence: the brand's own website lists the Kuravankonam outlet)
+
+**Current limitations:**
+- Possible: no loyalty record. (hypothesis)
+- Possible: Instagram enquiries answered late. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Friends%20Auto%20Electrical%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520733,76.944921) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner-mechanic
+- **Riding order:** stop C009 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520733,76.944921) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520733,76.944921)
+- **What they do now:** Vehicle electrical repair, going by its name; range not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- There may be no service-due reminders, and customers may have to call for job status. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

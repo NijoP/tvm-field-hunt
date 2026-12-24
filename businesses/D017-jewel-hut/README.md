@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=jewel%20hut%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4978228,76.9477876) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D017 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4978228,76.9477876) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4978228,76.9477876)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** A Jewel Hut selling accessories is listed on the bypass at Chacka, but nothing ties it to this address. No website, phone or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: only a map entry; a shop of the same name is listed at Chacka, and it is unclear whether it is a branch, a move or a different business
+
+**Current limitations:**
+- Customer enquiries are probably not logged. (hypothesis)
+- Festival and wedding-season offers probably go out by hand, if at all. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

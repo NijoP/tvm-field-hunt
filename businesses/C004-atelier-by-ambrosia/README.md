@@ -22,6 +22,32 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9961533339 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@theambrosia.com | Verified |
+| Website | https://theambrosia.com/ | Verified |
+| Instagram | theambrosiabakehouse | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the restaurant manager; then the Ambrosia brand owner or head-office contact
+- **Riding order:** stop C004 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519919,76.944152) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519919,76.944152)
+- **What they do now:** Fusion restaurant of the Ambrosia bakery brand, opened in 2019, serving European dishes with local spices and produce.
+- **Digital footprint:** The parent brand site works, has a cake shop, and links Instagram and Facebook. Table booking is offered on EazyDiner; no Atelier table booking was found on the brand pages checked.
+- **Trading status:** Appears active (evidence: bookable on EazyDiner and listed as the Pattom outlet on the brand site)
+
+**Current limitations:**
+- Table booking runs through EazyDiner; none was found on the brand's own pages checked. (observed)
+- The brand site's page title reads 'amborsia-admin' and its footer phone, 305 8520 103, does not look like an Indian number. (observed)
+- Birthday and group enquiries by phone may be lost during service. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Atelier it means turning a birthday, family or office group enquiry into a confirmed table, bringing that guest back, and filling the quiet weekday slots.
 

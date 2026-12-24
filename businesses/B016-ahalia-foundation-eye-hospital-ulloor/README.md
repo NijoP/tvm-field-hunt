@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Ahalia%20Foundation%20Eye%20Hospital%2C%20Ulloor%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5294469,76.9311827) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 04712449970 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager; branch staff cannot decide: ask for the Ahalia group head-office contact
+- **Riding order:** stop B016 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5294469,76.9311827) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5294469,76.9311827)
+- **What they do now:** Eye hospital branch of the Ahalia Foundation network.
+- **Digital footprint:** Listed in insurance and government hospital directories. Two searches did not show the group's own website; social pages not checked separately.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Group head office probably controls software and spending. (hypothesis)
+- Appointment reminders are probably handled by the front desk. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

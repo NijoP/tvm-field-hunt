@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Pittappillil%20Agencies%20Digi%20Park%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.511208,76.962826) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 7034088999 | Verified |
+| WhatsApp | +91 9072864999 | Verified |
+| Email | - | Not verified |
+| Website | https://www.pittappillilonline.com/ | Verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the regional or head-office contact
+- **Riding order:** stop C125 in segment C, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511208,76.962826) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511208,76.962826)
+- **What they do now:** Home appliance and electronics showroom of the Pittappillil Agencies retail chain in Kerala.
+- **Digital footprint:** The chain has a working website with a store locator and a WhatsApp link. Branch-level contact details were not found; Instagram not checked.
+- **Trading status:** Appears active (evidence: the chain's website names Vellayambalam among its showroom towns; the branch itself was not confirmed)
+
+**Current limitations:**
+- Possible gap: service status calls (hypothesis)
+- Possible gap: no AMC reminders (hypothesis)
+- Possible gap: price enquiries unanswered (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Selling stock before it loses value, and turning every price enquiry into a sale or a service job. That is what the Fast Stock AI Factory is built to do for this business.

@@ -22,6 +22,32 @@
 | Decision-maker | Chain or Corporate Blocker |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 401 0200 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | https://www.barkode.in | Verified |
+| Instagram | barkode_official | Verified |
+
+- **Owner / decision-maker:** Satheeshkumar Haridasapanicker; Satheesh Prabhakara Panicker; Ashwin Satheesh Panicker (Directors of Pet Matters India Private Limited, the company named in the site's terms): Verified
+- **Ask for:** branch staff cannot decide: ask the store manager for the head-office or director's contact at Pet Matters India Private Limited
+- **Riding order:** stop C024 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52035,76.945881) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52035,76.945881)
+- **What they do now:** Pet food, medicines and accessories, dog and cat grooming, boarding, pick-up and drop-off, and hosted pet birthday parties; its terms also cover the sale of pets.
+- **Digital footprint:** Own website works, with a contact form and links to Instagram, Facebook and YouTube. No online slot booking was seen; delivery apps not checked.
+- **Trading status:** Appears active (evidence: site terms updated January 2026, map entry edited November 2026, company shown as active on Tofler).
+
+**Current limitations:**
+- Grooming and boarding have no online booking; the site directs people to call. (observed)
+- No grooming or boarding prices are published. (observed)
+- Nobody reminds customers when the next groom or food bag is due. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Bark'ode it means knowing which food and accessory lines sit at Pattom and Karyavattom, and bringing pet owners back on time for the next groom, boarding stay or food bag.
 

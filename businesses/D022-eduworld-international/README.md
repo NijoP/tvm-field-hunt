@@ -20,6 +20,32 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Eduworld%20International%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | hello@eduworldgroup.com | Listed, not verified |
+| Website | www.eduworldgroup.com | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the branch manager; the final decision may sit with the head office
+- **Riding order:** stop D022 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=Eduworld%20International%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Eduworld%20International%2C%20Thiruvananthapuram)
+- **What they do now:** Overseas education guidance, including university selection and visa assistance.
+- **Digital footprint:** A directory links this office to eduworldgroup.com, which loads and has an enquiry form. Instagram was not found on that page.
+- **Trading status:** Unconfirmed: two undated directory listings; the linked website shows only a Kochi office
+
+**Current limitations:**
+- The homepage of the linked website shows only a Kochi office. (observed)
+- The Book A Visit button on that website leads nowhere. (observed)
+- Two directories give different phone numbers for this office. (observed)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

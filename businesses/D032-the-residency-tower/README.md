@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=The%20Residency%20Tower%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4953792,76.9500402) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471 433 5555 / +91 9961061202 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@residencytower.com | Verified |
+| Website | https://www.residencytower.com | Verified |
+| Instagram | residencytower | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the general manager or the front-office manager
+- **Riding order:** stop D032 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4953792,76.9500402) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4953792,76.9500402)
+- **What they do now:** Four-star hotel with rooms, event space, two dining outlets, a bar and a swimming pool.
+- **Digital footprint:** Own website works and links Instagram. Also listed on Expedia, Hotels.com and Trip.com.
+- **Trading status:** Appears active (evidence: own website loads and booking sites list it)
+
+**Current limitations:**
+- No online booking option was seen on the hotel's own homepage. (observed)
+- Direct enquiries and booking-app reservations may be handled separately at the front desk. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

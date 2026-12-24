@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Medical%20store%20%28name%20not%20recorded%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5283653,76.9387007) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not verified
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A071 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5283653,76.9387007) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5283653,76.9387007)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** Not checked: the map entry has no business name to search for.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Repeat-medicine customers are probably not recorded or reminded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Keeping every regular's monthly refill in this shop. That is what the Refill AI Factory is built to do for this business.

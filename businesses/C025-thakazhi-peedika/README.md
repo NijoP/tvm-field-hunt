@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Thakazhi%20peedika%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.520197,76.946109) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C025 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.520197,76.946109) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.520197,76.946109)
+- **What they do now:** Kerala food and other dishes; a Swiggy listing for 'Thakazhi Pedika', Pattom, mentions parotta, butter chicken and egg biryani.
+- **Digital footprint:** Swiggy listing under the spelling 'Thakazhi Pedika'. No own website or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: a map entry and a Swiggy listing that showed the outlet closed for delivery when captured
+
+**Current limitations:**
+- Delivery orders may depend on an aggregator that charges commission. (hypothesis)
+- Calls for parcels or tables may be missed at peak hours. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

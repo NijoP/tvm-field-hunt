@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Meditrust%20Diagnostics%20and%20Laboratory%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522638,76.950893) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the lab owner or the lab manager
+- **Riding order:** stop C053 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522638,76.950893) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522638,76.950893)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No website, Instagram or directory listing for this business surfaced in one web search. Delivery and booking apps not checked individually.
+- **Trading status:** Unconfirmed: only a map entry (entry date not checked)
+
+**Current limitations:**
+- Possible: no-shows. (hypothesis)
+- Possible: reception phone load. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

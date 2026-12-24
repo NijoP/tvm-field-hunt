@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=TVS%20-%20Logtech%20Motors%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5114756,76.9472051) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918590908841 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | https://dealers.tvsmotor.com/tvs-motors/tvs-logtech-motors-two-wheeler-dealer-pattom-thiruvananthapuram-134030/Home | Listed, not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the dealer principal or the showroom sales manager
+- **Riding order:** stop A002 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5114756,76.9472051) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5114756,76.9472051)
+- **What they do now:** TVS two-wheeler dealership at TC 12/67, PMG, opposite Lourdes Church.
+- **Digital footprint:** Dealer page on the TVS Motor site found in search but it did not load for us. No separate website found; social media not checked.
+- **Trading status:** Appears active (evidence: dealer page in the TVS Motor dealer directory; page not opened)
+
+**Current limitations:**
+- Walk-in and test-ride enquiries may not be followed up in one place. (hypothesis)
+- The brand's dealer page may leave the showroom little control over its own online enquiries. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

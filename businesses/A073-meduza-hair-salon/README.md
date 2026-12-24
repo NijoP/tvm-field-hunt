@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 09446889977 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the senior stylist
+- **Riding order:** stop A073 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5291354,76.9388036) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5291354,76.9388036)
+- **What they do now:** Hair salon. A directory entry for "Meduza Hair Style", very likely the same shop, lists hair colour, spa, straightening, smoothening, keratin, beard styling, waxing and facials.
+- **Digital footprint:** No own website or social profile turned up in two web searches; it has a magicpin directory page. Online booking: none seen, booking apps not checked individually.
+- **Trading status:** Unconfirmed: only a map entry dated 21 Aug 2025 and an undated directory listing
+
+**Current limitations:**
+- The name differs between the map (Hair Salon) and the directory (Hair Style), which makes it harder to find online. (observed)
+- Bookings probably come by phone and walk-in, and calls may be missed while the stylist is working. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Keeping the stylists' chairs full by booking colour, spa, straightening and smoothening into empty slots and bringing each client back when the next visit is due.
 - **Revenue leak:** No website, booking page or social profile turned up in searches, so a new customer searching online finds chains first. Hypothesis: calls are missed while the stylist is working, and chairs sit empty on weekday afternoons.

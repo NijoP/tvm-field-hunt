@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aristo%20%28hotel%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4889263,76.9540102) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop D088 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4889263,76.9540102) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4889263,76.9540102)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** A bare Dun & Bradstreet page exists for a Hotel Aristo; no contact details, website or booking page found in two searches. Instagram not checked.
+- **Trading status:** Unconfirmed: map entry plus a business-directory page with no details
+
+**Current limitations:**
+- Likely dependence on walk-ins and booking apps (hypothesis)
+- One front desk handling calls, WhatsApp and check-ins at once (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=TrueSelf%20Aesthetic%20Makeovers%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90375 68368 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | www.trueself.co.in | Listed, not verified |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the doctor's clinic manager
+- **Riding order:** stop A023 in segment A, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=TrueSelf%20Aesthetic%20Makeovers%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=TrueSelf%20Aesthetic%20Makeovers%2C%20Thiruvananthapuram)
+- **What they do now:** Cosmetic and plastic surgery clinic, with hair transplant, according to directories.
+- **Digital footprint:** The website named in directories returned a 404. Listed on several clinic and doctor directories; Instagram not checked.
+- **Trading status:** Possibly closed, moved or renamed: the listed website returns a 404, and one doctor directory describes a doctor as previously associated with the clinic; other directories still list it
+
+**Current limitations:**
+- The clinic's listed website returned a 404 page. (observed)
+- With no working site, appointment enquiries probably depend on phone calls. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every patient back for the follow-up, test or recall they are due. That is what the Patient Recall AI Factory is built to do for this business.

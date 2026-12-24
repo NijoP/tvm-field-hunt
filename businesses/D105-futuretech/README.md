@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-94472-42113 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D105 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4959981,76.9551548) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4959981,76.9551548)
+- **What they do now:** Computer parts and accessories such as routers, UPS units, graphics cards, keyboards, webcams and adapters; directory reviews also mention laptop sales and repair.
+- **Digital footprint:** No own website or Instagram found. It has an IndiaMART seller page that takes enquiries; Facebook not checked.
+- **Trading status:** Appears active (evidence: map entry edited July 2026 with shop floor, brands and mobile number); confirm which address is current.
+
+**Current limitations:**
+- Published addresses conflict: opposite SP Grand Days hotel at Panavila, and the CSI Building at Pulimoodu. (observed)
+- Quotations go out and nobody follows up. (hypothesis)
+- AMC and warranty dates are remembered, not tracked. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For FutureTech this means selling graphics cards, routers, UPS units and Wacom tablets before they lose value, and turning each quotation into an order or a repair job.
 

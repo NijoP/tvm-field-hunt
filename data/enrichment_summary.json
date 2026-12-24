@@ -1,0 +1,43 @@
+{
+  "businesses": 450,
+  "enriched": 450,
+  "not_enriched": 0,
+  "phone": {
+    "Listed, not verified": 95,
+    "Not publicly listed": 246,
+    "Not verified": 25,
+    "Verified": 84
+  },
+  "whatsapp": {
+    "Listed, not verified": 1,
+    "Not publicly listed": 376,
+    "Not verified": 44,
+    "Verified": 29
+  },
+  "email": {
+    "Listed, not verified": 13,
+    "Not publicly listed": 335,
+    "Not verified": 49,
+    "Verified": 53
+  },
+  "website": {
+    "Listed, not verified": 29,
+    "Not publicly listed": 328,
+    "Not verified": 15,
+    "Verified": 78
+  },
+  "instagram": {
+    "Listed, not verified": 6,
+    "Not publicly listed": 323,
+    "Not verified": 74,
+    "Verified": 47
+  },
+  "owner": {
+    "Listed, not verified": 0,
+    "Not publicly listed": 411,
+    "Not verified": 17,
+    "Verified": 22
+  },
+  "limitations_observed": 131,
+  "limitations_hypothesis_only": 319
+}

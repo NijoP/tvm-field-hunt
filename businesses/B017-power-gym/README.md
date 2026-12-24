@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91-9207551777 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@powergymtrivandrum.com | Listed, not verified |
+| Website | http://www.powergymtrivandrum.com/ | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the head trainer on duty
+- **Riding order:** stop B017 in segment B, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Power%20Gym%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Power%20Gym%2C%20Thiruvananthapuram)
+- **What they do now:** Gym offering fitness classes and personal training in the Vazhveli Building, according to directories.
+- **Digital footprint:** The listed website does not load. No Instagram found; Facebook and booking apps not checked.
+- **Trading status:** Possibly closed, moved or renamed: another gym, Zero Fitness Performance Studio, is listed in the same Vazhveli Building and the website is dead. No source confirms a closure or rename; phone first.
+
+**Current limitations:**
+- The listed website does not respond. (observed)
+- Renewals and lapsed members are followed up by hand, if at all. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 - **Universal link here:** Keeping every batch, trial slot and membership full, which here means more trials joining and more paid members renewing.
 - **Revenue leak:** The listed website does not respond in the last week before New Year joining season, so people looking for the gym online find a dead page. Hypothesis: renewals are followed up by hand or not at all, and each lost renewal falls almost fully on profit.

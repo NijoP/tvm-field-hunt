@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Valsala%20sports%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.4948841,76.9487934) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor
+- **Riding order:** stop D035 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4948841,76.9487934) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4948841,76.9487934)
+- **What they do now:** Sports shop selling sports, fitness and recreational goods. The map-based category of stationery and supplies looks wrong.
+- **Digital footprint:** Listed on ThreeBestRated. No own website or Instagram surfaced in two searches.
+- **Trading status:** Appears active (evidence: ThreeBestRated listing, which places it on Press Road, Pulimoodu; undated)
+
+**Current limitations:**
+- Team, school and club orders are probably handled by phone. (hypothesis)
+- Stock by size and brand is probably checked by hand. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

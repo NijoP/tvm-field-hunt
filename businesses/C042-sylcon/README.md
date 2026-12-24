@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sylcon%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.522024,76.949775) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | sylcon.in | Listed, not verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** branch staff cannot decide: ask for the store manager, then the Sylcon head-office contact
+- **Riding order:** stop C042 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.522024,76.949775) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.522024,76.949775)
+- **What they do now:** Outlet of the Kerala footwear chain Sylcon, which sells footwear, bags and accessories.
+- **Digital footprint:** A directory gives sylcon.in as the chain's website; it could not be loaded when tried. No page for this outlet or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: only a map entry for this outlet; the chain itself has press coverage
+
+**Current limitations:**
+- Possible: manual stock and billing. (hypothesis)
+- Possible: no reorder reminders. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

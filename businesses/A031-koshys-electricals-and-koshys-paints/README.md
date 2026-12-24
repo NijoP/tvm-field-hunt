@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Koshys%20Electricals%20and%20Koshys%20Paints%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5193106,76.9428742) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A031 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5193106,76.9428742) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5193106,76.9428742)
+- **What they do now:** Electrical goods and paints, by name and directory category.
+- **Digital footprint:** One directory entry without contact details seen. No own website surfaced in two searches; social media not checked.
+- **Trading status:** Unconfirmed: map entry and one directory entry only
+
+**Current limitations:**
+- The shop may have no customer list for repeat sales or offers. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning every enquiry into a quote, a site visit and an order. That is what the Quote-to-Order AI Factory is built to do for this business.

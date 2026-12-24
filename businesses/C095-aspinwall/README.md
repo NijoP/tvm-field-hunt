@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Aspinwall%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.523018,76.955863) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 9930662621 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | social@incuspaze.com | Verified |
+| Website | https://www.incuspaze.com/coworking-space/trivandrum/aspinwall-house | Verified |
+| Instagram | @incuspaze_coworking | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the centre manager for an introduction only; branch staff cannot decide: ask for the Incuspaze regional or head-office contact
+- **Riding order:** stop C095 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523018,76.955863) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523018,76.955863)
+- **What they do now:** Aspinwall House is an office building where Incuspaze offers managed offices, coworking, meeting rooms and training rooms.
+- **Digital footprint:** Incuspaze's page for the building works, with enquiry and visit-booking forms and company-wide social links. Also listed on myHQ and Office-Hub.
+- **Trading status:** Appears active (evidence: Incuspaze's own page for Aspinwall House loads)
+
+**Current limitations:**
+- Possible: repeated client queries (hypothesis)
+- Possible: manual document chasing (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Converting business enquiries into signed clients. That is what the Deal Desk AI Factory is built to do for this business.

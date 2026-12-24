@@ -20,6 +20,32 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Amer%20Bakery%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.51344,76.97167) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 232 4366 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C164 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.51344,76.97167) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.51344,76.97167)
+- **What they do now:** Bakery, listed in a directory as 'Amer Bakers', with branches at Sasthamangalam and Vattiyoorkavu.
+- **Digital footprint:** Directory entry and an IndiaMART page that gives a Vattiyoorkavu address. No own website or Instagram surfaced in one search; Facebook and delivery apps not checked directly.
+- **Trading status:** Unconfirmed: a map entry and undated directory listings
+
+**Current limitations:**
+- Possible gap: cake orders taken by phone and paper (hypothesis)
+- Possible gap: date/design mistakes (hypothesis)
+- Possible gap: counter overloaded in season (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

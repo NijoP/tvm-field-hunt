@@ -22,6 +22,31 @@
 | Decision-maker | Independent |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918138077377 | Verified |
+| WhatsApp | +918138077377 | Verified |
+| Email | southloom@gmail.com | Verified |
+| Website | https://southloom.com | Verified |
+| Instagram | southloom | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the showroom manager, then the owner or the online-sales head
+- **Riding order:** stop C085 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.523572,76.955371) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.523572,76.955371)
+- **What they do now:** Kerala handloom and ethnic wear: sarees, set mundu, mundu, men's and kids' wear and jewellery, plus bulk and uniform orders, sold online and from its showrooms.
+- **Digital footprint:** Own online store works, with links to Instagram, Facebook and YouTube, and one number for calls and WhatsApp.
+- **Trading status:** Appears active (evidence: working online store and contact page on 24 Dec 2026).
+
+**Current limitations:**
+- The returns policy sends defect photos to the same WhatsApp number used for sales, with a reply promised within 2 business days. (observed)
+- Wedding, bulk and uniform enquiries get buried among retail and returns messages. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Southloom it means moving Kerala sarees, set mundu and festival collections while demand is high, clearing the handloom lines that sit, and turning wedding, uniform and bulk quotes into orders.
 

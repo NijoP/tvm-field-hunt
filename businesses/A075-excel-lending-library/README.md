@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Excel%20lending%20library%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529236,76.9379019) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 04712441334 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the librarian on duty
+- **Riding order:** stop A075 in segment A, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529236,76.9379019) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529236,76.9379019)
+- **What they do now:** Lending library in Kedaram Shopping Complex with fiction and children's books.
+- **Digital footprint:** Listed on yappe.in as Excel Library. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Loans and due dates are probably tracked by hand. (hypothesis)
+- Members probably cannot check book availability online. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

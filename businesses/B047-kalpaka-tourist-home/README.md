@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Kalpaka%20Tourist%20Home%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5261308,76.9285877) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the front-office manager
+- **Riding order:** stop B047 in segment B, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5261308,76.9285877) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5261308,76.9285877)
+- **What they do now:** Only the category is known from the map entry.
+- **Digital footprint:** No own website or Instagram surfaced in 1 web search. Facebook, Google listing and delivery or booking apps not checked.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Late-night room enquiries may go unanswered. (hypothesis)
+- Probably depends on walk-ins or booking sites rather than direct booking. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Filling every room-night, booked direct. That is what the Direct Booking AI Factory is built to do for this business.

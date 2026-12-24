@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 231 3188 | Verified |
+| WhatsApp | +91 8547354614 | Verified |
+| Email | paisleytrivandrum@gmail.com | Verified |
+| Website | https://www.paisleygetdesigned.com | Verified |
+| Instagram | @paisleydesignerboutique | Verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the head designer
+- **Riding order:** stop C039 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52171,76.94969) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52171,76.94969)
+- **What they do now:** Sarees, dress materials, kurtis, salwar sets and shirts, with customisation on selected products and occasion outfits designed under "Styled by Paisley".
+- **Digital footprint:** Working own online store with cart and checkout, a WhatsApp number, Instagram, Facebook and YouTube.
+- **Trading status:** Appears active (evidence: working online store that was advertising for staff in December 2026)
+
+**Current limitations:**
+- The shipping policy says nothing about stitching or alteration time, so customers have to ask. (observed)
+- The contact page gives no opening hours. (observed)
+- Measurements and promised dates are probably kept in order books. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Paisley it means moving new sarees, kurtis and salwar sets quickly, spotting the designs that sit, and getting custom-stitched orders out on time so buyers return.
 

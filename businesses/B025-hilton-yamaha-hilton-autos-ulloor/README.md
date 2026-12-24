@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Hilton%20Yamaha%20/%20Hilton%20Autos%20%28Ulloor%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.529975499999999,76.92962664999999) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | 0471-2443070; 9656030600 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the dealership owner or the sales manager
+- **Riding order:** stop B025 in segment B, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.529975499999999,76.92962664999999) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.529975499999999,76.92962664999999)
+- **What they do now:** Yamaha two-wheeler dealer.
+- **Digital footprint:** Listed on Bikes4Sale, BikeWale and 91Wheels. No own website or Instagram found in search.
+- **Trading status:** Unconfirmed: only a map entry and undated directory listings
+
+**Current limitations:**
+- Directories give different addresses in Ulloor and Kesavadasapuram. (observed)
+- Service-due reminders and test-ride leads are probably followed up by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Bringing every vehicle back for its next service, and every enquiry to a test ride. That is what the Service Bay AI Factory is built to do for this business.

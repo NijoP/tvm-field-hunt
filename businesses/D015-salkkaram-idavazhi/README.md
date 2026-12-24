@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 70124 13245 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | salkaram458 | Listed, not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop D015 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.4994763,76.9484683) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.4994763,76.9484683)
+- **What they do now:** Lunch-only Kerala meals on banana leaf, with fish, prawns, squid, beef and chicken as extras. Vegetarian meals are available.
+- **Digital footprint:** No own website; its listing links to an Instagram account. No online ordering found. Facebook not checked.
+- **Trading status:** Appears active (evidence: customer reviews dated November and December 2026 on Wanderlog, not marked closed)
+
+**Current limitations:**
+- Open only for lunch, listed as 12 to 4:30 pm, which limits sales to a few hours. (observed)
+- Fish extras are priced by the day's catch, so the price is not known in advance. (observed)
+- Office groups might pre-order parcels if they knew the day's fish in the morning. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Office staff who come once for the banana-leaf meals should order again, by parcel as well as at the table, on days when they like the catch.
 

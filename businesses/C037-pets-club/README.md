@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 95447 27007 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop C037 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.521337,76.949208) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.521337,76.949208)
+- **What they do now:** Pet shop listed with an aquarium, birds, grooming, boarding and dog day care.
+- **Digital footprint:** No own website found. A directory listing carries an Instagram link, handle not confirmed. Facebook and booking apps not checked.
+- **Trading status:** Appears active (evidence: OpenStreetMap entry with hours updated June 2026). Listed as both Pets club and Petz Club; check the signboard.
+
+**Current limitations:**
+- No website or online booking page was found in name searches, although grooming and boarding are listed. (observed)
+- Grooming instructions are probably taken by phone and passed on verbally. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Pets club it means knowing which food, aquarium and bird lines move or sit, and bringing pet owners back when the food bag runs low or grooming is due.
 

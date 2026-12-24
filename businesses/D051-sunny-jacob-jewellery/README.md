@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Sunny%20Jacob%20Jewellery%2C%20Thiruvananthapuram) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the proprietor or the showroom manager
+- **Riding order:** stop D051 in segment D, unknown side. [Pin](https://www.google.com/maps/search/?api=1&query=Sunny%20Jacob%20Jewellery%2C%20Thiruvananthapuram) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=Sunny%20Jacob%20Jewellery%2C%20Thiruvananthapuram)
+- **What they do now:** Gold jewellery, listed as selling 916 hallmarked pieces.
+- **Digital footprint:** One directory listing found, without contact details. No own website or Instagram surfaced in two searches.
+- **Trading status:** Unconfirmed: one undated directory listing
+
+**Current limitations:**
+- Customer enquiries are probably not logged. (hypothesis)
+- Payment reminders are probably made by phone. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Matching the right piece to the right occasion before the customer goes elsewhere. That is what the Occasion AI Factory is built to do for this business.

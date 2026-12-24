@@ -20,6 +20,31 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=G-TEC%20Computer%20Education%20%28Palayam%29%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5039819,76.9515639) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +918044010942 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the franchise owner or centre manager; branch staff cannot decide
+- **Riding order:** stop D117 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5039819,76.9515639) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5039819,76.9515639)
+- **What they do now:** Computer and software courses.
+- **Digital footprint:** Has IndiaMART pages for the City Center, Palayam branch. No official page for this centre found; Instagram not checked.
+- **Trading status:** Unconfirmed: map entry plus undated IndiaMART listings for a Palayam centre
+
+**Current limitations:**
+- Enquiries come in bursts and are not followed up (hypothesis)
+- Fee collection by phone (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

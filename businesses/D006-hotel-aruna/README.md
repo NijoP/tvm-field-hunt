@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 471 247 5893 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager at the cash counter
+- **Riding order:** stop D006 in segment D, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5027099,76.9501371) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5027099,76.9501371)
+- **What they do now:** Pure vegetarian restaurant serving dosa, poori masala and similar meals, 7 am to 10:30 pm daily, with takeaway.
+- **Digital footprint:** No own website or Instagram turned up in two web searches. A review on a directory mentions Zomato orders; its Zomato page was not opened.
+- **Trading status:** Appears active (evidence: customer review dated 16 November 2026 and daily hours on Wanderlog)
+
+**Current limitations:**
+- No own website or online menu was found in searches. (observed)
+- Calls are probably missed during the breakfast and lunch rush. (hypothesis)
+- Office and party orders probably come only from people who already know the place. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** The people who already come for poori masala and dosa should come back with parcel and bulk-breakfast orders, and those orders should help fill the mid-afternoon kitchen.
 

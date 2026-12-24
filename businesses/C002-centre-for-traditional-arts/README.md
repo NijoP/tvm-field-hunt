@@ -20,6 +20,30 @@
 | Confidence | hypothesis |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Centre%20for%20Traditional%20Arts%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.52029,76.94345) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not publicly listed |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the director or the office administrator
+- **Riding order:** stop C002 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.52029,76.94345) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.52029,76.94345)
+- **What they do now:** Traditional arts training, going by its name; courses not known.
+- **Digital footprint:** No own website, Instagram or delivery listing surfaced in web searches. Facebook, Instagram and Google Maps were not checked directly.
+- **Trading status:** Unconfirmed: only a map entry
+
+**Current limitations:**
+- Enquiries may not be followed up and fee reminders may be manual. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning enquiries into admissions and filling every batch. That is what the Admissions AI Factory is built to do for this business.

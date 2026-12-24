@@ -20,6 +20,30 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Porotta%20Hut%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.5167156,76.9442744) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 98958 89757 | Listed, not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not verified |
+| Website | - | Not publicly listed |
+| Instagram | - | Not verified |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali) or the manager on duty
+- **Riding order:** stop A012 in segment A, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5167156,76.9442744) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5167156,76.9442744)
+- **What they do now:** Restaurant on Kuranganoor Road, Pattom, open for lunch and dinner; the menu was not confirmed.
+- **Digital footprint:** Listed on restaurant directories. The Swiggy page found is for a Manacaud outlet, not this one. No own website surfaced; Instagram not checked.
+- **Trading status:** Unconfirmed: map entry and directory listings only
+
+**Current limitations:**
+- Phone orders may be missed at peak hours, and regulars may not be recorded. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

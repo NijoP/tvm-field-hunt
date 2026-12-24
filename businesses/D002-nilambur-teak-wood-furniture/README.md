@@ -22,6 +22,31 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Low: this type of business is usually open, but nobody confirmed it |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | - | Not verified |
+| WhatsApp | - | Not verified |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner (muthalali)
+- **Riding order:** stop D002 in segment D, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.5080846,76.9542166) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.5080846,76.9542166)
+- **What they do now:** Wooden furniture, per the map entry; range and prices are not known.
+- **Digital footprint:** No website or Instagram page found in web searches by name. One similarly named QuickerAla listing, not confirmed as the same shop. Facebook not checked.
+- **Trading status:** Unconfirmed: only a map entry dated 20 May 2021
+
+**Current limitations:**
+- The shop could not be found online beyond its map name. (observed)
+- Visitors who ask a price and leave to compare are probably not followed up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** Every person who asks the price of a teak piece should get a written quote, a follow-up and, if they agree, an order with a delivery date.
 

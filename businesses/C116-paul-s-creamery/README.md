@@ -20,6 +20,31 @@
 | Confidence | partly verified |
 | Map | [Google Maps](https://www.google.com/maps/search/?api=1&query=Paul%27s%20Creamery%2C%20Thiruvananthapuram) / [pin](https://www.google.com/maps/search/?api=1&query=8.519328,76.95991) |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 75949 21545 | Verified |
+| WhatsApp | - | Not publicly listed |
+| Email | info@paulscreamery.com | Verified |
+| Website | https://paulscreamery.com/ | Verified |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** John Mathai Paul (Founder): Verified
+- **Ask for:** the outlet manager for an introduction; with several outlets, branch staff may not decide: ask for the founder or head-office contact
+- **Riding order:** stop C116 in segment C, right side. [Pin](https://www.google.com/maps/search/?api=1&query=8.519328,76.95991) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.519328,76.95991)
+- **What they do now:** Ice creams, sundaes, waffles, pastries and desserts.
+- **Digital footprint:** Own website works and lists outlets in Kowdiar, Kochi and Dubai. No social links on the homepage and no Instagram found in search; Facebook and delivery apps not checked.
+- **Trading status:** Appears active (evidence: Kowdiar outlet and phone number on its own website)
+
+**Current limitations:**
+- The website has an 'Order Online' section but no ordering link in the page text (observed)
+- Possible: no loyalty record (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 
 **Universal link here:** Turning walk-ins and one-time orders into repeat diners, and filling the dead hours. That is what the Table & Kitchen AI Factory is built to do for this business.

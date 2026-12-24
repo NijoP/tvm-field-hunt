@@ -39,8 +39,8 @@ Skim before each door. Nobody was phoned: opening and owner presence are unconfi
 - **A073** P5 R [Meduza Hair Salon](businesses/A073-meduza-hair-salon/README.md): Full Chair AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/salons-spas-fitness/)), Foundation Storefront (₹25,000)
 - **A006** P4 L [Al Laila (formerly Al Hassan) Multi Cuisine Restaurant](businesses/A006-al-hassan-al-laila-multi-cuisine-restaurant/README.md): Table & Kitchen AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/restaurants-cafes-bakeries/)), Foundation Storefront (₹25,000) **[see note]**
 - **A016** P4 ? [Season Two Ayurveda](businesses/A016-season-two-ayurveda/README.md): Patient Recall AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/clinics-dental-diagnostics/)), Scale (₹120,000) **[chain/corporate; see note]**
-- **A021** P4 R [Pattom Royal Hotel](businesses/A021-pattom-royal-hotel/README.md): Direct Booking AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/hotels-stays-travel/)), Growth Loop (₹45,000)
-- **A025** P4 L [MASTROFONE PATTOM](businesses/A025-mastrofone-pattom/README.md): Fast Stock AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/mobile-electronics-computers/)), Day-7 Pilot (₹10,000)
+- **A021** P4 R [Pattom Royal Hotel](businesses/A021-pattom-royal-hotel/README.md): Direct Booking AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/hotels-stays-travel/)), Growth Loop (₹45,000) **[see note]**
+- **A025** P4 L [MASTROFONE PATTOM](businesses/A025-mastrofone-pattom/README.md): Fast Stock AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/mobile-electronics-computers/)), Day-7 Pilot (₹10,000) **[see note]**
 - **A033** P4 R [Aashirwaad Dental Center](businesses/A033-aashirwaad-dental-center/README.md): Patient Recall AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/clinics-dental-diagnostics/)), Day-7 Pilot (₹10,000) **[closure risk; see note]**
 - **A048** P4 R [Ariya Jyothi Vegetarian Restaurant](businesses/A048-ariya-jyothi-vegetarian-restaurant/README.md): Table & Kitchen AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/restaurants-cafes-bakeries/)), Foundation Storefront (₹25,000)
 - **A049** P4 L [Chellam Umbrella Mart](businesses/A049-chellam-umbrella-mart/README.md): Quote-to-Order AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/home-furniture-interiors/)), Day-7 Pilot (₹10,000) **[see note]**
@@ -50,7 +50,7 @@ Skim before each door. Nobody was phoned: opening and owner presence are unconfi
 
 ## Segment B: Kesavadasapuram -> Ulloor -> Medical College -> Kumarapuram
 
-- **B066** P5 ? [Guardian Health Care](businesses/B066-guardian-health-care/README.md): Patient Recall AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/clinics-dental-diagnostics/)), Growth Loop (₹45,000)
+- **B066** P5 ? [Guardian Health Care](businesses/B066-guardian-health-care/README.md): Patient Recall AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/clinics-dental-diagnostics/)), Growth Loop (₹45,000) **[see note]**
 - **B085** P5 R [Vidhara Rooms](businesses/B085-vidhara-rooms/README.md): Direct Booking AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/hotels-stays-travel/)), Growth Loop (₹45,000)
 - **B017** P4 ? [Power Gym](businesses/B017-power-gym/README.md): Full Chair AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/salons-spas-fitness/)), Foundation Storefront (₹25,000) **[see note]**
 - **B018** P4 L [Gastopia](businesses/B018-gastopia/README.md): Table & Kitchen AI Factory ([deck](https://nijop.github.io/tvm-field-hunt/decks/restaurants-cafes-bakeries/)), Scale (₹120,000) **[chain/corporate; see note]**

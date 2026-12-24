@@ -22,6 +22,32 @@
 | Decision-maker | Likely Owner On-Site |
 | Christmas/Friday risk | Medium: opening not confirmed |
 
+<!-- enrichment:start -->
+## Contact and decision-maker
+
+Checked 24 Dec 2026 from public sources. "Verified" means the business's own page or two listings that agree. Nobody was contacted.
+
+| | Value | Status |
+|---|---|---|
+| Phone | +91 90726 99444 | Listed, not verified |
+| WhatsApp | - | Not publicly listed |
+| Email | - | Not publicly listed |
+| Website | - | Not publicly listed |
+| Instagram | - | Not publicly listed |
+
+- **Owner / decision-maker:** Not publicly listed
+- **Ask for:** the owner or the gym manager
+- **Riding order:** stop C147 in segment C, left side. [Pin](https://www.google.com/maps/search/?api=1&query=8.511927,76.967317) | [Directions](https://www.google.com/maps/dir/?api=1&travelmode=two-wheeler&destination=8.511927,76.967317)
+- **What they do now:** Gym listed with weight training, cardio, a spin bike studio, an MMA pit, Pilates and boxing.
+- **Digital footprint:** No own website or Instagram page was found in searches. It appears on QuickErala, LyfSkills and Yappe under two names.
+- **Trading status:** Appears active (evidence: several directory listings; map entry edited November 2023; confirm the current name)
+
+**Current limitations:**
+- It is listed under two names, Q Fit Fitness Centre and Q-Fit Transformation Studio, at the same address. (observed)
+- Sunday hours conflict: the map entry says open daily, a directory says closed on Sunday. (observed)
+- Enquiries and renewals may be handled by phone without follow-up. (hypothesis)
+<!-- enrichment:end -->
+
 ## AI Factory fit
 **Universal link here:** For Q-Fit it means filling the weights, Pilates and boxing hours with trials that become members, and renewing each membership before it lapses.
 
